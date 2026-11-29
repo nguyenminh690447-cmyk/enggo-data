@@ -36,14 +36,31 @@
     },
     {
       "lessonNumber": 2,
-      "title": "Lesson 2: Colors",
+      "title": "Unit 2: In the dining room",
       "sentences": [
         {
           "id": "g1_l2_s1",
-          "english": "This apple is red."
+          "english": "I have a cat."
+        },
+        {
+          "id": "g1_l2_s2",
+          "english": "I have a cake."
+        },
+        {
+          "id": "g1_l2_s3",
+          "english": "I have a car."
+        },
+        {
+          "id": "g1_l2_s4",
+          "english": "I have a cup."
         }
       ],
-      "vocabulary": []
+      "vocabulary": [
+        "Cat",
+        "Cake",
+        "Car",
+        "Cup"
+      ]
     }
   ]
 }
