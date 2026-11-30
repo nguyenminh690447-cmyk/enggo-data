@@ -40,18 +40,34 @@
       "sentences": [
         {
           "id": "g1_l2_s1",
-          "english": "I have a cat."
+          "english": "Cat."
         },
         {
           "id": "g1_l2_s2",
-          "english": "I have a cake."
+          "english": "Cake."
         },
         {
           "id": "g1_l2_s3",
-          "english": "I have a car."
+          "english": "Car."
         },
         {
           "id": "g1_l2_s4",
+          "english": "Cup."
+        },
+        {
+          "id": "g1_l2_s5",
+          "english": "I have a cat."
+        },
+        {
+          "id": "g1_l2_s6",
+          "english": "I have a cake."
+        },
+        {
+          "id": "g1_l2_s7",
+          "english": "I have a car."
+        },
+        {
+          "id": "g1_l2_s8",
           "english": "I have a cup."
         }
       ],
