@@ -194,6 +194,107 @@
         "Door",
         "Duck"
       ]
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Unit 5: At the fish and chip shop",
+      "sentences": [
+        {
+          "id": "g1_l5_s1",
+          "english": "Chicken.",
+          "image": "chicken.png"
+        },
+        {
+          "id": "g1_l5_s2",
+          "english": "Chips.",
+          "image": "chips.png"
+        },
+        {
+          "id": "g1_l5_s3",
+          "english": "Fish.",
+          "image": "fish.png"
+        },
+        {
+          "id": "g1_l5_s4",
+          "english": "Milk.",
+          "image": "milk.png"
+        },
+        {
+          "id": "g1_l5_s5",
+          "english": "I like chicken.",
+          "image": "chicken.png"
+        },
+        {
+          "id": "g1_l5_s6",
+          "english": "I like chips.",
+          "image": "chips.png"
+        },
+        {
+          "id": "g1_l5_s7",
+          "english": "I like fish.",
+          "image": "fish.png"
+        },
+        {
+          "id": "g1_l5_s8",
+          "english": "I like milk.",
+          "image": "milk.png"
+        }
+      ],
+      "vocabulary": [
+        "Chicken",
+        "Chips",
+        "Fish",
+        "Milk"
+      ]
+    },
+         {
+      "lessonNumber": 6,
+      "title": "Unit 6: In the classroom",
+      "sentences": [
+        {
+          "id": "g1_l6_s1",
+          "english": "Bell.",
+          "image": "bell.png"
+        },
+        {
+          "id": "g1_l6_s2",
+          "english": "Pen.",
+          "image": "pen.png"
+        },
+        {
+          "id": "g1_l6_s3",
+          "english": "Pencil.",
+          "image": "pencil.png"
+        },
+        {
+          "id": "g1_l6_s4",
+          "english": "Red.",
+          "image": "red.png"
+        },
+        {
+          "id": "g1_l6_s5",
+          "english": "It's a red bell.",
+          "image": "bell.png"
+        },
+        {
+          "id": "g1_l6_s6",
+          "english": "It's a red pen.",
+          "image": "pen.png"
+        },
+        {
+          "id": "g1_l6_s7",
+          "english": "It's a red pencil.",
+          "image": "pencil.png"
+        }
+      ],
+      "vocabulary": [
+        "Bell",
+        "Pen",
+        "Pencil",
+        "Red"
+      ]
     }
   ]
 }
+
+
