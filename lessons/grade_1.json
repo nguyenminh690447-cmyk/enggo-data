@@ -24,12 +24,12 @@
         {
           "id": "g1_l1_s1",
           "english": "Hi, I'm Tom.",
-          "image": "https://githubusercontent.com"
+          "image": "tom.png"
         },
         {
           "id": "g1_l1_s2",
           "english": "Bye, Tom.",
-          "image": "https://githubusercontent.com"
+          "image": "tom.png"
         }
       ],
       "vocabulary": [
@@ -46,42 +46,42 @@
         {
           "id": "g1_l2_s1",
           "english": "Cat.",
-          "image": "https://githubusercontent.com"
+          "image": "cat.png"
         },
         {
           "id": "g1_l2_s2",
           "english": "Cake.",
-          "image": "https://githubusercontent.com"
+          "image": "cake.png"
         },
         {
           "id": "g1_l2_s3",
           "english": "Car.",
-          "image": "https://githubusercontent.com"
+          "image": "car.png"
         },
         {
           "id": "g1_l2_s4",
           "english": "Cup.",
-          "image": "https://githubusercontent.com"
+          "image": "cup.png"
         },
         {
           "id": "g1_l2_s5",
           "english": "I have a cat.",
-          "image": "https://githubusercontent.com"
+          "image": "cat.png"
         },
         {
           "id": "g1_l2_s6",
           "english": "I have a cake.",
-          "image": "https://githubusercontent.com"
+          "image": "cake.png"
         },
         {
           "id": "g1_l2_s7",
           "english": "I have a car.",
-          "image": "https://githubusercontent.com"
+          "image": "car.png"
         },
         {
           "id": "g1_l2_s8",
           "english": "I have a cup.",
-          "image": "https://githubusercontent.com"
+          "image": "cup.png"
         }
       ],
       "vocabulary": [
@@ -98,12 +98,12 @@
         {
           "id": "g1_l3_s1",
           "english": "Apple.",
-          "image": "https://githubusercontent.com"
+          "image": "apple.png"
         },
         {
           "id": "g1_l3_s2",
           "english": "Bag.",
-          "image": "https://githubusercontent.com"
+          "image": "bag.png"
         },
         {
           "id": "g1_l3_s3",
@@ -113,17 +113,17 @@
         {
           "id": "g1_l3_s4",
           "english": "Hat.",
-          "image": "https://githubusercontent.com"
+          "image": "hat.png"
         },
         {
           "id": "g1_l3_s5",
           "english": "This is my apple.",
-          "image": "https://githubusercontent.com"
+          "image": "apple.png"
         },
         {
           "id": "g1_l3_s6",
           "english": "This is my bag.",
-          "image": "https://githubusercontent.com"
+          "image": "bag.png"
         },
         {
           "id": "g1_l3_s7",
@@ -133,7 +133,7 @@
         {
           "id": "g1_l3_s8",
           "english": "This is my hat.",
-          "image": "https://githubusercontent.com"
+          "image": "hat.png"
         }
       ],
       "vocabulary": [
@@ -150,42 +150,42 @@
         {
           "id": "g1_l4_s1",
           "english": "Desk.",
-          "image": "https://githubusercontent.com"
+          "image": "desk.png"
         },
         {
           "id": "g1_l4_s2",
           "english": "Dog.",
-          "image": "https://githubusercontent.com"
+          "image": "dog.png"
         },
         {
           "id": "g1_l4_s3",
           "english": "Door.",
-          "image": "https://githubusercontent.com"
+          "image": "door.png"
         },
         {
           "id": "g1_l4_s4",
           "english": "Duck.",
-          "image": "https://githubusercontent.com"
+          "image": "duck.png"
         },
         {
           "id": "g1_l4_s5",
           "english": "This is a desk.",
-          "image": "https://githubusercontent.com"
+          "image": "desk.png"
         },
         {
           "id": "g1_l4_s6",
           "english": "This is a dog.",
-          "image": "https://githubusercontent.com"
+          "image": "dog.png"
         },
         {
           "id": "g1_l4_s7",
           "english": "This is a door.",
-          "image": "https://githubusercontent.com"
+          "image": "door.png"
         },
         {
           "id": "g1_l4_s8",
           "english": "This is a duck.",
-          "image": "https://githubusercontent.com"
+          "image": "duck.png"
         }
       ],
       "vocabulary": [
