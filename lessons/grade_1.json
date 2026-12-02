@@ -492,6 +492,110 @@
         "Mother",
         "Mouse"
       ]
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Unit 11: At the bus stop",
+      "sentences": [
+        {
+          "id": "g1_l11_s1",
+          "english": "Bus.",
+          "image": "bus.png"
+        },
+        {
+          "id": "g1_l11_s2",
+          "english": "Running.",
+          "image": "running.png"
+        },
+        {
+          "id": "g1_l11_s3",
+          "english": "Sun.",
+          "image": "sun.png"
+        },
+        {
+          "id": "g1_l11_s4",
+          "english": "Truck.",
+          "image": "truck.png"
+        },
+        {
+          "id": "g1_l11_s5",
+          "english": "He's running.",
+          "image": "running.png"
+        },
+        {
+          "id": "g1_l11_s6",
+          "english": "She's running.",
+          "image": "running_girl.png"
+        },
+        {
+          "id": "g1_l11_s7",
+          "english": "Look at the bus.",
+          "image": "bus.png"
+        },
+        {
+          "id": "g1_l11_s8",
+          "english": "Look at the truck.",
+          "image": "truck.png"
+        }
+      ],
+      "vocabulary": [
+        "Bus",
+        "Running",
+        "Sun",
+        "Truck"
+      ]
+    },
+    {
+      "lessonNumber": 12,
+      "title": "Unit 12: At the lake",
+      "sentences": [
+        {
+          "id": "g1_l12_s1",
+          "english": "Lake.",
+          "image": "lake.png"
+        },
+        {
+          "id": "g1_l12_s2",
+          "english": "Leaf.",
+          "image": "leaf.png"
+        },
+        {
+          "id": "g1_l12_s3",
+          "english": "Lemons.",
+          "image": "lemons.png"
+        },
+        {
+          "id": "g1_l12_s4",
+          "english": "Lucy.",
+          "image": "lucy.png"
+        },
+        {
+          "id": "g1_l12_s5",
+          "english": "Look at Lucy.",
+          "image": "lucy.png"
+        },
+        {
+          "id": "g1_l12_s6",
+          "english": "Look at the lake.",
+          "image": "lake.png"
+        },
+        {
+          "id": "g1_l12_s7",
+          "english": "Look at the leaf.",
+          "image": "leaf.png"
+        },
+        {
+          "id": "g1_l12_s8",
+          "english": "Look at the lemons.",
+          "image": "lemons.png"
+        }
+      ],
+      "vocabulary": [
+        "Lake",
+        "Leaf",
+        "Lemons",
+        "Lucy"
+      ]
     }
   ]
 }
