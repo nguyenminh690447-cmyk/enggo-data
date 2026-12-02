@@ -388,9 +388,115 @@
         "Head",
         "Horse"
       ]
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Unit 9: In the shop",
+      "sentences": [
+        {
+          "id": "g1_l9_s1",
+          "english": "Clocks.",
+          "image": "clocks.png"
+        },
+        {
+          "id": "g1_l9_s2",
+          "english": "Locks.",
+          "image": "locks.png"
+        },
+        {
+          "id": "g1_l9_s3",
+          "english": "Mops.",
+          "image": "mops.png"
+        },
+        {
+          "id": "g1_l9_s4",
+          "english": "Pots.",
+          "image": "pots.png"
+        },
+        {
+          "id": "g1_l9_s5",
+          "english": "How many clocks?",
+          "image": "clocks.png"
+        },
+        {
+          "id": "g1_l9_s6",
+          "english": "How many locks?",
+          "image": "locks.png"
+        },
+        {
+          "id": "g1_l9_s7",
+          "english": "How many mops?",
+          "image": "mops.png"
+        },
+        {
+          "id": "g1_l9_s8",
+          "english": "How many pots?",
+          "image": "pots.png"
+        }
+      ],
+      "vocabulary": [
+        "Clocks",
+        "Locks",
+        "Mops",
+        "Pots"
+      ]
+    },
+        {
+      "lessonNumber": 10,
+      "title": "Unit 10: At the zoo",
+      "sentences": [
+        {
+          "id": "g1_l10_s1",
+          "english": "Mango.",
+          "image": "mango.png"
+        },
+        {
+          "id": "g1_l10_s2",
+          "english": "Monkey.",
+          "image": "monkey.png"
+        },
+        {
+          "id": "g1_l10_s3",
+          "english": "Mother.",
+          "image": "mother.png"
+        },
+        {
+          "id": "g1_l10_s4",
+          "english": "Mouse.",
+          "image": "mouse.png"
+        },
+        {
+          "id": "g1_l10_s5",
+          "english": "That's a mango.",
+          "image": "mango.png"
+        },
+        {
+          "id": "g1_l10_s6",
+          "english": "That's a monkey.",
+          "image": "monkey.png"
+        },
+        {
+          "id": "g1_l10_s7",
+          "english": "That's my mother.",
+          "image": "mother.png"
+        },
+        {
+          "id": "g1_l10_s8",
+          "english": "That's a mouse.",
+          "image": "mouse.png"
+        }
+      ],
+      "vocabulary": [
+        "Mango",
+        "Monkey",
+        "Mother",
+        "Mouse"
+      ]
     }
   ]
 }
+
+
 
   
 
