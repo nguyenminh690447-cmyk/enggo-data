@@ -293,8 +293,110 @@
         "Pencil",
         "Red"
       ]
+    },
+        {
+      "lessonNumber": 7,
+      "title": "Unit 7: In the garden",
+      "sentences": [
+        {
+          "id": "g1_l7_s1",
+          "english": "Garden.",
+          "image": "garden.png"
+        },
+        {
+          "id": "g1_l7_s2",
+          "english": "Gate.",
+          "image": "gate.png"
+        },
+        {
+          "id": "g1_l7_s3",
+          "english": "Girl.",
+          "image": "girl.png"
+        },
+        {
+          "id": "g1_l7_s4",
+          "english": "Goat.",
+          "image": "goat.png"
+        },
+        {
+          "id": "g1_l7_s5",
+          "english": "There's a garden.",
+          "image": "garden.png"
+        },
+        {
+          "id": "g1_l7_s6",
+          "english": "There's a gate.",
+          "image": "gate.png"
+        },
+        {
+          "id": "g1_l7_s7",
+          "english": "There's a girl.",
+          "image": "girl.png"
+        },
+        {
+          "id": "g1_l7_s8",
+          "english": "There's a goat.",
+          "image": "goat.png"
+        }
+      ],
+      "vocabulary": [
+        "Garden",
+        "Gate",
+        "Girl",
+        "Goat"
+      ]
+    },
+        {
+      "lessonNumber": 8,
+      "title": "Unit 8: In the park",
+      "sentences": [
+        {
+          "id": "g1_l8_s1",
+          "english": "Hair.",
+          "image": "hair.png"
+        },
+        {
+          "id": "g1_l8_s2",
+          "english": "Hand.",
+          "image": "hand.png"
+        },
+        {
+          "id": "g1_l8_s3",
+          "english": "Head.",
+          "image": "head.png"
+        },
+        {
+          "id": "g1_l8_s4",
+          "english": "Horse.",
+          "image": "horse.png"
+        },
+        {
+          "id": "g1_l8_s5",
+          "english": "Touch your hair.",
+          "image": "hair.png"
+        },
+        {
+          "id": "g1_l8_s6",
+          "english": "Touch your hand.",
+          "image": "hand.png"
+        },
+        {
+          "id": "g1_l8_s7",
+          "english": "Touch your head.",
+          "image": "head.png"
+        }
+      ],
+      "vocabulary": [
+        "Hair",
+        "Hand",
+        "Head",
+        "Horse"
+      ]
     }
   ]
 }
+
+  
+
 
 
