@@ -5,6 +5,7 @@
     {
       "lessonNumber": 1,
       "title": "Unit 1: In the school playground",
+      "background": "bg_unit1.png",
       "sentences": [
         {
           "id": "g1_l1_s3",
@@ -42,6 +43,7 @@
     {
       "lessonNumber": 2,
       "title": "Unit 2: In the dining room",
+      "background": "bg_unit2.png",
       "sentences": [
         {
           "id": "g1_l2_s1",
@@ -94,6 +96,7 @@
     {
       "lessonNumber": 3,
       "title": "Unit 3: At the street market",
+      "background": "bg_unit3.png",
       "sentences": [
         {
           "id": "g1_l3_s1",
@@ -142,6 +145,7 @@
     {
       "lessonNumber": 4,
       "title": "Unit 4: In the bedroom",
+      "background": "bg_unit4.png",
       "sentences": [
         {
           "id": "g1_l4_s1",
@@ -194,6 +198,7 @@
         {
       "lessonNumber": 5,
       "title": "Unit 5: At the fish and chip shop",
+      "background": "bg_unit5.png",
       "sentences": [
         {
           "id": "g1_l5_s1",
@@ -246,6 +251,7 @@
          {
       "lessonNumber": 6,
       "title": "Unit 6: In the classroom",
+           "background": "bg_unit6.png",
       "sentences": [
         {
           "id": "g1_l6_s1",
@@ -293,6 +299,7 @@
         {
       "lessonNumber": 7,
       "title": "Unit 7: In the garden",
+          "background": "bg_unit7.png",
       "sentences": [
         {
           "id": "g1_l7_s1",
@@ -345,6 +352,7 @@
         {
       "lessonNumber": 8,
       "title": "Unit 8: In the park",
+          "background": "bg_unit8.png",
       "sentences": [
         {
           "id": "g1_l8_s1",
@@ -392,6 +400,7 @@
         {
       "lessonNumber": 9,
       "title": "Unit 9: In the shop",
+          "background": "bg_unit9.png",
       "sentences": [
         {
           "id": "g1_l9_s1",
@@ -444,6 +453,7 @@
         {
       "lessonNumber": 10,
       "title": "Unit 10: At the zoo",
+          "background": "bg_unit10.png",
       "sentences": [
         {
           "id": "g1_l10_s1",
@@ -496,6 +506,7 @@
         {
       "lessonNumber": 11,
       "title": "Unit 11: At the bus stop",
+          "background": "bg_unit11.png",
       "sentences": [
         {
           "id": "g1_l11_s1",
@@ -548,6 +559,7 @@
     {
       "lessonNumber": 12,
       "title": "Unit 12: At the lake",
+      "background": "bg_unit12.png",
       "sentences": [
         {
           "id": "g1_l12_s1",
