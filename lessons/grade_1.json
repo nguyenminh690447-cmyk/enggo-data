@@ -610,167 +610,111 @@
       ]
     },
         {
-      "unit": 13,
+      "lessonNumber": 13,
       "title": "Unit 13: In the school canteen",
       "background": "bg_unit13.png",
-      "vocabulary": [
+      "sentences": [
         {
-          "word": "noodles",
-          "meaning": "mì",
+          "id": "g1_l13_s1",
+          "english": "Noodles.",
           "image": "noodles.png"
         },
         {
-          "word": "nuts",
-          "meaning": "các loại hạt",
+          "id": "g1_l13_s2",
+          "english": "Nuts.",
           "image": "nuts.png"
         },
         {
-          "word": "bananas",
-          "meaning": "những quả chuối",
+          "id": "g1_l13_s3",
+          "english": "Bananas.",
           "image": "bananas.png"
         },
         {
-          "word": "milk",
-          "meaning": "sữa",
+          "id": "g1_l13_s4",
+          "english": "Milk.",
+          "image": "milk.png"
+        },
+        {
+          "id": "g1_l13_s5",
+          "english": "She's having noodles.",
+          "image": "noodles.png"
+        },
+        {
+          "id": "g1_l13_s6",
+          "english": "He's having nuts.",
+          "image": "nuts.png"
+        },
+        {
+          "id": "g1_l13_s7",
+          "english": "I like bananas.",
+          "image": "bananas.png"
+        },
+        {
+          "id": "g1_l13_s8",
+          "english": "I like milk.",
           "image": "milk.png"
         }
       ],
-      "part2_listen_select": [
-        {
-          "question": "noodles",
-          "options": ["noodles", "nuts", "bananas", "milk"],
-          "answer": "noodles"
-        },
-        {
-          "question": "nuts",
-          "options": ["milk", "nuts", "noodles", "bananas"],
-          "answer": "nuts"
-        },
-        {
-          "question": "bananas",
-          "options": ["noodles", "milk", "bananas", "nuts"],
-          "answer": "bananas"
-        },
-        {
-          "question": "milk",
-          "options": ["nuts", "bananas", "noodles", "milk"],
-          "answer": "milk"
-        }
-      ],
-      "part3_match_pairs": [
-        { "en": "noodles", "vi": "mì" },
-        { "en": "nuts", "vi": "các loại hạt" },
-        { "en": "bananas", "vi": "những quả chuối" },
-        { "en": "milk", "vi": "sữa" }
-      ],
-      "part4_fill_blanks": [
-        {
-          "sentence": "She's having ___.",
-          "translation": "Cô ấy đang ăn mì.",
-          "options": ["noodles", "nuts", "bananas", "milk"],
-          "answer": "noodles"
-        },
-        {
-          "sentence": "He's having ___.",
-          "translation": "Cậu ấy đang ăn hạt.",
-          "options": ["milk", "nuts", "noodles", "bananas"],
-          "answer": "nuts"
-        },
-        {
-          "sentence": "I like ___.",
-          "translation": "Tớ thích chuối.",
-          "options": ["noodles", "milk", "bananas", "nuts"],
-          "answer": "bananas"
-        },
-        {
-          "sentence": "I drink ___.",
-          "translation": "Tớ uống sữa.",
-          "options": ["nuts", "bananas", "noodles", "milk"],
-          "answer": "milk"
-        }
+      "vocabulary": [
+        "Noodles",
+        "Nuts",
+        "Bananas",
+        "Milk"
       ]
     },
-        {
-      "unit": 14,
+            {
+      "lessonNumber": 14,
       "title": "Unit 14: In the toy shop",
       "background": "bg_unit14.png",
-      "vocabulary": [
+      "sentences": [
         {
-          "word": "teddy bear",
-          "meaning": "gấu bông",
+          "id": "g1_l14_s1",
+          "english": "Teddy bear.",
           "image": "teddy_bear.png"
         },
         {
-          "word": "tiger",
-          "meaning": "con hổ",
+          "id": "g1_l14_s2",
+          "english": "Tiger.",
           "image": "tiger.png"
         },
         {
-          "word": "top",
-          "meaning": "con quay",
+          "id": "g1_l14_s3",
+          "english": "Top.",
           "image": "top.png"
         },
         {
-          "word": "turtle",
-          "meaning": "con rùa",
+          "id": "g1_l14_s4",
+          "english": "Turtle.",
+          "image": "turtle.png"
+        },
+        {
+          "id": "g1_l14_s5",
+          "english": "I can see a teddy bear.",
+          "image": "teddy_bear.png"
+        },
+        {
+          "id": "g1_l14_s6",
+          "english": "I can see a tiger.",
+          "image": "tiger.png"
+        },
+        {
+          "id": "g1_l14_s7",
+          "english": "I can see a top.",
+          "image": "top.png"
+        },
+        {
+          "id": "g1_l14_s8",
+          "english": "I can see a turtle.",
           "image": "turtle.png"
         }
       ],
-      "part2_listen_select": [
-        {
-          "question": "teddy bear",
-          "options": ["teddy bear", "tiger", "top", "turtle"],
-          "answer": "teddy bear"
-        },
-        {
-          "question": "tiger",
-          "options": ["top", "tiger", "teddy bear", "turtle"],
-          "answer": "tiger"
-        },
-        {
-          "question": "top",
-          "options": ["turtle", "teddy bear", "top", "tiger"],
-          "answer": "top"
-        },
-        {
-          "question": "turtle",
-          "options": ["tiger", "top", "teddy bear", "turtle"],
-          "answer": "turtle"
-        }
-      ],
-      "part3_match_pairs": [
-        { "en": "teddy bear", "vi": "gấu bông" },
-        { "en": "tiger", "vi": "con hổ" },
-        { "en": "top", "vi": "con quay" },
-        { "en": "turtle", "vi": "con rùa" }
-      ],
-      "part4_fill_blanks": [
-        {
-          "sentence": "I can see a ___.",
-          "translation": "Tớ có thể thấy một chú gấu bông.",
-          "options": ["teddy bear", "tiger", "top", "turtle"],
-          "answer": "teddy bear"
-        },
-        {
-          "sentence": "I can see a ___.",
-          "translation": "Tớ có thể thấy một con hổ.",
-          "options": ["top", "tiger", "teddy bear", "turtle"],
-          "answer": "tiger"
-        },
-        {
-          "sentence": "I can see a ___.",
-          "translation": "Tớ có thể thấy một con quay.",
-          "options": ["turtle", "teddy bear", "top", "tiger"],
-          "answer": "top"
-        },
-        {
-          "sentence": "I can see a ___.",
-          "translation": "Tớ có thể thấy một con rùa.",
-          "options": ["tiger", "top", "teddy bear", "turtle"],
-          "answer": "turtle"
-        }
+      "vocabulary": [
+        "Teddy bear",
+        "Tiger",
+        "Top",
+        "Turtle"
       ]
-    }   
+    }
   ]
 }
 
