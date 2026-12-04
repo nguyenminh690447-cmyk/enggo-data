@@ -51,6 +51,11 @@
       "title": "Unit 2: In the dining room",
       "background": "bg_unit2.png",
       "sentences": [
+         {
+          "id": "g1_l2_s1",
+          "english": "C.",
+          "image": "c.png"
+        },
         {
           "id": "g1_l2_s1",
           "english": "Cat.",
@@ -93,6 +98,7 @@
         }
       ],
       "vocabulary": [
+        "C",
         "Cat",
         "Cake",
         "Car",
