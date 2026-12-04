@@ -13,27 +13,27 @@
           "image": "b.png"
         }, 
         {
-          "id": "g1_l1_s3",
+          "id": "g1_l1_s2",
           "english": "Book",
           "image": "book.png"
         },
         {
-          "id": "g1_l1_s4",
+          "id": "g1_l1_s3",
           "english": "Bike",
           "image": "bike.png"
         },
         {
-          "id": "g1_l1_s5",
+          "id": "g1_l1_s4",
           "english": "Ball",
           "image": "ball.png"
         },
         {
-          "id": "g1_l1_s1",
+          "id": "g1_l1_s5",
           "english": "Hi, I'm Tom.",
           "image": "tom.png"
         },
         {
-          "id": "g1_l1_s2",
+          "id": "g1_l1_s6",
           "english": "Bye, Tom.",
           "image": "tom.png"
         }
