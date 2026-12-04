@@ -7,6 +7,12 @@
       "title": "Unit 1: In the school playground",
       "background": "bg_unit1.png",
       "sentences": [
+         {
+          "id": "g1_l1_s3",
+          "english": "B",
+          "image": "b.png"
+        },
+        
         {
           "id": "g1_l1_s3",
           "english": "Book",
