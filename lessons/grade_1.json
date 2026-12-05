@@ -110,11 +110,6 @@
       "sentences": [
         {
           "id": "g1_l3_s1",
-          "english": "A",
-          "image": "a.png"
-        },
-        {
-          "id": "g1_l3_s1",
           "english": "Apple.",
           "image": "apple.png"
         },
@@ -272,7 +267,6 @@
         }
       ],
       "vocabulary": [
-        "I",
         "Chicken",
         "Chips",
         "Fish",
@@ -326,7 +320,6 @@
         }
       ],
       "vocabulary": [
-        "E",
         "Bell",
         "Pen",
         "Pencil",
@@ -340,7 +333,7 @@
       "sentences": [
         {
           "id": "g1_l7_s1",
-          "english": "G.",
+          "english": "G",
           "image": "g.png"
         },
         {
@@ -385,7 +378,6 @@
         }
       ],
       "vocabulary": [
-         "G",
         "Garden",
         "Gate",
         "Girl",
@@ -439,7 +431,6 @@
         }
       ],
       "vocabulary": [
-        "H",
         "Hair",
         "Hand",
         "Head",
@@ -498,7 +489,6 @@
         }
       ],
       "vocabulary": [
-        "O",
         "Clocks",
         "Locks",
         "Mops",
@@ -557,7 +547,6 @@
         }
       ],
       "vocabulary": [
-        "M",
         "Mango",
         "Monkey",
         "Mother",
@@ -616,7 +605,6 @@
         }
       ],
       "vocabulary": [
-        "U",
         "Bus",
         "Running",
         "Sun",
@@ -675,7 +663,6 @@
         }
       ],
       "vocabulary": [
-        "L",
         "Lake",
         "Leaf",
         "Lemons",
@@ -734,7 +721,6 @@
         }
       ],
       "vocabulary": [
-        "N",
         "Noodles",
         "Nuts",
         "Bananas",
@@ -793,7 +779,6 @@
         }
       ],
       "vocabulary": [
-        "T",
         "Teddy bear",
         "Tiger",
         "Top",
@@ -852,7 +837,6 @@
         }
       ],
       "vocabulary": [
-        "F",
         "Face",
         "Father",
         "Foot",
@@ -911,7 +895,6 @@
         }
       ],
       "vocabulary": [
-        "W",
         "Washing",
         "Water",
         "Wendy",
