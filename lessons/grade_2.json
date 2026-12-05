@@ -9,6 +9,11 @@
       "sentences": [
         {
           "id": "g2_l1_s1",
+          "english": "P",
+          "image": "p.png"
+        },
+        {
+          "id": "g2_l1_s1",
           "english": "Pasta.",
           "image": "pasta.png"
         },
@@ -55,6 +60,11 @@
       "title": "Unit 2: In the backyard",
       "background": "bg_unit2.png",
       "sentences": [
+         {
+          "id": "g2_l2_s1",
+          "english": "K",
+          "image": "k.png"
+        },
         {
           "id": "g2_l2_s1",
           "english": "Kite.",
