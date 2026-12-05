@@ -8,9 +8,9 @@
       "background": "bg_unit1.png",
       "sentences": [
         {
-          "id": "g2_l1_s1",
-          "english": "P-Pizza.",
-          "image": "p.png"
+        "id": "g2_l1_s1",
+        "english": "Letter P.",
+        "image": "p.png"
         },
         {
           "id": "g2_l1_s2",
