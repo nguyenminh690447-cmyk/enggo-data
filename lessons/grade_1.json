@@ -222,11 +222,6 @@
       "sentences": [
         {
           "id": "g1_l5_s1",
-          "english": "I",
-          "image": "i.png"
-        },
-        {
-          "id": "g1_l5_s1",
           "english": "Chicken.",
           "image": "chicken.png"
         },
@@ -444,11 +439,6 @@
       "sentences": [
         {
           "id": "g1_l9_s1",
-          "english": "O",
-          "image": "o.png"
-        },
-        {
-          "id": "g1_l9_s1",
           "english": "Clocks.",
           "image": "clocks.png"
         },
@@ -558,11 +548,6 @@
       "title": "Unit 11: At the bus stop",
           "background": "bg_unit11.png",
       "sentences": [
-        {
-          "id": "g1_l11_s1",
-          "english": "U",
-          "image": "u.png"
-        },
         {
           "id": "g1_l11_s1",
           "english": "Bus.",
