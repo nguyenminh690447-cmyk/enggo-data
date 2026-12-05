@@ -52,7 +52,7 @@
       "sentences": [
          {
           "id": "g1_l2_s1",
-          "english": "C.",
+          "english": "C",
           "image": "c.png"
         },
         {
@@ -110,7 +110,7 @@
       "sentences": [
         {
           "id": "g1_l3_s1",
-          "english": "A.",
+          "english": "A",
           "image": "a.png"
         },
         {
@@ -169,7 +169,7 @@
       "sentences": [
         {
           "id": "g1_l4_s1",
-          "english": "D.",
+          "english": "D",
           "image": "d.png"
         },
         {
@@ -227,7 +227,7 @@
       "sentences": [
         {
           "id": "g1_l5_s1",
-          "english": "I.",
+          "english": "I",
           "image": "i.png"
         },
         {
@@ -286,7 +286,7 @@
       "sentences": [
          {
           "id": "g1_l6_s1",
-          "english": "E.",
+          "english": "E",
           "image": "e.png"
         },
         {
@@ -399,7 +399,7 @@
       "sentences": [
         {
           "id": "g1_l8_s1",
-          "english": "H.",
+          "english": "H",
           "image": "h.png"
         },
         {
@@ -453,7 +453,7 @@
       "sentences": [
         {
           "id": "g1_l9_s1",
-          "english": "O.",
+          "english": "O",
           "image": "o.png"
         },
         {
@@ -512,7 +512,7 @@
       "sentences": [
         {
           "id": "g1_l10_s1",
-          "english": "M.",
+          "english": "M",
           "image": "m.png"
         },
         {
@@ -571,7 +571,7 @@
       "sentences": [
         {
           "id": "g1_l11_s1",
-          "english": "U.",
+          "english": "U",
           "image": "u.png"
         },
         {
@@ -630,7 +630,7 @@
       "sentences": [
         {
           "id": "g1_l12_s1",
-          "english": "L.",
+          "english": "L",
           "image": "l.png"
         },
         {
@@ -689,7 +689,7 @@
       "sentences": [
         {
           "id": "g1_l13_s1",
-          "english": "N.",
+          "english": "N",
           "image": "n.png"
         },
         {
@@ -748,7 +748,7 @@
       "sentences": [
         {
           "id": "g1_l14_s1",
-          "english": "T.",
+          "english": "T",
           "image": "t.png"
         },
         {
@@ -807,7 +807,7 @@
       "sentences": [
         {
           "id": "g1_l15_s1",
-          "english": "F.",
+          "english": "F",
           "image": "f.png"
         },
         {
@@ -866,7 +866,7 @@
       "sentences": [
         {
           "id": "g1_l16_s1",
-          "english": "W.",
+          "english": "W",
           "image": "w.png"
         },
         {
