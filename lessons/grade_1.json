@@ -9,7 +9,7 @@
       "sentences": [
          {
           "id": "g1_l1_s1",
-          "english": "B",
+          "english": "B, B, B.",
           "image": "b.png"
         }, 
         {
@@ -52,7 +52,7 @@
       "sentences": [
          {
           "id": "g1_l2_s1",
-          "english": "C",
+          "english": "C, C C.",
           "image": "c.png"
         },
         {
@@ -110,6 +110,11 @@
       "sentences": [
         {
           "id": "g1_l3_s1",
+          "english": "A, A, A.",
+          "image": "a.png"
+        },
+        {
+          "id": "g1_l3_s1",
           "english": "Apple.",
           "image": "apple.png"
         },
@@ -123,7 +128,6 @@
           "english": "sandals.",
           "image": "sandals.png"
         },
-        
         {
           "id": "g1_l3_s4",
           "english": "Hat.",
@@ -164,7 +168,7 @@
       "sentences": [
         {
           "id": "g1_l4_s1",
-          "english": "D",
+          "english": "D, D, D.",
           "image": "d.png"
         },
         {
@@ -222,6 +226,11 @@
       "sentences": [
         {
           "id": "g1_l5_s1",
+          "english": "I, I, I..",
+          "image": "i.png"
+        },
+        {
+          "id": "g1_l5_s1",
           "english": "Chicken.",
           "image": "chicken.png"
         },
@@ -275,7 +284,7 @@
       "sentences": [
          {
           "id": "g1_l6_s1",
-          "english": "E",
+          "english": "E, E, E.",
           "image": "e.png"
         },
         {
@@ -328,7 +337,7 @@
       "sentences": [
         {
           "id": "g1_l7_s1",
-          "english": "G",
+          "english": "G, G, G.",
           "image": "g.png"
         },
         {
@@ -386,7 +395,7 @@
       "sentences": [
         {
           "id": "g1_l8_s1",
-          "english": "H",
+          "english": "H, H, H.",
           "image": "h.png"
         },
         {
@@ -437,6 +446,11 @@
       "title": "Unit 9: In the shop",
           "background": "bg_unit9.png",
       "sentences": [
+        {
+          "id": "g1_l9_s1",
+          "english": "O, O, O.",
+          "image": "O.png"
+        },
         {
           "id": "g1_l9_s1",
           "english": "Clocks.",
@@ -492,7 +506,7 @@
       "sentences": [
         {
           "id": "g1_l10_s1",
-          "english": "M",
+          "english": "M, M, M.",
           "image": "m.png"
         },
         {
@@ -550,6 +564,11 @@
       "sentences": [
         {
           "id": "g1_l11_s1",
+          "english": "U, U, U.",
+          "image": "u.png"
+        },
+        {
+          "id": "g1_l11_s1",
           "english": "Bus.",
           "image": "bus.png"
         },
@@ -603,7 +622,7 @@
       "sentences": [
         {
           "id": "g1_l12_s1",
-          "english": "L",
+          "english": "L, L, L.",
           "image": "l.png"
         },
         {
@@ -661,7 +680,7 @@
       "sentences": [
         {
           "id": "g1_l13_s1",
-          "english": "N",
+          "english": "N, N, N.",
           "image": "n.png"
         },
         {
@@ -719,7 +738,7 @@
       "sentences": [
         {
           "id": "g1_l14_s1",
-          "english": "T",
+          "english": "T, T, T.",
           "image": "t.png"
         },
         {
@@ -777,7 +796,7 @@
       "sentences": [
         {
           "id": "g1_l15_s1",
-          "english": "F",
+          "english": "F, F, F.",
           "image": "f.png"
         },
         {
@@ -835,7 +854,7 @@
       "sentences": [
         {
           "id": "g1_l16_s1",
-          "english": "W",
+          "english": "W, W, W.",
           "image": "w.png"
         },
         {
