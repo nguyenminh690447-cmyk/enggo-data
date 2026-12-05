@@ -1,18 +1,101 @@
 {
-  "grade": 1,
+  "grade": 2,
+  "level": "Primary",
   "lessons": [
     {
       "lessonNumber": 1,
-      "title": "Lesson 1",
+      "title": "Unit 1: At my birthday party",
+      "background": "bg_unit1.png",
       "sentences": [
         {
-          "id": "g1_l1_s1",
-          "english": "First grade lesson one.",
-          "translations": {
-            "vi": "Bài học lớp 1 đầu tiên",
-            "en": "First grade lesson one."
-          }
+          "id": "g2_l1_s1",
+          "english": "Pasta.",
+          "image": "pasta.png"
+        },
+        {
+          "id": "g2_l1_s2",
+          "english": "Pizza.",
+          "image": "pizza.png"
+        },
+        {
+          "id": "g2_l1_s3",
+          "english": "Popcorn.",
+          "image": "popcorn.png"
+        },
+        {
+          "id": "g2_l1_s4",
+          "english": "Birthday cake.",
+          "image": "birthday_cake.png"
+        },
+        {
+          "id": "g2_l1_s5",
+          "english": "The pasta is yummy.",
+          "image": "pasta.png"
+        },
+        {
+          "id": "g2_l1_s6",
+          "english": "I like pizza and popcorn.",
+          "image": "pizza.png"
+        },
+        {
+          "id": "g2_l1_s7",
+          "english": "How old are you? I'm seven.",
+          "image": "birthday_cake.png"
         }
+      ],
+      "vocabulary": [
+        "Pasta",
+        "Pizza",
+        "Popcorn",
+        "Birthday cake"
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Unit 2: In the backyard",
+      "background": "bg_unit2.png",
+      "sentences": [
+        {
+          "id": "g2_l2_s1",
+          "english": "Kite.",
+          "image": "kite.png"
+        },
+        {
+          "id": "g2_l2_s2",
+          "english": "Kitten.",
+          "image": "kitten.png"
+        },
+        {
+          "id": "g2_l2_s3",
+          "english": "Riding a bike.",
+          "image": "riding_a_bike.png"
+        },
+        {
+          "id": "g2_l2_s4",
+          "english": "One, two, three kittens.",
+          "image": "kittens_count.png"
+        },
+        {
+          "id": "g2_l2_s5",
+          "english": "What is she doing? She's flying a kite.",
+          "image": "kite.png"
+        },
+        {
+          "id": "g2_l2_s6",
+          "english": "What is he doing? He's riding a bike.",
+          "image": "riding_a_bike.png"
+        },
+        {
+          "id": "g2_l2_s7",
+          "english": "Is she playing with a kitten? Yes, she is.",
+          "image": "kitten.png"
+        }
+      ],
+      "vocabulary": [
+        "Kite",
+        "Kitten",
+        "Riding a bike",
+        "One two three"
       ]
     }
   ]
