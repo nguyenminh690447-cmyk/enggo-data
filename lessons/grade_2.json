@@ -11,7 +11,6 @@
         "id": "g2_l1_s1",
         "english": "P, P, P.",
         "image": "p.png"
-        "noTranslate": true
         },
         {
           "id": "g2_l1_s2",
@@ -65,7 +64,6 @@
           "id": "g2_l2_s1",
           "english": "K, K, K.",
           "image": "k.png"
-           "noTranslate": true
         },
         {
           "id": "g2_l2_s1",
