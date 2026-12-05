@@ -49,7 +49,6 @@
         }
       ],
       "vocabulary": [
-        "P",
         "Pasta",
         "Pizza",
         "Popcorn",
@@ -63,7 +62,7 @@
       "sentences": [
          {
           "id": "g2_l2_s1",
-          "english": "K.",
+          "english": "K, K, K.",
           "image": "k.png"
         },
         {
