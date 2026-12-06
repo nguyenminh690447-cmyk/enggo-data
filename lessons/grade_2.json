@@ -535,8 +535,119 @@
         "Zebu",
         "Zoo"
       ]
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Unit 11: In the playground",
+      "background": "bg_unit11.png",
+      "sentences": [
+        {
+          "id": "g2_l11_s1",
+          "english": "Dr, Dr, Dr.",
+          "image": "dr.png"
+        },
+        {
+          "id": "g2_l11_s2",
+          "english": "Driving.",
+          "image": "driving.png"
+        },
+        {
+          "id": "g2_l11_s3",
+          "english": "Drawing.",
+          "image": "drawing.png"
+        },
+        {
+          "id": "g2_l11_s4",
+          "english": "Drink.",
+          "image": "drink.png"
+        },
+        {
+          "id": "g2_l11_s5",
+          "english": "Eight, nine.",
+          "image": "eight_nine.png"
+        },
+        {
+          "id": "g2_l11_s6",
+          "english": "He's driving a toy car.",
+          "image": "driving.png"
+        },
+        {
+          "id": "g2_l11_s7",
+          "english": "She's drawing a picture.",
+          "image": "drawing.png"
+        },
+        {
+          "id": "g2_l11_s8",
+          "english": "What is she doing? She's having a drink.",
+          "image": "drink.png"
+        }
+      ],
+      "vocabulary": [
+        "Dr",
+        "Driving",
+        "Drawing",
+        "Drink",
+        "Eight nine"
+      ]
+    },
+        {
+      "lessonNumber": 12,
+      "title": "Unit 12: At the cafe",
+      "background": "bg_unit12.png",
+      "sentences": [
+        {
+          "id": "g2_l12_s1",
+          "english": "Tr, Tr, Tr.",
+          "image": "tr.png"
+        },
+        {
+          "id": "g2_l12_s2",
+          "english": "Table.",
+          "image": "table.png"
+        },
+        {
+          "id": "g2_l12_s3",
+          "english": "Train.",
+          "image": "train.png"
+        },
+        {
+          "id": "g2_l12_s4",
+          "english": "Truck.",
+          "image": "truck.png"
+        },
+        {
+          "id": "g2_l12_s5",
+          "english": "Ten.",
+          "image": "ten.png"
+        },
+        {
+          "id": "g2_l12_s6",
+          "english": "The train is on the table.",
+          "image": "train.png"
+        },
+        {
+          "id": "g2_l12_s7",
+          "english": "Look at the big red truck.",
+          "image": "truck.png"
+        },
+        {
+          "id": "g2_l12_s8",
+          "english": "How many trucks? Ten trucks.",
+          "image": "ten.png"
+        }
+      ],
+      "vocabulary": [
+        "Tr",
+        "Table",
+        "Train",
+        "Truck",
+        "Ten"
+      ]
     }
   ]
 }
 
+
+
+    
 
