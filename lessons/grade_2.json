@@ -643,10 +643,119 @@
         "Truck",
         "Ten"
       ]
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Unit 13: In the maths class",
+      "background": "bg_unit13.png",
+      "sentences": [
+        {
+          "id": "g2_l13_s1",
+          "english": "N, N, N.",
+          "image": "n.png"
+        },
+        {
+          "id": "g2_l13_s2",
+          "english": "Eleven.",
+          "image": "eleven.png"
+        },
+        {
+          "id": "g2_l13_s3",
+          "english": "Thirteen.",
+          "image": "thirteen.png"
+        },
+        {
+          "id": "g2_l13_s4",
+          "english": "Fourteen.",
+          "image": "fourteen.png"
+        },
+        {
+          "id": "g2_l13_s5",
+          "english": "Fifteen.",
+          "image": "fifteen.png"
+        },
+        {
+          "id": "g2_l13_s6",
+          "english": "What number is it? It's eleven.",
+          "image": "eleven.png"
+        },
+        {
+          "id": "g2_l13_s7",
+          "english": "I can see thirteen stars.",
+          "image": "thirteen.png"
+        },
+        {
+          "id": "g2_l13_s8",
+          "english": "There are fifteen pencils.",
+          "image": "fifteen.png"
+        }
+      ],
+      "vocabulary": [
+        "N",
+        "Eleven",
+        "Thirteen",
+        "Fourteen",
+        "Fifteen"
+      ]
+    },
+        {
+      "lessonNumber": 14,
+      "title": "Unit 14: At home",
+      "background": "bg_unit14.png",
+      "sentences": [
+        {
+          "id": "g2_l14_s1",
+          "english": "Er, Er, Er.",
+          "image": "er.png"
+        },
+        {
+          "id": "g2_l14_s2",
+          "english": "Brother.",
+          "image": "brother.png"
+        },
+        {
+          "id": "g2_l14_s3",
+          "english": "Sister.",
+          "image": "sister.png"
+        },
+        {
+          "id": "g2_l14_s4",
+          "english": "Grandmother.",
+          "image": "grandmother.png"
+        },
+        {
+          "id": "g2_l14_s5",
+          "english": "Twelve.",
+          "image": "twelve.png"
+        },
+        {
+          "id": "g2_l14_s6",
+          "english": "This is my little brother.",
+          "image": "brother.png"
+        },
+        {
+          "id": "g2_l14_s7",
+          "english": "My sister is twelve years old.",
+          "image": "sister.png"
+        },
+        {
+          "id": "g2_l14_s8",
+          "english": "I love my grandmother.",
+          "image": "grandmother.png"
+        }
+      ],
+      "vocabulary": [
+        "Er",
+        "Brother",
+        "Sister",
+        "Grandmother",
+        "Twelve"
+      ]
     }
   ]
 }
 
+    
 
 
     
