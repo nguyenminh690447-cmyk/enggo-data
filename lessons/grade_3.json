@@ -320,9 +320,116 @@
         "Library",
         "Music room"
       ]
+    },
+        {
+      "lessonNumber": 7,
+      "title": "Unit 7: Classroom instructions",
+      "background": "bg_unit7.png",
+      "sentences": [
+        {
+          "id": "g3_l7_s1",
+          "english": "Open your book.",
+          "image": "open_book.png"
+        },
+        {
+          "id": "g3_l7_s2",
+          "english": "Close your book.",
+          "image": "close_book.png"
+        },
+        {
+          "id": "g3_l7_s3",
+          "english": "Stand up.",
+          "image": "stand_up.png"
+        },
+        {
+          "id": "g3_l7_s4",
+          "english": "Sit down.",
+          "image": "sit_down.png"
+        },
+        {
+          "id": "g3_l7_s5",
+          "english": "Open your book, please.",
+          "image": "open_book.png"
+        },
+        {
+          "id": "g3_l7_s6",
+          "english": "Stand up and say hello.",
+          "image": "stand_up.png"
+        },
+        {
+          "id": "g3_l7_s7",
+          "english": "May I come in, teacher?",
+          "image": "stand_up.png"
+        },
+        {
+          "id": "g3_l7_s8",
+          "english": "Yes, you can. Sit down, please.",
+          "image": "sit_down.png"
+        }
+      ],
+      "vocabulary": [
+        "Open",
+        "Close",
+        "Stand up",
+        "Sit down"
+      ]
+    },
+        {
+      "lessonNumber": 8,
+      "title": "Unit 8: My school things",
+      "background": "bg_unit8.png",
+      "sentences": [
+        {
+          "id": "g3_l8_s1",
+          "english": "Pen.",
+          "image": "pen.png"
+        },
+        {
+          "id": "g3_l8_s2",
+          "english": "Ruler.",
+          "image": "ruler.png"
+        },
+        {
+          "id": "g3_l8_s3",
+          "english": "Pencil.",
+          "image": "pencil.png"
+        },
+        {
+          "id": "g3_l8_s4",
+          "english": "Eraser.",
+          "image": "eraser.png"
+        },
+        {
+          "id": "g3_l8_s5",
+          "english": "I have a blue pen.",
+          "image": "pen.png"
+        },
+        {
+          "id": "g3_l8_s6",
+          "english": "I have a long ruler.",
+          "image": "ruler.png"
+        },
+        {
+          "id": "g3_l8_s7",
+          "english": "Do you have an eraser?",
+          "image": "eraser.png"
+        },
+        {
+          "id": "g3_l8_s8",
+          "english": "Yes, I do. Here it is.",
+          "image": "eraser.png"
+        }
+      ],
+      "vocabulary": [
+        "Pen",
+        "Ruler",
+        "Pencil",
+        "Eraser"
+      ]
     }
   ]
 }
+
 
 
     
