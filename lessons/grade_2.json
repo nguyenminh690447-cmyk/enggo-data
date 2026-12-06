@@ -107,6 +107,117 @@
         "Riding a bike",
         "One two three"
       ]
+    },
+        {
+      "lessonNumber": 3,
+      "title": "Unit 3: At the seaside",
+      "background": "bg_unit3.png",
+      "sentences": [
+        {
+          "id": "g2_l3_s1",
+          "english": "S, S, S.",
+          "image": "s.png"
+        },
+        {
+          "id": "g2_l3_s2",
+          "english": "Sail.",
+          "image": "sail.png"
+        },
+        {
+          "id": "g2_l3_s3",
+          "english": "Sand.",
+          "image": "sand.png"
+        },
+        {
+          "id": "g2_l3_s4",
+          "english": "Sea.",
+          "image": "sea.png"
+        },
+        {
+          "id": "g2_l3_s5",
+          "english": "Sandy beach.",
+          "image": "sandy_beach.png"
+        },
+        {
+          "id": "g2_l3_s6",
+          "english": "I can see the sail.",
+          "image": "sail.png"
+        },
+        {
+          "id": "g2_l3_s7",
+          "english": "Let's look at the sea.",
+          "image": "sea.png"
+        },
+        {
+          "id": "g2_l3_s8",
+          "english": "What can you see? I can see a sandy beach.",
+          "image": "sandy_beach.png"
+        }
+      ],
+      "vocabulary": [
+        "S",
+        "Sail",
+        "Sand",
+        "Sea",
+        "Sandy beach"
+      ]
+    },
+        {
+      "lessonNumber": 4,
+      "title": "Unit 4: In the countryside",
+      "background": "bg_unit4.png",
+      "sentences": [
+        {
+          "id": "g2_l4_s1",
+          "english": "R, R, R.",
+          "image": "r.png"
+        },
+        {
+          "id": "g2_l4_s2",
+          "english": "Rainbow.",
+          "image": "rainbow.png"
+        },
+        {
+          "id": "g2_l4_s3",
+          "english": "River.",
+          "image": "river.png"
+        },
+        {
+          "id": "g2_l4_s4",
+          "english": "Road.",
+          "image": "road.png"
+        },
+        {
+          "id": "g2_l4_s5",
+          "english": "Four, five.",
+          "image": "four_five.png"
+        },
+        {
+          "id": "g2_l4_s6",
+          "english": "What can you see? I can see a rainbow.",
+          "image": "rainbow.png"
+        },
+        {
+          "id": "g2_l4_s7",
+          "english": "There is a river in the countryside.",
+          "image": "river.png"
+        },
+        {
+          "id": "g2_l4_s8",
+          "english": "Look at the long road.",
+          "image": "road.png"
+        }
+      ],
+      "vocabulary": [
+        "R",
+        "Rainbow",
+        "River",
+        "Road",
+        "Four five"
+      ]
     }
   ]
 }
+
+
+
