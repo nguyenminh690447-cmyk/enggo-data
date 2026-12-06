@@ -107,6 +107,117 @@
         "Eight",
         "Nine"
       ]
+    },
+        {
+      "lessonNumber": 3,
+      "title": "Unit 3: Our friends",
+      "background": "bg_unit3.png",
+      "sentences": [
+        {
+          "id": "g3_l3_s1",
+          "english": "Friend.",
+          "image": "friends.png"
+        },
+        {
+          "id": "g3_l3_s2",
+          "english": "Teacher.",
+          "image": "teacher.png"
+        },
+        {
+          "id": "g3_l3_s3",
+          "english": "This is Linh.",
+          "image": "this_is_friend.png"
+        },
+        {
+          "id": "g3_l3_s4",
+          "english": "That is Minh.",
+          "image": "that_is_friend.png"
+        },
+        {
+          "id": "g3_l3_s5",
+          "english": "Is this your friend?",
+          "image": "this_is_friend.png"
+        },
+        {
+          "id": "g3_l3_s6",
+          "english": "Yes, it is. She is my friend.",
+          "image": "friends.png"
+        },
+        {
+          "id": "g3_l3_s7",
+          "english": "Is that your teacher?",
+          "image": "teacher.png"
+        },
+        {
+          "id": "g3_l3_s8",
+          "english": "Yes, it is. He is Mr Long.",
+          "image": "teacher.png"
+        }
+      ],
+      "vocabulary": [
+        "Friend",
+        "Teacher",
+        "This",
+        "That"
+      ]
+    },
+        {
+      "lessonNumber": 4,
+      "title": "Unit 4: Our bodies",
+      "background": "bg_unit4.png",
+      "sentences": [
+        {
+          "id": "g3_l4_s1",
+          "english": "Eye.",
+          "image": "eye.png"
+        },
+        {
+          "id": "g3_l4_s2",
+          "english": "Ear.",
+          "image": "ear.png"
+        },
+        {
+          "id": "g3_l4_s3",
+          "english": "Nose.",
+          "image": "nose.png"
+        },
+        {
+          "id": "g3_l4_s4",
+          "english": "Mouth.",
+          "image": "mouth.png"
+        },
+        {
+          "id": "g3_l4_s5",
+          "english": "Hand.",
+          "image": "hand.png"
+        },
+        {
+          "id": "g3_l4_s6",
+          "english": "What is this? It is a nose.",
+          "image": "nose.png"
+        },
+        {
+          "id": "g3_l4_s7",
+          "english": "Touch your eyes.",
+          "image": "eye.png"
+        },
+        {
+          "id": "g3_l4_s8",
+          "english": "Open your mouth, please.",
+          "image": "mouth.png"
+        }
+      ],
+      "vocabulary": [
+        "Eye",
+        "Ear",
+        "Nose",
+        "Mouth",
+        "Hand"
+      ]
     }
   ]
 }
+
+
+
+    
