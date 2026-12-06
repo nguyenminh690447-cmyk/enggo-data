@@ -538,6 +538,220 @@
             }
           ]
         },
+            {
+      "unitNumber": 9,
+      "title": "Unit 9: In the grocery store",
+      "background": "bg_unit9.png",
+      "parts": [
+        {
+          "partNumber": 1,
+          "title": "Listen and repeat",
+          "items": [
+            { "id": "g2_u9_p1_1", "en": "Y, Y, Y.", "image": "letter_y.png" },
+            { "id": "g2_u9_p1_2", "en": "Yam. Two brown yams.", "image": "yams.png" },
+            { "id": "g2_u9_p1_3", "en": "Yogurt. Sweet yogurt.", "image": "yogurt.png" },
+            { "id": "g2_u9_p1_4", "en": "Yo-yo. A colorful yo-yo.", "image": "yoyo.png" },
+            { "id": "g2_u9_p1_5", "en": "What do you want?", "image": "what_do_you_want.png" },
+            { "id": "g2_u9_p1_6", "en": "I want some yogurt.", "image": "want_yogurt.png" }
+          ]
+        },
+        {
+          "partNumber": 2,
+          "title": "Listen and choose",
+          "items": [
+            {
+              "id": "g2_u9_p2_1",
+              "en": "Yogurt",
+              "image": "yogurt.png",
+              "options": ["Yam", "Yogurt", "Yo-yo", "Juice"]
+            },
+            {
+              "id": "g2_u9_p2_2",
+              "en": "Yam",
+              "image": "yams.png",
+              "options": ["Apple", "Yam", "Jelly", "Cake"]
+            },
+            {
+              "id": "g2_u9_p2_3",
+              "en": "Yo-yo",
+              "image": "yoyo.png",
+              "options": ["Ball", "Van", "Yo-yo", "Kite"]
+            },
+            {
+              "id": "g2_u9_p2_4",
+              "en": "I want some yogurt.",
+              "image": "want_yogurt.png",
+              "options": [
+                "I want some yams.",
+                "I want a yo-yo.",
+                "I want some yogurt.",
+                "What do you want?"
+              ]
+            }
+          ]
+        },
+        {
+          "partNumber": 3,
+          "title": "Choose the correct letters",
+          "items": [
+            {
+              "id": "g2_u9_p3_1",
+              "en": "_am",
+              "image": "yams.png",
+              "answer": "y",
+              "options": ["y", "j", "v", "z"]
+            },
+            {
+              "id": "g2_u9_p3_2",
+              "en": "_ogurt",
+              "image": "yogurt.png",
+              "answer": "y",
+              "options": ["g", "y", "w", "u"]
+            },
+            {
+              "id": "g2_u9_p3_3",
+              "en": "_o-yo",
+              "image": "yoyo.png",
+              "answer": "y",
+              "options": ["j", "v", "y", "i"]
+            }
+          ]
+        },
+        {
+          "partNumber": 4,
+          "title": "Fill in the blanks",
+          "items": [
+            {
+              "id": "g2_u9_p4_1",
+              "en": "What do you ___?",
+              "image": "what_do_you_want.png",
+              "answer": "want",
+              "options": ["want", "like", "have", "see"]
+            },
+            {
+              "id": "g2_u9_p4_2",
+              "en": "I want some ___.",
+              "image": "yogurt.png",
+              "answer": "yogurt",
+              "options": ["yo-yo", "yogurt", "van", "village"]
+            },
+            {
+              "id": "g2_u9_p4_3",
+              "en": "I can see two ___.",
+              "image": "yams.png",
+              "answer": "yams",
+              "options": ["yams", "jam", "jelly", "juice"]
+            }
+          ]
+        }
+      ]
+    },
+       {
+      "unitNumber": 10,
+      "title": "Unit 10: At the zoo",
+      "background": "bg_unit10.png",
+      "parts": [
+        {
+          "partNumber": 1,
+          "title": "Listen and repeat",
+          "items": [
+            { "id": "g2_u10_p1_1", "en": "Z, Z, Z.", "image": "letter_z.png" },
+            { "id": "g2_u10_p1_2", "en": "Zebra. A striped zebra.", "image": "zebra.png" },
+            { "id": "g2_u10_p1_3", "en": "Zebu. A brown zebu.", "image": "zebu.png" },
+            { "id": "g2_u10_p1_4", "en": "Zoo. At the sunny zoo.", "image": "zoo.png" },
+            { "id": "g2_u10_p1_5", "en": "Do you like the zebra?", "image": "like_zebra.png" },
+            { "id": "g2_u10_p1_6", "en": "Yes, I do.", "image": "yes_i_do.png" }
+          ]
+        },
+        {
+          "partNumber": 2,
+          "title": "Listen and choose",
+          "items": [
+            {
+              "id": "g2_u10_p2_1",
+              "en": "Zebra",
+              "image": "zebra.png",
+              "options": ["Zebra", "Zebu", "Horse", "Tiger"]
+            },
+            {
+              "id": "g2_u10_p2_2",
+              "en": "Zebu",
+              "image": "zebu.png",
+              "options": ["Zebra", "Zebu", "Cow", "Goat"]
+            },
+            {
+              "id": "g2_u10_p2_3",
+              "en": "Zoo",
+              "image": "zoo.png",
+              "options": ["Park", "Farm", "Zoo", "Village"]
+            },
+            {
+              "id": "g2_u10_p2_4",
+              "en": "Do you like the zebra?",
+              "image": "like_zebra.png",
+              "options": [
+                "Do you like the zebu?",
+                "Do you like the zebra?",
+                "Do you like the zoo?",
+                "Yes, I do."
+              ]
+            }
+          ]
+        },
+        {
+          "partNumber": 3,
+          "title": "Choose the correct letters",
+          "items": [
+            {
+              "id": "g2_u10_p3_1",
+              "en": "_ebra",
+              "image": "zebra.png",
+              "answer": "z",
+              "options": ["z", "s", "c", "v"]
+            },
+            {
+              "id": "g2_u10_p3_2",
+              "en": "_ebu",
+              "image": "zebu.png",
+              "answer": "z",
+              "options": ["s", "z", "y", "j"]
+            },
+            {
+              "id": "g2_u10_p3_3",
+              "en": "_oo",
+              "image": "zoo.png",
+              "answer": "z",
+              "options": ["v", "s", "z", "x"]
+            }
+          ]
+        },
+        {
+          "partNumber": 4,
+          "title": "Fill in the blanks",
+          "items": [
+            {
+              "id": "g2_u10_p4_1",
+              "en": "Do you ___ the zebra?",
+              "image": "like_zebra.png",
+              "answer": "like",
+              "options": ["like", "want", "draw", "pass"]
+            },
+            {
+              "id": "g2_u10_p4_2",
+              "en": "Look at the brown ___.",
+              "image": "zebu.png",
+              "answer": "zebu",
+              "options": ["zebra", "zebu", "van", "yam"]
+            },
+            {
+              "id": "g2_u10_p4_3",
+              "en": "Yes, I ___.",
+              "image": "yes_i_do.png",
+              "answer": "do",
+              "options": ["can", "am", "do", "is"]
+            }
+          ]
+        }
       ]
     }
 
