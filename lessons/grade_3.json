@@ -426,6 +426,112 @@
         "Pencil",
         "Eraser"
       ]
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Unit 9: Colours",
+      "background": "bg_unit9.png",
+      "sentences": [
+        {
+          "id": "g3_l9_s1",
+          "english": "Red.",
+          "image": "red.png"
+        },
+        {
+          "id": "g3_l9_s2",
+          "english": "Blue.",
+          "image": "blue.png"
+        },
+        {
+          "id": "g3_l9_s3",
+          "english": "Yellow.",
+          "image": "yellow.png"
+        },
+        {
+          "id": "g3_l9_s4",
+          "english": "Green.",
+          "image": "green.png"
+        },
+        {
+          "id": "g3_l9_s5",
+          "english": "What colour is it? It is red.",
+          "image": "red.png"
+        },
+        {
+          "id": "g3_l9_s6",
+          "english": "My school bag is blue.",
+          "image": "blue.png"
+        },
+        {
+          "id": "g3_l9_s7",
+          "english": "What colour are they?",
+          "image": "yellow.png"
+        },
+        {
+          "id": "g3_l9_s8",
+          "english": "They are yellow and green.",
+          "image": "green.png"
+        }
+      ],
+      "vocabulary": [
+        "Red",
+        "Blue",
+        "Yellow",
+        "Green"
+      ]
+    },
+        {
+      "lessonNumber": 10,
+      "title": "Unit 10: Break time activities",
+      "background": "bg_unit10.png",
+      "sentences": [
+        {
+          "id": "g3_l10_s1",
+          "english": "Football.",
+          "image": "football.png"
+        },
+        {
+          "id": "g3_l10_s2",
+          "english": "Chess.",
+          "image": "chess.png"
+        },
+        {
+          "id": "g3_l10_s3",
+          "english": "Badminton.",
+          "image": "badminton.png"
+        },
+        {
+          "id": "g3_l10_s4",
+          "english": "Chatting.",
+          "image": "chatting.png"
+        },
+        {
+          "id": "g3_l10_s5",
+          "english": "I play football at break time.",
+          "image": "football.png"
+        },
+        {
+          "id": "g3_l10_s6",
+          "english": "I play badminton with my friend.",
+          "image": "badminton.png"
+        },
+        {
+          "id": "g3_l10_s7",
+          "english": "What do you do at break time?",
+          "image": "chess.png"
+        },
+        {
+          "id": "g3_l10_s8",
+          "english": "I play chess and chat with friends.",
+          "image": "chatting.png"
+        }
+      ],
+      "vocabulary": [
+        "Football",
+        "Chess",
+        "Badminton",
+        "Chatting"
+      ]
     }
   ]
 }
