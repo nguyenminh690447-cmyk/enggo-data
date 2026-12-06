@@ -323,9 +323,224 @@
         "Ox",
         "Six seven"
       ]
+    },
+        {
+      "unitNumber": 7,
+      "title": "Unit 7: In the kitchen",
+      "background": "bg_unit7.png",
+      "parts": [
+        {
+          "partNumber": 1,
+          "title": "Listen and repeat",
+          "items": [
+            { "id": "g2_u7_p1_1", "en": "J, J, J.", "image": "letter_j.png" },
+            { "id": "g2_u7_p1_2", "en": "Jam. A jar of jam.", "image": "jam.png" },
+            { "id": "g2_u7_p1_3", "en": "Juice. Apple juice.", "image": "juice.png" },
+            { "id": "g2_u7_p1_4", "en": "Jelly. Yummy jelly.", "image": "jelly.png" },
+            { "id": "g2_u7_p1_5", "en": "Pass me the jam, please.", "image": "pass_jam.png" },
+            { "id": "g2_u7_p1_6", "en": "Here you are.", "image": "here_you_are.png" }
+          ]
+        },
+        {
+          "partNumber": 2,
+          "title": "Listen and choose",
+          "items": [
+            {
+              "id": "g2_u7_p2_1",
+              "en": "Juice",
+              "image": "juice.png",
+              "options": ["Jam", "Juice", "Jelly", "Milk"]
+            },
+            {
+              "id": "g2_u7_p2_2",
+              "en": "Jam",
+              "image": "jam.png",
+              "options": ["Jelly", "Juice", "Jam", "Cake"]
+            },
+            {
+              "id": "g2_u7_p2_3",
+              "en": "Jelly",
+              "image": "jelly.png",
+              "options": ["Jam", "Jelly", "Juice", "Bread"]
+            },
+            {
+              "id": "g2_u7_p2_4",
+              "en": "Pass me the jam, please.",
+              "image": "pass_jam.png",
+              "options": [
+                "Pass me the juice, please.",
+                "Pass me the jelly, please.",
+                "Pass me the jam, please.",
+                "Here you are."
+              ]
+            }
+          ]
+        },
+        {
+          "partNumber": 3,
+          "title": "Choose the correct letters",
+          "items": [
+            {
+              "id": "g2_u7_p3_1",
+              "en": "_am",
+              "image": "jam.png",
+              "answer": "j",
+              "options": ["j", "g", "y", "z"]
+            },
+            {
+              "id": "g2_u7_p3_2",
+              "en": "_uice",
+              "image": "juice.png",
+              "answer": "j",
+              "options": ["g", "j", "c", "s"]
+            },
+            {
+              "id": "g2_u7_p3_3",
+              "en": "_elly",
+              "image": "jelly.png",
+              "answer": "j",
+              "options": ["y", "l", "j", "g"]
+            }
+          ]
+        },
+        {
+          "partNumber": 4,
+          "title": "Fill in the blanks",
+          "items": [
+            {
+              "id": "g2_u7_p4_1",
+              "en": "Pass me the ___, please.",
+              "image": "jam.png",
+              "answer": "jam",
+              "options": ["jam", "juice", "jelly", "box"]
+            },
+            {
+              "id": "g2_u7_p4_2",
+              "en": "I like apple ___.",
+              "image": "juice.png",
+              "answer": "juice",
+              "options": ["jam", "jelly", "juice", "water"]
+            },
+            {
+              "id": "g2_u7_p4_3",
+              "en": "___ you are.",
+              "image": "here_you_are.png",
+              "answer": "Here",
+              "options": ["Where", "Here", "There", "What"]
+            }
+          ]
+        }
+      ]
+    },
+        {
+      "unitNumber": 8,
+      "title": "Unit 8: In the village",
+      "background": "bg_unit8.png",
+      "parts": [
+        {
+          "partNumber": 1,
+          "title": "Listen and repeat",
+          "items": [
+            { "id": "g2_u8_p1_1", "en": "V, V, V.", "image": "letter_v.png" },
+            { "id": "g2_u8_p1_2", "en": "Van. A blue van.", "image": "van.png" },
+            { "id": "g2_u8_p1_3", "en": "Village. A quiet village.", "image": "village.png" },
+            { "id": "g2_u8_p1_4", "en": "Volleyball. Playing volleyball.", "image": "volleyball.png" },
+            { "id": "g2_u8_p1_5", "en": "Can you draw a van?", "image": "draw_van.png" },
+            { "id": "g2_u8_p1_6", "en": "Yes, I can.", "image": "yes_i_can.png" }
+          ]
+        },
+        {
+          "partNumber": 2,
+          "title": "Listen and choose",
+          "items": [
+            {
+              "id": "g2_u8_p2_1",
+              "en": "Van",
+              "image": "van.png",
+              "options": ["Bus", "Car", "Van", "Bike"]
+            },
+            {
+              "id": "g2_u8_p2_2",
+              "en": "Village",
+              "image": "village.png",
+              "options": ["City", "Village", "Farm", "Garden"]
+            },
+            {
+              "id": "g2_u8_p2_3",
+              "en": "Volleyball",
+              "image": "volleyball.png",
+              "options": ["Football", "Volleyball", "Basketball", "Tennis"]
+            },
+            {
+              "id": "g2_u8_p2_4",
+              "en": "Can you draw a van?",
+              "image": "draw_van.png",
+              "options": [
+                "Can you draw a van?",
+                "Can you see a van?",
+                "Is it a van?",
+                "Yes, I can."
+              ]
+            }
+          ]
+        },
+        {
+          "partNumber": 3,
+          "title": "Choose the correct letters",
+          "items": [
+            {
+              "id": "g2_u8_p3_1",
+              "en": "_an",
+              "image": "van.png",
+              "answer": "v",
+              "options": ["v", "w", "f", "b"]
+            },
+            {
+              "id": "g2_u8_p3_2",
+              "en": "_illage",
+              "image": "village.png",
+              "answer": "v",
+              "options": ["w", "v", "p", "m"]
+            },
+            {
+              "id": "g2_u8_p3_3",
+              "en": "_olleyball",
+              "image": "volleyball.png",
+              "answer": "v",
+              "options": ["b", "f", "v", "w"]
+            }
+          ]
+        },
+        {
+          "partNumber": 4,
+          "title": "Fill in the blanks",
+          "items": [
+            {
+              "id": "g2_u8_p4_1",
+              "en": "Can you draw a ___?",
+              "image": "draw_van.png",
+              "answer": "van",
+              "options": ["van", "car", "bus", "ball"]
+            },
+            {
+              "id": "g2_u8_p4_2",
+              "en": "They are playing ___.",
+              "image": "volleyball.png",
+              "answer": "volleyball",
+              "options": ["football", "volleyball", "chess", "games"]
+            },
+            {
+              "id": "g2_u8_p4_3",
+              "en": "Yes, I ___.",
+              "image": "yes_i_can.png",
+              "answer": "can",
+              "options": ["do", "am", "can", "is"]
+            }
+          ]
+        },
+      ]
     }
-  ]
-}
+
 
 
 
