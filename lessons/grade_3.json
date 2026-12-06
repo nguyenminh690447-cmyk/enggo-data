@@ -214,10 +214,117 @@
         "Mouth",
         "Hand"
       ]
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Unit 5: My hobbies",
+      "background": "bg_unit5.png",
+      "sentences": [
+        {
+          "id": "g3_l5_s1",
+          "english": "Singing.",
+          "image": "singing.png"
+        },
+        {
+          "id": "g3_l5_s2",
+          "english": "Swimming.",
+          "image": "swimming.png"
+        },
+        {
+          "id": "g3_l5_s3",
+          "english": "Running.",
+          "image": "running.png"
+        },
+        {
+          "id": "g3_l5_s4",
+          "english": "Cooking.",
+          "image": "cooking.png"
+        },
+        {
+          "id": "g3_l5_s5",
+          "english": "What's your hobby?",
+          "image": "singing.png"
+        },
+        {
+          "id": "g3_l5_s6",
+          "english": "I like singing and dancing.",
+          "image": "singing.png"
+        },
+        {
+          "id": "g3_l5_s7",
+          "english": "Do you like swimming?",
+          "image": "swimming.png"
+        },
+        {
+          "id": "g3_l5_s8",
+          "english": "Yes, I do. I like running too.",
+          "image": "running.png"
+        }
+      ],
+      "vocabulary": [
+        "Singing",
+        "Swimming",
+        "Running",
+        "Cooking"
+      ]
+    },
+        {
+      "lessonNumber": 6,
+      "title": "Unit 6: Our school",
+      "background": "bg_unit6.png",
+      "sentences": [
+        {
+          "id": "g3_l6_s1",
+          "english": "School.",
+          "image": "school.png"
+        },
+        {
+          "id": "g3_l6_s2",
+          "english": "Classroom.",
+          "image": "classroom.png"
+        },
+        {
+          "id": "g3_l6_s3",
+          "english": "Library.",
+          "image": "library.png"
+        },
+        {
+          "id": "g3_l6_s4",
+          "english": "Music room.",
+          "image": "music_room.png"
+        },
+        {
+          "id": "g3_l6_s5",
+          "english": "Is this our school?",
+          "image": "school.png"
+        },
+        {
+          "id": "g3_l6_s6",
+          "english": "Yes, it is. It's big and nice.",
+          "image": "school.png"
+        },
+        {
+          "id": "g3_l6_s7",
+          "english": "Is that the library?",
+          "image": "library.png"
+        },
+        {
+          "id": "g3_l6_s8",
+          "english": "No, it isn't. It's the music room.",
+          "image": "music_room.png"
+        }
+      ],
+      "vocabulary": [
+        "School",
+        "Classroom",
+        "Library",
+        "Music room"
+      ]
     }
   ]
 }
 
 
+    
 
     
