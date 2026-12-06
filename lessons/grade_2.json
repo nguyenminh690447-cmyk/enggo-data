@@ -215,6 +215,114 @@
         "Road",
         "Four five"
       ]
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Unit 5: In the classroom",
+      "background": "bg_unit5.png",
+      "sentences": [
+        {
+          "id": "g2_l5_s1",
+          "english": "Q, Q, Q.",
+          "image": "q.png"
+        },
+        {
+          "id": "g2_l5_s2",
+          "english": "Question.",
+          "image": "question.png"
+        },
+        {
+          "id": "g2_l5_s3",
+          "english": "Square.",
+          "image": "square.png"
+        },
+        {
+          "id": "g2_l5_s4",
+          "english": "Quiz.",
+          "image": "quiz.png"
+        },
+        {
+          "id": "g2_l5_s5",
+          "english": "Answering a question.",
+          "image": "answering_question.png"
+        },
+        {
+          "id": "g2_l5_s6",
+          "english": "What is she doing? She is answering a question.",
+          "image": "answering_question.png"
+        },
+        {
+          "id": "g2_l5_s7",
+          "english": "He is colouring a square.",
+          "image": "square.png"
+        },
+        {
+          "id": "g2_l5_s8",
+          "english": "They are doing a quiz.",
+          "image": "quiz.png"
+        }
+      ],
+      "vocabulary": [
+        "Q",
+        "Question",
+        "Square",
+        "Quiz",
+        "Answering a question"
+      ]
+    },
+       {
+      "lessonNumber": 6,
+      "title": "Unit 6: On the farm",
+      "background": "bg_unit6.png",
+      "sentences": [
+        {
+          "id": "g2_l6_s1",
+          "english": "X, X, X.",
+          "image": "x.png"
+        },
+        {
+          "id": "g2_l6_s2",
+          "english": "Box.",
+          "image": "box.png"
+        },
+        {
+          "id": "g2_l6_s3",
+          "english": "Fox.",
+          "image": "fox.png"
+        },
+        {
+          "id": "g2_l6_s4",
+          "english": "Ox.",
+          "image": "ox.png"
+        },
+        {
+          "id": "g2_l6_s5",
+          "english": "Six, seven.",
+          "image": "six_seven.png"
+        },
+        {
+          "id": "g2_l6_s6",
+          "english": "Is there a fox? Yes, there is.",
+          "image": "fox.png"
+        },
+        {
+          "id": "g2_l6_s7",
+          "english": "Is there an ox on the farm? Yes, there is.",
+          "image": "ox.png"
+        },
+        {
+          "id": "g2_l6_s8",
+          "english": "How many boxes? Seven boxes.",
+          "image": "box.png"
+        }
+      ],
+      "vocabulary": [
+        "X",
+        "Box",
+        "Fox",
+        "Ox",
+        "Six seven"
+      ]
     }
   ]
 }
