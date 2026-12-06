@@ -1,18 +1,111 @@
 {
   "grade": 3,
+  "level": "Primary",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 3",
-        "vi": "Bài học lớp 1 đầu tiên"
-      },
+      "lessonNumber": 1,
+      "title": "Unit 1: Hello",
+      "background": "bg_unit1.png",
       "sentences": [
         {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson No.3.",
-          "vi": "Bài học lớp 3 đầu tiên"
+          "id": "g3_l1_s1",
+          "english": "Hello.",
+          "image": "hello.png"
+        },
+        {
+          "id": "g3_l1_s2",
+          "english": "Goodbye.",
+          "image": "goodbye.png"
+        },
+        {
+          "id": "g3_l1_s3",
+          "english": "Fine.",
+          "image": "fine_thanks.png"
+        },
+        {
+          "id": "g3_l1_s4",
+          "english": "Thank you.",
+          "image": "thank_you.png"
+        },
+        {
+          "id": "g3_l1_s5",
+          "english": "Hello, I'm Mai.",
+          "image": "hello.png"
+        },
+        {
+          "id": "g3_l1_s6",
+          "english": "Hi, Mai. How are you?",
+          "image": "hello.png"
+        },
+        {
+          "id": "g3_l1_s7",
+          "english": "I'm fine, thank you.",
+          "image": "fine_thanks.png"
+        },
+        {
+          "id": "g3_l1_s8",
+          "english": "Goodbye, see you later.",
+          "image": "goodbye.png"
         }
+      ],
+      "vocabulary": [
+        "Hello",
+        "Goodbye",
+        "Fine",
+        "Thank you"
+      ]
+    },
+        {
+      "lessonNumber": 2,
+      "title": "Unit 2: Our names",
+      "background": "bg_unit2.png",
+      "sentences": [
+        {
+          "id": "g3_l2_s1",
+          "english": "Name.",
+          "image": "what_name.png"
+        },
+        {
+          "id": "g3_l2_s2",
+          "english": "Seven.",
+          "image": "seven_years.png"
+        },
+        {
+          "id": "g3_l2_s3",
+          "english": "Eight.",
+          "image": "eight_years.png"
+        },
+        {
+          "id": "g3_l2_s4",
+          "english": "Nine.",
+          "image": "nine_years.png"
+        },
+        {
+          "id": "g3_l2_s5",
+          "english": "What's your name?",
+          "image": "what_name.png"
+        },
+        {
+          "id": "g3_l2_s6",
+          "english": "My name's Nam.",
+          "image": "what_name.png"
+        },
+        {
+          "id": "g3_l2_s7",
+          "english": "How old are you?",
+          "image": "eight_years.png"
+        },
+        {
+          "id": "g3_l2_s8",
+          "english": "I'm eight years old.",
+          "image": "eight_years.png"
+        }
+      ],
+      "vocabulary": [
+        "Name",
+        "Seven",
+        "Eight",
+        "Nine"
       ]
     }
   ]
