@@ -324,435 +324,219 @@
         "Six seven"
       ]
     },
-        {
-      "unitNumber": 7,
+          {
+      "lessonNumber": 7,
       "title": "Unit 7: In the kitchen",
       "background": "bg_unit7.png",
-      "parts": [
+      "sentences": [
         {
-          "partNumber": 1,
-          "title": "Listen and repeat",
-          "items": [
-            { "id": "g2_u7_p1_1", "en": "J, J, J.", "image": "letter_j.png" },
-            { "id": "g2_u7_p1_2", "en": "Jam. A jar of jam.", "image": "jam.png" },
-            { "id": "g2_u7_p1_3", "en": "Juice. Apple juice.", "image": "juice.png" },
-            { "id": "g2_u7_p1_4", "en": "Jelly. Yummy jelly.", "image": "jelly.png" },
-            { "id": "g2_u7_p1_5", "en": "Pass me the jam, please.", "image": "pass_jam.png" },
-            { "id": "g2_u7_p1_6", "en": "Here you are.", "image": "here_you_are.png" }
-          ]
+          "id": "g2_l7_s1",
+          "english": "J, J, J.",
+          "image": "letter_j.png"
         },
         {
-          "partNumber": 2,
-          "title": "Listen and choose",
-          "items": [
-            {
-              "id": "g2_u7_p2_1",
-              "en": "Juice",
-              "image": "juice.png",
-              "options": ["Jam", "Juice", "Jelly", "Milk"]
-            },
-            {
-              "id": "g2_u7_p2_2",
-              "en": "Jam",
-              "image": "jam.png",
-              "options": ["Jelly", "Juice", "Jam", "Cake"]
-            },
-            {
-              "id": "g2_u7_p2_3",
-              "en": "Jelly",
-              "image": "jelly.png",
-              "options": ["Jam", "Jelly", "Juice", "Bread"]
-            },
-            {
-              "id": "g2_u7_p2_4",
-              "en": "Pass me the jam, please.",
-              "image": "pass_jam.png",
-              "options": [
-                "Pass me the juice, please.",
-                "Pass me the jelly, please.",
-                "Pass me the jam, please.",
-                "Here you are."
-              ]
-            }
-          ]
+          "id": "g2_l7_s2",
+          "english": "Jam.",
+          "image": "jam.png"
         },
         {
-          "partNumber": 3,
-          "title": "Choose the correct letters",
-          "items": [
-            {
-              "id": "g2_u7_p3_1",
-              "en": "_am",
-              "image": "jam.png",
-              "answer": "j",
-              "options": ["j", "g", "y", "z"]
-            },
-            {
-              "id": "g2_u7_p3_2",
-              "en": "_uice",
-              "image": "juice.png",
-              "answer": "j",
-              "options": ["g", "j", "c", "s"]
-            },
-            {
-              "id": "g2_u7_p3_3",
-              "en": "_elly",
-              "image": "jelly.png",
-              "answer": "j",
-              "options": ["y", "l", "j", "g"]
-            }
-          ]
+          "id": "g2_l7_s3",
+          "english": "Juice.",
+          "image": "juice.png"
         },
         {
-          "partNumber": 4,
-          "title": "Fill in the blanks",
-          "items": [
-            {
-              "id": "g2_u7_p4_1",
-              "en": "Pass me the ___, please.",
-              "image": "jam.png",
-              "answer": "jam",
-              "options": ["jam", "juice", "jelly", "box"]
-            },
-            {
-              "id": "g2_u7_p4_2",
-              "en": "I like apple ___.",
-              "image": "juice.png",
-              "answer": "juice",
-              "options": ["jam", "jelly", "juice", "water"]
-            },
-            {
-              "id": "g2_u7_p4_3",
-              "en": "___ you are.",
-              "image": "here_you_are.png",
-              "answer": "Here",
-              "options": ["Where", "Here", "There", "What"]
-            }
-          ]
+          "id": "g2_l7_s4",
+          "english": "Jelly.",
+          "image": "jelly.png"
+        },
+        {
+          "id": "g2_l7_s5",
+          "english": "A jar of jam.",
+          "image": "jam.png"
+        },
+        {
+          "id": "g2_l7_s6",
+          "english": "I like apple juice.",
+          "image": "juice.png"
+        },
+        {
+          "id": "g2_l7_s7",
+          "english": "Pass me the jam, please.",
+          "image": "pass_jam.png"
+        },
+        {
+          "id": "g2_l7_s8",
+          "english": "Here you are.",
+          "image": "here_you_are.png"
         }
+      ],
+      "vocabulary": [
+        "J",
+        "Jam",
+        "Juice",
+        "Jelly"
       ]
     },
-        {
-      "unitNumber": 8,
+    {
+      "lessonNumber": 8,
       "title": "Unit 8: In the village",
       "background": "bg_unit8.png",
-      "parts": [
+      "sentences": [
         {
-          "partNumber": 1,
-          "title": "Listen and repeat",
-          "items": [
-            { "id": "g2_u8_p1_1", "en": "V, V, V.", "image": "letter_v.png" },
-            { "id": "g2_u8_p1_2", "en": "Van. A blue van.", "image": "van.png" },
-            { "id": "g2_u8_p1_3", "en": "Village. A quiet village.", "image": "village.png" },
-            { "id": "g2_u8_p1_4", "en": "Volleyball. Playing volleyball.", "image": "volleyball.png" },
-            { "id": "g2_u8_p1_5", "en": "Can you draw a van?", "image": "draw_van.png" },
-            { "id": "g2_u8_p1_6", "en": "Yes, I can.", "image": "yes_i_can.png" }
-          ]
+          "id": "g2_l8_s1",
+          "english": "V, V, V.",
+          "image": "letter_v.png"
         },
         {
-          "partNumber": 2,
-          "title": "Listen and choose",
-          "items": [
-            {
-              "id": "g2_u8_p2_1",
-              "en": "Van",
-              "image": "van.png",
-              "options": ["Bus", "Car", "Van", "Bike"]
-            },
-            {
-              "id": "g2_u8_p2_2",
-              "en": "Village",
-              "image": "village.png",
-              "options": ["City", "Village", "Farm", "Garden"]
-            },
-            {
-              "id": "g2_u8_p2_3",
-              "en": "Volleyball",
-              "image": "volleyball.png",
-              "options": ["Football", "Volleyball", "Basketball", "Tennis"]
-            },
-            {
-              "id": "g2_u8_p2_4",
-              "en": "Can you draw a van?",
-              "image": "draw_van.png",
-              "options": [
-                "Can you draw a van?",
-                "Can you see a van?",
-                "Is it a van?",
-                "Yes, I can."
-              ]
-            }
-          ]
+          "id": "g2_l8_s2",
+          "english": "Van.",
+          "image": "van.png"
         },
         {
-          "partNumber": 3,
-          "title": "Choose the correct letters",
-          "items": [
-            {
-              "id": "g2_u8_p3_1",
-              "en": "_an",
-              "image": "van.png",
-              "answer": "v",
-              "options": ["v", "w", "f", "b"]
-            },
-            {
-              "id": "g2_u8_p3_2",
-              "en": "_illage",
-              "image": "village.png",
-              "answer": "v",
-              "options": ["w", "v", "p", "m"]
-            },
-            {
-              "id": "g2_u8_p3_3",
-              "en": "_olleyball",
-              "image": "volleyball.png",
-              "answer": "v",
-              "options": ["b", "f", "v", "w"]
-            }
-          ]
+          "id": "g2_l8_s3",
+          "english": "Village.",
+          "image": "village.png"
         },
         {
-          "partNumber": 4,
-          "title": "Fill in the blanks",
-          "items": [
-            {
-              "id": "g2_u8_p4_1",
-              "en": "Can you draw a ___?",
-              "image": "draw_van.png",
-              "answer": "van",
-              "options": ["van", "car", "bus", "ball"]
-            },
-            {
-              "id": "g2_u8_p4_2",
-              "en": "They are playing ___.",
-              "image": "volleyball.png",
-              "answer": "volleyball",
-              "options": ["football", "volleyball", "chess", "games"]
-            },
-            {
-              "id": "g2_u8_p4_3",
-              "en": "Yes, I ___.",
-              "image": "yes_i_can.png",
-              "answer": "can",
-              "options": ["do", "am", "can", "is"]
-            }
-          ]
+          "id": "g2_l8_s4",
+          "english": "Volleyball.",
+          "image": "volleyball.png"
         },
-            {
-      "unitNumber": 9,
+        {
+          "id": "g2_l8_s5",
+          "english": "A blue van.",
+          "image": "van.png"
+        },
+        {
+          "id": "g2_l8_s6",
+          "english": "They are playing volleyball.",
+          "image": "volleyball.png"
+        },
+        {
+          "id": "g2_l8_s7",
+          "english": "Can you draw a van?",
+          "image": "draw_van.png"
+        },
+        {
+          "id": "g2_l8_s8",
+          "english": "Yes, I can.",
+          "image": "yes_i_can.png"
+        }
+      ],
+      "vocabulary": [
+        "V",
+        "Van",
+        "Village",
+        "Volleyball"
+      ]
+    },
+    {
+      "lessonNumber": 9,
       "title": "Unit 9: In the grocery store",
       "background": "bg_unit9.png",
-      "parts": [
+      "sentences": [
         {
-          "partNumber": 1,
-          "title": "Listen and repeat",
-          "items": [
-            { "id": "g2_u9_p1_1", "en": "Y, Y, Y.", "image": "letter_y.png" },
-            { "id": "g2_u9_p1_2", "en": "Yam. Two brown yams.", "image": "yams.png" },
-            { "id": "g2_u9_p1_3", "en": "Yogurt. Sweet yogurt.", "image": "yogurt.png" },
-            { "id": "g2_u9_p1_4", "en": "Yo-yo. A colorful yo-yo.", "image": "yoyo.png" },
-            { "id": "g2_u9_p1_5", "en": "What do you want?", "image": "what_do_you_want.png" },
-            { "id": "g2_u9_p1_6", "en": "I want some yogurt.", "image": "want_yogurt.png" }
-          ]
+          "id": "g2_l9_s1",
+          "english": "Y, Y, Y.",
+          "image": "letter_y.png"
         },
         {
-          "partNumber": 2,
-          "title": "Listen and choose",
-          "items": [
-            {
-              "id": "g2_u9_p2_1",
-              "en": "Yogurt",
-              "image": "yogurt.png",
-              "options": ["Yam", "Yogurt", "Yo-yo", "Juice"]
-            },
-            {
-              "id": "g2_u9_p2_2",
-              "en": "Yam",
-              "image": "yams.png",
-              "options": ["Apple", "Yam", "Jelly", "Cake"]
-            },
-            {
-              "id": "g2_u9_p2_3",
-              "en": "Yo-yo",
-              "image": "yoyo.png",
-              "options": ["Ball", "Van", "Yo-yo", "Kite"]
-            },
-            {
-              "id": "g2_u9_p2_4",
-              "en": "I want some yogurt.",
-              "image": "want_yogurt.png",
-              "options": [
-                "I want some yams.",
-                "I want a yo-yo.",
-                "I want some yogurt.",
-                "What do you want?"
-              ]
-            }
-          ]
+          "id": "g2_l9_s2",
+          "english": "Yam.",
+          "image": "yams.png"
         },
         {
-          "partNumber": 3,
-          "title": "Choose the correct letters",
-          "items": [
-            {
-              "id": "g2_u9_p3_1",
-              "en": "_am",
-              "image": "yams.png",
-              "answer": "y",
-              "options": ["y", "j", "v", "z"]
-            },
-            {
-              "id": "g2_u9_p3_2",
-              "en": "_ogurt",
-              "image": "yogurt.png",
-              "answer": "y",
-              "options": ["g", "y", "w", "u"]
-            },
-            {
-              "id": "g2_u9_p3_3",
-              "en": "_o-yo",
-              "image": "yoyo.png",
-              "answer": "y",
-              "options": ["j", "v", "y", "i"]
-            }
-          ]
+          "id": "g2_l9_s3",
+          "english": "Yogurt.",
+          "image": "yogurt.png"
         },
         {
-          "partNumber": 4,
-          "title": "Fill in the blanks",
-          "items": [
-            {
-              "id": "g2_u9_p4_1",
-              "en": "What do you ___?",
-              "image": "what_do_you_want.png",
-              "answer": "want",
-              "options": ["want", "like", "have", "see"]
-            },
-            {
-              "id": "g2_u9_p4_2",
-              "en": "I want some ___.",
-              "image": "yogurt.png",
-              "answer": "yogurt",
-              "options": ["yo-yo", "yogurt", "van", "village"]
-            },
-            {
-              "id": "g2_u9_p4_3",
-              "en": "I can see two ___.",
-              "image": "yams.png",
-              "answer": "yams",
-              "options": ["yams", "jam", "jelly", "juice"]
-            }
-          ]
+          "id": "g2_l9_s4",
+          "english": "Yo-yo.",
+          "image": "yoyo.png"
         },
-       {
-      "unitNumber": 10,
+        {
+          "id": "g2_l9_s5",
+          "english": "Two brown yams.",
+          "image": "yams.png"
+        },
+        {
+          "id": "g2_l9_s6",
+          "english": "A colorful yo-yo.",
+          "image": "yoyo.png"
+        },
+        {
+          "id": "g2_l9_s7",
+          "english": "What do you want?",
+          "image": "what_do_you_want.png"
+        },
+        {
+          "id": "g2_l9_s8",
+          "english": "I want some yogurt.",
+          "image": "want_yogurt.png"
+        }
+      ],
+      "vocabulary": [
+        "Y",
+        "Yam",
+        "Yogurt",
+        "Yo-yo"
+      ]
+    },
+    {
+      "lessonNumber": 10,
       "title": "Unit 10: At the zoo",
       "background": "bg_unit10.png",
-      "parts": [
+      "sentences": [
         {
-          "partNumber": 1,
-          "title": "Listen and repeat",
-          "items": [
-            { "id": "g2_u10_p1_1", "en": "Z, Z, Z.", "image": "letter_z.png" },
-            { "id": "g2_u10_p1_2", "en": "Zebra. A striped zebra.", "image": "zebra.png" },
-            { "id": "g2_u10_p1_3", "en": "Zebu. A brown zebu.", "image": "zebu.png" },
-            { "id": "g2_u10_p1_4", "en": "Zoo. At the sunny zoo.", "image": "zoo.png" },
-            { "id": "g2_u10_p1_5", "en": "Do you like the zebra?", "image": "like_zebra.png" },
-            { "id": "g2_u10_p1_6", "en": "Yes, I do.", "image": "yes_i_do.png" }
-          ]
+          "id": "g2_l10_s1",
+          "english": "Z, Z, Z.",
+          "image": "letter_z.png"
         },
         {
-          "partNumber": 2,
-          "title": "Listen and choose",
-          "items": [
-            {
-              "id": "g2_u10_p2_1",
-              "en": "Zebra",
-              "image": "zebra.png",
-              "options": ["Zebra", "Zebu", "Horse", "Tiger"]
-            },
-            {
-              "id": "g2_u10_p2_2",
-              "en": "Zebu",
-              "image": "zebu.png",
-              "options": ["Zebra", "Zebu", "Cow", "Goat"]
-            },
-            {
-              "id": "g2_u10_p2_3",
-              "en": "Zoo",
-              "image": "zoo.png",
-              "options": ["Park", "Farm", "Zoo", "Village"]
-            },
-            {
-              "id": "g2_u10_p2_4",
-              "en": "Do you like the zebra?",
-              "image": "like_zebra.png",
-              "options": [
-                "Do you like the zebu?",
-                "Do you like the zebra?",
-                "Do you like the zoo?",
-                "Yes, I do."
-              ]
-            }
-          ]
+          "id": "g2_l10_s2",
+          "english": "Zebra.",
+          "image": "zebra.png"
         },
         {
-          "partNumber": 3,
-          "title": "Choose the correct letters",
-          "items": [
-            {
-              "id": "g2_u10_p3_1",
-              "en": "_ebra",
-              "image": "zebra.png",
-              "answer": "z",
-              "options": ["z", "s", "c", "v"]
-            },
-            {
-              "id": "g2_u10_p3_2",
-              "en": "_ebu",
-              "image": "zebu.png",
-              "answer": "z",
-              "options": ["s", "z", "y", "j"]
-            },
-            {
-              "id": "g2_u10_p3_3",
-              "en": "_oo",
-              "image": "zoo.png",
-              "answer": "z",
-              "options": ["v", "s", "z", "x"]
-            }
-          ]
+          "id": "g2_l10_s3",
+          "english": "Zebu.",
+          "image": "zebu.png"
         },
         {
-          "partNumber": 4,
-          "title": "Fill in the blanks",
-          "items": [
-            {
-              "id": "g2_u10_p4_1",
-              "en": "Do you ___ the zebra?",
-              "image": "like_zebra.png",
-              "answer": "like",
-              "options": ["like", "want", "draw", "pass"]
-            },
-            {
-              "id": "g2_u10_p4_2",
-              "en": "Look at the brown ___.",
-              "image": "zebu.png",
-              "answer": "zebu",
-              "options": ["zebra", "zebu", "van", "yam"]
-            },
-            {
-              "id": "g2_u10_p4_3",
-              "en": "Yes, I ___.",
-              "image": "yes_i_do.png",
-              "answer": "do",
-              "options": ["can", "am", "do", "is"]
-            }
-          ]
+          "id": "g2_l10_s4",
+          "english": "Zoo.",
+          "image": "zoo.png"
+        },
+        {
+          "id": "g2_l10_s5",
+          "english": "A striped zebra.",
+          "image": "zebra.png"
+        },
+        {
+          "id": "g2_l10_s6",
+          "english": "A brown zebu.",
+          "image": "zebu.png"
+        },
+        {
+          "id": "g2_l10_s7",
+          "english": "Do you like the zebra?",
+          "image": "like_zebra.png"
+        },
+        {
+          "id": "g2_l10_s8",
+          "english": "Yes, I do.",
+          "image": "yes_i_do.png"
         }
+      ],
+      "vocabulary": [
+        "Z",
+        "Zebra",
+        "Zebu",
+        "Zoo"
       ]
     }
-
-
+  ]
+}
 
 
