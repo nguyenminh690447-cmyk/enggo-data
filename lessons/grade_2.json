@@ -751,6 +751,114 @@
         "Grandmother",
         "Twelve"
       ]
+    },
+         {
+      "lessonNumber": 15,
+      "title": "Unit 15: In the clothes shop",
+      "background": "bg_unit15.png",
+      "sentences": [
+        {
+          "id": "g2_l15_s1",
+          "english": "Sh, Sh, Sh.",
+          "image": "sh.png"
+        },
+        {
+          "id": "g2_l15_s2",
+          "english": "Shirt.",
+          "image": "shirt.png"
+        },
+        {
+          "id": "g2_l15_s3",
+          "english": "Shoes.",
+          "image": "shoes.png"
+        },
+        {
+          "id": "g2_l15_s4",
+          "english": "Shorts.",
+          "image": "shorts.png"
+        },
+        {
+          "id": "g2_l15_s5",
+          "english": "Sixteen, seventeen.",
+          "image": "sixteen_seventeen.png"
+        },
+        {
+          "id": "g2_l15_s6",
+          "english": "Where are the shoes? Over there.",
+          "image": "shoes.png"
+        },
+        {
+          "id": "g2_l15_s7",
+          "english": "I like this blue shirt.",
+          "image": "shirt.png"
+        },
+        {
+          "id": "g2_l15_s8",
+          "english": "How many shorts? Seventeen shorts.",
+          "image": "shorts.png"
+        }
+      ],
+      "vocabulary": [
+        "Sh",
+        "Shirt",
+        "Shoes",
+        "Shorts",
+        "Sixteen seventeen"
+      ]
+    },
+        {
+      "lessonNumber": 16,
+      "title": "Unit 16: At the campsite",
+      "background": "bg_unit16.png",
+      "sentences": [
+        {
+          "id": "g2_l16_s1",
+          "english": "T, T, T.",
+          "image": "t.png"
+        },
+        {
+          "id": "g2_l16_s2",
+          "english": "Tent.",
+          "image": "tent.png"
+        },
+        {
+          "id": "g2_l16_s3",
+          "english": "Teapot.",
+          "image": "teapot.png"
+        },
+        {
+          "id": "g2_l16_s4",
+          "english": "Blanket.",
+          "image": "blanket.png"
+        },
+        {
+          "id": "g2_l16_s5",
+          "english": "Eighteen, nineteen, twenty.",
+          "image": "eighteen_twenty.png"
+        },
+        {
+          "id": "g2_l16_s6",
+          "english": "The teapot is near the tent.",
+          "image": "teapot.png"
+        },
+        {
+          "id": "g2_l16_s7",
+          "english": "Is the blanket in the tent? Yes, it is.",
+          "image": "blanket.png"
+        },
+        {
+          "id": "g2_l16_s8",
+          "english": "There are twenty stars in the sky.",
+          "image": "tent.png"
+        }
+      ],
+      "vocabulary": [
+        "T",
+        "Tent",
+        "Teapot",
+        "Blanket",
+        "Eighteen nineteen twenty"
+      ]
     }
   ]
 }
