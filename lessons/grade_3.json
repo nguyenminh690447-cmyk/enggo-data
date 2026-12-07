@@ -638,9 +638,117 @@
         "Worker",
         "Nurse"
       ]
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Unit 13: My house",
+      "background": "bg_unit13.png",
+      "sentences": [
+        {
+          "id": "g3_l13_s1",
+          "english": "House.",
+          "image": "house.png"
+        },
+        {
+          "id": "g3_l13_s2",
+          "english": "Living room.",
+          "image": "living_room.png"
+        },
+        {
+          "id": "g3_l13_s3",
+          "english": "Bedroom.",
+          "image": "bedroom.png"
+        },
+        {
+          "id": "g3_l13_s4",
+          "english": "Kitchen.",
+          "image": "kitchen.png"
+        },
+        {
+          "id": "g3_l13_s5",
+          "english": "Come in and look at my house.",
+          "image": "house.png"
+        },
+        {
+          "id": "g3_l13_s6",
+          "english": "Where's the living room? It's here.",
+          "image": "living_room.png"
+        },
+        {
+          "id": "g3_l13_s7",
+          "english": "Where's the kitchen? It's over there.",
+          "image": "kitchen.png"
+        },
+        {
+          "id": "g3_l13_s8",
+          "english": "My bedroom is small and nice.",
+          "image": "bedroom.png"
+        }
+      ],
+      "vocabulary": [
+        "House",
+        "Living room",
+        "Bedroom",
+        "Kitchen"
+      ]
+    },
+        {
+      "lessonNumber": 14,
+      "title": "Unit 14: My bedroom",
+      "background": "bg_unit14.png",
+      "sentences": [
+        {
+          "id": "g3_l14_s1",
+          "english": "Bed.",
+          "image": "bed.png"
+        },
+        {
+          "id": "g3_l14_s2",
+          "english": "Desk.",
+          "image": "desk.png"
+        },
+        {
+          "id": "g3_l14_s3",
+          "english": "Lamp.",
+          "image": "lamp.png"
+        },
+        {
+          "id": "g3_l14_s4",
+          "english": "Window.",
+          "image": "window.png"
+        },
+        {
+          "id": "g3_l14_s5",
+          "english": "There is a bed in the room.",
+          "image": "bed.png"
+        },
+        {
+          "id": "g3_l14_s6",
+          "english": "There is a desk near the window.",
+          "image": "desk.png"
+        },
+        {
+          "id": "g3_l14_s7",
+          "english": "There are two lamps on the desk.",
+          "image": "lamp.png"
+        },
+        {
+          "id": "g3_l14_s8",
+          "english": "Look at the big sunny window.",
+          "image": "window.png"
+        }
+      ],
+      "vocabulary": [
+        "Bed",
+        "Desk",
+        "Lamp",
+        "Window"
+      ]
     }
   ]
 }
+
+
 
 
 
