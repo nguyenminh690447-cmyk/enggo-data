@@ -956,9 +956,116 @@
         "Listening",
         "Watching TV"
       ]
+    },
+        {
+      "lessonNumber": 19,
+      "title": "Unit 19: Outdoor activities",
+      "background": "bg_unit19.png",
+      "sentences": [
+        {
+          "id": "g3_l19_s1",
+          "english": "Cycling.",
+          "image": "cycling.png"
+        },
+        {
+          "id": "g3_l19_s2",
+          "english": "Flying a kite.",
+          "image": "flying_kite.png"
+        },
+        {
+          "id": "g3_l19_s3",
+          "english": "Skating.",
+          "image": "skating.png"
+        },
+        {
+          "id": "g3_l19_s4",
+          "english": "Skipping.",
+          "image": "skipping.png"
+        },
+        {
+          "id": "g3_l19_s5",
+          "english": "What is he doing? He's cycling.",
+          "image": "cycling.png"
+        },
+        {
+          "id": "g3_l19_s6",
+          "english": "What is she doing? She's skipping.",
+          "image": "skipping.png"
+        },
+        {
+          "id": "g3_l19_s7",
+          "english": "They are flying kites in the park.",
+          "image": "flying_kite.png"
+        },
+        {
+          "id": "g3_l19_s8",
+          "english": "My brother is skating with friends.",
+          "image": "skating.png"
+        }
+      ],
+      "vocabulary": [
+        "Cycling",
+        "Flying a kite",
+        "Skating",
+        "Skipping"
+      ]
+    },
+        {
+      "lessonNumber": 20,
+      "title": "Unit 20: At the zoo",
+      "background": "bg_unit20.png",
+      "sentences": [
+        {
+          "id": "g3_l20_s1",
+          "english": "Elephant.",
+          "image": "elephant.png"
+        },
+        {
+          "id": "g3_l20_s2",
+          "english": "Monkey.",
+          "image": "monkey.png"
+        },
+        {
+          "id": "g3_l20_s3",
+          "english": "Peacock.",
+          "image": "peacock.png"
+        },
+        {
+          "id": "g3_l20_s4",
+          "english": "Tiger.",
+          "image": "tiger.png"
+        },
+        {
+          "id": "g3_l20_s5",
+          "english": "What can you see at the zoo?",
+          "image": "elephant.png"
+        },
+        {
+          "id": "g3_l20_s6",
+          "english": "I can see a big grey elephant.",
+          "image": "elephant.png"
+        },
+        {
+          "id": "g3_l20_s7",
+          "english": "What is the monkey doing?",
+          "image": "monkey.png"
+        },
+        {
+          "id": "g3_l20_s8",
+          "english": "It is swinging from a tree.",
+          "image": "monkey.png"
+        }
+      ],
+      "vocabulary": [
+        "Elephant",
+        "Monkey",
+        "Peacock",
+        "Tiger"
+      ]
     }
   ]
 }
+
 
 
 
