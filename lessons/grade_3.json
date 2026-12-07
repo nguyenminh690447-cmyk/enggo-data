@@ -744,9 +744,117 @@
         "Lamp",
         "Window"
       ]
+    },
+        {
+      "lessonNumber": 15,
+      "title": "Unit 15: At the dining table",
+      "background": "bg_unit15.png",
+      "sentences": [
+        {
+          "id": "g3_l15_s1",
+          "english": "Bread.",
+          "image": "bread.png"
+        },
+        {
+          "id": "g3_l15_s2",
+          "english": "Rice.",
+          "image": "rice.png"
+        },
+        {
+          "id": "g3_l15_s3",
+          "english": "Chicken.",
+          "image": "chicken.png"
+        },
+        {
+          "id": "g3_l15_s4",
+          "english": "Milk.",
+          "image": "milk.png"
+        },
+        {
+          "id": "g3_l15_s5",
+          "english": "Would you like some bread?",
+          "image": "bread.png"
+        },
+        {
+          "id": "g3_l15_s6",
+          "english": "Yes, please. I love bread.",
+          "image": "bread.png"
+        },
+        {
+          "id": "g3_l15_s7",
+          "english": "Would you like some milk?",
+          "image": "milk.png"
+        },
+        {
+          "id": "g3_l15_s8",
+          "english": "No, thanks. I'd like some rice.",
+          "image": "rice.png"
+        }
+      ],
+      "vocabulary": [
+        "Bread",
+        "Rice",
+        "Chicken",
+        "Milk"
+      ]
+    },
+        {
+      "lessonNumber": 16,
+      "title": "Unit 16: My pets",
+      "background": "bg_unit16.png",
+      "sentences": [
+        {
+          "id": "g3_l16_s1",
+          "english": "Bird.",
+          "image": "bird.png"
+        },
+        {
+          "id": "g3_l16_s2",
+          "english": "Rabbit.",
+          "image": "rabbit.png"
+        },
+        {
+          "id": "g3_l16_s3",
+          "english": "Goldfish.",
+          "image": "goldfish.png"
+        },
+        {
+          "id": "g3_l16_s4",
+          "english": "Parrot.",
+          "image": "parrot.png"
+        },
+        {
+          "id": "g3_l16_s5",
+          "english": "Do you have any pets?",
+          "image": "rabbit.png"
+        },
+        {
+          "id": "g3_l16_s6",
+          "english": "Yes, I do. I have a white rabbit.",
+          "image": "rabbit.png"
+        },
+        {
+          "id": "g3_l16_s7",
+          "english": "How many goldfish do you have?",
+          "image": "goldfish.png"
+        },
+        {
+          "id": "g3_l16_s8",
+          "english": "I have three goldfish and a parrot.",
+          "image": "parrot.png"
+        }
+      ],
+      "vocabulary": [
+        "Bird",
+        "Rabbit",
+        "Goldfish",
+        "Parrot"
+      ]
     }
   ]
 }
+
+
 
 
 
