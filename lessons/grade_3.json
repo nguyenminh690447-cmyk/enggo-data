@@ -850,9 +850,116 @@
         "Goldfish",
         "Parrot"
       ]
+    },
+        {
+      "lessonNumber": 17,
+      "title": "Unit 17: Our toys",
+      "background": "bg_unit17.png",
+      "sentences": [
+        {
+          "id": "g3_l17_s1",
+          "english": "Car.",
+          "image": "toy_car.png"
+        },
+        {
+          "id": "g3_l17_s2",
+          "english": "Doll.",
+          "image": "doll.png"
+        },
+        {
+          "id": "g3_l17_s3",
+          "english": "Plane.",
+          "image": "toy_plane.png"
+        },
+        {
+          "id": "g3_l17_s4",
+          "english": "Teddy bear.",
+          "image": "teddy_bear.png"
+        },
+        {
+          "id": "g3_l17_s5",
+          "english": "He has a red toy car.",
+          "image": "toy_car.png"
+        },
+        {
+          "id": "g3_l17_s6",
+          "english": "She has two cute dolls.",
+          "image": "doll.png"
+        },
+        {
+          "id": "g3_l17_s7",
+          "english": "How many planes do you have?",
+          "image": "toy_plane.png"
+        },
+        {
+          "id": "g3_l17_s8",
+          "english": "I have a brown teddy bear.",
+          "image": "teddy_bear.png"
+        }
+      ],
+      "vocabulary": [
+        "Car",
+        "Doll",
+        "Plane",
+        "Teddy bear"
+      ]
+    },
+        {
+      "lessonNumber": 18,
+      "title": "Unit 18: Playing and doing",
+      "background": "bg_unit18.png",
+      "sentences": [
+        {
+          "id": "g3_l18_s1",
+          "english": "Reading.",
+          "image": "reading.png"
+        },
+        {
+          "id": "g3_l18_s2",
+          "english": "Writing.",
+          "image": "writing.png"
+        },
+        {
+          "id": "g3_l18_s3",
+          "english": "Listening.",
+          "image": "listening.png"
+        },
+        {
+          "id": "g3_l18_s4",
+          "english": "Watching TV.",
+          "image": "watching_tv.png"
+        },
+        {
+          "id": "g3_l18_s5",
+          "english": "What are you doing?",
+          "image": "reading.png"
+        },
+        {
+          "id": "g3_l18_s6",
+          "english": "I'm reading a comic book.",
+          "image": "reading.png"
+        },
+        {
+          "id": "g3_l18_s7",
+          "english": "I'm writing in my notebook.",
+          "image": "writing.png"
+        },
+        {
+          "id": "g3_l18_s8",
+          "english": "I'm listening to music.",
+          "image": "listening.png"
+        }
+      ],
+      "vocabulary": [
+        "Reading",
+        "Writing",
+        "Listening",
+        "Watching TV"
+      ]
     }
   ]
 }
+
 
 
 
