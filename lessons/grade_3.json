@@ -532,9 +532,117 @@
         "Badminton",
         "Chatting"
       ]
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Unit 11: My family",
+      "background": "bg_unit11.png",
+      "sentences": [
+        {
+          "id": "g3_l11_s1",
+          "english": "Father.",
+          "image": "father.png"
+        },
+        {
+          "id": "g3_l11_s2",
+          "english": "Mother.",
+          "image": "mother.png"
+        },
+        {
+          "id": "g3_l11_s3",
+          "english": "Brother.",
+          "image": "brother.png"
+        },
+        {
+          "id": "g3_l11_s4",
+          "english": "Sister.",
+          "image": "sister.png"
+        },
+        {
+          "id": "g3_l11_s5",
+          "english": "Who's this? It's my father.",
+          "image": "father.png"
+        },
+        {
+          "id": "g3_l11_s6",
+          "english": "Who's that? It's my mother.",
+          "image": "mother.png"
+        },
+        {
+          "id": "g3_l11_s7",
+          "english": "How old is your brother?",
+          "image": "brother.png"
+        },
+        {
+          "id": "g3_l11_s8",
+          "english": "He's twelve years old.",
+          "image": "brother.png"
+        }
+      ],
+      "vocabulary": [
+        "Father",
+        "Mother",
+        "Brother",
+        "Sister"
+      ]
+    },
+        {
+      "lessonNumber": 12,
+      "title": "Unit 12: Jobs",
+      "background": "bg_unit12.png",
+      "sentences": [
+        {
+          "id": "g3_l12_s1",
+          "english": "Doctor.",
+          "image": "doctor.png"
+        },
+        {
+          "id": "g3_l12_s2",
+          "english": "Driver.",
+          "image": "driver.png"
+        },
+        {
+          "id": "g3_l12_s3",
+          "english": "Worker.",
+          "image": "worker.png"
+        },
+        {
+          "id": "g3_l12_s4",
+          "english": "Nurse.",
+          "image": "nurse.png"
+        },
+        {
+          "id": "g3_l12_s5",
+          "english": "What's his job? He's a doctor.",
+          "image": "doctor.png"
+        },
+        {
+          "id": "g3_l12_s6",
+          "english": "What's her job? She's a nurse.",
+          "image": "nurse.png"
+        },
+        {
+          "id": "g3_l12_s7",
+          "english": "Is he a driver? Yes, he is.",
+          "image": "driver.png"
+        },
+        {
+          "id": "g3_l12_s8",
+          "english": "My father is a factory worker.",
+          "image": "worker.png"
+        }
+      ],
+      "vocabulary": [
+        "Doctor",
+        "Driver",
+        "Worker",
+        "Nurse"
+      ]
     }
   ]
 }
+
+
 
 
 
