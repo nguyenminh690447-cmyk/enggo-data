@@ -1,18 +1,95 @@
 {
   "grade": 4,
+  "level": "Primary",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 4",
-        "vi": "Bài học lớp 4 đầu tiên"
-      },
+      "lessonNumber": 1,
+      "title": "Unit 1: My friends",
+      "background": "g4_u1_bg.png",
       "sentences": [
         {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson 4.",
-          "vi": "Bài học lớp 4 đầu tiên"
+          "id": "g4_l1_s1",
+          "english": "Where are you from?",
+          "image": "g4_u1_vietnam.png"
+        },
+        {
+          "id": "g4_l1_s2",
+          "english": "I'm from Vietnam.",
+          "image": "g4_u1_vietnam.png"
+        },
+        {
+          "id": "g4_l1_s3",
+          "english": "Where is he from?",
+          "image": "g4_u1_america.png"
+        },
+        {
+          "id": "g4_l1_s4",
+          "english": "He's from America.",
+          "image": "g4_u1_america.png"
+        },
+        {
+          "id": "g4_l1_s5",
+          "english": "Where is she from?",
+          "image": "g4_u1_england.png"
+        },
+        {
+          "id": "g4_l1_s6",
+          "english": "She's from England.",
+          "image": "g4_u1_england.png"
         }
+      ],
+      "vocabulary": [
+        "Vietnam",
+        "America",
+        "England",
+        "Australia",
+        "Japan",
+        "Malaysia"
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Unit 2: Time and daily routines",
+      "background": "g4_u2_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l2_s1",
+          "english": "What time is it?",
+          "image": "g4_u2_clock.png"
+        },
+        {
+          "id": "g4_l2_s2",
+          "english": "It's six o'clock.",
+          "image": "g4_u2_clock.png"
+        },
+        {
+          "id": "g4_l2_s3",
+          "english": "What time do you get up?",
+          "image": "g4_u2_get_up.png"
+        },
+        {
+          "id": "g4_l2_s4",
+          "english": "I get up at six fifteen.",
+          "image": "g4_u2_get_up.png"
+        },
+        {
+          "id": "g4_l2_s5",
+          "english": "What time do you go to school?",
+          "image": "g4_u2_go_to_school.png"
+        },
+        {
+          "id": "g4_l2_s6",
+          "english": "I go to school at seven o'clock.",
+          "image": "g4_u2_go_to_school.png"
+        }
+      ],
+      "vocabulary": [
+        "get up",
+        "have breakfast",
+        "go to school",
+        "go home",
+        "have dinner",
+        "go to bed"
       ]
     }
   ]
