@@ -274,6 +274,96 @@
         "playground",
         "garden"
       ]
+    },
+        {
+      "lessonNumber": 7,
+      "title": "Unit 7: Our timetables",
+      "background": "g4_u7_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l7_s1",
+          "english": "What subjects do you have today?",
+          "image": "g4_u7_timetable.png"
+        },
+        {
+          "id": "g4_l7_s2",
+          "english": "I have Vietnamese, Maths and English.",
+          "image": "g4_u7_vietnamese.png"
+        },
+        {
+          "id": "g4_l7_s3",
+          "english": "When do you have Science?",
+          "image": "g4_u7_science.png"
+        },
+        {
+          "id": "g4_l7_s4",
+          "english": "I have it on Tuesdays and Thursdays.",
+          "image": "g4_u7_science.png"
+        },
+        {
+          "id": "g4_l7_s5",
+          "english": "When do you have History and Geography?",
+          "image": "g4_u7_history_geography.png"
+        },
+        {
+          "id": "g4_l7_s6",
+          "english": "I have it on Wednesdays and Fridays.",
+          "image": "g4_u7_history_geography.png"
+        }
+      ],
+      "vocabulary": [
+        "Vietnamese",
+        "Maths",
+        "English",
+        "Science",
+        "History and Geography",
+        "Music"
+      ]
+    },
+    {
+      "lessonNumber": 8,
+      "title": "Unit 8: My favourite subjects",
+      "background": "g4_u8_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l8_s1",
+          "english": "What's your favourite subject?",
+          "image": "g4_u8_art.png"
+        },
+        {
+          "id": "g4_l8_s2",
+          "english": "It's Art.",
+          "image": "g4_u8_art.png"
+        },
+        {
+          "id": "g4_l8_s3",
+          "english": "Why do you like Art?",
+          "image": "g4_u8_painter.png"
+        },
+        {
+          "id": "g4_l8_s4",
+          "english": "Because I want to be a painter.",
+          "image": "g4_u8_painter.png"
+        },
+        {
+          "id": "g4_l8_s5",
+          "english": "Why do you like English?",
+          "image": "g4_u8_english_teacher.png"
+        },
+        {
+          "id": "g4_l8_s6",
+          "english": "Because I want to be an English teacher.",
+          "image": "g4_u8_english_teacher.png"
+        }
+      ],
+      "vocabulary": [
+        "Art",
+        "PE",
+        "IT",
+        "painter",
+        "singer",
+        "English teacher"
+      ]
     }
   ]
 }
