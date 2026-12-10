@@ -592,6 +592,120 @@
         "hospital",
         "farm"
       ]
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Unit 13: Appearance",
+      "background": "g4_u13_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l13_s1",
+          "english": "What does your brother look like?",
+          "image": "g4_u13_tall.png"
+        },
+        {
+          "id": "g4_l13_s2",
+          "english": "He's very tall.",
+          "image": "g4_u13_tall.png"
+        },
+        {
+          "id": "g4_l13_s3",
+          "english": "What does your sister look like?",
+          "image": "g4_u13_slim.png"
+        },
+        {
+          "id": "g4_l13_s4",
+          "english": "She's short and slim.",
+          "image": "g4_u13_slim.png"
+        },
+        {
+          "id": "g4_l13_s5",
+          "english": "What does she look like?",
+          "image": "g4_u13_long_hair.png"
+        },
+        {
+          "id": "g4_l13_s6",
+          "english": "She has long hair and big eyes.",
+          "image": "g4_u13_big_eyes.png"
+        },
+        {
+          "id": "g4_l13_s7",
+          "english": "What does he look like?",
+          "image": "g4_u13_short_hair.png"
+        },
+        {
+          "id": "g4_l13_s8",
+          "english": "He has short hair and a round face.",
+          "image": "g4_u13_round_face.png"
+        }
+      ],
+      "vocabulary": [
+        "tall",
+        "short",
+        "slim",
+        "big",
+        "long hair",
+        "short hair",
+        "round face",
+        "big eyes"
+      ]
+    },
+    {
+      "lessonNumber": 14,
+      "title": "Unit 14: Daily activities",
+      "background": "g4_u14_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l14_s1",
+          "english": "When do you watch TV?",
+          "image": "g4_u14_watch_tv.png"
+        },
+        {
+          "id": "g4_l14_s2",
+          "english": "I watch TV in the evening.",
+          "image": "g4_u14_watch_tv.png"
+        },
+        {
+          "id": "g4_l14_s3",
+          "english": "What do you do in the morning?",
+          "image": "g4_u14_clean_the_floor.png"
+        },
+        {
+          "id": "g4_l14_s4",
+          "english": "I clean the floor and wash the clothes.",
+          "image": "g4_u14_wash_the_clothes.png"
+        },
+        {
+          "id": "g4_l14_s5",
+          "english": "What do you do in the afternoon?",
+          "image": "g4_u14_help_with_cooking.png"
+        },
+        {
+          "id": "g4_l14_s6",
+          "english": "I help my mum with the cooking.",
+          "image": "g4_u14_help_with_cooking.png"
+        },
+        {
+          "id": "g4_l14_s7",
+          "english": "What do you do after dinner?",
+          "image": "g4_u14_wash_the_dishes.png"
+        },
+        {
+          "id": "g4_l14_s8",
+          "english": "I wash the dishes and read books.",
+          "image": "g4_u14_wash_the_dishes.png"
+        }
+      ],
+      "vocabulary": [
+        "watch TV",
+        "read books",
+        "clean the floor",
+        "wash the clothes",
+        "wash the dishes",
+        "help with the cooking",
+        "in the morning",
+        "in the evening"
+      ]
     }
   ]
 }
