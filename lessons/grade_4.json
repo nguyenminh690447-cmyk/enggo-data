@@ -91,6 +91,99 @@
         "have dinner",
         "go to bed"
       ]
+    },
+        {
+      "lessonNumber": 3,
+      "title": "Unit 3: My week",
+      "background": "g4_u3_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l3_s1",
+          "english": "What day is it today?",
+          "image": "g4_u3_monday.png"
+        },
+        {
+          "id": "g4_l3_s2",
+          "english": "It's Monday.",
+          "image": "g4_u3_monday.png"
+        },
+        {
+          "id": "g4_l3_s3",
+          "english": "What do you do on Fridays?",
+          "image": "g4_u3_study_at_school.png"
+        },
+        {
+          "id": "g4_l3_s4",
+          "english": "I study at school.",
+          "image": "g4_u3_study_at_school.png"
+        },
+        {
+          "id": "g4_l3_s5",
+          "english": "What do you do at the weekend?",
+          "image": "g4_u3_do_housework.png"
+        },
+        {
+          "id": "g4_l3_s6",
+          "english": "I do housework and listen to music.",
+          "image": "g4_u3_listen_to_music.png"
+        }
+      ],
+      "vocabulary": [
+        "Monday",
+        "Wednesday",
+        "Friday",
+        "Sunday",
+        "study at school",
+        "do housework",
+        "listen to music"
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Unit 4: My birthday party",
+      "background": "g4_u4_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l4_s1",
+          "english": "When's your birthday?",
+          "image": "g4_u4_birthday_cake.png"
+        },
+        {
+          "id": "g4_l4_s2",
+          "english": "It's in May.",
+          "image": "g4_u4_birthday_cake.png"
+        },
+        {
+          "id": "g4_l4_s3",
+          "english": "What do you want to eat?",
+          "image": "g4_u4_chips.png"
+        },
+        {
+          "id": "g4_l4_s4",
+          "english": "I want some chips and grapes.",
+          "image": "g4_u4_grapes.png"
+        },
+        {
+          "id": "g4_l4_s5",
+          "english": "What do you want to drink?",
+          "image": "g4_u4_juice.png"
+        },
+        {
+          "id": "g4_l4_s6",
+          "english": "I want some juice and lemonade.",
+          "image": "g4_u4_lemonade.png"
+        }
+      ],
+      "vocabulary": [
+        "January",
+        "March",
+        "May",
+        "October",
+        "chips",
+        "grapes",
+        "juice",
+        "lemonade"
+      ]
     }
   ]
 }
