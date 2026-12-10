@@ -478,6 +478,120 @@
         "Sydney",
         "Tokyo"
       ]
-    }   
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Unit 11: My home",
+      "background": "g4_u11_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l11_s1",
+          "english": "Where do you live?",
+          "image": "g4_u11_street.png"
+        },
+        {
+          "id": "g4_l11_s2",
+          "english": "I live in Tran Hung Dao Street.",
+          "image": "g4_u11_street.png"
+        },
+        {
+          "id": "g4_l11_s3",
+          "english": "What's your address?",
+          "image": "g4_u11_house_number.png"
+        },
+        {
+          "id": "g4_l11_s4",
+          "english": "It's eighty-one Tran Hung Dao Street.",
+          "image": "g4_u11_house_number.png"
+        },
+        {
+          "id": "g4_l11_s5",
+          "english": "Where does she live?",
+          "image": "g4_u11_road.png"
+        },
+        {
+          "id": "g4_l11_s6",
+          "english": "She lives in Quang Trung Road.",
+          "image": "g4_u11_road.png"
+        },
+        {
+          "id": "g4_l11_s7",
+          "english": "What's the village like?",
+          "image": "g4_u11_quiet_village.png"
+        },
+        {
+          "id": "g4_l11_s8",
+          "english": "It's a quiet village, and the city is busy.",
+          "image": "g4_u11_busy_city.png"
+        }
+      ],
+      "vocabulary": [
+        "street",
+        "road",
+        "village",
+        "town",
+        "city",
+        "busy",
+        "quiet",
+        "noisy"
+      ]
+    },
+    {
+      "lessonNumber": 12,
+      "title": "Unit 12: Jobs",
+      "background": "g4_u12_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l12_s1",
+          "english": "What does your father do?",
+          "image": "g4_u12_policeman.png"
+        },
+        {
+          "id": "g4_l12_s2",
+          "english": "He's a policeman.",
+          "image": "g4_u12_policeman.png"
+        },
+        {
+          "id": "g4_l12_s3",
+          "english": "What does your mother do?",
+          "image": "g4_u12_nurse.png"
+        },
+        {
+          "id": "g4_l12_s4",
+          "english": "She's a nurse.",
+          "image": "g4_u12_nurse.png"
+        },
+        {
+          "id": "g4_l12_s5",
+          "english": "Where does he work?",
+          "image": "g4_u12_farm.png"
+        },
+        {
+          "id": "g4_l12_s6",
+          "english": "He's a farmer and he works on a farm.",
+          "image": "g4_u12_farm.png"
+        },
+        {
+          "id": "g4_l12_s7",
+          "english": "Where does she work?",
+          "image": "g4_u12_hospital.png"
+        },
+        {
+          "id": "g4_l12_s8",
+          "english": "She's a doctor and she works in a hospital.",
+          "image": "g4_u12_hospital.png"
+        }
+      ],
+      "vocabulary": [
+        "policeman",
+        "nurse",
+        "farmer",
+        "doctor",
+        "factory worker",
+        "office worker",
+        "hospital",
+        "farm"
+      ]
+    }
   ]
 }
