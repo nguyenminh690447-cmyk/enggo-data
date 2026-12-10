@@ -184,6 +184,96 @@
         "juice",
         "lemonade"
       ]
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Unit 5: Things we can do",
+      "background": "g4_u5_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l5_s1",
+          "english": "Can you ride a bike?",
+          "image": "g4_u5_ride_a_bike.png"
+        },
+        {
+          "id": "g4_l5_s2",
+          "english": "Yes, I can.",
+          "image": "g4_u5_ride_a_bike.png"
+        },
+        {
+          "id": "g4_l5_s3",
+          "english": "Can you swim?",
+          "image": "g4_u5_swim.png"
+        },
+        {
+          "id": "g4_l5_s4",
+          "english": "No, I can't.",
+          "image": "g4_u5_swim.png"
+        },
+        {
+          "id": "g4_l5_s5",
+          "english": "Can she play the piano?",
+          "image": "g4_u5_play_the_piano.png"
+        },
+        {
+          "id": "g4_l5_s6",
+          "english": "Yes, she can, and she can cook.",
+          "image": "g4_u5_cook.png"
+        }
+      ],
+      "vocabulary": [
+        "ride a bike",
+        "swim",
+        "play the piano",
+        "cook",
+        "roller skate",
+        "play badminton"
+      ]
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Unit 6: Our school facilities",
+      "background": "g4_u6_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l6_s1",
+          "english": "Where's your school?",
+          "image": "g4_u6_village.png"
+        },
+        {
+          "id": "g4_l6_s2",
+          "english": "It's in the village.",
+          "image": "g4_u6_village.png"
+        },
+        {
+          "id": "g4_l6_s3",
+          "english": "How many computer rooms are there at your school?",
+          "image": "g4_u6_computer_room.png"
+        },
+        {
+          "id": "g4_l6_s4",
+          "english": "There are two computer rooms.",
+          "image": "g4_u6_computer_room.png"
+        },
+        {
+          "id": "g4_l6_s5",
+          "english": "Is there a library at your school?",
+          "image": "g4_u6_library.png"
+        },
+        {
+          "id": "g4_l6_s6",
+          "english": "Yes, there is, and there is a big playground.",
+          "image": "g4_u6_playground.png"
+        }
+      ],
+      "vocabulary": [
+        "village",
+        "city",
+        "computer room",
+        "library",
+        "playground",
+        "garden"
+      ]
     }
   ]
 }
