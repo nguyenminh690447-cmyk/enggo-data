@@ -1,18 +1,65 @@
 {
   "grade": 5,
+  "level": "Primary",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 1",
-        "vi": "Bài học lớp 1 đầu tiên"
-      },
+      "lessonNumber": 1,
+      "title": "All about me!",
+      "background": "bg_g5_u1.png",
       "sentences": [
-        {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson one.",
-          "vi": "Bài học lớp 1 đầu tiên"
-        }
+        { "id": "g5_u1_s1", "english": "Can you tell me about yourself?", "image": "g5_u1_yourself.png" },
+        { "id": "g5_u1_s2", "english": "I'm in Class 5A. I live in the countryside.", "image": "g5_u1_countryside.png" },
+        { "id": "g5_u1_s3", "english": "What's your favourite colour?", "image": "g5_u1_colour.png" },
+        { "id": "g5_u1_s4", "english": "It's yellow. I also love pink and blue.", "image": "g5_u1_yellow_pink.png" },
+        { "id": "g5_u1_s5", "english": "What's your favourite animal?", "image": "g5_u1_animal.png" },
+        { "id": "g5_u1_s6", "english": "It's a dolphin. Dolphins are very friendly.", "image": "g5_u1_dolphin.png" },
+        { "id": "g5_u1_s7", "english": "What's your favourite food and sport?", "image": "g5_u1_food_sport.png" },
+        { "id": "g5_u1_s8", "english": "My favourite food is sandwich and my favourite sport is table tennis.", "image": "g5_u1_sandwich_tennis.png" }
+      ],
+      "vocabulary": [
+        "city",
+        "countryside",
+        "dolphin",
+        "sandwich",
+        "table tennis",
+        "colour",
+        "animal",
+        "favourite"
+      ],
+      "grammar": [
+        "1. Ask and answer about personal info: Can you tell me about yourself? -> I'm in Class 5A. I live in the city / countryside.",
+        "2. Ask about favourite things: What's your favourite + [colour / animal / food / sport]? -> It's + [noun].",
+        "3. Possessive adjective 'My': My favourite food is sandwich."
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Our homes",
+      "background": "bg_g5_u2.png",
+      "sentences": [
+        { "id": "g5_u2_s1", "english": "Do you live in this house?", "image": "g5_u2_house.png" },
+        { "id": "g5_u2_s2", "english": "No, I don't. I live in that tall building.", "image": "g5_u2_building.png" },
+        { "id": "g5_u2_s3", "english": "Do you live in that modern flat?", "image": "g5_u2_flat.png" },
+        { "id": "g5_u2_s4", "english": "Yes, I do. My flat is on the tenth floor.", "image": "g5_u2_tower.png" },
+        { "id": "g5_u2_s5", "english": "What's your address?", "image": "g5_u2_address.png" },
+        { "id": "g5_u2_s6", "english": "It's 65 Le Loi Street.", "image": "g5_u2_street.png" },
+        { "id": "g5_u2_s7", "english": "Where do your grandparents live?", "image": "g5_u2_grandparents.png" },
+        { "id": "g5_u2_s8", "english": "They live at 116 Hoa Binh Road.", "image": "g5_u2_road.png" }
+      ],
+      "vocabulary": [
+        "house",
+        "building",
+        "flat",
+        "tower",
+        "address",
+        "street",
+        "road",
+        "village"
+      ],
+      "grammar": [
+        "1. Yes/No questions about where you live: Do you live in this / that + [house / flat / building]? -> Yes, I do. / No, I don't.",
+        "2. Ask for an address: What's your address? -> It's + [house number] + [Street / Road / Village].",
+        "3. Prepositions of address: Use 'in' for a flat/building/village, 'on' for a street/road/floor, and 'at' for an exact house number."
       ]
     }
   ]
