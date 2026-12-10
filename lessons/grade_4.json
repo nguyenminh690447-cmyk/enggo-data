@@ -935,119 +935,120 @@
         "shoes"
       ]
     },
-        {
-      "lessonNumber": 17,
-      "title": "Unit 17: In the city",
-      "background": "g4_u17_bg.png",
+       {
+      "lessonNumber": 19,
+      "title": "Unit 19: The animal world",
+      "background": "g4_u19_bg.png",
       "sentences": [
         {
-          "id": "g4_l17_s1",
-          "english": "What does it say?",
-          "image": "g4_u17_stop.png"
+          "id": "g4_l19_s1",
+          "english": "What are these animals?",
+          "image": "g4_u19_giraffes.png"
         },
         {
-          "id": "g4_l17_s2",
-          "english": "It says stop.",
-          "image": "g4_u17_stop.png"
+          "id": "g4_l19_s2",
+          "english": "They're giraffes.",
+          "image": "g4_u19_giraffes.png"
         },
         {
-          "id": "g4_l17_s3",
-          "english": "How can I get to the bookshop?",
-          "image": "g4_u17_go_straight.png"
+          "id": "g4_l19_s3",
+          "english": "What are those animals?",
+          "image": "g4_u19_hippos.png"
         },
         {
-          "id": "g4_l17_s4",
-          "english": "Go straight and turn left.",
-          "image": "g4_u17_turn_left.png"
+          "id": "g4_l19_s4",
+          "english": "They're hippos.",
+          "image": "g4_u19_hippos.png"
         },
         {
-          "id": "g4_l17_s5",
-          "english": "How can I get to the bakery?",
-          "image": "g4_u17_turn_right.png"
+          "id": "g4_l19_s5",
+          "english": "Why do you like peacocks?",
+          "image": "g4_u19_peacock.png"
         },
         {
-          "id": "g4_l17_s6",
-          "english": "Turn right and go straight.",
-          "image": "g4_u17_turn_right.png"
+          "id": "g4_l19_s6",
+          "english": "Because they dance beautifully.",
+          "image": "g4_u19_peacock.png"
         },
         {
-          "id": "g4_l17_s7",
-          "english": "How can I get to the cinema?",
-          "image": "g4_u17_turn_round.png"
+          "id": "g4_l19_s7",
+          "english": "Why do you like lions?",
+          "image": "g4_u19_lion.png"
         },
         {
-          "id": "g4_l17_s8",
-          "english": "Turn round and go straight ahead.",
-          "image": "g4_u17_turn_round.png"
+          "id": "g4_l19_s8",
+          "english": "Because they roar loudly and run quickly.",
+          "image": "g4_u19_lion.png"
         }
       ],
       "vocabulary": [
-        "stop",
-        "go straight",
-        "turn left",
-        "turn right",
-        "turn round",
-        "on the left",
-        "on the right",
-        "traffic lights"
+        "giraffes",
+        "hippos",
+        "lions",
+        "crocodiles",
+        "peacocks",
+        "roar loudly",
+        "run quickly",
+        "dance beautifully"
       ]
     },
     {
-      "lessonNumber": 18,
-      "title": "Unit 18: At the shopping centre",
-      "background": "g4_u18_bg.png",
+      "lessonNumber": 20,
+      "title": "Unit 20: At summer camp",
+      "background": "g4_u20_bg.png",
       "sentences": [
         {
-          "id": "g4_l18_s1",
-          "english": "Where's the bookshop?",
-          "image": "g4_u18_near_bakery.png"
+          "id": "g4_l20_s1",
+          "english": "What's he doing?",
+          "image": "g4_u20_putting_up_tent.png"
         },
         {
-          "id": "g4_l18_s2",
-          "english": "It's near the bakery.",
-          "image": "g4_u18_near_bakery.png"
+          "id": "g4_l20_s2",
+          "english": "He's putting up a tent.",
+          "image": "g4_u20_putting_up_tent.png"
         },
         {
-          "id": "g4_l18_s3",
-          "english": "Where's the gift shop?",
-          "image": "g4_u18_gift_shop.png"
+          "id": "g4_l20_s3",
+          "english": "What's she doing?",
+          "image": "g4_u20_telling_a_story.png"
         },
         {
-          "id": "g4_l18_s4",
-          "english": "It's opposite the sports shop.",
-          "image": "g4_u18_gift_shop.png"
+          "id": "g4_l20_s4",
+          "english": "She's telling a story.",
+          "image": "g4_u20_telling_a_story.png"
         },
         {
-          "id": "g4_l18_s5",
-          "english": "How much is the T-shirt?",
-          "image": "g4_u18_tshirt.png"
+          "id": "g4_l20_s5",
+          "english": "What are they doing?",
+          "image": "g4_u20_building_campfire.png"
         },
         {
-          "id": "g4_l18_s6",
-          "english": "It's sixty thousand dong.",
-          "image": "g4_u18_tshirt.png"
+          "id": "g4_l20_s6",
+          "english": "They're building a campfire.",
+          "image": "g4_u20_building_campfire.png"
         },
         {
-          "id": "g4_l18_s7",
-          "english": "How much is the skirt?",
-          "image": "g4_u18_skirt.png"
+          "id": "g4_l20_s7",
+          "english": "What are you doing at summer camp?",
+          "image": "g4_u20_taking_a_photo.png"
         },
         {
-          "id": "g4_l18_s8",
-          "english": "It's ninety thousand dong.",
-          "image": "g4_u18_skirt.png"
+          "id": "g4_l20_s8",
+          "english": "We're taking a photo and singing around the campfire.",
+          "image": "g4_u20_singing_campfire.png"
         }
       ],
       "vocabulary": [
-        "near",
-        "opposite",
-        "behind",
-        "between",
-        "T-shirt",
-        "skirt",
-        "jeans",
-        "shoes"
+        "putting up a tent",
+        "building a campfire",
+        "telling a story",
+        "taking a photo",
+        "playing tug of war",
+        "playing card games",
+        "singing songs",
+        "dancing around the campfire"
       ]
     }
+
   ]
 }
