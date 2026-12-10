@@ -706,6 +706,120 @@
         "in the morning",
         "in the evening"
       ]
+    },
+        {
+      "lessonNumber": 15,
+      "title": "Unit 15: My family's weekends",
+      "background": "g4_u15_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l15_s1",
+          "english": "Where does he go on Saturdays?",
+          "image": "g4_u15_swimming_pool.png"
+        },
+        {
+          "id": "g4_l15_s2",
+          "english": "He goes to the swimming pool.",
+          "image": "g4_u15_swimming_pool.png"
+        },
+        {
+          "id": "g4_l15_s3",
+          "english": "Where does she go on Sundays?",
+          "image": "g4_u15_cinema.png"
+        },
+        {
+          "id": "g4_l15_s4",
+          "english": "She goes to the cinema.",
+          "image": "g4_u15_cinema.png"
+        },
+        {
+          "id": "g4_l15_s5",
+          "english": "What does he do on Sundays?",
+          "image": "g4_u15_play_tennis.png"
+        },
+        {
+          "id": "g4_l15_s6",
+          "english": "He plays tennis and watches films.",
+          "image": "g4_u15_watch_films.png"
+        },
+        {
+          "id": "g4_l15_s7",
+          "english": "What does your mother do at the weekend?",
+          "image": "g4_u15_shopping_centre.png"
+        },
+        {
+          "id": "g4_l15_s8",
+          "english": "She goes to the shopping centre and cooks meals.",
+          "image": "g4_u15_cook_meals.png"
+        }
+      ],
+      "vocabulary": [
+        "cinema",
+        "shopping centre",
+        "swimming pool",
+        "sports centre",
+        "watch films",
+        "play tennis",
+        "cook meals",
+        "do yoga"
+      ]
+    },
+    {
+      "lessonNumber": 16,
+      "title": "Unit 16: Weather",
+      "background": "g4_u16_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l16_s1",
+          "english": "What was the weather like yesterday?",
+          "image": "g4_u16_sunny.png"
+        },
+        {
+          "id": "g4_l16_s2",
+          "english": "It was sunny and windy.",
+          "image": "g4_u16_windy.png"
+        },
+        {
+          "id": "g4_l16_s3",
+          "english": "What's the weather like today?",
+          "image": "g4_u16_rainy.png"
+        },
+        {
+          "id": "g4_l16_s4",
+          "english": "It's cloudy and rainy.",
+          "image": "g4_u16_cloudy.png"
+        },
+        {
+          "id": "g4_l16_s5",
+          "english": "Do you want to go to the bookshop?",
+          "image": "g4_u16_bookshop.png"
+        },
+        {
+          "id": "g4_l16_s6",
+          "english": "Great! Let's go to the bookshop.",
+          "image": "g4_u16_bookshop.png"
+        },
+        {
+          "id": "g4_l16_s7",
+          "english": "Do you want to go to the bakery?",
+          "image": "g4_u16_bakery.png"
+        },
+        {
+          "id": "g4_l16_s8",
+          "english": "Sorry, I can't. It's rainy outside.",
+          "image": "g4_u16_bakery.png"
+        }
+      ],
+      "vocabulary": [
+        "sunny",
+        "rainy",
+        "windy",
+        "cloudy",
+        "bookshop",
+        "bakery",
+        "food stall",
+        "water park"
+      ]
     }
   ]
 }
