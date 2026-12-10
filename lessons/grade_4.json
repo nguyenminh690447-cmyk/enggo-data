@@ -934,6 +934,120 @@
         "jeans",
         "shoes"
       ]
+    },
+        {
+      "lessonNumber": 17,
+      "title": "Unit 17: In the city",
+      "background": "g4_u17_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l17_s1",
+          "english": "What does it say?",
+          "image": "g4_u17_stop.png"
+        },
+        {
+          "id": "g4_l17_s2",
+          "english": "It says stop.",
+          "image": "g4_u17_stop.png"
+        },
+        {
+          "id": "g4_l17_s3",
+          "english": "How can I get to the bookshop?",
+          "image": "g4_u17_go_straight.png"
+        },
+        {
+          "id": "g4_l17_s4",
+          "english": "Go straight and turn left.",
+          "image": "g4_u17_turn_left.png"
+        },
+        {
+          "id": "g4_l17_s5",
+          "english": "How can I get to the bakery?",
+          "image": "g4_u17_turn_right.png"
+        },
+        {
+          "id": "g4_l17_s6",
+          "english": "Turn right and go straight.",
+          "image": "g4_u17_turn_right.png"
+        },
+        {
+          "id": "g4_l17_s7",
+          "english": "How can I get to the cinema?",
+          "image": "g4_u17_turn_round.png"
+        },
+        {
+          "id": "g4_l17_s8",
+          "english": "Turn round and go straight ahead.",
+          "image": "g4_u17_turn_round.png"
+        }
+      ],
+      "vocabulary": [
+        "stop",
+        "go straight",
+        "turn left",
+        "turn right",
+        "turn round",
+        "on the left",
+        "on the right",
+        "traffic lights"
+      ]
+    },
+    {
+      "lessonNumber": 18,
+      "title": "Unit 18: At the shopping centre",
+      "background": "g4_u18_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l18_s1",
+          "english": "Where's the bookshop?",
+          "image": "g4_u18_near_bakery.png"
+        },
+        {
+          "id": "g4_l18_s2",
+          "english": "It's near the bakery.",
+          "image": "g4_u18_near_bakery.png"
+        },
+        {
+          "id": "g4_l18_s3",
+          "english": "Where's the gift shop?",
+          "image": "g4_u18_gift_shop.png"
+        },
+        {
+          "id": "g4_l18_s4",
+          "english": "It's opposite the sports shop.",
+          "image": "g4_u18_gift_shop.png"
+        },
+        {
+          "id": "g4_l18_s5",
+          "english": "How much is the T-shirt?",
+          "image": "g4_u18_tshirt.png"
+        },
+        {
+          "id": "g4_l18_s6",
+          "english": "It's sixty thousand dong.",
+          "image": "g4_u18_tshirt.png"
+        },
+        {
+          "id": "g4_l18_s7",
+          "english": "How much is the skirt?",
+          "image": "g4_u18_skirt.png"
+        },
+        {
+          "id": "g4_l18_s8",
+          "english": "It's ninety thousand dong.",
+          "image": "g4_u18_skirt.png"
+        }
+      ],
+      "vocabulary": [
+        "near",
+        "opposite",
+        "behind",
+        "between",
+        "T-shirt",
+        "skirt",
+        "jeans",
+        "shoes"
+      ]
     }
   ]
 }
