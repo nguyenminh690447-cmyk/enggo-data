@@ -364,6 +364,120 @@
         "singer",
         "English teacher"
       ]
-    }
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Unit 9: Our sports day",
+      "background": "g4_u9_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l9_s1",
+          "english": "Is your sports day in May?",
+          "image": "g4_u9_sports_day.png"
+        },
+        {
+          "id": "g4_l9_s2",
+          "english": "Yes, it is.",
+          "image": "g4_u9_sports_day.png"
+        },
+        {
+          "id": "g4_l9_s3",
+          "english": "Is your sports day in June?",
+          "image": "g4_u9_calendar_event.png"
+        },
+        {
+          "id": "g4_l9_s4",
+          "english": "No, it isn't. It's in July.",
+          "image": "g4_u9_calendar_event.png"
+        },
+        {
+          "id": "g4_l9_s5",
+          "english": "When's your sports day?",
+          "image": "g4_u9_running_race.png"
+        },
+        {
+          "id": "g4_l9_s6",
+          "english": "It's in September.",
+          "image": "g4_u9_running_race.png"
+        },
+        {
+          "id": "g4_l9_s7",
+          "english": "What do you do on sports day?",
+          "image": "g4_u9_play_football.png"
+        },
+        {
+          "id": "g4_l9_s8",
+          "english": "We play football and tug of war.",
+          "image": "g4_u9_tug_of_war.png"
+        }
+      ],
+      "vocabulary": [
+        "sports day",
+        "June",
+        "July",
+        "August",
+        "September",
+        "November",
+        "play football",
+        "tug of war"
+      ]
+    },
+    {
+      "lessonNumber": 10,
+      "title": "Unit 10: Our summer holidays",
+      "background": "g4_u10_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l10_s1",
+          "english": "Were you at the zoo yesterday?",
+          "image": "g4_u10_zoo.png"
+        },
+        {
+          "id": "g4_l10_s2",
+          "english": "Yes, I was.",
+          "image": "g4_u10_zoo.png"
+        },
+        {
+          "id": "g4_l10_s3",
+          "english": "Were you on the beach last weekend?",
+          "image": "g4_u10_beach.png"
+        },
+        {
+          "id": "g4_l10_s4",
+          "english": "No, I wasn't. I was at the campsite.",
+          "image": "g4_u10_campsite.png"
+        },
+        {
+          "id": "g4_l10_s5",
+          "english": "Where were you last summer?",
+          "image": "g4_u10_countryside.png"
+        },
+        {
+          "id": "g4_l10_s6",
+          "english": "I was in the countryside.",
+          "image": "g4_u10_countryside.png"
+        },
+        {
+          "id": "g4_l10_s7",
+          "english": "Where were they yesterday?",
+          "image": "g4_u10_aquarium.png"
+        },
+        {
+          "id": "g4_l10_s8",
+          "english": "They were at the aquarium.",
+          "image": "g4_u10_aquarium.png"
+        }
+      ],
+      "vocabulary": [
+        "zoo",
+        "beach",
+        "campsite",
+        "countryside",
+        "aquarium",
+        "London",
+        "Sydney",
+        "Tokyo"
+      ]
+    }   
   ]
 }
