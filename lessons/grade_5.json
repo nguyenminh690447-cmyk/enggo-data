@@ -301,6 +301,66 @@
         "2. Ask and answer about past trip activities: What did they do there? -> They + [visited the old buildings / planted trees / walked around the lake].",
         "3. Irregular past verb: go -> went (e.g., They went to Ba Na Hills)."
       ]
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Family time",
+      "background": "bg_g5_u11.png",
+      "sentences": [
+        { "id": "g5_u11_s1", "english": "Did you swim in the sea yesterday?", "image": "g5_u11_swim_sea.png" },
+        { "id": "g5_u11_s2", "english": "Yes, I did. I swam with my father.", "image": "g5_u11_swam_father.png" },
+        { "id": "g5_u11_s3", "english": "Did you take photos with your family?", "image": "g5_u11_take_photos.png" },
+        { "id": "g5_u11_s4", "english": "Yes, we did. We took a lot of nice photos.", "image": "g5_u11_family_photo.png" },
+        { "id": "g5_u11_s5", "english": "What did your family do in Ha Long Bay?", "image": "g5_u11_ha_long_bay.png" },
+        { "id": "g5_u11_s6", "english": "We took a boat trip around the bay.", "image": "g5_u11_boat_trip.png" },
+        { "id": "g5_u11_s7", "english": "What did you do on the beach?", "image": "g5_u11_beach.png" },
+        { "id": "g5_u11_s8", "english": "We collected seashells and ate seafood.", "image": "g5_u11_seashells_seafood.png" }
+      ],
+      "vocabulary": [
+        "swim",
+        "take photos",
+        "collect seashells",
+        "walk on the beach",
+        "take a boat trip",
+        "eat seafood",
+        "see some interesting places",
+        "buy souvenirs"
+      ],
+      "grammar": [
+        "1. Past simple Yes/No questions with 'Did': Did you + [V-inf] (e.g., swim / take photos)? -> Yes, I did. / No, I didn't.",
+        "2. Ask and answer about past family activities: What did your family do in + [place]? -> We + [V-past] (e.g., took a boat trip / ate seafood).",
+        "3. Irregular past verbs: swim -> swam, take -> took, eat -> ate, see -> saw, buy -> bought."
+      ]
+    },
+    {
+      "lessonNumber": 12,
+      "title": "Our Tet holiday",
+      "background": "bg_g5_u12.png",
+      "sentences": [
+        { "id": "g5_u12_s1", "english": "Will you make banh chung for Tet?", "image": "g5_u12_banh_chung.png" },
+        { "id": "g5_u12_s2", "english": "Yes, I will. I'll make it with my grandparents.", "image": "g5_u12_make_cake.png" },
+        { "id": "g5_u12_s3", "english": "Will you decorate the house?", "image": "g5_u12_decorate.png" },
+        { "id": "g5_u12_s4", "english": "Yes, I will. We'll buy peach blossoms and kumquat trees.", "image": "g5_u12_peach_blossom.png" },
+        { "id": "g5_u12_s5", "english": "Where will you go at Tet?", "image": "g5_u12_where_go.png" },
+        { "id": "g5_u12_s6", "english": "I'll go to my grandparents' house in the countryside.", "image": "g5_u12_visit_grandparents.png" },
+        { "id": "g5_u12_s7", "english": "What will you do at Tet?", "image": "g5_u12_tet_activities.png" },
+        { "id": "g5_u12_s8", "english": "I'll go to a flower festival and watch a fireworks show.", "image": "g5_u12_fireworks.png" }
+      ],
+      "vocabulary": [
+        "make banh chung",
+        "decorate the house",
+        "do the shopping",
+        "make spring rolls",
+        "flower festival",
+        "fireworks show",
+        "new clothes",
+        "grandparents' house"
+      ],
+      "grammar": [
+        "1. Future simple Yes/No questions with 'Will': Will you + [V-inf] (e.g., make banh chung / decorate the house)? -> Yes, I will. / No, I won't.",
+        "2. Ask and answer about future Tet plans: Where will you go at Tet? -> I'll go to + [place]. / What will you do at Tet? -> I'll + [V-inf].",
+        "3. Short forms: I'll = I will; We'll = We will; won't = will not."
+      ]
     }
   ]
 }
