@@ -361,6 +361,66 @@
         "2. Ask and answer about future Tet plans: Where will you go at Tet? -> I'll go to + [place]. / What will you do at Tet? -> I'll + [V-inf].",
         "3. Short forms: I'll = I will; We'll = We will; won't = will not."
       ]
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Our special days",
+      "background": "bg_g5_u13.png",
+      "sentences": [
+        { "id": "g5_u13_s1", "english": "What will you do on Children's Day?", "image": "g5_u13_childrens_day.png" },
+        { "id": "g5_u13_s2", "english": "We'll dance and sing together at school.", "image": "g5_u13_dance_sing.png" },
+        { "id": "g5_u13_s3", "english": "What will you do on Teachers' Day?", "image": "g5_u13_teachers_day.png" },
+        { "id": "g5_u13_s4", "english": "We'll give flowers and cards to our teachers.", "image": "g5_u13_give_flowers.png" },
+        { "id": "g5_u13_s5", "english": "What food and drinks will you have at the party?", "image": "g5_u13_party_food.png" },
+        { "id": "g5_u13_s6", "english": "We'll have pizza, burgers, and apple juice.", "image": "g5_u13_pizza_burgers.png" },
+        { "id": "g5_u13_s7", "english": "What will you have on Sports Day?", "image": "g5_u13_sports_day.png" },
+        { "id": "g5_u13_s8", "english": "We'll have chips, fruit, and milk tea.", "image": "g5_u13_chips_milk_tea.png" }
+      ],
+      "vocabulary": [
+        "Children's Day",
+        "Teachers' Day",
+        "Sports Day",
+        "Mid-Autumn Festival",
+        "pizza",
+        "burgers",
+        "milk tea",
+        "apple juice"
+      ],
+      "grammar": [
+        "1. Ask and answer about activities on special days: What will you do on + [special day]? -> We'll + [V-inf] (e.g., We'll dance and sing).",
+        "2. Ask and answer about party food and drinks: What food / drinks will you have at the party? -> We'll have + [food / drinks].",
+        "3. Preposition 'on' with special days: Use 'on' before specific holidays and days (e.g., on Children's Day, on Sports Day, on Teachers' Day)."
+      ]
+    },
+    {
+      "lessonNumber": 14,
+      "title": "Staying healthy",
+      "background": "bg_g5_u14.png",
+      "sentences": [
+        { "id": "g5_u14_s1", "english": "How does he stay healthy?", "image": "g5_u14_stay_healthy.png" },
+        { "id": "g5_u14_s2", "english": "He does morning exercise regularly.", "image": "g5_u14_morning_exercise.png" },
+        { "id": "g5_u14_s3", "english": "How does she stay healthy?", "image": "g5_u14_girl_healthy.png" },
+        { "id": "g5_u14_s4", "english": "She eats healthy food and drinks fresh juice.", "image": "g5_u14_healthy_food.png" },
+        { "id": "g5_u14_s5", "english": "How often does he do yoga?", "image": "g5_u14_do_yoga.png" },
+        { "id": "g5_u14_s6", "english": "He does yoga three times a week.", "image": "g5_u14_three_times.png" },
+        { "id": "g5_u14_s7", "english": "How often does she play badminton?", "image": "g5_u14_badminton.png" },
+        { "id": "g5_u14_s8", "english": "She plays badminton twice a week with her mom.", "image": "g5_u14_twice_week.png" }
+      ],
+      "vocabulary": [
+        "do morning exercise",
+        "play badminton",
+        "do yoga",
+        "eat healthy food",
+        "drink fresh juice",
+        "once a week",
+        "twice a week",
+        "three times a week"
+      ],
+      "grammar": [
+        "1. Ask and answer about healthy habits: How does + [he / she] + stay healthy? -> He / She + [V-s/es] (e.g., He does morning exercise / She eats healthy food).",
+        "2. Ask and answer about frequency: How often does + [he / she] + [V-inf]? -> He / She + [V-s/es] + [once / twice / three times a week / every day].",
+        "3. Frequency expressions: 1 time = once; 2 times = twice; 3 times = three times."
+      ]
     }
   ]
 }
