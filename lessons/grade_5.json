@@ -121,6 +121,66 @@
         "2. Ask about weekend routines: What do you do at the weekend? -> I + [always / usually / often / sometimes] + [verb].",
         "3. Adverbs of frequency order: always (100%) -> usually (80%) -> often (60%) -> sometimes (30%)."
       ]
+    },
+        {
+      "lessonNumber": 5,
+      "title": "My future job",
+      "background": "bg_g5_u5.png",
+      "sentences": [
+        { "id": "g5_u5_s1", "english": "What would you like to be in the future?", "image": "g5_u5_future_job.png" },
+        { "id": "g5_u5_s2", "english": "I'd like to be a firefighter.", "image": "g5_u5_firefighter.png" },
+        { "id": "g5_u5_s3", "english": "Why would you like to be a firefighter?", "image": "g5_u5_why_fire.png" },
+        { "id": "g5_u5_s4", "english": "Because I'd like to help people and put out fires.", "image": "g5_u5_help_people.png" },
+        { "id": "g5_u5_s5", "english": "What would your sister like to be?", "image": "g5_u5_sister.png" },
+        { "id": "g5_u5_s6", "english": "She'd like to be a gardener. She loves plants.", "image": "g5_u5_gardener.png" },
+        { "id": "g5_u5_s7", "english": "Would you like to be a reporter or a writer?", "image": "g5_u5_reporter_writer.png" },
+        { "id": "g5_u5_s8", "english": "I'd like to be a writer because I love writing stories.", "image": "g5_u5_writer.png" }
+      ],
+      "vocabulary": [
+        "firefighter",
+        "gardener",
+        "reporter",
+        "writer",
+        "future",
+        "help people",
+        "grow flowers",
+        "write stories"
+      ],
+      "grammar": [
+        "1. Ask and answer about future jobs: What would you like to be in the future? -> I'd like to be a / an + [job].",
+        "2. Ask and answer about reasons: Why would you like to be a + [job]? -> Because I'd like to + [verb phrase].",
+        "3. Short form: I'd like = I would like; She'd like = She would like."
+      ]
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Our school rooms",
+      "background": "bg_g5_u6.png",
+      "sentences": [
+        { "id": "g5_u6_s1", "english": "Where's the art room?", "image": "g5_u6_art_room.png" },
+        { "id": "g5_u6_s2", "english": "It's on the second floor.", "image": "g5_u6_second_floor.png" },
+        { "id": "g5_u6_s3", "english": "Where's the music room?", "image": "g5_u6_music_room.png" },
+        { "id": "g5_u6_s4", "english": "It's on the third floor, next to the library.", "image": "g5_u6_third_floor.png" },
+        { "id": "g5_u6_s5", "english": "Could you tell me the way to the computer room, please?", "image": "g5_u6_computer_room.png" },
+        { "id": "g5_u6_s6", "english": "Go upstairs and turn left. It's on your right.", "image": "g5_u6_go_upstairs.png" },
+        { "id": "g5_u6_s7", "english": "Could you tell me the way to Class 5B?", "image": "g5_u6_classroom.png" },
+        { "id": "g5_u6_s8", "english": "Go along the corridor and turn right.", "image": "g5_u6_corridor.png" }
+      ],
+      "vocabulary": [
+        "ground floor",
+        "first floor",
+        "second floor",
+        "third floor",
+        "art room",
+        "music room",
+        "go upstairs",
+        "go along"
+      ],
+      "grammar": [
+        "1. Ask and answer about room locations: Where's the + [room]? -> It's on the + [ground / first / second / third] + floor.",
+        "2. Ask politely for directions: Could you tell me the way to the + [room], please?",
+        "3. Give directions at school: Go upstairs / Go downstairs / Go along the corridor / Turn left / Turn right."
+      ]
     }
   ]
 }
