@@ -489,6 +489,74 @@
         "2. Ask and answer about seasonal clothes: What do you usually wear in + [season]? -> I wear + [a coat / a jumper / a T-shirt / shorts / trousers].",
         "3. Preposition 'in' with seasons: Always use 'in' before seasons (in spring, in summer, in autumn, in winter)."
       ]
+    },
+        {
+      "lessonNumber": 17,
+      "title": "Stories for children",
+      "background": "bg_g5_u17.png",
+      "sentences": [
+        { "id": "g5_u17_s1", "english": "Who are the main characters in the story?", "image": "g5_u17_characters.png" },
+        { "id": "g5_u17_s2", "english": "They're Snow White and the seven dwarfs.", "image": "g5_u17_snow_white.png" },
+        { "id": "g5_u17_s3", "english": "Who are the main characters in The Tortoise and the Hare?", "image": "g5_u17_tortoise_hare.png" },
+        { "id": "g5_u17_s4", "english": "They're the slow tortoise and the fast hare.", "image": "g5_u17_race.png" },
+        { "id": "g5_u17_s5", "english": "How did the ant work in the story?", "image": "g5_u17_ant_work.png" },
+        { "id": "g5_u17_s6", "english": "He worked very hard to gather food for winter.", "image": "g5_u17_hard_working.png" },
+        { "id": "g5_u17_s7", "english": "How did the grasshopper sing?", "image": "g5_u17_grasshopper.png" },
+        { "id": "g5_u17_s8", "english": "He sang happily all summer long.", "image": "g5_u17_sang_happily.png" },
+        { "id": "g5_u17_s9", "english": "How did the tortoise run in the race?", "image": "g5_u17_tortoise_run.png" },
+        { "id": "g5_u17_s10", "english": "He ran slowly but won the race in the end.", "image": "g5_u17_won_race.png" }
+      ],
+      "vocabulary": [
+        "Snow White",
+        "dwarf",
+        "tortoise",
+        "hare",
+        "ant",
+        "grasshopper",
+        "cook well",
+        "work hard",
+        "run fast",
+        "sing merrily"
+      ],
+      "grammar": [
+        "1. Ask and answer about main characters in a story: Who are the main characters in the story? -> They're + [character 1] and [character 2].",
+        "2. Ask and answer about how a character did something: How did + [he / she / the animal] + [V-inf]? -> He / She / It + [V-past] + [adverb of manner].",
+        "3. Adverbs of manner: Most adverbs add '-ly' to adjectives (slow -> slowly, happy -> happily, merry -> merrily), while some stay the same (hard, fast, well)."
+      ]
+    },
+    {
+      "lessonNumber": 18,
+      "title": "Means of transport",
+      "background": "bg_g5_u18.png",
+      "sentences": [
+        { "id": "g5_u18_s1", "english": "Where do you want to visit this summer?", "image": "g5_u18_where_visit.png" },
+        { "id": "g5_u18_s2", "english": "I want to visit Dragon Bridge in Da Nang.", "image": "g5_u18_dragon_bridge.png" },
+        { "id": "g5_u18_s3", "english": "Where do you want to visit in Ho Chi Minh City?", "image": "g5_u18_hcmc.png" },
+        { "id": "g5_u18_s4", "english": "I want to visit Ho Chi Minh City Museum and Ben Thanh Market.", "image": "g5_u18_museum.png" },
+        { "id": "g5_u18_s5", "english": "How can I get to Ngo Mon Square?", "image": "g5_u18_ngo_mon.png" },
+        { "id": "g5_u18_s6", "english": "You can get there by bicycle or on foot.", "image": "g5_u18_by_bicycle.png" },
+        { "id": "g5_u18_s7", "english": "How can I get to Ha Noi Opera House?", "image": "g5_u18_opera_house.png" },
+        { "id": "g5_u18_s8", "english": "You can get there by bus or by taxi.", "image": "g5_u18_by_bus_taxi.png" },
+        { "id": "g5_u18_s9", "english": "How can we get to Phu Quoc Island?", "image": "g5_u18_phu_quoc.png" },
+        { "id": "g5_u18_s10", "english": "We can get there by plane or by ferry.", "image": "g5_u18_by_plane.png" }
+      ],
+      "vocabulary": [
+        "Dragon Bridge",
+        "Ngo Mon Square",
+        "Ha Noi Opera House",
+        "Ho Chi Minh City Museum",
+        "by bus",
+        "by bicycle",
+        "by taxi",
+        "by plane",
+        "by ferry",
+        "on foot"
+      ],
+      "grammar": [
+        "1. Ask and answer about places someone wants to visit: Where do you want to visit? -> I want to visit + [place].",
+        "2. Ask and answer about means of transport: How can I / we get to + [place]? -> You / We can get there + [by bus / by bicycle / by taxi / by plane / on foot].",
+        "3. Prepositions with transport: Use 'by' + vehicle without articles (by bus, by taxi, by plane), and 'on foot' for walking."
+      ]
     }
   ]
 }
