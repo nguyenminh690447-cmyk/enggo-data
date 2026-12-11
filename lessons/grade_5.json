@@ -61,6 +61,66 @@
         "2. Ask for an address: What's your address? -> It's + [house number] + [Street / Road / Village].",
         "3. Prepositions of address: Use 'in' for a flat/building/village, 'on' for a street/road/floor, and 'at' for an exact house number."
       ]
+    },
+        {
+      "lessonNumber": 3,
+      "title": "My foreign friends",
+      "background": "bg_g5_u3.png",
+      "sentences": [
+        { "id": "g5_u3_s1", "english": "What nationality is he?", "image": "g5_u3_nationality.png" },
+        { "id": "g5_u3_s2", "english": "He's Australian. He comes from Australia.", "image": "g5_u3_australian.png" },
+        { "id": "g5_u3_s3", "english": "What nationality is she?", "image": "g5_u3_girl_flag.png" },
+        { "id": "g5_u3_s4", "english": "She's Malaysian. She's very friendly.", "image": "g5_u3_malaysian.png" },
+        { "id": "g5_u3_s5", "english": "What's your new friend like?", "image": "g5_u3_new_friend.png" },
+        { "id": "g5_u3_s6", "english": "He's active and helpful. He loves sports.", "image": "g5_u3_active.png" },
+        { "id": "g5_u3_s7", "english": "What's your Japanese friend like?", "image": "g5_u3_japanese.png" },
+        { "id": "g5_u3_s8", "english": "She's clever and kind. She helps everyone.", "image": "g5_u3_clever.png" }
+      ],
+      "vocabulary": [
+        "Australian",
+        "Malaysian",
+        "American",
+        "Japanese",
+        "friendly",
+        "helpful",
+        "clever",
+        "active"
+      ],
+      "grammar": [
+        "1. Ask and answer about nationality: What nationality is + [he / she]? -> He's / She's + [Australian / Malaysian / American / Japanese].",
+        "2. Ask and answer about personality: What's + [he / she / your friend] + like? -> He's / She's + [friendly / helpful / clever / active].",
+        "3. Capitalization rule: Always capitalize the first letter of countries and nationalities (e.g., Japan -> Japanese)."
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Our free-time activities",
+      "background": "bg_g5_u4.png",
+      "sentences": [
+        { "id": "g5_u4_s1", "english": "What do you like doing in your free time?", "image": "g5_u4_free_time.png" },
+        { "id": "g5_u4_s2", "english": "I like playing the violin in my room.", "image": "g5_u4_violin.png" },
+        { "id": "g5_u4_s3", "english": "I like surfing the Internet at the weekend.", "image": "g5_u4_internet.png" },
+        { "id": "g5_u4_s4", "english": "I like going for a walk in the park.", "image": "g5_u4_walk.png" },
+        { "id": "g5_u4_s5", "english": "What do you do at the weekend?", "image": "g5_u4_weekend.png" },
+        { "id": "g5_u4_s6", "english": "I usually water the flowers in the garden.", "image": "g5_u4_flowers.png" },
+        { "id": "g5_u4_s7", "english": "I often read stories and watch cartoons.", "image": "g5_u4_cartoons.png" },
+        { "id": "g5_u4_s8", "english": "I always ride my bike around the lake.", "image": "g5_u4_ride_bike.png" }
+      ],
+      "vocabulary": [
+        "play the violin",
+        "surf the Internet",
+        "go for a walk",
+        "water the flowers",
+        "always",
+        "usually",
+        "often",
+        "sometimes"
+      ],
+      "grammar": [
+        "1. Ask and answer about hobbies: What do you like doing in your free time? -> I like + [V-ing] (e.g., playing the violin, surfing the Internet).",
+        "2. Ask about weekend routines: What do you do at the weekend? -> I + [always / usually / often / sometimes] + [verb].",
+        "3. Adverbs of frequency order: always (100%) -> usually (80%) -> often (60%) -> sometimes (30%)."
+      ]
     }
   ]
 }
