@@ -181,6 +181,66 @@
         "2. Ask politely for directions: Could you tell me the way to the + [room], please?",
         "3. Give directions at school: Go upstairs / Go downstairs / Go along the corridor / Turn left / Turn right."
       ]
+    },
+        {
+      "lessonNumber": 7,
+      "title": "Our favourite school activities",
+      "background": "bg_g5_u7.png",
+      "sentences": [
+        { "id": "g5_u7_s1", "english": "What school activity does he like?", "image": "g5_u7_school_activity.png" },
+        { "id": "g5_u7_s2", "english": "He likes solving maths problems.", "image": "g5_u7_maths_problems.png" },
+        { "id": "g5_u7_s3", "english": "What school activity does she like?", "image": "g5_u7_girl_activity.png" },
+        { "id": "g5_u7_s4", "english": "She likes doing projects with her classmates.", "image": "g5_u7_doing_projects.png" },
+        { "id": "g5_u7_s5", "english": "Why does he like reading books?", "image": "g5_u7_reading_books.png" },
+        { "id": "g5_u7_s6", "english": "Because he thinks it's interesting.", "image": "g5_u7_interesting.png" },
+        { "id": "g5_u7_s7", "english": "Why does she like playing games?", "image": "g5_u7_playing_games.png" },
+        { "id": "g5_u7_s8", "english": "Because she thinks it's fun and good for group work.", "image": "g5_u7_group_work.png" }
+      ],
+      "vocabulary": [
+        "solve maths problems",
+        "do projects",
+        "read books",
+        "play games",
+        "fun",
+        "good for group work",
+        "interesting",
+        "useful"
+      ],
+      "grammar": [
+        "1. Ask and answer about someone's favourite school activity: What school activity does + [he / she] + like? -> He / She likes + [V-ing].",
+        "2. Ask and answer about reasons: Why does + [he / she] + like + [V-ing]? -> Because he / she thinks it's + [fun / interesting / useful / good for group work].",
+        "3. Third-person singular verb spelling: add '-s' after 'like' and 'think' with he/she (e.g., He likes..., She thinks...)."
+      ]
+    },
+    {
+      "lessonNumber": 8,
+      "title": "In our classroom",
+      "background": "bg_g5_u8.png",
+      "sentences": [
+        { "id": "g5_u8_s1", "english": "Where are the maps?", "image": "g5_u8_maps.png" },
+        { "id": "g5_u8_s2", "english": "They're beside the board.", "image": "g5_u8_beside_board.png" },
+        { "id": "g5_u8_s3", "english": "Where are the crayons?", "image": "g5_u8_crayons.png" },
+        { "id": "g5_u8_s4", "english": "They're on the table, in front of the pencil case.", "image": "g5_u8_on_table.png" },
+        { "id": "g5_u8_s5", "english": "Whose glue stick is this?", "image": "g5_u8_glue_stick.png" },
+        { "id": "g5_u8_s6", "english": "It's Huong's. It's under the desk.", "image": "g5_u8_under_desk.png" },
+        { "id": "g5_u8_s7", "english": "Whose set square is this?", "image": "g5_u8_set_square.png" },
+        { "id": "g5_u8_s8", "english": "It's Minh's. It's above the bookcase.", "image": "g5_u8_bookcase.png" }
+      ],
+      "vocabulary": [
+        "map",
+        "crayon",
+        "glue stick",
+        "set square",
+        "beside",
+        "under",
+        "above",
+        "in front of"
+      ],
+      "grammar": [
+        "1. Ask and answer about locations of plural objects: Where are the + [plural noun]? -> They're + [beside / under / above / in front of] + the + [object].",
+        "2. Ask and answer about possession: Whose + [singular noun] + is this? -> It's + [Name]'s (e.g., It's Minh's / Huong's).",
+        "3. Prepositions of place: beside (bên cạnh), under (ở dưới), above (ở phía trên), in front of (ở phía trước)."
+      ]
     }
   ]
 }
