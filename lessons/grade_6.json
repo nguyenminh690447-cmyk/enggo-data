@@ -1,18 +1,83 @@
 {
   "grade": 6,
+  "level": "Secondary",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 1",
-        "vi": "Bài học lớp 1 đầu tiên"
-      },
+      "lessonNumber": 1,
+      "title": "My New School",
+      "background": "bg_g6_u1.png",
       "sentences": [
-        {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson one.",
-          "vi": "Bài học lớp 1 đầu tiên"
-        }
+        { "id": "g6_u1_s1", "english": "We wear our new uniforms and walk to school together.", "image": "g6_u1_uniforms.png" },
+        { "id": "g6_u1_s2", "english": "I always use a compass and a calculator in maths lessons.", "image": "g6_u1_compass_calc.png" },
+        { "id": "g6_u1_s3", "english": "How often do you have English and science classes?", "image": "g6_u1_subjects.png" },
+        { "id": "g6_u1_s4", "english": "We usually study science in the school laboratory.", "image": "g6_u1_laboratory.png" },
+        { "id": "g6_u1_s5", "english": "Let's go to the school library after lunch!", "image": "g6_u1_library_invite.png" },
+        { "id": "g6_u1_s6", "english": "That sounds great! We can borrow some interesting books.", "image": "g6_u1_borrow_books.png" },
+        { "id": "g6_u1_s7", "english": "Sunrise is a modern boarding school surrounded by green mountains.", "image": "g6_u1_boarding_school.png" },
+        { "id": "g6_u1_s8", "english": "Students live and study there with helpful international teachers.", "image": "g6_u1_international.png" },
+        { "id": "g6_u1_s9", "english": "In the afternoon, they join creative clubs and play sports.", "image": "g6_u1_school_clubs.png" },
+        { "id": "g6_u1_s10", "english": "My new secondary school has a large playground and twenty classrooms.", "image": "g6_u1_playground.png" },
+        { "id": "g6_u1_s11", "english": "My classmates are very friendly and we often help each other.", "image": "g6_u1_classmates.png" },
+        { "id": "g6_u1_s12", "english": "I love my new school because every day is full of joy.", "image": "g6_u1_love_school.png" }
+      ],
+      "vocabulary": [
+        "uniform",
+        "compass",
+        "calculator",
+        "science",
+        "laboratory",
+        "library",
+        "boarding school",
+        "international",
+        "playground",
+        "classmate",
+        "always",
+        "usually"
+      ],
+      "grammar": [
+        "1. Present Simple (Thì hiện tại đơn): S + V(s/es) + O (diễn tả thói quen, sự thật hiển nhiên ở trường học). VD: We wear our new uniforms.",
+        "2. Adverbs of frequency (Trạng từ tần suất): always (luôn luôn), usually (thường xuyên), often (thường), sometimes (thỉnh thoảng), rarely (hiếm khi) — đứng trước động từ thường.",
+        "3. Everyday English (Đưa ra lời rủ rê): Let's + V-inf! -> That sounds great! / Sure!",
+        "4. Pronunciation (Phát âm): Phân biệt âm dài /ɑː/ (smart, art, class) và âm ngắn /ʌ/ (subject, study, lunch)."
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "My House",
+      "background": "bg_g6_u2.png",
+      "sentences": [
+        { "id": "g6_u2_s1", "english": "We live in a cozy town house near the city centre.", "image": "g6_u2_town_house.png" },
+        { "id": "g6_u2_s2", "english": "My grandparents live in a quiet country house with a big garden.", "image": "g6_u2_country_house.png" },
+        { "id": "g6_u2_s3", "english": "There is a modern fridge and a microwave in our kitchen.", "image": "g6_u2_kitchen.png" },
+        { "id": "g6_u2_s4", "english": "There are two soft pillows and a lamp on my bed.", "image": "g6_u2_bedroom.png" },
+        { "id": "g6_u2_s5", "english": "How about putting a colorful poster on the bedroom wall?", "image": "g6_u2_poster_wall.png" },
+        { "id": "g6_u2_s6", "english": "Great idea! Let's hang it right above the bookshelf.", "image": "g6_u2_bookshelf.png" },
+        { "id": "g6_u2_s7", "english": "The Crazy House in Da Lat looks like a giant fairy-tale tree.", "image": "g6_u2_crazy_house.png" },
+        { "id": "g6_u2_s8", "english": "Each room has an animal theme like the Tiger Room or Eagle Room.", "image": "g6_u2_tiger_room.png" },
+        { "id": "g6_u2_s9", "english": "Visitors walk through winding staircases and bridges between rooms.", "image": "g6_u2_staircases.png" },
+        { "id": "g6_u2_s10", "english": "In my dream house, my bedroom is next to the living room.", "image": "g6_u2_living_room.png" },
+        { "id": "g6_u2_s11", "english": "There is a large window looking out at a sunny flower garden.", "image": "g6_u2_window_garden.png" },
+        { "id": "g6_u2_s12", "english": "I feel very happy and relaxed whenever I come back home.", "image": "g6_u2_happy_home.png" }
+      ],
+      "vocabulary": [
+        "town house",
+        "country house",
+        "kitchen",
+        "bedroom",
+        "living room",
+        "fridge",
+        "microwave",
+        "bookshelf",
+        "next to",
+        "above",
+        "between",
+        "in front of"
+      ],
+      "grammar": [
+        "1. Possessive Case (Sở hữu cách 's): Thêm 's sau danh từ chỉ người (My grandparents' house, Nick's bedroom).",
+        "2. Prepositions of place (Giới từ chỉ vị trí): next to (bên cạnh), above (ở phía trên), between (ở giữa), in front of (ở phía trước), behind (ở phía sau).",
+        "3. Everyday English (Đưa ra gợi ý): How about + V-ing? (How about putting a poster on the wall?) -> Great idea!",
+        "4. Pronunciation (Phát âm): Quy tắc phát âm đuôi -s/-es: /s/ (lamps, sinks), /z/ (beds, rooms), /ɪz/ (fridges, houses)."
       ]
     }
   ]
