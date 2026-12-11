@@ -241,6 +241,66 @@
         "2. Ask and answer about possession: Whose + [singular noun] + is this? -> It's + [Name]'s (e.g., It's Minh's / Huong's).",
         "3. Prepositions of place: beside (bên cạnh), under (ở dưới), above (ở phía trên), in front of (ở phía trước)."
       ]
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Our outdoor activities",
+      "background": "bg_g5_u9.png",
+      "sentences": [
+        { "id": "g5_u9_s1", "english": "Were you at the campsite last weekend?", "image": "g5_u9_campsite.png" },
+        { "id": "g5_u9_s2", "english": "Yes, we were. We had a lot of fun.", "image": "g5_u9_camping_fun.png" },
+        { "id": "g5_u9_s3", "english": "Were you at the aquarium yesterday?", "image": "g5_u9_aquarium.png" },
+        { "id": "g5_u9_s4", "english": "No, we weren't. We were at the theatre.", "image": "g5_u9_theatre.png" },
+        { "id": "g5_u9_s5", "english": "What did you do yesterday?", "image": "g5_u9_yesterday.png" },
+        { "id": "g5_u9_s6", "english": "We listened to music and danced around the campfire.", "image": "g5_u9_campfire.png" },
+        { "id": "g5_u9_s7", "english": "What did you do at the funfair?", "image": "g5_u9_funfair.png" },
+        { "id": "g5_u9_s8", "english": "We watched the fish and played games together.", "image": "g5_u9_watched_fish.png" }
+      ],
+      "vocabulary": [
+        "campsite",
+        "aquarium",
+        "theatre",
+        "funfair",
+        "listened to music",
+        "danced around the campfire",
+        "watched the fish",
+        "yesterday"
+      ],
+      "grammar": [
+        "1. Past simple Yes/No questions with 'to be': Were you at the + [campsite / aquarium / theatre / funfair] + yesterday? -> Yes, we were. / No, we weren't.",
+        "2. Ask and answer about past actions: What did you do yesterday? -> We + [V-ed / irregular verb] (e.g., listened to music, danced around the campfire).",
+        "3. Regular past verbs: Add '-ed' to base verbs (listen -> listened, dance -> danced, watch -> watched)."
+      ]
+    },
+    {
+      "lessonNumber": 10,
+      "title": "Our school trip",
+      "background": "bg_g5_u10.png",
+      "sentences": [
+        { "id": "g5_u10_s1", "english": "Did they go to Ba Na Hills last month?", "image": "g5_u10_ba_na_hills.png" },
+        { "id": "g5_u10_s2", "english": "Yes, they did. It was really wonderful.", "image": "g5_u10_golden_bridge.png" },
+        { "id": "g5_u10_s3", "english": "Did they go to Hoan Kiem Lake?", "image": "g5_u10_hoan_kiem.png" },
+        { "id": "g5_u10_s4", "english": "No, they didn't. They went to Suoi Tien Theme Park.", "image": "g5_u10_theme_park.png" },
+        { "id": "g5_u10_s5", "english": "What did they do at Bai Dinh Pagoda?", "image": "g5_u10_pagoda.png" },
+        { "id": "g5_u10_s6", "english": "They visited the old buildings and took photos.", "image": "g5_u10_old_buildings.png" },
+        { "id": "g5_u10_s7", "english": "What did they do on the farm?", "image": "g5_u10_farm.png" },
+        { "id": "g5_u10_s8", "english": "They planted trees and walked around the lake.", "image": "g5_u10_planted_trees.png" }
+      ],
+      "vocabulary": [
+        "Ba Na Hills",
+        "Bai Dinh Pagoda",
+        "Hoan Kiem Lake",
+        "Suoi Tien Theme Park",
+        "visit",
+        "old buildings",
+        "plant trees",
+        "walk around the lake"
+      ],
+      "grammar": [
+        "1. Past simple Yes/No questions with 'Did': Did they go to + [place]? -> Yes, they did. / No, they didn't.",
+        "2. Ask and answer about past trip activities: What did they do there? -> They + [visited the old buildings / planted trees / walked around the lake].",
+        "3. Irregular past verb: go -> went (e.g., They went to Ba Na Hills)."
+      ]
     }
   ]
 }
