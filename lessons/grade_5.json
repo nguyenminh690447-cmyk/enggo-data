@@ -421,6 +421,74 @@
         "2. Ask and answer about frequency: How often does + [he / she] + [V-inf]? -> He / She + [V-s/es] + [once / twice / three times a week / every day].",
         "3. Frequency expressions: 1 time = once; 2 times = twice; 3 times = three times."
       ]
+    },
+        {
+      "lessonNumber": 15,
+      "title": "Our health",
+      "background": "bg_g5_u15.png",
+      "sentences": [
+        { "id": "g5_u15_s1", "english": "What's the matter with you?", "image": "g5_u15_matter.png" },
+        { "id": "g5_u15_s2", "english": "I have a headache and I feel very tired.", "image": "g5_u15_headache.png" },
+        { "id": "g5_u15_s3", "english": "What's the matter with him?", "image": "g5_u15_boy_sick.png" },
+        { "id": "g5_u15_s4", "english": "He has a toothache because he eats too many sweets.", "image": "g5_u15_toothache.png" },
+        { "id": "g5_u15_s5", "english": "She has a sore throat and a bad cough.", "image": "g5_u15_sore_throat.png" },
+        { "id": "g5_u15_s6", "english": "He has a stomach ache after eating cold food.", "image": "g5_u15_stomach_ache.png" },
+        { "id": "g5_u15_s7", "english": "You should go to the dentist right away.", "image": "g5_u15_dentist.png" },
+        { "id": "g5_u15_s8", "english": "Thanks for your advice. I will go today.", "image": "g5_u15_advice.png" },
+        { "id": "g5_u15_s9", "english": "You shouldn't eat sweets or drink cold water.", "image": "g5_u15_no_sweets.png" },
+        { "id": "g5_u15_s10", "english": "You should take a rest and drink warm water.", "image": "g5_u15_take_rest.png" }
+      ],
+      "vocabulary": [
+        "headache",
+        "toothache",
+        "sore throat",
+        "stomach ache",
+        "fever",
+        "cough",
+        "go to the dentist",
+        "take a rest",
+        "drink warm water",
+        "eat sweets"
+      ],
+      "grammar": [
+        "1. Ask and answer about health problems: What's the matter with + [you / him / her]? -> I have / He has / She has + a / an + [health problem].",
+        "2. Give positive health advice: You should + [V-inf] (e.g., go to the dentist, take a rest, drink warm water).",
+        "3. Give negative health advice: You shouldn't + [V-inf] (e.g., eat too many sweets, drink cold water)."
+      ]
+    },
+    {
+      "lessonNumber": 16,
+      "title": "Seasons and the weather",
+      "background": "bg_g5_u16.png",
+      "sentences": [
+        { "id": "g5_u16_s1", "english": "How's the weather in Ha Noi in spring?", "image": "g5_u16_spring_weather.png" },
+        { "id": "g5_u16_s2", "english": "It's warm and sunny with colorful flowers.", "image": "g5_u16_warm_sunny.png" },
+        { "id": "g5_u16_s3", "english": "How's the weather in Ho Chi Minh City in summer?", "image": "g5_u16_summer_weather.png" },
+        { "id": "g5_u16_s4", "english": "It's very hot and sunny during the day.", "image": "g5_u16_hot_sunny.png" },
+        { "id": "g5_u16_s5", "english": "In autumn, the weather is cool and windy.", "image": "g5_u16_autumn_windy.png" },
+        { "id": "g5_u16_s6", "english": "In winter, it's cold and cloudy in the north.", "image": "g5_u16_winter_cold.png" },
+        { "id": "g5_u16_s7", "english": "What do you usually wear in winter?", "image": "g5_u16_wear_winter.png" },
+        { "id": "g5_u16_s8", "english": "I wear a warm coat, a jumper, and a scarf.", "image": "g5_u16_coat_scarf.png" },
+        { "id": "g5_u16_s9", "english": "What do you usually wear in summer?", "image": "g5_u16_wear_summer.png" },
+        { "id": "g5_u16_s10", "english": "I wear a light T-shirt, shorts, and a sun hat.", "image": "g5_u16_tshirt_shorts.png" }
+      ],
+      "vocabulary": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter",
+        "warm",
+        "cool",
+        "windy",
+        "cloudy",
+        "jumper",
+        "trousers"
+      ],
+      "grammar": [
+        "1. Ask and answer about the weather in each season: How's the weather in + [place] + in + [season]? -> It's + [warm / hot / cool / cold / sunny / windy / cloudy].",
+        "2. Ask and answer about seasonal clothes: What do you usually wear in + [season]? -> I wear + [a coat / a jumper / a T-shirt / shorts / trousers].",
+        "3. Preposition 'in' with seasons: Always use 'in' before seasons (in spring, in summer, in autumn, in winter)."
+      ]
     }
   ]
 }
