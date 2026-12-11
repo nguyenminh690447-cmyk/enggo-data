@@ -557,6 +557,74 @@
         "2. Ask and answer about means of transport: How can I / we get to + [place]? -> You / We can get there + [by bus / by bicycle / by taxi / by plane / on foot].",
         "3. Prepositions with transport: Use 'by' + vehicle without articles (by bus, by taxi, by plane), and 'on foot' for walking."
       ]
+    },
+        {
+      "lessonNumber": 19,
+      "title": "Places of interest",
+      "background": "bg_g5_u19.png",
+      "sentences": [
+        { "id": "g5_u19_s1", "english": "What do you think of Ban Gioc Waterfall?", "image": "g5_u19_ban_gioc.png" },
+        { "id": "g5_u19_s2", "english": "I think it's really peaceful and beautiful.", "image": "g5_u19_peaceful.png" },
+        { "id": "g5_u19_s3", "english": "What do you think of Hoi An Old Town?", "image": "g5_u19_hoi_an.png" },
+        { "id": "g5_u19_s4", "english": "I think it's exciting with colorful lanterns at night.", "image": "g5_u19_lanterns.png" },
+        { "id": "g5_u19_s5", "english": "What do you think of Sydney Opera House?", "image": "g5_u19_sydney.png" },
+        { "id": "g5_u19_s6", "english": "I think it's fantastic and very famous.", "image": "g5_u19_fantastic.png" },
+        { "id": "g5_u19_s7", "english": "How far is it from Ha Noi to Hoa Binh?", "image": "g5_u19_how_far.png" },
+        { "id": "g5_u19_s8", "english": "It's about seventy kilometres.", "image": "g5_u19_seventy_km.png" },
+        { "id": "g5_u19_s9", "english": "How far is it from Da Nang to Hoi An?", "image": "g5_u19_da_nang_hoi_an.png" },
+        { "id": "g5_u19_s10", "english": "It's about twenty-nine kilometres by bus.", "image": "g5_u19_twenty_nine_km.png" }
+      ],
+      "vocabulary": [
+        "Ban Gioc Waterfall",
+        "Hoi An Old Town",
+        "Sydney Opera House",
+        "Petronas Twin Towers",
+        "peaceful",
+        "exciting",
+        "fantastic",
+        "kilometre",
+        "twenty-nine",
+        "seventy"
+      ],
+      "grammar": [
+        "1. Ask and answer about opinions on places: What do you think of + [place]? -> I think it's + [peaceful / exciting / fantastic / beautiful].",
+        "2. Ask and answer about distance: How far is it from + [Place A] + to + [Place B]? -> It's about + [number] + kilometres.",
+        "3. Number hyphenation rule: Always put a hyphen '-' in compound numbers from 21 to 99 (e.g., twenty-nine, seventy-five)."
+      ]
+    },
+    {
+      "lessonNumber": 20,
+      "title": "Our summer holidays",
+      "background": "bg_g5_u20.png",
+      "sentences": [
+        { "id": "g5_u20_s1", "english": "Where are you going to visit this summer?", "image": "g5_u20_summer_plan.png" },
+        { "id": "g5_u20_s2", "english": "I'm going to visit Phong Nha Cave with my family.", "image": "g5_u20_phong_nha.png" },
+        { "id": "g5_u20_s3", "english": "Where is she going to visit this summer?", "image": "g5_u20_girl_travel.png" },
+        { "id": "g5_u20_s4", "english": "She's going to visit Dam Sen Aquarium in Ho Chi Minh City.", "image": "g5_u20_aquarium.png" },
+        { "id": "g5_u20_s5", "english": "What are you going to do this summer?", "image": "g5_u20_what_do.png" },
+        { "id": "g5_u20_s6", "english": "I'm going to join a music club and learn to swim.", "image": "g5_u20_music_club.png" },
+        { "id": "g5_u20_s7", "english": "What are they going to do in the countryside?", "image": "g5_u20_countryside.png" },
+        { "id": "g5_u20_s8", "english": "They're going to visit an eco-farm and go camping.", "image": "g5_u20_eco_farm.png" },
+        { "id": "g5_u20_s9", "english": "Are you going to practise swimming every morning?", "image": "g5_u20_swimming.png" },
+        { "id": "g5_u20_s10", "english": "Yes, I am! We're going to have a wonderful summer holiday.", "image": "g5_u20_wonderful_summer.png" }
+      ],
+      "vocabulary": [
+        "Phong Nha Cave",
+        "Dam Sen Aquarium",
+        "Huong River",
+        "Phu Quoc Island",
+        "join a music club",
+        "visit an eco-farm",
+        "go camping",
+        "practise swimming",
+        "summer holiday",
+        "wonderful"
+      ],
+      "grammar": [
+        "1. Ask and answer about planned destinations with 'be going to': Where are you going to visit this summer? -> I'm going to visit + [place].",
+        "2. Ask and answer about planned summer activities: What are you going to do this summer? -> I'm going to + [V-inf] (e.g., join a music club, go camping).",
+        "3. Structure of 'be going to': S + am / is / are + going to + V-inf (used for definite future plans and intentions)."
+      ]
     }
   ]
 }
