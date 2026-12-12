@@ -5,80 +5,209 @@
     {
       "lessonNumber": 1,
       "title": "My New School",
-      "background": "bg_g6_u1.png",
-      "sentences": [
-        { "id": "g6_u1_s1", "english": "We wear our new uniforms and walk to school together.", "image": "g6_u1_uniforms.png" },
-        { "id": "g6_u1_s2", "english": "I always use a compass and a calculator in maths lessons.", "image": "g6_u1_compass_calc.png" },
-        { "id": "g6_u1_s3", "english": "How often do you have English and science classes?", "image": "g6_u1_subjects.png" },
-        { "id": "g6_u1_s4", "english": "We usually study science in the school laboratory.", "image": "g6_u1_laboratory.png" },
-        { "id": "g6_u1_s5", "english": "Let's go to the school library after lunch!", "image": "g6_u1_library_invite.png" },
-        { "id": "g6_u1_s6", "english": "That sounds great! We can borrow some interesting books.", "image": "g6_u1_borrow_books.png" },
-        { "id": "g6_u1_s7", "english": "Sunrise is a modern boarding school surrounded by green mountains.", "image": "g6_u1_boarding_school.png" },
-        { "id": "g6_u1_s8", "english": "Students live and study there with helpful international teachers.", "image": "g6_u1_international.png" },
-        { "id": "g6_u1_s9", "english": "In the afternoon, they join creative clubs and play sports.", "image": "g6_u1_school_clubs.png" },
-        { "id": "g6_u1_s10", "english": "My new secondary school has a large playground and twenty classrooms.", "image": "g6_u1_playground.png" },
-        { "id": "g6_u1_s11", "english": "My classmates are very friendly and we often help each other.", "image": "g6_u1_classmates.png" },
-        { "id": "g6_u1_s12", "english": "I love my new school because every day is full of joy.", "image": "g6_u1_love_school.png" }
-      ],
-      "vocabulary": [
-        "uniform",
-        "compass",
-        "calculator",
-        "science",
-        "laboratory",
-        "library",
-        "boarding school",
-        "international",
-        "playground",
-        "classmate",
-        "always",
-        "usually"
-      ],
-      "grammar": [
-        "1. Present Simple (Thì hiện tại đơn): S + V(s/es) + O (diễn tả thói quen, sự thật hiển nhiên ở trường học). VD: We wear our new uniforms.",
-        "2. Adverbs of frequency (Trạng từ tần suất): always (luôn luôn), usually (thường xuyên), often (thường), sometimes (thỉnh thoảng), rarely (hiếm khi) — đứng trước động từ thường.",
-        "3. Everyday English (Đưa ra lời rủ rê): Let's + V-inf! -> That sounds great! / Sure!",
-        "4. Pronunciation (Phát âm): Phân biệt âm dài /ɑː/ (smart, art, class) và âm ngắn /ʌ/ (subject, study, lunch)."
-      ]
-    },
-    {
-      "lessonNumber": 2,
-      "title": "My House",
-      "background": "bg_g6_u2.png",
-      "sentences": [
-        { "id": "g6_u2_s1", "english": "We live in a cozy town house near the city centre.", "image": "g6_u2_town_house.png" },
-        { "id": "g6_u2_s2", "english": "My grandparents live in a quiet country house with a big garden.", "image": "g6_u2_country_house.png" },
-        { "id": "g6_u2_s3", "english": "There is a modern fridge and a microwave in our kitchen.", "image": "g6_u2_kitchen.png" },
-        { "id": "g6_u2_s4", "english": "There are two soft pillows and a lamp on my bed.", "image": "g6_u2_bedroom.png" },
-        { "id": "g6_u2_s5", "english": "How about putting a colorful poster on the bedroom wall?", "image": "g6_u2_poster_wall.png" },
-        { "id": "g6_u2_s6", "english": "Great idea! Let's hang it right above the bookshelf.", "image": "g6_u2_bookshelf.png" },
-        { "id": "g6_u2_s7", "english": "The Crazy House in Da Lat looks like a giant fairy-tale tree.", "image": "g6_u2_crazy_house.png" },
-        { "id": "g6_u2_s8", "english": "Each room has an animal theme like the Tiger Room or Eagle Room.", "image": "g6_u2_tiger_room.png" },
-        { "id": "g6_u2_s9", "english": "Visitors walk through winding staircases and bridges between rooms.", "image": "g6_u2_staircases.png" },
-        { "id": "g6_u2_s10", "english": "In my dream house, my bedroom is next to the living room.", "image": "g6_u2_living_room.png" },
-        { "id": "g6_u2_s11", "english": "There is a large window looking out at a sunny flower garden.", "image": "g6_u2_window_garden.png" },
-        { "id": "g6_u2_s12", "english": "I feel very happy and relaxed whenever I come back home.", "image": "g6_u2_happy_home.png" }
-      ],
-      "vocabulary": [
-        "town house",
-        "country house",
-        "kitchen",
-        "bedroom",
-        "living room",
-        "fridge",
-        "microwave",
-        "bookshelf",
-        "next to",
-        "above",
-        "between",
-        "in front of"
-      ],
-      "grammar": [
-        "1. Possessive Case (Sở hữu cách 's): Thêm 's sau danh từ chỉ người (My grandparents' house, Nick's bedroom).",
-        "2. Prepositions of place (Giới từ chỉ vị trí): next to (bên cạnh), above (ở phía trên), between (ở giữa), in front of (ở phía trước), behind (ở phía sau).",
-        "3. Everyday English (Đưa ra gợi ý): How about + V-ing? (How about putting a poster on the wall?) -> Great idea!",
-        "4. Pronunciation (Phát âm): Quy tắc phát âm đuôi -s/-es: /s/ (lamps, sinks), /z/ (beds, rooms), /ɪz/ (fridges, houses)."
-      ]
+      "background": "bg_u1.png",
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 1: My New School! Let's listen to Phong, Vy, and Duy on their first day at school.",
+        "dialogue": [
+          {
+            "speaker": "Vy",
+            "english": "Hi Phong! Are you ready for our first day at the new school?",
+            "image": "u1_s1_school_gate.png"
+          },
+          {
+            "speaker": "Phong",
+            "english": "Yes! I have a new uniform, a calculator, and a compass.",
+            "image": "u1_s2_school_things.png"
+          },
+          {
+            "speaker": "Duy",
+            "english": "Look! We are in the same class. Let's go to the classroom together!",
+            "image": "u1_s3_classmates.png"
+          }
+        ],
+        "keyWords": ["uniform", "calculator", "compass", "textbook", "pencil sharpener"],
+        "trueFalseQuestions": [
+          {
+            "question": "Phong has a new uniform and a calculator.",
+            "answer": true
+          },
+          {
+            "question": "Vy, Phong, and Duy are in different classes.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn school verbs and practice two sounds: /a:/ as in 'art' and /ʌ/ as in 'study'.",
+        "vocabGroups": [
+          "play: football, music, badminton",
+          "do: homework, judo, exercise",
+          "have: school lunch, lessons, breakfast",
+          "study: English, science, history"
+        ],
+        "pronunciationRule": "Âm /ɑː/ mở rộng miệng (smart, art, carton). Âm /ʌ/ ngắn, dứt khoát (subject, study, Monday).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right verb: '___ judo and homework'",
+            "options": ["play", "do", "have"],
+            "answer": "do"
+          },
+          {
+            "question": "Choose the right verb: '___ school lunch'",
+            "options": ["study", "play", "have"],
+            "answer": "have"
+          },
+          {
+            "question": "Choose the right verb: '___ football and music'",
+            "options": ["play", "do", "study"],
+            "answer": "play"
+          }
+        ],
+        "pronunciationWords": ["smart", "art", "subject", "study"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn the Present Simple tense and Adverbs of Frequency.",
+        "grammarCards": [
+          "1. Hiện tại đơn (Present Simple): S + V(s/es). Ngôi He/She/It thêm s/es (Ví dụ: He walks to school).",
+          "2. Trạng từ tần suất: always -> usually -> often -> sometimes -> rarely -> never.",
+          "3. Vị trí: Đứng TRƯỚC động từ thường (I often ride a bike) và SAU động từ to be (She is always early)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "My brother ___ (walk) to school every morning.",
+            "options": ["walk", "walks", "walking"],
+            "answer": "walks",
+            "hint": "Chủ ngữ 'My brother' là ngôi thứ 3 số ít (He) nên động từ thêm 's'."
+          },
+          {
+            "question": "They ___ (not play) football on Mondays.",
+            "options": ["doesn't play", "don't play", "not play"],
+            "answer": "don't play",
+            "hint": "Chủ ngữ 'They' số nhiều dùng trợ động từ 'don't'."
+          },
+          {
+            "question": "___ Vy like her new English teacher?",
+            "options": ["Do", "Is", "Does"],
+            "answer": "Does",
+            "hint": "Câu hỏi với động từ thường 'like' và chủ ngữ 'Vy' dùng 'Does'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["I", "always", "do", "my", "homework"],
+            "correct": "I always do my homework"
+          },
+          {
+            "words": ["She", "is", "never", "late", "for", "school"],
+            "correct": "She is never late for school"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice introducing a new friend and answering questions about your school!",
+        "usefulExpressions": [
+          "This is my new friend, Duy.",
+          "Nice to meet you!",
+          "My school is big and green."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What is your new school's name?",
+            "expectedKeywords": ["school", "my", "is", "secondary"]
+          },
+          {
+            "teacherPrompt": "Do you like your new classmates? Why?",
+            "expectedKeywords": ["yes", "like", "friendly", "kind", "nice", "good"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read about three special schools: Sunrise in Australia, An Son in Bac Giang, and Dream in Ha Noi.",
+        "readingPassage": "Sunrise is a boarding school in Sydney. Students study and live there. An Son is a lower secondary school in Bac Giang with green mountains around. Dream is an international school in Ha Noi where students learn English with foreign teachers.",
+        "readingQuiz": [
+          {
+            "question": "Where is Sunrise boarding school?",
+            "options": ["In Ha Noi", "In Sydney", "In Bac Giang"],
+            "answer": "In Sydney"
+          },
+          {
+            "question": "What is around An Son school?",
+            "options": ["Green mountains", "The sea", "Tall buildings"],
+            "answer": "Green mountains"
+          },
+          {
+            "question": "Who teaches English at Dream school?",
+            "options": ["Robot teachers", "Foreign teachers", "Parents"],
+            "answer": "Foreign teachers"
+          }
+        ],
+        "speakingPrompt": "Which school do you want to study at? Say 2 sentences (Example: I want to study at Dream School because I like English)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen carefully to Janet talking about Palmer School, then write a short paragraph about your school.",
+        "listeningScript": "Hi, my name is Janet. I am eleven years old and I go to Palmer School in America. My school has about 500 students. My favourite subject is Science because we do fun experiments.",
+        "listeningQuiz": [
+          {
+            "question": "How old is Janet?",
+            "options": ["10 years old", "11 years old", "12 years old"],
+            "answer": "11 years old"
+          },
+          {
+            "question": "How many students does Palmer School have?",
+            "options": ["About 500", "About 300", "About 800"],
+            "answer": "About 500"
+          },
+          {
+            "question": "What is Janet's favourite subject?",
+            "options": ["History", "Art", "Science"],
+            "answer": "Science"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about your school (name, teachers, friends, favourite subject).",
+          "requiredKeywords": ["school", "students", "teachers", "subject"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test! Complete 5 quick questions to earn your Unit 1 Badge!",
+        "finalQuiz": [
+          {
+            "question": "We use a ___ to draw circles in Maths.",
+            "options": ["compass", "rubber", "ruler"],
+            "answer": "compass"
+          },
+          {
+            "question": "Which word has the /ʌ/ sound?",
+            "options": ["smart", "art", "Monday"],
+            "answer": "Monday"
+          },
+          {
+            "question": "Lan ___ to school by bicycle every day.",
+            "options": ["go", "goes", "going"],
+            "answer": "goes"
+          },
+          {
+            "question": "I ___ judo with my friends after school.",
+            "options": ["do", "play", "have"],
+            "answer": "do"
+          },
+          {
+            "question": "He ___ late for class. He is very punctual.",
+            "options": ["is never", "never is", "are never"],
+            "answer": "is never"
+          }
+        ],
+        "projectTitle": "My Dream School Badge",
+        "projectTask": "Describe your dream school in 3 sentences to unlock the Unit 1 Golden Star!"
+      }
     }
   ]
 }
