@@ -1722,6 +1722,436 @@
         "projectTitle": "Fair Play Champion Badge",
         "projectTask": "Describe one traditional game from your country in 3 sentences to unlock the Unit 8 Golden Star!"
       }
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Cities of the World",
+      "background": "bg_u9.png",
+      "partImages": {
+        "2": ["u9_p2_landmarks.png", "u9_p2_pronunciation.png"],
+        "3": ["u9_p3_possessive.png"],
+        "4": ["u9_p4_exclamations.png"],
+        "5": ["u9_p5_stockholm.png", "u9_p5_fika.png"],
+        "6": ["u9_p6_bangkok.png"],
+        "7": ["u9_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 9: Cities of the World! Let's listen to Mai and Tom looking at holiday photos.",
+        "dialogue": [
+          {
+            "speaker": "Mai",
+            "english": "What nice photos, Tom! Which city did you visit last summer?",
+            "image": "u9_s1_photos.png"
+          },
+          {
+            "speaker": "Tom",
+            "english": "I visited Sydney and London. Both cities have famous landmarks and clean parks.",
+            "image": "u9_s2_sydney_london.png"
+          },
+          {
+            "speaker": "Mai",
+            "english": "What a sunny harbour! The street food markets look delicious too.",
+            "image": "u9_s3_harbour.png"
+          }
+        ],
+        "keyWords": ["landmark", "harbour", "sunny", "delicious", "helpful"],
+        "trueFalseQuestions": [
+          {
+            "question": "Tom visited Sydney and London last summer.",
+            "answer": true
+          },
+          {
+            "question": "Mai thinks the harbour looks dark and stormy.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn city adjectives and practice the diphthongs /əʊ/ and /aʊ/.",
+        "vocabGroups": [
+          "weather: sunny, rainy, windy, snowy",
+          "food & stalls: tasty, delicious, fresh, street food",
+          "people: friendly, helpful, polite, cheerful",
+          "places: tower, palace, floating market, postcard"
+        ],
+        "pronunciationRule": "Âm đôi /əʊ/ khép môi tròn dần về cuối (postcard, boat, snow). Âm đôi /aʊ/ mở rộng miệng rồi thu tròn (town, crowded, tower).",
+        "matchingQuiz": [
+          {
+            "question": "Local sellers smiled and showed us the bus stop. They were ___.",
+            "options": ["helpful", "sleepy", "angry"],
+            "answer": "helpful"
+          },
+          {
+            "question": "We sent a colourful ___ of the harbour to our grandparents.",
+            "options": ["postcard", "pillow", "compass"],
+            "answer": "postcard"
+          },
+          {
+            "question": "Fresh noodles at the night stall tasted really ___.",
+            "options": ["delicious", "noisy", "narrow"],
+            "answer": "delicious"
+          }
+        ],
+        "pronunciationWords": ["postcard", "boat", "town", "tower"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn possessive adjectives and possessive pronouns.",
+        "grammarCards": [
+          "1. Tính từ sở hữu (đứng trước danh từ): my, your, his, her, its, our, their (Ví dụ: This is my map).",
+          "2. Đại từ sở hữu (đứng một mình, thay cho tính từ sở hữu + danh từ): mine, yours, his, hers, ours, theirs.",
+          "3. Ví dụ: Her city is near the sea, and mine is in the mountains."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Tom lost his umbrella, so I lent him ___.",
+            "options": ["my", "mine", "me"],
+            "answer": "mine",
+            "hint": "Đứng cuối câu không có danh từ đi sau nên dùng đại từ sở hữu 'mine'."
+          },
+          {
+            "question": "London is famous for ___ red double-decker buses.",
+            "options": ["its", "it's", "theirs"],
+            "answer": "its",
+            "hint": "Trước danh từ 'red double-decker buses' dùng tính từ sở hữu 'its' (không có dấu nháy)."
+          },
+          {
+            "question": "We visited Ha Noi, and they visited ___ hometown in Hue.",
+            "options": ["theirs", "their", "them"],
+            "answer": "their",
+            "hint": "Đứng trước danh từ 'hometown' dùng tính từ sở hữu 'their'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["This", "bright", "postcard", "is", "mine"],
+            "correct": "This bright postcard is mine"
+          },
+          {
+            "words": ["Their", "city", "has", "many", "green", "parks"],
+            "correct": "Their city has many green parks"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice exclamations with 'What + (a/an) + adj + noun!' to express surprise.",
+        "usefulExpressions": [
+          "What a clean and sunny city!",
+          "What delicious street food!",
+          "What friendly people we met today!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Which city in the world would you like to visit?",
+            "expectedKeywords": ["like", "visit", "tokyo", "paris", "london", "sydney", "city"]
+          },
+          {
+            "teacherPrompt": "What is the weather and food like in your city?",
+            "expectedKeywords": ["sunny", "warm", "rainy", "delicious", "tasty", "food", "friendly"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read Mai's postcard from Stockholm, the capital city of Sweden.",
+        "readingPassage": "Dear Grandpa, Stockholm is fantastic! The city sits on fourteen islands connected by bridges. Today we rented bicycles to ride through Gamla Stan, the old town. In the afternoon, we stopped at a cosy cafe for fika with warm cinnamon buns and tea.",
+        "readingQuiz": [
+          {
+            "question": "How many islands does Stockholm sit on?",
+            "options": ["Four islands", "Fourteen islands", "Forty islands"],
+            "answer": "Fourteen islands"
+          },
+          {
+            "question": "How did Mai explore Gamla Stan?",
+            "options": ["By bicycle", "By plane", "By submarine"],
+            "answer": "By bicycle"
+          },
+          {
+            "question": "What sweet treat did Mai eat during fika?",
+            "options": ["Ice cream", "Cinnamon buns", "Mooncakes"],
+            "answer": "Cinnamon buns"
+          }
+        ],
+        "speakingPrompt": "Say 2 sentences about a city you know (Example: Ho Chi Minh City is lively and sunny. Its street food is very tasty)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to a short talk about Bangkok, then write a holiday postcard to a friend.",
+        "listeningScript": "Bangkok is famous for its colourful floating markets and golden temples. Visitors often take a boat along the river in the morning. The street stalls sell sweet mango sticky rice at low prices.",
+        "listeningQuiz": [
+          {
+            "question": "What are Bangkok's markets famous for?",
+            "options": ["Floating on water", "Selling snow boots", "Being underground"],
+            "answer": "Floating on water"
+          },
+          {
+            "question": "How do visitors travel along the river?",
+            "options": ["By boat", "By train", "By horse"],
+            "answer": "By boat"
+          },
+          {
+            "question": "What sweet dish do street stalls sell?",
+            "options": ["Apple pie", "Mango sticky rice", "Cheese toast"],
+            "answer": "Mango sticky rice"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words for a holiday postcard (city name, weather, people, food).",
+          "requiredKeywords": ["city", "sunny", "people", "delicious"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 9! Answer 5 quick questions to earn your Unit 9 Badge!",
+        "finalQuiz": [
+          {
+            "question": "Big Ben and the Opera House are famous city ___.",
+            "options": ["landmarks", "wardrobes", "goggles"],
+            "answer": "landmarks"
+          },
+          {
+            "question": "Which word has the /aʊ/ sound?",
+            "options": ["boat", "snow", "tower"],
+            "answer": "tower"
+          },
+          {
+            "question": "My ticket is blue, and ___ is yellow.",
+            "options": ["yours", "your", "you"],
+            "answer": "yours"
+          },
+          {
+            "question": "What ___ helpful tour guide!",
+            "options": ["a", "an", "some"],
+            "answer": "a"
+          },
+          {
+            "question": "The weather was ___ so we walked around the lake.",
+            "options": ["sunny", "stormy", "icy"],
+            "answer": "sunny"
+          }
+        ],
+        "projectTitle": "World Traveller Badge",
+        "projectTask": "Describe one famous city landmark in 3 sentences to unlock the Unit 9 Golden Star!"
+      }
+    },
+        {
+      "lessonNumber": 10,
+      "title": "Our Houses in the Future",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": ["u10_p2_appliances.png", "u10_p2_pronunciation.png"],
+        "3": ["u10_p3_future_robot.png"],
+        "4": ["u10_p4_survey.png"],
+        "5": ["u10_p5_island_house.png", "u10_p5_solar.png"],
+        "6": ["u10_p6_ocean_view.png"],
+        "7": ["u10_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 10: Our Houses in the Future! Let's listen to Nick and Phong talking about a UFO-shaped house.",
+        "dialogue": [
+          {
+            "speaker": "Nick",
+            "english": "What are you drawing, Phong? It looks like a flying saucer!",
+            "image": "u10_s1_ufo_drawing.png"
+          },
+          {
+            "speaker": "Phong",
+            "english": "It is my future UFO house in the mountains with solar energy.",
+            "image": "u10_s2_mountain_ufo.png"
+          },
+          {
+            "speaker": "Nick",
+            "english": "Cool! Will you have a smart TV and a robot to water the flowers?",
+            "image": "u10_s3_smart_home.png"
+          }
+        ],
+        "keyWords": ["UFO", "solar energy", "appliance", "smart TV", "robot"],
+        "trueFalseQuestions": [
+          {
+            "question": "Phong is drawing a UFO-shaped house in the mountains.",
+            "answer": true
+          },
+          {
+            "question": "Nick asks about a robot to drive a train.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn modern home appliances and two-syllable noun stress patterns.",
+        "vocabGroups": [
+          "kitchen machines: electric cooker, dishwasher, wireless fridge, blender",
+          "cleaning helpers: robot vacuum, washing machine, iron, dryer",
+          "smart devices: smart TV, smart clock, voice lamp, computer",
+          "locations: on the ocean, in the sky, on the Moon, underground"
+        ],
+        "pronunciationRule": "Hầu hết danh từ 2 âm tiết có trọng âm rơi vào âm tiết thứ nhất (RO-bot, PIC-ture, KITCH-en, DOC-tor).",
+        "matchingQuiz": [
+          {
+            "question": "A ___ washes and dries our school uniforms automatically.",
+            "options": ["washing machine", "helicopter", "compass"],
+            "answer": "washing machine"
+          },
+          {
+            "question": "We send emails and browse lessons on a wireless ___.",
+            "options": ["computer", "cooker", "pillow"],
+            "answer": "computer"
+          },
+          {
+            "question": "A ___ wakes me up with soft music and weather news.",
+            "options": ["smart clock", "frying pan", "racket"],
+            "answer": "smart clock"
+          }
+        ],
+        "pronunciationWords": ["robot", "picture", "kitchen", "doctor"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn 'will / won't' for future predictions and 'might / might not' for possibilities.",
+        "grammarCards": [
+          "1. Tương lai đơn với will / won't: S + will ('ll) / won't + V nguyên mẫu (dự đoán tương lai).",
+          "2. Khả năng xảy ra với might / might not: S + might / might not + V nguyên mẫu (có thể / có lẽ không).",
+          "3. Ví dụ: Robots will clean the floor. We might live in a house on the ocean."
+        ],
+        "verbQuiz": [
+          {
+            "question": "In 2050, home robots ___ (help) families cook dinner.",
+            "options": ["will help", "helped", "helping"],
+            "answer": "will help",
+            "hint": "Mốc thời gian tương lai 'In 2050' dùng 'will + V nguyên mẫu'."
+          },
+          {
+            "question": "I am not sure yet, so we ___ travel to the Moon one day.",
+            "options": ["might", "didn't", "mustn't"],
+            "answer": "might",
+            "hint": "Cụm 'not sure yet' diễn tả khả năng chưa chắc chắn nên dùng 'might'."
+          },
+          {
+            "question": "Solar houses ___ waste electricity because they use sunlight.",
+            "options": ["won't", "will", "did"],
+            "answer": "won't",
+            "hint": "Dùng năng lượng mặt trời nên nhà sẽ không lãng phí điện ('won't')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Robots", "will", "water", "our", "garden", "flowers"],
+            "correct": "Robots will water our garden flowers"
+          },
+          {
+            "words": ["We", "might", "live", "near", "the", "ocean"],
+            "correct": "We might live near the ocean"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice expressing surprise when hearing creative ideas about future homes!",
+        "usefulExpressions": [
+          "Will your house fly above the clouds?",
+          "Oh, that's great! I'd love to visit it.",
+          "It might even grow vegetables on the roof!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Where will your future house be located?",
+            "expectedKeywords": ["will", "mountain", "ocean", "sky", "island", "moon", "city"]
+          },
+          {
+            "teacherPrompt": "What appliances will help you in your future home?",
+            "expectedKeywords": ["robot", "smart", "tv", "fridge", "cooker", "solar", "help"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read about a green dream house built on a quiet sunny island.",
+        "readingPassage": "My dream house will sit on a quiet island surrounded by blue water and tall trees. Solar panels on the roof will power every appliance inside. A friendly helper robot will clean the rooms, feed the dog, and send messages to my phone.",
+        "readingQuiz": [
+          {
+            "question": "Where will the dream house be built?",
+            "options": ["On a quiet island", "Inside a busy station", "Under a bridge"],
+            "answer": "On a quiet island"
+          },
+          {
+            "question": "What will power the appliances in the house?",
+            "options": ["Solar panels", "Paper lanterns", "Campfires"],
+            "answer": "Solar panels"
+          },
+          {
+            "question": "Which pet will the helper robot feed?",
+            "options": ["The parrot", "The dog", "The turtle"],
+            "answer": "The dog"
+          }
+        ],
+        "speakingPrompt": "Describe your dream house in 2 sentences (Example: My future house will be by the sea. It might have a garden on the roof)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Linda and Nick discussing their dream houses, then write about yours.",
+        "listeningScript": "Linda wants a bright villa by the ocean with huge glass windows so she can watch dolphins every morning. Nick prefers a wooden cottage in the green hills with solar energy and a quiet reading room.",
+        "listeningQuiz": [
+          {
+            "question": "What sea animals does Linda hope to watch?",
+            "options": ["Dolphins", "Sharks", "Crabs"],
+            "answer": "Dolphins"
+          },
+          {
+            "question": "Where does Nick want his wooden cottage?",
+            "options": ["In the green hills", "In a desert", "On a highway"],
+            "answer": "In the green hills"
+          },
+          {
+            "question": "What special room will Nick's cottage have?",
+            "options": ["A quiet reading room", "A bowling hall", "A car garage"],
+            "answer": "A quiet reading room"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about your dream house (type, location, rooms, future appliances).",
+          "requiredKeywords": ["house", "will", "might", "robot"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 10! Answer 5 quick questions to earn your Unit 10 Badge!",
+        "finalQuiz": [
+          {
+            "question": "Roof panels turn sunlight into clean ___ energy.",
+            "options": ["solar", "rainy", "plastic"],
+            "answer": "solar"
+          },
+          {
+            "question": "Which two-syllable noun stresses the first syllable?",
+            "options": ["robot", "between", "behind"],
+            "answer": "robot"
+          },
+          {
+            "question": "Tomorrow, engineers ___ test the new smart clock.",
+            "options": ["will", "did", "was"],
+            "answer": "will"
+          },
+          {
+            "question": "Take a jacket because it ___ rain on the island tonight.",
+            "options": ["might", "won't", "didn't"],
+            "answer": "might"
+          },
+          {
+            "question": "A wireless TV and smart fridge are modern home ___.",
+            "options": ["appliances", "envelopes", "mountains"],
+            "answer": "appliances"
+          }
+        ],
+        "projectTitle": "Future Architect Badge",
+        "projectTask": "Describe 3 smart appliances inside your future house to unlock the Unit 10 Golden Star!"
+      }
     }
   ]
 }
