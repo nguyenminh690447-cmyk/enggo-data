@@ -1,19 +1,295 @@
 {
   "grade": 7,
+  "level": "Secondary",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 1",
-        "vi": "Bài học lớp 1 đầu tiên"
+      "lessonNumber": 1,
+      "title": "Unit 1: Hobbies",
+      "background": "bg_g7_unit1.png",
+      "partImages": {
+        "part1": ["g7_u1_p1_dollhouse.png", "g7_u1_p1_gardening.png"],
+        "part2": ["g7_u1_p2_riding.png", "g7_u1_p2_collecting.png"],
+        "part3": ["g7_u1_p3_grammar.png"],
+        "part4": ["g7_u1_p4_chat.png"],
+        "part5": ["g7_u1_p5_gardening_benefit.png"],
+        "part6": ["g7_u1_p6_writing.png"],
+        "part7": ["g7_u1_p7_review.png"]
       },
-      "sentences": [
-        {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson one.",
-          "vi": "Bài học lớp 1 đầu tiên"
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 7! Today we will talk about your favorite hobbies.",
+        "dialogue": [
+          { "speaker": "Trang", "line": "Your house is so nice, Ann! What is this model?" },
+          { "speaker": "Ann", "line": "It is my dollhouse. Building dollhouses is my favorite hobby." },
+          { "speaker": "Trang", "line": "Really? Is it hard to build one?" },
+          { "speaker": "Ann", "line": "Not really. I only need some cardboard and glue to make it." }
+        ],
+        "keyWords": ["dollhouse", "cardboard", "glue", "hobby", "build"]
+      },
+      "part2_a_closer_look_1": {
+        "maxScore": 15,
+        "vocabulary": [
+          { "word": "building dollhouses", "meaning": "xây nhà búp bê", "example": "She loves building dollhouses in her free time." },
+          { "word": "riding a horse", "meaning": "cưỡi ngựa", "example": "Riding a horse is a very exciting outdoor hobby." },
+          { "word": "collecting teddy bears", "meaning": "sưu tầm gấu bông", "example": "My sister enjoys collecting teddy bears from different places." },
+          { "word": "gardening", "meaning": "làm vườn", "example": "My grandparents do gardening every morning." },
+          { "word": "making models", "meaning": "làm mô hình", "example": "He spends two hours a day making models." },
+          { "word": "horse riding club", "meaning": "câu lạc bộ cưỡi ngựa", "example": "They go to the horse riding club every Sunday." }
+        ],
+        "quiz": [
+          {
+            "question": "You need cardboard and glue for _______.",
+            "options": ["riding a horse", "building dollhouses", "gardening", "swimming"],
+            "answer": 1
+          },
+          {
+            "question": "Watering flowers and planting trees are part of _______.",
+            "options": ["gardening", "collecting stamps", "jogging", "painting"],
+            "answer": 0
+          },
+          {
+            "question": "My brother has twenty toy planes. His hobby is _______.",
+            "options": ["doing judo", "making models", "going camping", "cooking"],
+            "answer": 1
+          }
+        ]
+      },
+      "part3_a_closer_look_2": {
+        "maxScore": 20,
+        "grammarTopic": "Present Simple & Verbs of Liking",
+        "grammarRules": [
+          "Use the Present Simple for habits, hobbies, and general truths (e.g., The sun rises in the east).",
+          "Verbs of liking (like, love, enjoy, hate) are followed by V-ing (e.g., I enjoy gardening)."
+        ],
+        "fillBlanks": [
+          {
+            "sentence": "My father _______ gardening in the backyard every afternoon.",
+            "options": ["do", "does", "doing", "to do"],
+            "answer": 1
+          },
+          {
+            "sentence": "Do you enjoy _______ models with your friends?",
+            "options": ["make", "makes", "making", "made"],
+            "answer": 2
+          },
+          {
+            "sentence": "The art lesson _______ at 8 o'clock every Saturday.",
+            "options": ["start", "starts", "starting", "to start"],
+            "answer": 1
+          },
+          {
+            "sentence": "Nam hates _______ early on Sunday mornings.",
+            "options": ["get up", "gets up", "getting up", "got up"],
+            "answer": 2
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "everydayEnglish": "Talking about likes and dislikes: I like / love / enjoy + V-ing; I don't like / hate + V-ing.",
+        "dialoguePractice": [
+          { "speaker": "Teacher", "line": "What do you like doing in your free time?" },
+          { "speaker": "Student", "line": "I love gardening because it helps me relax." },
+          { "speaker": "Teacher", "line": "What about riding a horse?" },
+          { "speaker": "Student", "line": "I don't like riding a horse because I am scared of heights." }
+        ],
+        "speakingPrompt": "Say two sentences about a hobby you like and a hobby you dislike using V-ing."
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "readingPassage": "Gardening is one of the oldest outdoor activities. It brings many benefits to both children and adults. When you do gardening, you spend time outdoors in the fresh air and sunlight. Planting trees and watering flowers also teach you to be patient and responsible. Moreover, growing your own vegetables gives your family healthy food every day.",
+        "comprehension": [
+          {
+            "question": "Where do people usually do gardening?",
+            "options": ["In a dark room", "Outdoors in the fresh air", "At the cinema", "In the library"],
+            "answer": 1
+          },
+          {
+            "question": "What qualities does gardening teach children?",
+            "options": ["To be lazy", "To be patient and responsible", "To be angry", "To be noisy"],
+            "answer": 1
+          },
+          {
+            "question": "What is another benefit of growing vegetables?",
+            "options": ["It costs a lot of money", "It gives the family healthy food", "It takes no time", "It needs no water"],
+            "answer": 1
+          }
+        ]
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "listeningScript": "Hello! My name is Trang. My hobby is building dollhouses. I started this hobby three years ago after my cousin gave me a small wooden house. Now I make dollhouses from cardboard and glue. It takes me about two weeks to finish one house. I feel very happy and creative when I share them with my friends.",
+        "listeningQuiz": [
+          {
+            "question": "When did Trang start building dollhouses?",
+            "options": ["One year ago", "Two weeks ago", "Three years ago", "Yesterday"],
+            "answer": 2
+          },
+          {
+            "question": "How long does it take her to finish one dollhouse?",
+            "options": ["Two days", "Two weeks", "Two months", "Two years"],
+            "answer": 1
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a short paragraph (about 35–45 words) about your favorite hobby, when you started it, and why you like it.",
+          "minWords": 35,
+          "sampleAnswer": "My favorite hobby is gardening. I started this hobby two years ago with my grandfather. Every afternoon, we water the flowers and plant vegetables together. I love gardening because it helps me relax and keeps me healthy."
         }
-      ]
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "wordOrder": [
+          { "words": ["enjoys", "She", "dollhouses", "building", "."], "correct": "She enjoys building dollhouses." },
+          { "words": ["go", "We", "every", "gardening", "morning", "."], "correct": "We go gardening every morning." }
+        ],
+        "summaryMessage": "Great job! You have completed Unit 1: Hobbies."
+      }
+    },
+        {
+      "lessonNumber": 2,
+      "title": "Unit 2: Healthy Living",
+      "background": "bg_g7_unit2.png",
+      "partImages": {
+        "part1": ["g7_u2_p1_boating.png", "g7_u2_p1_suncream.png"],
+        "part2": ["g7_u2_p2_chapped_lips.png", "g7_u2_p2_healthy_food.png"],
+        "part3": ["g7_u2_p3_grammar.png"],
+        "part4": ["g7_u2_p4_advice.png"],
+        "part5": ["g7_u2_p5_acne_care.png"],
+        "part6": ["g7_u2_p6_writing.png"],
+        "part7": ["g7_u2_p7_review.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 2! Let's learn how to keep our bodies healthy and active.",
+        "dialogue": [
+          { "speaker": "Mi", "line": "Look at that picture, Mark! What are you doing?" },
+          { "speaker": "Mark", "line": "I am boating with my family at Yen So Park last Sunday." },
+          { "speaker": "Mi", "line": "It looks sunny! Did you bring suncream?" },
+          { "speaker": "Mark", "line": "Yes, I always use suncream and wear a hat to avoid sunburn." }
+        ],
+        "keyWords": ["boating", "suncream", "sunburn", "healthy", "active"]
+      },
+      "part2_a_closer_look_1": {
+        "maxScore": 15,
+        "vocabulary": [
+          { "word": "dim light", "meaning": "ánh sáng mờ, thiếu sáng", "example": "Reading in dim light is bad for your eyes." },
+          { "word": "lip balm", "meaning": "son dưỡng môi", "example": "Use lip balm in winter to prevent chapped lips." },
+          { "word": "chapped lips", "meaning": "môi nứt nẻ", "example": "Drinking enough water helps you avoid chapped lips." },
+          { "word": "red spots", "meaning": "đốm đỏ, mụn đỏ", "example": "Wash your face regularly to reduce red spots." },
+          { "word": "sunburn", "meaning": "cháy nắng", "example": "Wear suncream when you go swimming to prevent sunburn." },
+          { "word": "coloured vegetables", "meaning": "rau củ nhiều màu sắc", "example": "Carrots and tomatoes are healthy coloured vegetables." }
+        ],
+        "quiz": [
+          {
+            "question": "If you read books in _______, you may hurt your eyes.",
+            "options": ["suncream", "dim light", "lip balm", "fresh air"],
+            "answer": 1
+          },
+          {
+            "question": "In cold weather, people often use _______ for chapped lips.",
+            "options": ["eyedrops", "sunburn", "lip balm", "fast food"],
+            "answer": 2
+          },
+          {
+            "question": "Carrots, pumpkins, and bell peppers are _______.",
+            "options": ["soft drinks", "coloured vegetables", "red spots", "chapped skin"],
+            "answer": 1
+          }
+        ]
+      },
+      "part3_a_closer_look_2": {
+        "maxScore": 20,
+        "grammarTopic": "Simple Sentences",
+        "grammarRules": [
+          "A simple sentence has only one independent clause (one subject and one verb group).",
+          "Pattern 1: S + V (e.g., Vegetarians eat a lot of vegetables).",
+          "Pattern 2: S + V + O (e.g., She drinks two liters of water every day)."
+        ],
+        "fillBlanks": [
+          {
+            "sentence": "Japanese people _______ a lot of fish and tofu.",
+            "options": ["eat", "eats", "eating", "to eat"],
+            "answer": 0
+          },
+          {
+            "sentence": "_______ regularly helps you keep fit and stay strong.",
+            "options": ["Exercise", "Exercising", "Exercises", "Exercised"],
+            "answer": 1
+          },
+          {
+            "sentence": "You shouldn't _______ too much fast food or soft drinks.",
+            "options": ["have", "has", "having", "had"],
+            "answer": 0
+          },
+          {
+            "sentence": "Good health _______ from healthy habits every day.",
+            "options": ["come", "comes", "coming", "to come"],
+            "answer": 1
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "everydayEnglish": "Giving tips for health problems: You should... / You shouldn't... / Remember to...",
+        "dialoguePractice": [
+          { "speaker": "Teacher", "line": "I have chapped lips and dry skin in winter. What should I do?" },
+          { "speaker": "Student", "line": "You should use lip balm and drink more water every day." },
+          { "speaker": "Teacher", "line": "And my eyes feel tired after using the computer." },
+          { "speaker": "Student", "line": "You shouldn't read in dim light, and you can use eyedrops." }
+        ],
+        "speakingPrompt": "Give two pieces of advice to a friend who wants to stay healthy."
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "readingPassage": "Acne is a common skin condition that causes small red spots on the face and back. It affects about eighty percent of young people. To prevent acne, you should wash your face twice a day with special soap for acne, but do not wash it too often. You should also eat more coloured vegetables and avoid touching or popping spots with dirty hands.",
+        "comprehension": [
+          {
+            "question": "How many young people are affected by acne?",
+            "options": ["About 20 percent", "About 50 percent", "About 80 percent", "About 10 percent"],
+            "answer": 2
+          },
+          {
+            "question": "How often should you wash your face to prevent acne?",
+            "options": ["Twice a day", "Ten times a day", "Once a week", "Never"],
+            "answer": 0
+          },
+          {
+            "question": "What should you avoid doing to red spots?",
+            "options": ["Eating vegetables", "Touching or popping them", "Drinking water", "Sleeping early"],
+            "answer": 1
+          }
+        ]
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "listeningScript": "To live a long and healthy life, you need simple daily habits. First, eat plenty of fresh fruit and coloured vegetables instead of fast food. Second, do outdoor activities like cycling or boating for thirty minutes every day. Finally, sleep at least eight hours every night so your body can rest well.",
+        "listeningQuiz": [
+          {
+            "question": "How long should you do outdoor activities every day?",
+            "options": ["10 minutes", "30 minutes", "3 hours", "5 hours"],
+            "answer": 1
+          },
+          {
+            "question": "How many hours should you sleep every night?",
+            "options": ["At least 5 hours", "At least 6 hours", "At least 8 hours", "At least 12 hours"],
+            "answer": 2
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a short paragraph (about 35–45 words) giving advice on how to avoid bad habits and stay healthy.",
+          "minWords": 35,
+          "sampleAnswer": "To stay healthy, we should build good habits every day. First, we should eat more coloured vegetables and drink enough water. Second, we shouldn't eat fast food or stay up too late. Doing exercise daily also keeps us strong."
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "wordOrder": [
+          { "words": ["eat", "We", "coloured", "should", "vegetables", "."], "correct": "We should eat coloured vegetables." },
+          { "words": ["light", "in", "Read", "is", "dim", "harmful", "."], "correct": "Read in dim light is harmful." }
+        ],
+        "summaryMessage": "Well done! You have completed Unit 2: Healthy Living."
+      }
     }
   ]
 }
