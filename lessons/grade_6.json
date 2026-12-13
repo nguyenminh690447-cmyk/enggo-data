@@ -208,6 +208,213 @@
         "projectTitle": "My Dream School Badge",
         "projectTask": "Describe your dream school in 3 sentences to unlock the Unit 1 Golden Star!"
       }
+    },
+        {
+      "lessonNumber": 2,
+      "title": "My House",
+      "background": "bg_u2.png",
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 2: My House! Let's listen to Mi and Nick talking about their homes.",
+        "dialogue": [
+          {
+            "speaker": "Mi",
+            "english": "Wow, your town house is so big! How many rooms are there?",
+            "image": "u2_s1_town_house.png"
+          },
+          {
+            "speaker": "Nick",
+            "english": "There are five rooms: a living room, a kitchen, two bedrooms, and a bathroom.",
+            "image": "u2_s2_rooms.png"
+          },
+          {
+            "speaker": "Mi",
+            "english": "We are moving to a new flat next month, and my cousin lives nearby.",
+            "image": "u2_s3_new_flat.png"
+          }
+        ],
+        "keyWords": ["town house", "country house", "flat", "living room", "kitchen"],
+        "trueFalseQuestions": [
+          {
+            "question": "Nick lives in a town house with five rooms.",
+            "answer": true
+          },
+          {
+            "question": "Mi is moving to a country house next month.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn rooms and furniture, and practice final sounds /s/ and /z/.",
+        "vocabGroups": [
+          "living room: sofa, television, lamp, picture",
+          "bedroom: bed, wardrobe, chest of drawers, desk",
+          "kitchen: fridge, cooker, cupboard, dishwasher",
+          "bathroom: sink, toilet, shower, mirror"
+        ],
+        "pronunciationRule": "Âm cuối /s/ bật hơi nhẹ sau /p, t, k, f/ (lamps, flats, sinks). Âm cuối /z/ rung cổ họng sau nguyên âm và phụ âm hữu thanh (beds, rooms, cupboards).",
+        "matchingQuiz": [
+          {
+            "question": "We keep milk and fresh fruit cold inside the ___.",
+            "options": ["fridge", "wardrobe", "sofa"],
+            "answer": "fridge"
+          },
+          {
+            "question": "I hang my shirts and school uniform in the ___.",
+            "options": ["sink", "wardrobe", "cooker"],
+            "answer": "wardrobe"
+          },
+          {
+            "question": "You can wash the dishes quickly with a ___.",
+            "options": ["dishwasher", "lamp", "chest of drawers"],
+            "answer": "dishwasher"
+          }
+        ],
+        "pronunciationWords": ["lamps", "flats", "beds", "rooms"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn possessive case ('s) and prepositions of place.",
+        "grammarCards": [
+          "1. Sở hữu cách ('s): Thêm 's sau danh từ chỉ người số ít (Elena's room, Nick's house).",
+          "2. Giới từ chỉ vị trí: in (trong), on (trên), under (dưới), behind (sau), in front of (trước), next to (bên cạnh), between (ở giữa hai vật).",
+          "3. Ví dụ: The cat is under the table. The lamp is next to the bed."
+        ],
+        "verbQuiz": [
+          {
+            "question": "This is ___ bedroom. It has a big window.",
+            "options": ["Elena", "Elena's", "Elenas"],
+            "answer": "Elena's",
+            "hint": "Dùng sở hữu cách 's sau tên riêng số ít 'Elena'."
+          },
+          {
+            "question": "The clock is hanging ___ the wall above the sofa.",
+            "options": ["on", "under", "between"],
+            "answer": "on",
+            "hint": "Vật gắn trên bề mặt tường dùng giới từ 'on'."
+          },
+          {
+            "question": "My desk sits ___ the window and the wardrobe.",
+            "options": ["in", "between", "on"],
+            "answer": "between",
+            "hint": "Ở giữa hai vật (the window and the wardrobe) dùng 'between'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["The", "cat", "is", "under", "the", "sofa"],
+            "correct": "The cat is under the sofa"
+          },
+          {
+            "words": ["Nick's", "lamp", "is", "on", "the", "desk"],
+            "correct": "Nick's lamp is on the desk"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice giving suggestions with 'How about...?' and 'Let's...'!",
+        "usefulExpressions": [
+          "How about putting a picture on the wall?",
+          "Let's go to the department store.",
+          "Great idea! That looks much brighter."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "How many rooms are there in your house?",
+            "expectedKeywords": ["there", "are", "rooms", "house", "flat", "four", "five"]
+          },
+          {
+            "teacherPrompt": "What is your favourite room and what is in it?",
+            "expectedKeywords": ["bedroom", "living", "bed", "desk", "lamp", "like", "favourite"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read about the Crazy House Hotel in Da Lat and its animal-themed rooms.",
+        "readingPassage": "The Crazy House Hotel is in Da Lat, Viet Nam. It has ten unusual rooms named after animals such as the Tiger Room, the Kangaroo Room, and the Bear Room. In the Tiger Room, there is a big tiger on the wall between the bathroom door and the window.",
+        "readingQuiz": [
+          {
+            "question": "Where is the Crazy House Hotel?",
+            "options": ["In Da Lat", "In Ha Noi", "In Hue"],
+            "answer": "In Da Lat"
+          },
+          {
+            "question": "How many rooms does the hotel have?",
+            "options": ["Five rooms", "Ten rooms", "Twelve rooms"],
+            "answer": "Ten rooms"
+          },
+          {
+            "question": "Where is the big tiger in the Tiger Room?",
+            "options": ["Under the bed", "In the kitchen", "On the wall"],
+            "answer": "On the wall"
+          }
+        ],
+        "speakingPrompt": "Describe your dream room in 2 sentences (Example: My dream room is a Star Room. There is a big window next to my bed)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Mai describing her house, then write a short email about your home.",
+        "listeningScript": "Hi! My name is Mai. I live in a town house in Ha Noi with my parents and younger brother. There are six rooms in our house. I love my bedroom best because it is quiet and has a desk next to the window.",
+        "listeningQuiz": [
+          {
+            "question": "What kind of house does Mai live in?",
+            "options": ["A country house", "A town house", "A flat"],
+            "answer": "A town house"
+          },
+          {
+            "question": "How many rooms are in Mai's house?",
+            "options": ["Four rooms", "Six rooms", "Eight rooms"],
+            "answer": "Six rooms"
+          },
+          {
+            "question": "Where is the desk in Mai's bedroom?",
+            "options": ["Next to the window", "Behind the sofa", "In the hall"],
+            "answer": "Next to the window"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about your house (type of house, rooms, favourite room, furniture).",
+          "requiredKeywords": ["house", "rooms", "bedroom", "next to"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 2! Answer 5 quick questions to earn your Unit 2 Badge!",
+        "finalQuiz": [
+          {
+            "question": "We cook dinner on the ___ in the kitchen.",
+            "options": ["cooker", "wardrobe", "pillow"],
+            "answer": "cooker"
+          },
+          {
+            "question": "Which word ends with the /s/ sound?",
+            "options": ["beds", "rooms", "lamps"],
+            "answer": "lamps"
+          },
+          {
+            "question": "That bicycle belongs to Nam. It is ___ bicycle.",
+            "options": ["Nam", "Nam's", "Nams"],
+            "answer": "Nam's"
+          },
+          {
+            "question": "My shoes are ___ the bed, so I cannot see them.",
+            "options": ["under", "on", "above"],
+            "answer": "under"
+          },
+          {
+            "question": "___ putting a small plant next to the TV?",
+            "options": ["Let's", "How about", "There is"],
+            "answer": "How about"
+          }
+        ],
+        "projectTitle": "Strange House Designer Badge",
+        "projectTask": "Describe a strange house in 3 sentences to unlock the Unit 2 Golden Star!"
+      }
     }
   ]
 }
