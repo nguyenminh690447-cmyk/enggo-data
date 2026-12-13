@@ -183,7 +183,7 @@
           "minWords": 35
         }
       },
-      "part7_looking_back": {
+            "part7_looking_back": {
         "maxScore": 10,
         "teacherIntro": "Final test! Complete 5 quick questions to earn your Unit 1 Badge!",
         "finalQuiz": [
@@ -212,10 +212,12 @@
             "options": ["leave", "leaves", "leaving"],
             "answer": "leaves"
           }
-        ]
+        ],
+        "projectTitle": "My Favourite Hobby Badge",
+        "projectTask": "Describe your favourite hobby in 3 sentences to unlock the Unit 1 Golden Star!"
       }
     },
-        {
+       {
       "lessonNumber": 2,
       "title": "Healthy Living",
       "background": "bg_g7_unit2.png",
@@ -396,7 +398,7 @@
           "minWords": 35
         }
       },
-      "part7_looking_back": {
+       "part7_looking_back": {
         "maxScore": 10,
         "teacherIntro": "Final test! Complete 5 quick questions to earn your Unit 2 Badge!",
         "finalQuiz": [
@@ -425,9 +427,13 @@
             "options": ["suncream", "chalk", "glue"],
             "answer": "suncream"
           }
-        ]
+        ],
+        "projectTitle": "Healthy Living Habits Badge",
+        "projectTask": "Share 3 healthy habits you do every day to unlock the Unit 2 Golden Star!"
+        }
       }
-    }
-  ]
+     ]
+   }
+ ]
 }
 
