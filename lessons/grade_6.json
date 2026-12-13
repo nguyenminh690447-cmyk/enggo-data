@@ -6,6 +6,14 @@
       "lessonNumber": 1,
       "title": "My New School",
       "background": "bg_u1.png",
+      "partImages": {
+        "2": ["u1_p2_activities.png", "u1_p2_pronunciation.png"],
+        "3": ["u1_p3_routine.png"],
+        "4": ["u1_p4_introduce.png"],
+        "5": ["u1_p5_sunrise.png", "u1_p5_anson.png", "u1_p5_dream.png"],
+        "6": ["u1_p6_palmer_science.png"],
+        "7": ["u1_p7_badge_star.png"]
+      },
       "part1_getting_started": {
         "maxScore": 10,
         "teacherIntro": "Welcome to Unit 1: My New School! Let's listen to Phong, Vy, and Duy on their first day at school.",
@@ -209,10 +217,18 @@
         "projectTask": "Describe your dream school in 3 sentences to unlock the Unit 1 Golden Star!"
       }
     },
-        {
+           {
       "lessonNumber": 2,
       "title": "My House",
       "background": "bg_u2.png",
+      "partImages": {
+        "2": ["u2_p2_furniture.png", "u2_p2_pronunciation.png"],
+        "3": ["u2_p3_prepositions.png"],
+        "4": ["u2_p4_suggest.png"],
+        "5": ["u2_p5_crazy_house.png", "u2_p5_tiger_room.png"],
+        "6": ["u2_p6_mai_bedroom.png"],
+        "7": ["u2_p7_badge_star.png"]
+      },
       "part1_getting_started": {
         "maxScore": 10,
         "teacherIntro": "Welcome to Unit 2: My House! Let's listen to Mi and Nick talking about their homes.",
@@ -416,6 +432,7 @@
         "projectTask": "Describe a strange house in 3 sentences to unlock the Unit 2 Golden Star!"
       }
     },
+
         {
       "lessonNumber": 3,
       "title": "My Friends",
