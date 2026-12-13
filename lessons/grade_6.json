@@ -1292,6 +1292,436 @@
         "projectTitle": "Spring Wishes Card Badge",
         "projectTask": "Say 3 warm New Year wishes for family, teachers, and friends to unlock the Unit 6 Golden Star!"
       }
+    },
+        {
+      "lessonNumber": 7,
+      "title": "Television",
+      "background": "bg_u7.png",
+      "partImages": {
+        "2": ["u7_p2_programmes.png", "u7_p2_pronunciation.png"],
+        "3": ["u7_p3_wh_questions.png"],
+        "4": ["u7_p4_tv_guide.png"],
+        "5": ["u7_p5_wildlife.png", "u7_p5_comedy.png"],
+        "6": ["u7_p6_viewing_habits.png"],
+        "7": ["u7_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 7: Television! Let's listen to Phong and Hung talking about their favourite TV programmes.",
+        "dialogue": [
+          {
+            "speaker": "Phong",
+            "english": "What are you watching on TV tonight, Hung?",
+            "image": "u7_s1_watching_tv.png"
+          },
+          {
+            "speaker": "Hung",
+            "english": "I love watching animated films and funny talent shows.",
+            "image": "u7_s2_talent_show.png"
+          },
+          {
+            "speaker": "Phong",
+            "english": "I prefer educational programmes because they teach me clever facts.",
+            "image": "u7_s3_educational.png"
+          }
+        ],
+        "keyWords": ["programme", "animated film", "talent show", "educational", "viewer"],
+        "trueFalseQuestions": [
+          {
+            "question": "Hung loves watching animated films and talent shows.",
+            "answer": true
+          },
+          {
+            "question": "Phong dislikes educational programmes.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn TV words and adjectives, plus practice the sounds /θ/ and /ð/.",
+        "vocabGroups": [
+          "programmes: cartoon, comedy, game show, sports programme",
+          "people on TV: viewer, character, MC, comedian",
+          "positive adjectives: educational, funny, entertaining, popular",
+          "other adjectives: boring, live, clever, cute"
+        ],
+        "pronunciationRule": "Âm /θ/ đặt đầu lưỡi giữa hai hàm răng và thổi hơi nhẹ, không rung cổ họng (theatre, earth, both). Âm /ð/ cùng vị trí lưỡi nhưng rung dây thanh quản (this, that, weather).",
+        "matchingQuiz": [
+          {
+            "question": "A funny show that makes viewers laugh loudly is a ___.",
+            "options": ["comedy", "weather forecast", "news report"],
+            "answer": "comedy"
+          },
+          {
+            "question": "A lion or cartoon mouse inside a film story is a ___.",
+            "options": ["character", "channel", "screen"],
+            "answer": "character"
+          },
+          {
+            "question": "A science quiz that helps children learn is ___.",
+            "options": ["educational", "sleepy", "empty"],
+            "answer": "educational"
+          }
+        ],
+        "pronunciationWords": ["theatre", "earth", "weather", "that"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we practice Wh-question words and conjunctions 'and', 'but', and 'so'.",
+        "grammarCards": [
+          "1. Từ để hỏi (Wh-questions): What (cái gì), Who (ai), Where (ở đâu), When (khi nào), Why (tại sao), How often (bao lâu một lần).",
+          "2. Liên từ nối câu ghép: 'and' (thêm ý tương đồng), 'but' (nối hai ý trái ngược), 'so' (chỉ kết quả).",
+          "3. Ví dụ: The show is funny, so my family watches it. I like cartoons, but my sister prefers music."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ days a week do you watch English cartoons?",
+            "options": ["How many", "Where", "Who"],
+            "answer": "How many",
+            "hint": "Danh từ đếm được số nhiều 'days' đi với cụm hỏi số lượng 'How many'."
+          },
+          {
+            "question": "The film was very late, ___ I went to bed early.",
+            "options": ["so", "but", "who"],
+            "answer": "so",
+            "hint": "Vế sau là kết quả của việc phim chiếu quá muộn nên dùng 'so'."
+          },
+          {
+            "question": "Phong enjoys football, ___ he rarely watches tennis.",
+            "options": ["but", "so", "when"],
+            "answer": "but",
+            "hint": "Hai vế mang nghĩa tương phản (thích bóng đá nhưng ít xem quần vợt) nên dùng 'but'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["The", "comedy", "is", "funny", "so", "we", "laugh"],
+            "correct": "The comedy is funny so we laugh"
+          },
+          {
+            "words": ["Who", "is", "your", "favourite", "cartoon", "character"],
+            "correct": "Who is your favourite cartoon character"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice asking for and giving opinions about TV programmes!",
+        "usefulExpressions": [
+          "What do you think of wildlife programmes?",
+          "I think they are interesting and educational.",
+          "What channel is the game show on?"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What is your favourite TV programme?",
+            "expectedKeywords": ["favourite", "cartoon", "comedy", "music", "sports", "show", "like"]
+          },
+          {
+            "teacherPrompt": "How many hours a day do you watch TV?",
+            "expectedKeywords": ["hour", "hours", "one", "two", "watch", "day", "minutes"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read a short TV guide introducing four programmes for Friday evening.",
+        "readingPassage": "At 7:00 PM, Wildlife World takes viewers to African forests to see elephants. At 7:30 PM, Happy Kids shows a bright cartoon about a clever fox. At 8:00 PM, Laugh Together presents short family comedies. At 8:30 PM, Science Club explains simple home experiments.",
+        "readingQuiz": [
+          {
+            "question": "Which animals appear on Wildlife World at 7:00 PM?",
+            "options": ["Elephants", "Penguins", "Dolphins"],
+            "answer": "Elephants"
+          },
+          {
+            "question": "What time does Happy Kids start?",
+            "options": ["7:00 PM", "7:30 PM", "8:30 PM"],
+            "answer": "7:30 PM"
+          },
+          {
+            "question": "Which programme explains home experiments?",
+            "options": ["Laugh Together", "Happy Kids", "Science Club"],
+            "answer": "Science Club"
+          }
+        ],
+        "speakingPrompt": "Recommend one TV show in 2 sentences (Example: I like Science Club because it is educational. It starts at 8:30 PM)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Bob describing his TV habits, then write a short paragraph about yours.",
+        "listeningScript": "I watch television for about one hour every evening after finishing my homework. My favourite channel shows animal documentaries and music contests. I never watch TV during dinner because my family likes chatting together.",
+        "listeningQuiz": [
+          {
+            "question": "How long does Bob watch TV each evening?",
+            "options": ["About one hour", "Four hours", "Ten minutes"],
+            "answer": "About one hour"
+          },
+          {
+            "question": "When does Bob watch television?",
+            "options": ["Before waking up", "After finishing homework", "During dinner"],
+            "answer": "After finishing homework"
+          },
+          {
+            "question": "Why does Bob turn off the TV at dinner?",
+            "options": ["His family likes chatting", "The screen is broken", "There are no channels"],
+            "answer": "His family likes chatting"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about your TV habits (hours per day, favourite programme, why you like it).",
+          "requiredKeywords": ["watch", "programme", "because", "so"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 7! Answer 5 quick questions to earn your Unit 7 Badge!",
+        "finalQuiz": [
+          {
+            "question": "Millions of ___ watch the final music show live.",
+            "options": ["viewers", "pillows", "desks"],
+            "answer": "viewers"
+          },
+          {
+            "question": "Which word starts with the voiceless /θ/ sound?",
+            "options": ["this", "theatre", "weather"],
+            "answer": "theatre"
+          },
+          {
+            "question": "___ do you like that cartoon? Because the fox is clever.",
+            "options": ["Why", "Where", "When"],
+            "answer": "Why"
+          },
+          {
+            "question": "Nam finished his homework early, ___ he watched a match.",
+            "options": ["so", "but", "who"],
+            "answer": "so"
+          },
+          {
+            "question": "The quiz is short ___ very entertaining for students.",
+            "options": ["and", "when", "where"],
+            "answer": "and"
+          }
+        ],
+        "projectTitle": "Young TV Producer Badge",
+        "projectTask": "Describe an educational TV show for Grade 6 students in 3 sentences to unlock the Unit 7 Golden Star!"
+      }
+    },
+        {
+      "lessonNumber": 8,
+      "title": "Sports and Games",
+      "background": "bg_u8.png",
+      "partImages": {
+        "2": ["u8_p2_equipment.png", "u8_p2_pronunciation.png"],
+        "3": ["u8_p3_past_simple.png"],
+        "4": ["u8_p4_congrats.png"],
+        "5": ["u8_p5_pele.png", "u8_p5_stadium.png"],
+        "6": ["u8_p6_hai_karate.png"],
+        "7": ["u8_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 8: Sports and Games! Let's listen to Duong and Mai meeting at the gym.",
+        "dialogue": [
+          {
+            "speaker": "Duong",
+            "english": "Hi Mai! This gym is huge and has modern sports equipment.",
+            "image": "u8_s1_gym.png"
+          },
+          {
+            "speaker": "Mai",
+            "english": "Yes! I do karate twice a week, and yesterday I played table tennis.",
+            "image": "u8_s2_table_tennis.png"
+          },
+          {
+            "speaker": "Duong",
+            "english": "You are so fit! Let's play badminton together this Saturday.",
+            "image": "u8_s3_badminton.png"
+          }
+        ],
+        "keyWords": ["gym", "equipment", "karate", "table tennis", "fit"],
+        "trueFalseQuestions": [
+          {
+            "question": "Mai does karate twice a week.",
+            "answer": true
+          },
+          {
+            "question": "Duong invites Mai to play chess on Monday.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn sports equipment and verbs (play, do, go), plus sounds /e/ and /æ/.",
+        "vocabGroups": [
+          "equipment: racket, goggles, ball, boat",
+          "play (ball/team games): football, volleyball, badminton, chess",
+          "do (martial arts/exercise): karate, aerobics, judo, yoga",
+          "go (V-ing activities): swimming, cycling, running, skiing"
+        ],
+        "pronunciationRule": "Âm /e/ mở miệng vừa, ngắn gọn (chess, tennis, contest). Âm /æ/ mở rộng hàm hơn và kéo khóe miệng sang hai bên (racket, match, active).",
+        "matchingQuiz": [
+          {
+            "question": "Wear swimming ___ to protect your eyes in the pool.",
+            "options": ["goggles", "rackets", "gloves"],
+            "answer": "goggles"
+          },
+          {
+            "question": "You need a light ___ and a shuttlecock to play badminton.",
+            "options": ["racket", "boat", "helmet"],
+            "answer": "racket"
+          },
+          {
+            "question": "Every Sunday morning, my father and I ___ cycling in the park.",
+            "options": ["go", "do", "play"],
+            "answer": "go"
+          }
+        ],
+        "pronunciationWords": ["chess", "tennis", "racket", "match"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn the Past Simple tense and imperatives for sports rules.",
+        "grammarCards": [
+          "1. Quá khứ đơn (Past Simple): Động từ có quy tắc thêm -ed (played, watched); bất quy tắc học thuộc (go -> went, win -> won, do -> did).",
+          "2. Câu phủ định & nghi vấn quá khứ: S + didn't + V | Did + S + V? (dấu hiệu: yesterday, last week, ago).",
+          "3. Câu mệnh lệnh (Imperatives): V + ... (Warm up first!) | Don't + V + ... (Don't run near the pool!)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Our school team ___ (win) the football match last Sunday.",
+            "options": ["win", "won", "winning"],
+            "answer": "won",
+            "hint": "Có 'last Sunday' là quá khứ đơn; dạng quá khứ bất quy tắc của 'win' là 'won'."
+          },
+          {
+            "question": "Did you ___ (go) swimming with your brother yesterday?",
+            "options": ["go", "went", "goes"],
+            "answer": "go",
+            "hint": "Sau trợ động từ 'Did', động từ luôn trở về nguyên mẫu 'go'."
+          },
+          {
+            "question": "___ litter on the running track after practice.",
+            "options": ["Don't drop", "Didn't drop", "Not drop"],
+            "answer": "Don't drop",
+            "hint": "Câu mệnh lệnh phủ định nhắc nhở quy tắc dùng 'Don't + V nguyên mẫu'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["We", "played", "badminton", "at", "school", "yesterday"],
+            "correct": "We played badminton at school yesterday"
+          },
+          {
+            "words": ["Don't", "forget", "your", "swimming", "goggles"],
+            "correct": "Don't forget your swimming goggles"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice expressing congratulations when a friend wins a game or race!",
+        "usefulExpressions": [
+          "Congratulations! You played really well today.",
+          "Thank you so much! That match was exciting.",
+          "Well done on winning first prize!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What sport or game did you play last weekend?",
+            "expectedKeywords": ["played", "went", "did", "football", "badminton", "swimming", "chess"]
+          },
+          {
+            "teacherPrompt": "Who is your favourite sports star?",
+            "expectedKeywords": ["favourite", "football", "player", "runner", "like", "fast", "strong"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read a short biography of Pele, one of the greatest football players in history.",
+        "readingPassage": "Pele was born in Brazil in 1940. His father taught him how to play football at a very young age. Pele joined his first World Cup in 1958 and helped Brazil win three World Cup trophies during his career. Fans around the world called him The King of Football.",
+        "readingQuiz": [
+          {
+            "question": "Where was Pele born?",
+            "options": ["In Brazil", "In Spain", "In Japan"],
+            "answer": "In Brazil"
+          },
+          {
+            "question": "Who taught Pele how to play football?",
+            "options": ["His neighbour", "His father", "His cousin"],
+            "answer": "His father"
+          },
+          {
+            "question": "How many World Cup trophies did Pele help Brazil win?",
+            "options": ["One", "Two", "Three"],
+            "answer": "Three"
+          }
+        ],
+        "speakingPrompt": "Talk about a sport you like in 2 sentences (Example: I like badminton because it keeps me fit. Yesterday I played it with my sister)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Hai talking about his karate club, then write a short paragraph about your favourite sport.",
+        "listeningScript": "My name is Hai and I love karate. I joined the school karate club last year. We practise every Tuesday and Thursday afternoon in the gym. Karate helps me stay strong, calm, and confident.",
+        "listeningQuiz": [
+          {
+            "question": "When did Hai join the school karate club?",
+            "options": ["Last year", "Last night", "Five years ago"],
+            "answer": "Last year"
+          },
+          {
+            "question": "Which days does Hai practise karate?",
+            "options": ["Monday and Friday", "Tuesday and Thursday", "Saturday and Sunday"],
+            "answer": "Tuesday and Thursday"
+          },
+          {
+            "question": "Where does the club practise?",
+            "options": ["In the gym", "In the library", "On the beach"],
+            "answer": "In the gym"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about a sport or game you like (name, players, equipment, why you enjoy it).",
+          "requiredKeywords": ["sport", "play", "players", "fit"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 8! Answer 5 quick questions to earn your Unit 8 Badge!",
+        "finalQuiz": [
+          {
+            "question": "A football match usually lasts ninety minutes on a green ___.",
+            "options": ["pitch", "shelf", "kitchen"],
+            "answer": "pitch"
+          },
+          {
+            "question": "Which word has the wide /æ/ sound?",
+            "options": ["tennis", "chess", "racket"],
+            "answer": "racket"
+          },
+          {
+            "question": "Last week, Linda ___ cycling around West Lake.",
+            "options": ["went", "go", "goes"],
+            "answer": "went"
+          },
+          {
+            "question": "___ up carefully before starting the race.",
+            "options": ["Warm", "Warmed", "Warming"],
+            "answer": "Warm"
+          },
+          {
+            "question": "My brother and I often ___ chess on rainy afternoons.",
+            "options": ["play", "go", "do"],
+            "answer": "play"
+          }
+        ],
+        "projectTitle": "Fair Play Champion Badge",
+        "projectTask": "Describe one traditional game from your country in 3 sentences to unlock the Unit 8 Golden Star!"
+      }
     }
   ]
 }
