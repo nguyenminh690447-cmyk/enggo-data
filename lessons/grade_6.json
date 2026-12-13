@@ -415,6 +415,420 @@
         "projectTitle": "Strange House Designer Badge",
         "projectTask": "Describe a strange house in 3 sentences to unlock the Unit 2 Golden Star!"
       }
+    },
+        {
+      "lessonNumber": 3,
+      "title": "My Friends",
+      "background": "bg_u3.png",
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 3: My Friends! Let's listen to Phong, Nam, and Mai at a sunny park picnic.",
+        "dialogue": [
+          {
+            "speaker": "Phong",
+            "english": "Look! Mai and Chau are coming over to join our picnic.",
+            "image": "u3_s1_picnic.png"
+          },
+          {
+            "speaker": "Nam",
+            "english": "Chau has long black hair, a round face, and she wears glasses.",
+            "image": "u3_s2_glasses.png"
+          },
+          {
+            "speaker": "Mai",
+            "english": "She is very friendly and clever. Can you pass me the biscuits?",
+            "image": "u3_s3_biscuits.png"
+          }
+        ],
+        "keyWords": ["glasses", "cheek", "shoulder", "friendly", "clever"],
+        "trueFalseQuestions": [
+          {
+            "question": "Chau has long black hair and wears glasses.",
+            "answer": true
+          },
+          {
+            "question": "Mai says Chau is shy and unfriendly.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn personality adjectives and practice two sounds: /b/ and /p/.",
+        "vocabGroups": [
+          "appearance: curly hair, straight hair, blonde, slim",
+          "positive traits: confident, caring, creative, active",
+          "study habits: hard-working, clever, careful, patient",
+          "social traits: friendly, funny, kind, talkative"
+        ],
+        "pronunciationRule": "Âm /b/ rung dây thanh quản (big, bear, blonde). Âm /p/ bật hơi nhẹ, không rung cổ họng (picnic, patient, pony).",
+        "matchingQuiz": [
+          {
+            "question": "Lan always helps sick classmates. She is very ___.",
+            "options": ["caring", "lazy", "noisy"],
+            "answer": "caring"
+          },
+          {
+            "question": "Minh draws new comic stories every week. He is ___.",
+            "options": ["creative", "shy", "sleepy"],
+            "answer": "creative"
+          },
+          {
+            "question": "Vy studies two hours every evening. She is ___.",
+            "options": ["hard-working", "bored", "careless"],
+            "answer": "hard-working"
+          }
+        ],
+        "pronunciationWords": ["big", "blonde", "picnic", "patient"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we practice the Present Continuous tense for actions happening now.",
+        "grammarCards": [
+          "1. Hiện tại tiếp diễn (Present Continuous): S + am/is/are + V-ing (diễn tả hành động đang xảy ra ngay lúc nói).",
+          "2. Phủ định & Nghi vấn: S + am/is/are + not + V-ing | Am/Is/Are + S + V-ing?",
+          "3. Dấu hiệu nhận biết: now, right now, at the moment, Look!, Listen!"
+        ],
+        "verbQuiz": [
+          {
+            "question": "Look! Chau ___ (read) a magazine under the tree.",
+            "options": ["reads", "is reading", "reading"],
+            "answer": "is reading",
+            "hint": "Có dấu hiệu 'Look!' và chủ ngữ số ít 'Chau' nên dùng 'is reading'."
+          },
+          {
+            "question": "We ___ (not play) video games right now.",
+            "options": ["aren't playing", "don't play", "isn't playing"],
+            "answer": "aren't playing",
+            "hint": "Có 'right now' và chủ ngữ số nhiều 'We' nên dùng 'aren't playing'."
+          },
+          {
+            "question": "___ Phong and Nam taking photos at the moment?",
+            "options": ["Do", "Is", "Are"],
+            "answer": "Are",
+            "hint": "Hai người 'Phong and Nam' là số nhiều, đi với 'Are' trước chủ ngữ."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["She", "is", "drawing", "a", "picture", "now"],
+            "correct": "She is drawing a picture now"
+          },
+          {
+            "words": ["They", "are", "playing", "in", "the", "park"],
+            "correct": "They are playing in the park"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's ask about appearance ('What does he look like?') and personality ('What is he like?').",
+        "usefulExpressions": [
+          "What does your best friend look like?",
+          "She is tall and has curly hair.",
+          "What is he like? He is funny and kind."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What does your best friend look like?",
+            "expectedKeywords": ["tall", "short", "slim", "hair", "glasses", "face", "has", "is"]
+          },
+          {
+            "teacherPrompt": "What is your best friend like?",
+            "expectedKeywords": ["kind", "friendly", "funny", "clever", "caring", "active", "nice"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read about the Superb Summer Camp and three students: Ba, Bao, and Hoa.",
+        "readingPassage": "At the Superb Summer Camp, students join outdoor team games every day. Ba is active and loves sports. Bao is hard-working and often reads English books in the library. Hoa is creative and likes painting flowers around the camp.",
+        "readingQuiz": [
+          {
+            "question": "Who loves outdoor sports at the camp?",
+            "options": ["Ba", "Bao", "Hoa"],
+            "answer": "Ba"
+          },
+          {
+            "question": "Where does Bao often read English books?",
+            "options": ["In the kitchen", "In the library", "At the gate"],
+            "answer": "In the library"
+          },
+          {
+            "question": "What does Hoa like doing?",
+            "options": ["Playing football", "Cooking soup", "Painting flowers"],
+            "answer": "Painting flowers"
+          }
+        ],
+        "speakingPrompt": "Talk about one friend in 2 sentences (Example: My friend An is active. He is playing football now)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Mi describing her best friend Chi, then write a short diary entry about your friend.",
+        "listeningScript": "My best friend is Chi. She is twelve years old and sits next to me in class. Chi has short curly hair and bright eyes. She is very patient and always explains hard Maths problems to me.",
+        "listeningQuiz": [
+          {
+            "question": "Where does Chi sit in class?",
+            "options": ["Next to Mi", "Behind the door", "In the back row"],
+            "answer": "Next to Mi"
+          },
+          {
+            "question": "What kind of hair does Chi have?",
+            "options": ["Long blonde hair", "Short curly hair", "Straight brown hair"],
+            "answer": "Short curly hair"
+          },
+          {
+            "question": "Which subject does Chi help Mi with?",
+            "options": ["History", "Music", "Maths"],
+            "answer": "Maths"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about your best friend (name, hair or glasses, personality, shared hobby).",
+          "requiredKeywords": ["friend", "hair", "kind", "like"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 3! Answer 5 quick questions to earn your Unit 3 Badge!",
+        "finalQuiz": [
+          {
+            "question": "A ___ student likes joining sports and club games.",
+            "options": ["active", "quiet", "sleepy"],
+            "answer": "active"
+          },
+          {
+            "question": "Which word starts with the /p/ sound?",
+            "options": ["bear", "picnic", "blonde"],
+            "answer": "picnic"
+          },
+          {
+            "question": "Listen! The students ___ an English song.",
+            "options": ["sing", "are singing", "sings"],
+            "answer": "are singing"
+          },
+          {
+            "question": "What ___ your cousin like? She is very friendly.",
+            "options": ["is", "does", "has"],
+            "answer": "is"
+          },
+          {
+            "question": "My classmate ___ short black hair and big eyes.",
+            "options": ["is", "has", "are"],
+            "answer": "has"
+          }
+        ],
+        "projectTitle": "Class Yearbook Badge",
+        "projectTask": "Describe your best classmate in 3 sentences to unlock the Unit 3 Golden Star!"
+      }
+    },
+        {
+      "lessonNumber": 4,
+      "title": "My Neighbourhood",
+      "background": "bg_u4.png",
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 4: My Neighbourhood! Let's walk around Hoi An with Nick, Phong, and Khang.",
+        "dialogue": [
+          {
+            "speaker": "Phong",
+            "english": "Welcome to my neighbourhood! Let's visit the art gallery first.",
+            "image": "u4_s1_neighbourhood.png"
+          },
+          {
+            "speaker": "Nick",
+            "english": "Excuse me, could you tell us the way to Tan Ky House?",
+            "image": "u4_s2_directions.png"
+          },
+          {
+            "speaker": "Khang",
+            "english": "Go straight ahead, then take the second turning on the left.",
+            "image": "u4_s3_turn_left.png"
+          }
+        ],
+        "keyWords": ["neighbourhood", "art gallery", "square", "cathedral", "railway station"],
+        "trueFalseQuestions": [
+          {
+            "question": "Phong wants to visit the art gallery first.",
+            "answer": true
+          },
+          {
+            "question": "Khang tells them to turn right at the first corner.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn places and adjectives for towns, plus sounds /ɪ/ and /i:/.",
+        "vocabGroups": [
+          "places: temple, memorial, palace, market",
+          "transport: railway station, bus stop, crossroads, pavement",
+          "positive adjectives: peaceful, convenient, historic, modern",
+          "busy adjectives: crowded, noisy, narrow, polluted"
+        ],
+        "pronunciationRule": "Âm /ɪ/ ngắn, thả lỏng (noisy, busy, historic). Âm /i:/ kéo dài, căng môi (peaceful, cheap, street).",
+        "matchingQuiz": [
+          {
+            "question": "There are too many motorbikes here, so the road is ___.",
+            "options": ["crowded", "peaceful", "empty"],
+            "answer": "crowded"
+          },
+          {
+            "question": "My area has shops, parks, and a clinic nearby. It is ___.",
+            "options": ["convenient", "narrow", "boring"],
+            "answer": "convenient"
+          },
+          {
+            "question": "Early mornings in the village are quiet and ___.",
+            "options": ["peaceful", "noisy", "heavy"],
+            "answer": "peaceful"
+          }
+        ],
+        "pronunciationWords": ["noisy", "historic", "peaceful", "street"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn comparative adjectives to compare two places.",
+        "grammarCards": [
+          "1. Tính từ ngắn (1 âm tiết): S1 + be + adj-er + than + S2 (wider, cheaper, bigger).",
+          "2. Tính từ dài (2 âm tiết trở lên): S1 + be + more + adj + than + S2 (more modern, more peaceful).",
+          "3. Lưu ý đặc biệt: noisy -> noisier, busy -> busier, good -> better, bad -> worse."
+        ],
+        "verbQuiz": [
+          {
+            "question": "The new avenue is ___ (wide) than the old lane.",
+            "options": ["wide", "wider", "more wide"],
+            "answer": "wider",
+            "hint": "Tính từ ngắn 'wide' kết thúc bằng 'e' nên chỉ thêm 'r'."
+          },
+          {
+            "question": "Life in the city centre is ___ (expensive) than in the suburbs.",
+            "options": ["expensiver", "more expensive", "most expensive"],
+            "answer": "more expensive",
+            "hint": "Tính từ dài 'expensive' dùng 'more expensive than'."
+          },
+          {
+            "question": "Weekend markets are ___ (noisy) than weekday mornings.",
+            "options": ["noisier", "more noisy", "noisy"],
+            "answer": "noisier",
+            "hint": "Tính từ 2 âm tiết tận cùng là 'y' đổi thành 'ier'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["This", "street", "is", "wider", "than", "that", "lane"],
+            "correct": "This street is wider than that lane"
+          },
+          {
+            "words": ["The", "suburb", "is", "more", "peaceful", "now"],
+            "correct": "The suburb is more peaceful now"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice asking for and giving clear street directions.",
+        "usefulExpressions": [
+          "Could you tell me the way to the post office?",
+          "Walk past the cinema and cross the street.",
+          "The bank is on your right, next to the square."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "How do I get from your house to the nearest market?",
+            "expectedKeywords": ["go", "straight", "turn", "left", "right", "past", "street"]
+          },
+          {
+            "teacherPrompt": "Do you like living in a quiet suburb or a busy city?",
+            "expectedKeywords": ["quiet", "suburb", "busy", "city", "like", "peaceful", "convenient"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read Khang's blog about his suburb near Da Nang.",
+        "readingPassage": "Khang lives in a green suburb of Da Nang. He loves it because there are many parks, sandy beaches, and fresh seafood restaurants. The streets are wider and cleaner than before, though the area is getting busier in summer.",
+        "readingQuiz": [
+          {
+            "question": "Where does Khang live?",
+            "options": ["In a suburb of Da Nang", "In central Ha Noi", "On a mountain"],
+            "answer": "In a suburb of Da Nang"
+          },
+          {
+            "question": "What food is fresh in Khang's neighbourhood?",
+            "options": ["Seafood", "Fast food", "Cakes"],
+            "answer": "Seafood"
+          },
+          {
+            "question": "When does the area get busier?",
+            "options": ["In winter", "In summer", "On Mondays"],
+            "answer": "In summer"
+          }
+        ],
+        "speakingPrompt": "Compare your neighbourhood with a big city in 2 sentences (Example: My area is quieter than the city centre. It has fresher air)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Vy talking about her neighbourhood, then write a short paragraph about yours.",
+        "listeningScript": "I live in the suburbs of Ho Chi Minh City. My neighbourhood is convenient with a big market, two schools, and a sunny park. Some small alleys are narrow, yet the neighbours are kind and helpful.",
+        "listeningQuiz": [
+          {
+            "question": "Where is Vy's neighbourhood?",
+            "options": ["Suburbs of Ho Chi Minh City", "Old town of Hoi An", "Near a harbour"],
+            "answer": "Suburbs of Ho Chi Minh City"
+          },
+          {
+            "question": "How many schools are in Vy's neighbourhood?",
+            "options": ["One school", "Two schools", "Four schools"],
+            "answer": "Two schools"
+          },
+          {
+            "question": "What are some small alleys like?",
+            "options": ["Very wide", "Narrow", "Empty"],
+            "answer": "Narrow"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about your neighbourhood (location, places nearby, likes and dislikes).",
+          "requiredKeywords": ["neighbourhood", "park", "street", "than"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 4! Answer 5 quick questions to earn your Unit 4 Badge!",
+        "finalQuiz": [
+          {
+            "question": "Visitors enjoy paintings and statues inside the ___.",
+            "options": ["art gallery", "railway station", "bus stop"],
+            "answer": "art gallery"
+          },
+          {
+            "question": "Which word has the long /i:/ sound?",
+            "options": ["busy", "historic", "cheap"],
+            "answer": "cheap"
+          },
+          {
+            "question": "The park is ___ than the crowded main road.",
+            "options": ["more peaceful", "peacefuler", "peaceful"],
+            "answer": "more peaceful"
+          },
+          {
+            "question": "Go straight, then ___ left at the traffic lights.",
+            "options": ["turn", "past", "cross"],
+            "answer": "turn"
+          },
+          {
+            "question": "Small alleyways are often ___ than main avenues.",
+            "options": ["narrower", "more narrow", "narrow"],
+            "answer": "narrower"
+          }
+        ],
+        "projectTitle": "Neighbourhood Map Badge",
+        "projectTask": "Guide a visitor to 3 places near your home to unlock the Unit 4 Golden Star!"
+      }
     }
   ]
 }
