@@ -4,37 +4,90 @@
   "lessons": [
     {
       "lessonNumber": 1,
-      "title": "Unit 1: In the school playground",
-      "background": "bg_unit1.png",
+      "title": "Unit 1: Red Desk Friends",
+      "background": "bg_unit6.png",
       "sentences": [
-         {
+        {
           "id": "g1_l1_s1",
-          "english": "B, B, B.",
-          "image": "b.png"
-        }, 
+          "english": "E, E, E.",
+          "image": "e.png"
+        },
         {
           "id": "g1_l1_s2",
-          "english": "Book",
-          "image": "book.png"
+          "english": "Bell.",
+          "image": "bell.png"
         },
         {
           "id": "g1_l1_s3",
-          "english": "Bike",
-          "image": "bike.png"
+          "english": "Pen.",
+          "image": "pen.png"
         },
         {
           "id": "g1_l1_s4",
-          "english": "Ball",
-          "image": "ball.png"
+          "english": "Pencil.",
+          "image": "pencil.png"
         },
         {
           "id": "g1_l1_s5",
-          "english": "Hi, I'm Tom.",
-          "image": "tom.png"
+          "english": "Red.",
+          "image": "red.png"
         },
         {
           "id": "g1_l1_s6",
-          "english": "Bye, Tom.",
+          "english": "Linh sees a red bell.",
+          "image": "bell.png"
+        },
+        {
+          "id": "g1_l1_s7",
+          "english": "Khoa holds a red pen.",
+          "image": "pen.png"
+        },
+        {
+          "id": "g1_l1_s8",
+          "english": "Maya draws with a red pencil.",
+          "image": "pencil.png"
+        }
+      ],
+      "vocabulary": [
+        "Bell",
+        "Pen",
+        "Pencil",
+        "Red"
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Unit 2: Sunny Recess Fun",
+      "background": "bg_unit1.png",
+      "sentences": [
+        {
+          "id": "g1_l2_s1",
+          "english": "B, B, B.",
+          "image": "b.png"
+        },
+        {
+          "id": "g1_l2_s2",
+          "english": "Book.",
+          "image": "book.png"
+        },
+        {
+          "id": "g1_l2_s3",
+          "english": "Bike.",
+          "image": "bike.png"
+        },
+        {
+          "id": "g1_l2_s4",
+          "english": "Ball.",
+          "image": "ball.png"
+        },
+        {
+          "id": "g1_l2_s5",
+          "english": "Hello, I'm Ben.",
+          "image": "tom.png"
+        },
+        {
+          "id": "g1_l2_s6",
+          "english": "See you, Ben!",
           "image": "tom.png"
         }
       ],
@@ -42,57 +95,57 @@
         "Ball",
         "Bike",
         "Book",
-        "Tom"
+        "Ben"
       ]
     },
     {
-      "lessonNumber": 2,
-      "title": "Unit 2: In the dining room",
+      "lessonNumber": 3,
+      "title": "Topic 3: Cozy Kitchen Time",
       "background": "bg_unit2.png",
       "sentences": [
-         {
-          "id": "g1_l2_s1",
+        {
+          "id": "g1_l3_s1",
           "english": "C, C, C.",
           "image": "c.png"
         },
         {
-          "id": "g1_l2_s2",
+          "id": "g1_l3_s2",
           "english": "Cat.",
           "image": "cat.png"
         },
         {
-          "id": "g1_l2_s3",
+          "id": "g1_l3_s3",
           "english": "Cake.",
           "image": "cake.png"
         },
         {
-          "id": "g1_l2_s4",
+          "id": "g1_l3_s4",
           "english": "Car.",
           "image": "car.png"
         },
         {
-          "id": "g1_l2_s5",
+          "id": "g1_l3_s5",
           "english": "Cup.",
           "image": "cup.png"
         },
         {
-          "id": "g1_l2_s6",
-          "english": "I have a cat.",
+          "id": "g1_l3_s6",
+          "english": "Linh pets a small cat.",
           "image": "cat.png"
         },
         {
-          "id": "g1_l2_s7",
-          "english": "I have a cake.",
+          "id": "g1_l3_s7",
+          "english": "Khoa shares a sweet cake.",
           "image": "cake.png"
         },
         {
-          "id": "g1_l2_s8",
-          "english": "I have a car.",
+          "id": "g1_l3_s8",
+          "english": "Ben rolls a toy car.",
           "image": "car.png"
         },
         {
-          "id": "g1_l2_s9",
-          "english": "I have a cup.",
+          "id": "g1_l3_s9",
+          "english": "Maya lifts a warm cup.",
           "image": "cup.png"
         }
       ],
@@ -104,280 +157,111 @@
       ]
     },
     {
-      "lessonNumber": 3,
-      "title": "Unit 3: At the street market",
+      "lessonNumber": 4,
+      "title": "Topic 4: Morning Walk Items",
       "background": "bg_unit3.png",
       "sentences": [
         {
-          "id": "g1_l3_s1",
+          "id": "g1_l4_s1",
           "english": "A, A, A.",
           "image": "a.png"
         },
         {
-          "id": "g1_l3_s1",
+          "id": "g1_l4_s2",
           "english": "Apple.",
           "image": "apple.png"
         },
         {
-          "id": "g1_l3_s2",
+          "id": "g1_l4_s3",
           "english": "Bag.",
           "image": "bag.png"
         },
         {
-          "id": "g1_l3_s3",
-          "english": "sandals.",
+          "id": "g1_l4_s4",
+          "english": "Sandals.",
           "image": "sandals.png"
         },
         {
-          "id": "g1_l3_s4",
+          "id": "g1_l4_s5",
           "english": "Hat.",
           "image": "hat.png"
         },
         {
-          "id": "g1_l3_s5",
-          "english": "This is my apple.",
+          "id": "g1_l4_s6",
+          "english": "Maya packs a crisp apple.",
           "image": "apple.png"
         },
         {
-          "id": "g1_l3_s6",
-          "english": "This is my bag.",
+          "id": "g1_l4_s7",
+          "english": "Khoa carries a blue bag.",
           "image": "bag.png"
         },
         {
-          "id": "g1_l3_s7",
-          "english": "This is my sandals.",
+          "id": "g1_l4_s8",
+          "english": "Linh wears soft sandals.",
           "image": "sandals.png"
         },
         {
-          "id": "g1_l3_s8",
-          "english": "This is my hat.",
+          "id": "g1_l4_s9",
+          "english": "Ben puts on a sun hat.",
           "image": "hat.png"
         }
       ],
       "vocabulary": [
         "Apple",
         "Bag",
-        "sandals",
+        "Sandals",
         "Hat"
       ]
     },
     {
-      "lessonNumber": 4,
-      "title": "Unit 4: In the bedroom",
-      "background": "bg_unit4.png",
-      "sentences": [
-        {
-          "id": "g1_l4_s1",
-          "english": "D, D, D.",
-          "image": "d.png"
-        },
-        {
-          "id": "g1_l4_s1",
-          "english": "Desk.",
-          "image": "desk.png"
-        },
-        {
-          "id": "g1_l4_s2",
-          "english": "Dog.",
-          "image": "dog.png"
-        },
-        {
-          "id": "g1_l4_s3",
-          "english": "Door.",
-          "image": "door.png"
-        },
-        {
-          "id": "g1_l4_s4",
-          "english": "Duck.",
-          "image": "duck.png"
-        },
-        {
-          "id": "g1_l4_s5",
-          "english": "This is a desk.",
-          "image": "desk.png"
-        },
-        {
-          "id": "g1_l4_s6",
-          "english": "This is a dog.",
-          "image": "dog.png"
-        },
-        {
-          "id": "g1_l4_s7",
-          "english": "This is a door.",
-          "image": "door.png"
-        },
-        {
-          "id": "g1_l4_s8",
-          "english": "This is a duck.",
-          "image": "duck.png"
-        }
-      ],
-      "vocabulary": [
-        "Desk",
-        "Dog",
-        "Door",
-        "Duck"
-      ]
-    },
-        {
       "lessonNumber": 5,
-      "title": "Unit 5: At the fish and chip shop",
-      "background": "bg_unit5.png",
+      "title": "Topic 5: Green Yard Morning",
+      "background": "bg_unit7.png",
       "sentences": [
         {
           "id": "g1_l5_s1",
-          "english": "I, I, I..",
-          "image": "i.png"
-        },
-        {
-          "id": "g1_l5_s1",
-          "english": "Chicken.",
-          "image": "chicken.png"
-        },
-        {
-          "id": "g1_l5_s2",
-          "english": "Chips.",
-          "image": "chips.png"
-        },
-        {
-          "id": "g1_l5_s3",
-          "english": "Fish.",
-          "image": "fish.png"
-        },
-        {
-          "id": "g1_l5_s4",
-          "english": "Milk.",
-          "image": "milk.png"
-        },
-        {
-          "id": "g1_l5_s5",
-          "english": "I like chicken.",
-          "image": "chicken.png"
-        },
-        {
-          "id": "g1_l5_s6",
-          "english": "I like chips.",
-          "image": "chips.png"
-        },
-        {
-          "id": "g1_l5_s7",
-          "english": "I like fish.",
-          "image": "fish.png"
-        },
-        {
-          "id": "g1_l5_s8",
-          "english": "I like milk.",
-          "image": "milk.png"
-        }
-      ],
-      "vocabulary": [
-        "Chicken",
-        "Chips",
-        "Fish",
-        "Milk"
-      ]
-    },
-         {
-      "lessonNumber": 6,
-      "title": "Unit 6: In the classroom",
-           "background": "bg_unit6.png",
-      "sentences": [
-         {
-          "id": "g1_l6_s1",
-          "english": "E, E, E.",
-          "image": "e.png"
-        },
-        {
-          "id": "g1_l6_s1",
-          "english": "Bell.",
-          "image": "bell.png"
-        },
-        {
-          "id": "g1_l6_s2",
-          "english": "Pen.",
-          "image": "pen.png"
-        },
-        {
-          "id": "g1_l6_s3",
-          "english": "Pencil.",
-          "image": "pencil.png"
-        },
-        {
-          "id": "g1_l6_s4",
-          "english": "Red.",
-          "image": "red.png"
-        },
-        {
-          "id": "g1_l6_s5",
-          "english": "It's a red bell.",
-          "image": "bell.png"
-        },
-        {
-          "id": "g1_l6_s6",
-          "english": "It's a red pen.",
-          "image": "pen.png"
-        },
-        {
-          "id": "g1_l6_s7",
-          "english": "It's a red pencil.",
-          "image": "pencil.png"
-        }
-      ],
-      "vocabulary": [
-        "Bell",
-        "Pen",
-        "Pencil",
-        "Red"
-      ]
-    },
-        {
-      "lessonNumber": 7,
-      "title": "Unit 7: In the garden",
-          "background": "bg_unit7.png",
-      "sentences": [
-        {
-          "id": "g1_l7_s1",
           "english": "G, G, G.",
           "image": "g.png"
         },
         {
-          "id": "g1_l7_s1",
+          "id": "g1_l5_s2",
           "english": "Garden.",
           "image": "garden.png"
         },
         {
-          "id": "g1_l7_s2",
+          "id": "g1_l5_s3",
           "english": "Gate.",
           "image": "gate.png"
         },
         {
-          "id": "g1_l7_s3",
+          "id": "g1_l5_s4",
           "english": "Girl.",
           "image": "girl.png"
         },
         {
-          "id": "g1_l7_s4",
+          "id": "g1_l5_s5",
           "english": "Goat.",
           "image": "goat.png"
         },
         {
-          "id": "g1_l7_s5",
-          "english": "There's a garden.",
+          "id": "g1_l5_s6",
+          "english": "Linh waters a green garden.",
           "image": "garden.png"
         },
         {
-          "id": "g1_l7_s6",
-          "english": "There's a gate.",
+          "id": "g1_l5_s7",
+          "english": "Khoa opens the wooden gate.",
           "image": "gate.png"
         },
         {
-          "id": "g1_l7_s7",
-          "english": "There's a girl.",
+          "id": "g1_l5_s8",
+          "english": "Maya greets a smiling girl.",
           "image": "girl.png"
         },
         {
-          "id": "g1_l7_s8",
-          "english": "There's a goat.",
+          "id": "g1_l5_s9",
+          "english": "Ben feeds a white goat.",
           "image": "goat.png"
         }
       ],
@@ -388,10 +272,126 @@
         "Goat"
       ]
     },
+    {
+      "lessonNumber": 6,
+      "title": "Topic 6: Sunny Room Corner",
+      "background": "bg_unit4.png",
+      "sentences": [
         {
+          "id": "g1_l6_s1",
+          "english": "D, D, D.",
+          "image": "d.png"
+        },
+        {
+          "id": "g1_l6_s2",
+          "english": "Desk.",
+          "image": "desk.png"
+        },
+        {
+          "id": "g1_l6_s3",
+          "english": "Dog.",
+          "image": "dog.png"
+        },
+        {
+          "id": "g1_l6_s4",
+          "english": "Door.",
+          "image": "door.png"
+        },
+        {
+          "id": "g1_l6_s5",
+          "english": "Duck.",
+          "image": "duck.png"
+        },
+        {
+          "id": "g1_l6_s6",
+          "english": "Khoa wipes the tidy desk.",
+          "image": "desk.png"
+        },
+        {
+          "id": "g1_l6_s7",
+          "english": "Ben plays with a happy dog.",
+          "image": "dog.png"
+        },
+        {
+          "id": "g1_l6_s8",
+          "english": "Linh shuts the blue door.",
+          "image": "door.png"
+        },
+        {
+          "id": "g1_l6_s9",
+          "english": "Maya spots a yellow duck.",
+          "image": "duck.png"
+        }
+      ],
+      "vocabulary": [
+        "Desk",
+        "Dog",
+        "Door",
+        "Duck"
+      ]
+    },
+    {
+      "lessonNumber": 7,
+      "title": "Topic 7: Tasty Lunch Table",
+      "background": "bg_unit5.png",
+      "sentences": [
+        {
+          "id": "g1_l7_s1",
+          "english": "I, I, I.",
+          "image": "i.png"
+        },
+        {
+          "id": "g1_l7_s2",
+          "english": "Chicken.",
+          "image": "chicken.png"
+        },
+        {
+          "id": "g1_l7_s3",
+          "english": "Chips.",
+          "image": "chips.png"
+        },
+        {
+          "id": "g1_l7_s4",
+          "english": "Fish.",
+          "image": "fish.png"
+        },
+        {
+          "id": "g1_l7_s5",
+          "english": "Milk.",
+          "image": "milk.png"
+        },
+        {
+          "id": "g1_l7_s6",
+          "english": "Ben picks warm chicken.",
+          "image": "chicken.png"
+        },
+        {
+          "id": "g1_l7_s7",
+          "english": "Maya crunches golden chips.",
+          "image": "chips.png"
+        },
+        {
+          "id": "g1_l7_s8",
+          "english": "Khoa tries grilled fish.",
+          "image": "fish.png"
+        },
+        {
+          "id": "g1_l7_s9",
+          "english": "Linh sips fresh milk.",
+          "image": "milk.png"
+        }
+      ],
+      "vocabulary": [
+        "Chicken",
+        "Chips",
+        "Fish",
+        "Milk"
+      ]
+    },
+    {
       "lessonNumber": 8,
-      "title": "Unit 8: In the park",
-          "background": "bg_unit8.png",
+      "title": "Topic 8: Happy Park Parade",
+      "background": "bg_unit8.png",
       "sentences": [
         {
           "id": "g1_l8_s1",
@@ -399,39 +399,44 @@
           "image": "h.png"
         },
         {
-          "id": "g1_l8_s1",
+          "id": "g1_l8_s2",
           "english": "Hair.",
           "image": "hair.png"
         },
         {
-          "id": "g1_l8_s2",
+          "id": "g1_l8_s3",
           "english": "Hand.",
           "image": "hand.png"
         },
         {
-          "id": "g1_l8_s3",
+          "id": "g1_l8_s4",
           "english": "Head.",
           "image": "head.png"
         },
         {
-          "id": "g1_l8_s4",
+          "id": "g1_l8_s5",
           "english": "Horse.",
           "image": "horse.png"
         },
         {
-          "id": "g1_l8_s5",
-          "english": "Touch your hair.",
+          "id": "g1_l8_s6",
+          "english": "Maya brushes neat hair.",
           "image": "hair.png"
         },
         {
-          "id": "g1_l8_s6",
-          "english": "Touch your hand.",
+          "id": "g1_l8_s7",
+          "english": "Ben waves one hand.",
           "image": "hand.png"
         },
         {
-          "id": "g1_l8_s7",
-          "english": "Touch your head.",
+          "id": "g1_l8_s8",
+          "english": "Linh nods her head.",
           "image": "head.png"
+        },
+        {
+          "id": "g1_l8_s9",
+          "english": "Khoa watches a brown horse.",
+          "image": "horse.png"
         }
       ],
       "vocabulary": [
@@ -441,112 +446,54 @@
         "Horse"
       ]
     },
-        {
+    {
       "lessonNumber": 9,
-      "title": "Unit 9: In the shop",
-          "background": "bg_unit9.png",
+      "title": "Topic 9: Sweet Fruit Market",
+      "background": "bg_unit10.png",
       "sentences": [
         {
           "id": "g1_l9_s1",
-          "english": "O, O, O.",
-          "image": "O.png"
-        },
-        {
-          "id": "g1_l9_s1",
-          "english": "Clocks.",
-          "image": "clocks.png"
-        },
-        {
-          "id": "g1_l9_s2",
-          "english": "Locks.",
-          "image": "locks.png"
-        },
-        {
-          "id": "g1_l9_s3",
-          "english": "Mops.",
-          "image": "mops.png"
-        },
-        {
-          "id": "g1_l9_s4",
-          "english": "Pots.",
-          "image": "pots.png"
-        },
-        {
-          "id": "g1_l9_s5",
-          "english": "How many clocks?",
-          "image": "clocks.png"
-        },
-        {
-          "id": "g1_l9_s6",
-          "english": "How many locks?",
-          "image": "locks.png"
-        },
-        {
-          "id": "g1_l9_s7",
-          "english": "How many mops?",
-          "image": "mops.png"
-        },
-        {
-          "id": "g1_l9_s8",
-          "english": "How many pots?",
-          "image": "pots.png"
-        }
-      ],
-      "vocabulary": [
-        "Clocks",
-        "Locks",
-        "Mops",
-        "Pots"
-      ]
-    },
-        {
-      "lessonNumber": 10,
-      "title": "Unit 10: At the zoo",
-          "background": "bg_unit10.png",
-      "sentences": [
-        {
-          "id": "g1_l10_s1",
           "english": "M, M, M.",
           "image": "m.png"
         },
         {
-          "id": "g1_l10_s1",
+          "id": "g1_l9_s2",
           "english": "Mango.",
           "image": "mango.png"
         },
         {
-          "id": "g1_l10_s2",
+          "id": "g1_l9_s3",
           "english": "Monkey.",
           "image": "monkey.png"
         },
         {
-          "id": "g1_l10_s3",
+          "id": "g1_l9_s4",
           "english": "Mother.",
           "image": "mother.png"
         },
         {
-          "id": "g1_l10_s4",
+          "id": "g1_l9_s5",
           "english": "Mouse.",
           "image": "mouse.png"
         },
         {
-          "id": "g1_l10_s5",
-          "english": "That's a mango.",
+          "id": "g1_l9_s6",
+          "english": "Maya slices a ripe mango.",
           "image": "mango.png"
         },
         {
-          "id": "g1_l10_s6",
-          "english": "That's a monkey.",
+          "id": "g1_l9_s7",
+          "english": "Ben spots a playful monkey.",
           "image": "monkey.png"
         },
         {
-          "id": "g1_l10_s7",
-          "english": "That's my mother.",
+          "id": "g1_l9_s8",
+          "english": "Linh hugs her kind mother.",
           "image": "mother.png"
         },
         {
-          "id": "g1_l10_s8",
-          "english": "That's a mouse.",
+          "id": "g1_l9_s9",
+          "english": "Khoa draws a tiny mouse.",
           "image": "mouse.png"
         }
       ],
@@ -557,54 +504,170 @@
         "Mouse"
       ]
     },
+    {
+      "lessonNumber": 10,
+      "title": "Topic 10: Tidy Shelf Shop",
+      "background": "bg_unit9.png",
+      "sentences": [
         {
+          "id": "g1_l10_s1",
+          "english": "O, O, O.",
+          "image": "o.png"
+        },
+        {
+          "id": "g1_l10_s2",
+          "english": "Clocks.",
+          "image": "clocks.png"
+        },
+        {
+          "id": "g1_l10_s3",
+          "english": "Locks.",
+          "image": "locks.png"
+        },
+        {
+          "id": "g1_l10_s4",
+          "english": "Mops.",
+          "image": "mops.png"
+        },
+        {
+          "id": "g1_l10_s5",
+          "english": "Pots.",
+          "image": "pots.png"
+        },
+        {
+          "id": "g1_l10_s6",
+          "english": "Khoa checks two round clocks.",
+          "image": "clocks.png"
+        },
+        {
+          "id": "g1_l10_s7",
+          "english": "Ben counts three brass locks.",
+          "image": "locks.png"
+        },
+        {
+          "id": "g1_l10_s8",
+          "english": "Linh stacks four clean mops.",
+          "image": "mops.png"
+        },
+        {
+          "id": "g1_l10_s9",
+          "english": "Maya waters five clay pots.",
+          "image": "pots.png"
+        }
+      ],
+      "vocabulary": [
+        "Clocks",
+        "Locks",
+        "Mops",
+        "Pots"
+      ]
+    },
+    {
       "lessonNumber": 11,
-      "title": "Unit 11: At the bus stop",
-          "background": "bg_unit11.png",
+      "title": "Topic 11: Breezy Water Shore",
+      "background": "bg_unit12.png",
       "sentences": [
         {
           "id": "g1_l11_s1",
+          "english": "L, L, L.",
+          "image": "l.png"
+        },
+        {
+          "id": "g1_l11_s2",
+          "english": "Lake.",
+          "image": "lake.png"
+        },
+        {
+          "id": "g1_l11_s3",
+          "english": "Leaf.",
+          "image": "leaf.png"
+        },
+        {
+          "id": "g1_l11_s4",
+          "english": "Lemons.",
+          "image": "lemons.png"
+        },
+        {
+          "id": "g1_l11_s5",
+          "english": "Maya.",
+          "image": "lucy.png"
+        },
+        {
+          "id": "g1_l11_s6",
+          "english": "Khoa views the calm lake.",
+          "image": "lake.png"
+        },
+        {
+          "id": "g1_l11_s7",
+          "english": "Linh catches a green leaf.",
+          "image": "leaf.png"
+        },
+        {
+          "id": "g1_l11_s8",
+          "english": "Ben squeezes fresh lemons.",
+          "image": "lemons.png"
+        },
+        {
+          "id": "g1_l11_s9",
+          "english": "Maya smiles by the water.",
+          "image": "lucy.png"
+        }
+      ],
+      "vocabulary": [
+        "Lake",
+        "Leaf",
+        "Lemons",
+        "Maya"
+      ]
+    },
+    {
+      "lessonNumber": 12,
+      "title": "Topic 12: Bright Morning Ride",
+      "background": "bg_unit11.png",
+      "sentences": [
+        {
+          "id": "g1_l12_s1",
           "english": "U, U, U.",
           "image": "u.png"
         },
         {
-          "id": "g1_l11_s1",
+          "id": "g1_l12_s2",
           "english": "Bus.",
           "image": "bus.png"
         },
         {
-          "id": "g1_l11_s2",
+          "id": "g1_l12_s3",
           "english": "Running.",
           "image": "running.png"
         },
         {
-          "id": "g1_l11_s3",
+          "id": "g1_l12_s4",
           "english": "Sun.",
           "image": "sun.png"
         },
         {
-          "id": "g1_l11_s4",
+          "id": "g1_l12_s5",
           "english": "Truck.",
           "image": "truck.png"
         },
         {
-          "id": "g1_l11_s5",
-          "english": "He's running.",
-          "image": "running.png"
-        },
-        {
-          "id": "g1_l11_s6",
-          "english": "She's running.",
-          "image": "running_girl.png"
-        },
-        {
-          "id": "g1_l11_s7",
-          "english": "Look at the bus.",
+          "id": "g1_l12_s6",
+          "english": "Linh waves at the yellow bus.",
           "image": "bus.png"
         },
         {
-          "id": "g1_l11_s8",
-          "english": "Look at the truck.",
+          "id": "g1_l12_s7",
+          "english": "Khoa enjoys running fast.",
+          "image": "running.png"
+        },
+        {
+          "id": "g1_l12_s8",
+          "english": "Maya greets the warm sun.",
+          "image": "sun.png"
+        },
+        {
+          "id": "g1_l12_s9",
+          "english": "Ben sees a big truck.",
           "image": "truck.png"
         }
       ],
@@ -616,169 +679,53 @@
       ]
     },
     {
-      "lessonNumber": 12,
-      "title": "Unit 12: At the lake",
-      "background": "bg_unit12.png",
-      "sentences": [
-        {
-          "id": "g1_l12_s1",
-          "english": "L, L, L.",
-          "image": "l.png"
-        },
-        {
-          "id": "g1_l12_s1",
-          "english": "Lake.",
-          "image": "lake.png"
-        },
-        {
-          "id": "g1_l12_s2",
-          "english": "Leaf.",
-          "image": "leaf.png"
-        },
-        {
-          "id": "g1_l12_s3",
-          "english": "Lemons.",
-          "image": "lemons.png"
-        },
-        {
-          "id": "g1_l12_s4",
-          "english": "Lucy.",
-          "image": "lucy.png"
-        },
-        {
-          "id": "g1_l12_s5",
-          "english": "Look at Lucy.",
-          "image": "lucy.png"
-        },
-        {
-          "id": "g1_l12_s6",
-          "english": "Look at the lake.",
-          "image": "lake.png"
-        },
-        {
-          "id": "g1_l12_s7",
-          "english": "Look at the leaf.",
-          "image": "leaf.png"
-        },
-        {
-          "id": "g1_l12_s8",
-          "english": "Look at the lemons.",
-          "image": "lemons.png"
-        }
-      ],
-      "vocabulary": [
-        "Lake",
-        "Leaf",
-        "Lemons",
-        "Lucy"
-      ]
-    },
-        {
       "lessonNumber": 13,
-      "title": "Unit 13: In the school canteen",
-      "background": "bg_unit13.png",
-      "sentences": [
-        {
-          "id": "g1_l13_s1",
-          "english": "N, N, N.",
-          "image": "n.png"
-        },
-        {
-          "id": "g1_l13_s1",
-          "english": "Noodles.",
-          "image": "noodles.png"
-        },
-        {
-          "id": "g1_l13_s2",
-          "english": "Nuts.",
-          "image": "nuts.png"
-        },
-        {
-          "id": "g1_l13_s3",
-          "english": "Bananas.",
-          "image": "bananas.png"
-        },
-        {
-          "id": "g1_l13_s4",
-          "english": "Milk.",
-          "image": "milk.png"
-        },
-        {
-          "id": "g1_l13_s5",
-          "english": "She's having noodles.",
-          "image": "noodles.png"
-        },
-        {
-          "id": "g1_l13_s6",
-          "english": "He's having nuts.",
-          "image": "nuts.png"
-        },
-        {
-          "id": "g1_l13_s7",
-          "english": "I like bananas.",
-          "image": "bananas.png"
-        },
-        {
-          "id": "g1_l13_s8",
-          "english": "I like milk.",
-          "image": "milk.png"
-        }
-      ],
-      "vocabulary": [
-        "Noodles",
-        "Nuts",
-        "Bananas",
-        "Milk"
-      ]
-    },
-            {
-      "lessonNumber": 14,
-      "title": "Unit 14: In the toy shop",
+      "title": "Topic 13: Playful Toy Shelf",
       "background": "bg_unit14.png",
       "sentences": [
         {
-          "id": "g1_l14_s1",
+          "id": "g1_l13_s1",
           "english": "T, T, T.",
           "image": "t.png"
         },
         {
-          "id": "g1_l14_s1",
+          "id": "g1_l13_s2",
           "english": "Teddy bear.",
           "image": "teddy_bear.png"
         },
         {
-          "id": "g1_l14_s2",
+          "id": "g1_l13_s3",
           "english": "Tiger.",
           "image": "tiger.png"
         },
         {
-          "id": "g1_l14_s3",
+          "id": "g1_l13_s4",
           "english": "Top.",
           "image": "top.png"
         },
         {
-          "id": "g1_l14_s4",
+          "id": "g1_l13_s5",
           "english": "Turtle.",
           "image": "turtle.png"
         },
         {
-          "id": "g1_l14_s5",
-          "english": "I can see a teddy bear.",
+          "id": "g1_l13_s6",
+          "english": "Maya hugs a soft teddy bear.",
           "image": "teddy_bear.png"
         },
         {
-          "id": "g1_l14_s6",
-          "english": "I can see a tiger.",
+          "id": "g1_l13_s7",
+          "english": "Khoa paints a striped tiger.",
           "image": "tiger.png"
         },
         {
-          "id": "g1_l14_s7",
-          "english": "I can see a top.",
+          "id": "g1_l13_s8",
+          "english": "Ben spins a bright top.",
           "image": "top.png"
         },
         {
-          "id": "g1_l14_s8",
-          "english": "I can see a turtle.",
+          "id": "g1_l13_s9",
+          "english": "Linh watches a slow turtle.",
           "image": "turtle.png"
         }
       ],
@@ -789,54 +736,170 @@
         "Turtle"
       ]
     },
+    {
+      "lessonNumber": 14,
+      "title": "Topic 14: Snack Bar Break",
+      "background": "bg_unit13.png",
+      "sentences": [
         {
+          "id": "g1_l14_s1",
+          "english": "N, N, N.",
+          "image": "n.png"
+        },
+        {
+          "id": "g1_l14_s2",
+          "english": "Bananas.",
+          "image": "bananas.png"
+        },
+        {
+          "id": "g1_l14_s3",
+          "english": "Noodles.",
+          "image": "noodles.png"
+        },
+        {
+          "id": "g1_l14_s4",
+          "english": "Nuts.",
+          "image": "nuts.png"
+        },
+        {
+          "id": "g1_l14_s5",
+          "english": "Khoa.",
+          "image": "nick.png"
+        },
+        {
+          "id": "g1_l14_s6",
+          "english": "Linh peels sweet bananas.",
+          "image": "bananas.png"
+        },
+        {
+          "id": "g1_l14_s7",
+          "english": "Ben slurps hot noodles.",
+          "image": "noodles.png"
+        },
+        {
+          "id": "g1_l14_s8",
+          "english": "Maya packs crunchy nuts.",
+          "image": "nuts.png"
+        },
+        {
+          "id": "g1_l14_s9",
+          "english": "Khoa shares snacks with friends.",
+          "image": "nick.png"
+        }
+      ],
+      "vocabulary": [
+        "Bananas",
+        "Noodles",
+        "Nuts",
+        "Khoa"
+      ]
+    },
+    {
       "lessonNumber": 15,
-      "title": "Unit 15: At the football match",
-      "background": "bg_unit15.png",
+      "title": "Topic 15: Fresh Morning Window",
+      "background": "bg_unit16.png",
       "sentences": [
         {
           "id": "g1_l15_s1",
+          "english": "W, W, W.",
+          "image": "w.png"
+        },
+        {
+          "id": "g1_l15_s2",
+          "english": "Washing.",
+          "image": "washing.png"
+        },
+        {
+          "id": "g1_l15_s3",
+          "english": "Water.",
+          "image": "water.png"
+        },
+        {
+          "id": "g1_l15_s4",
+          "english": "Linh.",
+          "image": "wendy.png"
+        },
+        {
+          "id": "g1_l15_s5",
+          "english": "Window.",
+          "image": "window.png"
+        },
+        {
+          "id": "g1_l15_s6",
+          "english": "Ben is washing his hands.",
+          "image": "washing.png"
+        },
+        {
+          "id": "g1_l15_s7",
+          "english": "Maya pours cool water.",
+          "image": "water.png"
+        },
+        {
+          "id": "g1_l15_s8",
+          "english": "Linh waves hello outside.",
+          "image": "wendy.png"
+        },
+        {
+          "id": "g1_l15_s9",
+          "english": "Khoa opens the wide window.",
+          "image": "window.png"
+        }
+      ],
+      "vocabulary": [
+        "Washing",
+        "Water",
+        "Linh",
+        "Window"
+      ]
+    },
+    {
+      "lessonNumber": 16,
+      "title": "Topic 16: Family Field Play",
+      "background": "bg_unit15.png",
+      "sentences": [
+        {
+          "id": "g1_l16_s1",
           "english": "F, F, F.",
           "image": "f.png"
         },
         {
-          "id": "g1_l15_s1",
+          "id": "g1_l16_s2",
           "english": "Face.",
           "image": "face.png"
         },
         {
-          "id": "g1_l15_s2",
+          "id": "g1_l16_s3",
           "english": "Father.",
           "image": "father.png"
         },
         {
-          "id": "g1_l15_s3",
+          "id": "g1_l16_s4",
           "english": "Foot.",
           "image": "foot.png"
         },
         {
-          "id": "g1_l15_s4",
+          "id": "g1_l16_s5",
           "english": "Football.",
           "image": "football.png"
         },
         {
-          "id": "g1_l15_s5",
-          "english": "Point to your face.",
+          "id": "g1_l16_s6",
+          "english": "Maya washes her bright face.",
           "image": "face.png"
         },
         {
-          "id": "g1_l15_s6",
-          "english": "This is my father.",
+          "id": "g1_l16_s7",
+          "english": "Khoa cheers with his father.",
           "image": "father.png"
         },
         {
-          "id": "g1_l15_s7",
-          "english": "Point to your foot.",
+          "id": "g1_l16_s8",
+          "english": "Linh taps with one foot.",
           "image": "foot.png"
         },
         {
-          "id": "g1_l15_s8",
-          "english": "I have a football.",
+          "id": "g1_l16_s9",
+          "english": "Ben kicks a fast football.",
           "image": "football.png"
         }
       ],
@@ -846,71 +909,6 @@
         "Foot",
         "Football"
       ]
-    },
-        {
-      "lessonNumber": 16,
-      "title": "Unit 16: At home",
-      "background": "bg_unit16.png",
-      "sentences": [
-        {
-          "id": "g1_l16_s1",
-          "english": "W, W, W.",
-          "image": "w.png"
-        },
-        {
-          "id": "g1_l16_s1",
-          "english": "Washing.",
-          "image": "washing.png"
-        },
-        {
-          "id": "g1_l16_s2",
-          "english": "Water.",
-          "image": "water.png"
-        },
-        {
-          "id": "g1_l16_s3",
-          "english": "Wendy.",
-          "image": "wendy.png"
-        },
-        {
-          "id": "g1_l16_s4",
-          "english": "Window.",
-          "image": "window.png"
-        },
-        {
-          "id": "g1_l16_s5",
-          "english": "She is washing.",
-          "image": "washing.png"
-        },
-        {
-          "id": "g1_l16_s6",
-          "english": "I drink water.",
-          "image": "water.png"
-        },
-        {
-          "id": "g1_l16_s7",
-          "english": "Hi, I'm Wendy.",
-          "image": "wendy.png"
-        },
-        {
-          "id": "g1_l16_s8",
-          "english": "Look at the window.",
-          "image": "window.png"
-        }
-      ],
-      "vocabulary": [
-        "Washing",
-        "Water",
-        "Wendy",
-        "Window"
-      ]
-    }   
+    }
   ]
 }
-
-
-
-  
-
-
-
