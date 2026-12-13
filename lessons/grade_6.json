@@ -829,6 +829,420 @@
         "projectTitle": "Neighbourhood Map Badge",
         "projectTask": "Guide a visitor to 3 places near your home to unlock the Unit 4 Golden Star!"
       }
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Natural Wonders of Viet Nam",
+      "background": "bg_u5.png",
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 5: Natural Wonders of Viet Nam! Let's listen to Alice, Elena, and Nick planning a trip.",
+        "dialogue": [
+          {
+            "speaker": "Alice",
+            "english": "Look at these photos of Ha Long Bay! It has thousands of limestone islands.",
+            "image": "u5_s1_halong_bay.png"
+          },
+          {
+            "speaker": "Elena",
+            "english": "Ganh Da Dia in Phu Yen is amazing too. Its dark rocks look like plates.",
+            "image": "u5_s2_ganh_da_dia.png"
+          },
+          {
+            "speaker": "Nick",
+            "english": "If we visit a cave or mountain, we should bring a backpack and suncream.",
+            "image": "u5_s3_backpack.png"
+          }
+        ],
+        "keyWords": ["island", "cave", "mountain", "backpack", "suncream"],
+        "trueFalseQuestions": [
+          {
+            "question": "Ha Long Bay has thousands of limestone islands.",
+            "answer": true
+          },
+          {
+            "question": "Ganh Da Dia is a sandy desert in northern Viet Nam.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn nature words and travel items, plus practice the sounds /t/ and /d/.",
+        "vocabGroups": [
+          "landscapes: mountain, forest, valley, desert",
+          "water places: waterfall, bay, river, island",
+          "travel gear: backpack, compass, sleeping bag, plaster",
+          "sun protection: suncream, sun hat, sunglasses, water bottle"
+        ],
+        "pronunciationRule": "Âm /t/ bật hơi nhẹ, không rung cổ họng (mountain, desert, plaster). Âm /d/ rung dây thanh quản (island, wonder, guide).",
+        "matchingQuiz": [
+          {
+            "question": "Put on some ___ before walking on the sunny beach.",
+            "options": ["suncream", "plaster", "scissors"],
+            "answer": "suncream"
+          },
+          {
+            "question": "Put a small ___ on your finger if you get a cut.",
+            "options": ["compass", "plaster", "sleeping bag"],
+            "answer": "plaster"
+          },
+          {
+            "question": "Bring a warm ___ when camping overnight in the hills.",
+            "options": ["sleeping bag", "sun hat", "mirror"],
+            "answer": "sleeping bag"
+          }
+        ],
+        "pronunciationWords": ["mountain", "desert", "wonder", "guide"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn countable and uncountable nouns, plus 'must' and 'mustn't' for park rules.",
+        "grammarCards": [
+          "1. Danh từ đếm được & không đếm được: Đếm được có số nhiều (islands, rocks, backpacks); không đếm được không thêm s (water, sand, suncream).",
+          "2. Lượng từ: many / a few đi với danh từ đếm được số nhiều; much / a little đi với danh từ không đếm được; some / any dùng được cho cả hai.",
+          "3. Quy tắc với must / mustn't: S + must + V (phải làm) | S + mustn't + V (cấm làm, ví dụ: You mustn't drop litter)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "We only have ___ water left in our bottles.",
+            "options": ["a little", "a few", "many"],
+            "answer": "a little",
+            "hint": "'water' là danh từ không đếm được nên đi với 'a little'."
+          },
+          {
+            "question": "Visitors ___ drop litter inside the national park.",
+            "options": ["must", "mustn't", "are"],
+            "answer": "mustn't",
+            "hint": "Hành vi xả rác bị cấm trong vườn quốc gia nên dùng 'mustn't'."
+          },
+          {
+            "question": "How ___ islands are there in that bay?",
+            "options": ["much", "many", "little"],
+            "answer": "many",
+            "hint": "'islands' là danh từ đếm được số nhiều nên hỏi bằng 'How many'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["You", "must", "keep", "the", "beach", "clean"],
+            "correct": "You must keep the beach clean"
+          },
+          {
+            "words": ["Visitors", "mustn't", "pick", "wild", "flowers"],
+            "correct": "Visitors mustn't pick wild flowers"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice making and accepting travel appointments with 'Let's...' and 'Sure!'.",
+        "usefulExpressions": [
+          "It's very sunny today. You must wear a sun hat.",
+          "Let's meet at the tour bus gate at seven.",
+          "Sure! I will bring my backpack and camera."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Which natural wonder in Viet Nam do you want to visit?",
+            "expectedKeywords": ["want", "visit", "bay", "cave", "mountain", "island", "beach"]
+          },
+          {
+            "teacherPrompt": "What must you bring on a mountain hiking trip?",
+            "expectedKeywords": ["must", "bring", "water", "backpack", "hat", "compass", "shoes"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read a travel guide comparing Ha Long Bay in Quang Ninh and Mui Ne in Binh Thuan.",
+        "readingPassage": "Ha Long Bay in Quang Ninh is famous for emerald water and over 1,600 limestone islands with quiet caves. Further south, Mui Ne has golden sand dunes that look like a small desert. Visitors love watching the sunrise and flying kites on the windy beach.",
+        "readingQuiz": [
+          {
+            "question": "Where is Ha Long Bay located?",
+            "options": ["In Quang Ninh", "In Da Nang", "In Can Tho"],
+            "answer": "In Quang Ninh"
+          },
+          {
+            "question": "What do the golden sand dunes in Mui Ne look like?",
+            "options": ["A snowy forest", "A small desert", "A deep lake"],
+            "answer": "A small desert"
+          },
+          {
+            "question": "What do visitors enjoy doing on Mui Ne beach?",
+            "options": ["Flying kites", "Skating on ice", "Climbing tall towers"],
+            "answer": "Flying kites"
+          }
+        ],
+        "speakingPrompt": "Describe one natural place in 2 sentences (Example: Ha Long Bay has emerald water and many islands. Visitors must keep the bay clean)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to a guide introducing Phu Quoc Island, then write a short paragraph about a wonder you know.",
+        "listeningScript": "Phu Quoc is a beautiful island in southern Viet Nam. It has clean white beaches, green national forests, and calm blue sea. Travellers can go swimming, explore forest trails, and enjoy fresh seafood at the night market.",
+        "listeningQuiz": [
+          {
+            "question": "Where is Phu Quoc Island?",
+            "options": ["In southern Viet Nam", "In northern mountains", "In central highlands"],
+            "answer": "In southern Viet Nam"
+          },
+          {
+            "question": "What colour are the beaches on Phu Quoc?",
+            "options": ["Black", "White", "Purple"],
+            "answer": "White"
+          },
+          {
+            "question": "Where can travellers enjoy fresh seafood?",
+            "options": ["At the night market", "Inside a library", "At the airport"],
+            "answer": "At the night market"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about a natural wonder (name, location, scenery, what visitors must do).",
+          "requiredKeywords": ["island", "beautiful", "must", "clean"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 5! Answer 5 quick questions to earn your Unit 5 Badge!",
+        "finalQuiz": [
+          {
+            "question": "A dry place with lots of sand and very little rain is a ___.",
+            "options": ["desert", "waterfall", "forest"],
+            "answer": "desert"
+          },
+          {
+            "question": "Which word starts with the /t/ sound?",
+            "options": ["desert", "travel", "guide"],
+            "answer": "travel"
+          },
+          {
+            "question": "Bring ___ apples for our picnic snack.",
+            "options": ["a few", "a little", "much"],
+            "answer": "a few"
+          },
+          {
+            "question": "You ___ follow the guide inside the dark cave.",
+            "options": ["must", "mustn't", "doesn't"],
+            "answer": "must"
+          },
+          {
+            "question": "There isn't ___ sand inside my shoes now.",
+            "options": ["many", "any", "a few"],
+            "answer": "any"
+          }
+        ],
+        "projectTitle": "Nature Explorer Badge",
+        "projectTask": "Present 1 natural wonder of Viet Nam and 2 rules to protect it to unlock the Unit 5 Golden Star!"
+      }
+    },
+        {
+      "lessonNumber": 6,
+      "title": "Our Tet Holiday",
+      "background": "bg_u6.png",
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 6: Our Tet Holiday! Let's listen to Linda and Phong preparing for Lunar New Year.",
+        "dialogue": [
+          {
+            "speaker": "Linda",
+            "english": "Tet is coming soon! How does your family celebrate it, Phong?",
+            "image": "u6_s1_tet_market.png"
+          },
+          {
+            "speaker": "Phong",
+            "english": "We clean and decorate our house with peach blossoms and kumquat trees.",
+            "image": "u6_s2_decorate_home.png"
+          },
+          {
+            "speaker": "Linda",
+            "english": "That sounds joyful! Children also receive lucky money in red envelopes.",
+            "image": "u6_s3_lucky_money.png"
+          }
+        ],
+        "keyWords": ["celebrate", "decorate", "lucky money", "peach blossom", "gathering"],
+        "trueFalseQuestions": [
+          {
+            "question": "Phong's family decorates the house with peach blossoms and kumquat trees.",
+            "answer": true
+          },
+          {
+            "question": "Children get lucky money in black envelopes at Tet.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn Tet verbs and traditions, plus practice the sounds /s/ and /ʃ/.",
+        "vocabGroups": [
+          "home prep: clean the house, decorate rooms, hang lanterns, buy flowers",
+          "food & treats: make banh chung, cook special food, share sweets, drink tea",
+          "visits & wishes: visit relatives, make a wish, give lucky money, smile warmly",
+          "traditions: family gathering, fireworks, pagoda visit, calendar"
+        ],
+        "pronunciationRule": "Âm /s/ khép răng nhẹ, luồng hơi thẳng (spring, celebrate, sweet). Âm /ʃ/ tròn môi đẩy hơi (wish, shopping, special).",
+        "matchingQuiz": [
+          {
+            "question": "Before Tet, families ___ their homes with lanterns and flowers.",
+            "options": ["decorate", "break", "shout"],
+            "answer": "decorate"
+          },
+          {
+            "question": "At midnight on New Year's Eve, we close our eyes and ___ a wish.",
+            "options": ["make", "wash", "climb"],
+            "answer": "make"
+          },
+          {
+            "question": "During the holiday, people travel home to ___ their relatives.",
+            "options": ["visit", "forget", "throw"],
+            "answer": "visit"
+          }
+        ],
+        "pronunciationWords": ["spring", "celebrate", "wish", "shopping"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn 'should / shouldn't' for polite advice and 'some / any' for quantities.",
+        "grammarCards": [
+          "1. Lời khuyên với should / shouldn't: S + should + V (nên làm) | S + shouldn't + V (không nên làm).",
+          "2. Dùng 'some' trong câu khẳng định và lời mời lịch sự (Would you like some tea?).",
+          "3. Dùng 'any' trong câu phủ định và câu hỏi (We don't have any fireworks. Are there any sweets?)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Children ___ greet grandparents politely at Tet.",
+            "options": ["should", "shouldn't", "aren't"],
+            "answer": "should",
+            "hint": "Chào hỏi ông bà lễ phép là việc nên làm nên dùng 'should'."
+          },
+          {
+            "question": "You ___ eat too many sugary sweets before dinner.",
+            "options": ["should", "shouldn't", "must"],
+            "answer": "shouldn't",
+            "hint": "Ăn quá nhiều đồ ngọt trước bữa tối là việc không nên làm."
+          },
+          {
+            "question": "Would you like ___ warm jasmine tea?",
+            "options": ["some", "any", "many"],
+            "answer": "some",
+            "hint": "Lời mời lịch sự 'Would you like...?' dùng 'some'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["We", "should", "help", "our", "parents", "clean"],
+            "correct": "We should help our parents clean"
+          },
+          {
+            "words": ["You", "shouldn't", "break", "cups", "at", "Tet"],
+            "correct": "You shouldn't break cups at Tet"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice saying warm New Year wishes to family and friends!",
+        "usefulExpressions": [
+          "Happy New Year! I wish you good health and happiness.",
+          "Thank you! I wish you great success at school.",
+          "Have a joyful spring holiday with your family!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What should children do before Tet starts?",
+            "expectedKeywords": ["should", "clean", "decorate", "help", "house", "parents", "flowers"]
+          },
+          {
+            "teacherPrompt": "What New Year wish do you give your grandparents?",
+            "expectedKeywords": ["wish", "health", "happy", "happiness", "long", "life", "year"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read how Russ in America, Wu in China, and Mai in Viet Nam welcome the New Year.",
+        "readingPassage": "Around the world, families welcome the New Year with joy. In America, Russ watches bright fireworks at midnight with friends. In China, Wu enjoys colourful lion dances on the street. In Viet Nam, Mai gathers with relatives to eat banh chung and share warm wishes.",
+        "readingQuiz": [
+          {
+            "question": "What does Russ watch at midnight in America?",
+            "options": ["Bright fireworks", "Snowmen", "Boat races"],
+            "answer": "Bright fireworks"
+          },
+          {
+            "question": "What street show does Wu enjoy in China?",
+            "options": ["Puppet theatre", "Lion dances", "Bike parades"],
+            "answer": "Lion dances"
+          },
+          {
+            "question": "What traditional food does Mai eat with relatives?",
+            "options": ["Pizza", "Banh chung", "Noodle soup"],
+            "answer": "Banh chung"
+          }
+        ],
+        "speakingPrompt": "Say 2 sentences about what you should and shouldn't do at Tet (Example: I should visit my grandparents. I shouldn't stay up too late)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Nguyen talking about his Tet shopping trip, then write a short email to a penfriend.",
+        "listeningScript": "Yesterday I went shopping with my mother for Tet. We bought yellow apricot blossoms, green dong leaves, and some sweet ginger jam. We did not buy any balloons because we already have red paper lanterns at home.",
+        "listeningQuiz": [
+          {
+            "question": "Who did Nguyen go shopping with?",
+            "options": ["His mother", "His uncle", "His classmate"],
+            "answer": "His mother"
+          },
+          {
+            "question": "What flowers did they buy?",
+            "options": ["White roses", "Yellow apricot blossoms", "Blue lotuses"],
+            "answer": "Yellow apricot blossoms"
+          },
+          {
+            "question": "Why did they not buy any balloons?",
+            "options": ["They already have red lanterns", "The shop was closed", "Balloons were heavy"],
+            "answer": "They already have red lanterns"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words telling a friend what people should and shouldn't do at Tet.",
+          "requiredKeywords": ["Tet", "should", "shouldn't", "family"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 6! Answer 5 quick questions to earn your Unit 6 Badge!",
+        "finalQuiz": [
+          {
+            "question": "Relatives put lucky money inside bright red ___.",
+            "options": ["envelopes", "calendars", "notebooks"],
+            "answer": "envelopes"
+          },
+          {
+            "question": "Which word starts with the /ʃ/ sound?",
+            "options": ["spring", "special", "sweet"],
+            "answer": "special"
+          },
+          {
+            "question": "We ___ smile and speak kindly during New Year visits.",
+            "options": ["should", "shouldn't", "doesn't"],
+            "answer": "should"
+          },
+          {
+            "question": "Are there ___ kumquat trees in your front yard?",
+            "options": ["some", "any", "a little"],
+            "answer": "any"
+          },
+          {
+            "question": "Tet is a happy time for every family ___.",
+            "options": ["gathering", "homework", "traffic"],
+            "answer": "gathering"
+          }
+        ],
+        "projectTitle": "Spring Wishes Card Badge",
+        "projectTask": "Say 3 warm New Year wishes for family, teachers, and friends to unlock the Unit 6 Golden Star!"
+      }
     }
   ]
 }
