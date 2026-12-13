@@ -2152,6 +2152,436 @@
         "projectTitle": "Future Architect Badge",
         "projectTask": "Describe 3 smart appliances inside your future house to unlock the Unit 10 Golden Star!"
       }
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Our Greener World",
+      "background": "bg_u11.png",
+      "partImages": {
+        "2": ["u11_p2_3rs.png", "u11_p2_pronunciation.png"],
+        "3": ["u11_p3_first_conditional.png"],
+        "4": ["u11_p4_warnings.png"],
+        "5": ["u11_p5_swap_day.png", "u11_p5_pencil_case.png"],
+        "6": ["u11_p6_green_club.png"],
+        "7": ["u11_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 11: Our Greener World! Let's listen to Mi and Nick talking about reusable shopping bags.",
+        "dialogue": [
+          {
+            "speaker": "Mi",
+            "english": "Hi Nick! I am buying apples with this reusable cloth bag.",
+            "image": "u11_s1_cloth_bag.png"
+          },
+          {
+            "speaker": "Nick",
+            "english": "That's great! It is much greener than using thin plastic bags.",
+            "image": "u11_s2_no_plastic.png"
+          },
+          {
+            "speaker": "Mi",
+            "english": "If more students cycle to school, the air will be cleaner too.",
+            "image": "u11_s3_cycle_green.png"
+          }
+        ],
+        "keyWords": ["reusable", "plastic", "recycle", "reduce", "environment"],
+        "trueFalseQuestions": [
+          {
+            "question": "Mi uses a reusable cloth bag when buying apples.",
+            "answer": true
+          },
+          {
+            "question": "Mi says cycling makes the air dirtier.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn the 3Rs (reduce, reuse, recycle) and sentence rhythm.",
+        "vocabGroups": [
+          "reduce: rubbish, noise, electricity, water waste",
+          "reuse: glass bottles, cloth bags, gift boxes, envelopes",
+          "recycle: cans, newspapers, plastic tubs, cardboard",
+          "green habits: plant trees, turn off taps, cycle, sort waste"
+        ],
+        "pronunciationRule": "Nhấn trọng âm vào từ mang nghĩa chính (danh từ, động từ, tính từ) và đọc lướt nhẹ các từ chức năng (a, the, to, will).",
+        "matchingQuiz": [
+          {
+            "question": "Wash empty glass jars to ___ them for storing seeds.",
+            "options": ["reuse", "pollute", "throw"],
+            "answer": "reuse"
+          },
+          {
+            "question": "Turn off classroom lights at break time to ___ electricity.",
+            "options": ["reduce", "waste", "forget"],
+            "answer": "reduce"
+          },
+          {
+            "question": "Put flattened drink cans into the blue bin to ___ them.",
+            "options": ["recycle", "break", "hide"],
+            "answer": "recycle"
+          }
+        ],
+        "pronunciationWords": ["reduce", "reuse", "recycle", "plastic"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn articles (a, an, the) and the First Conditional.",
+        "grammarCards": [
+          "1. Mạo từ: 'a' trước phụ âm (a bottle), 'an' trước nguyên âm (an apple), 'the' cho vật đã xác định hoặc duy nhất (the Earth).",
+          "2. Câu điều kiện loại 1 (First Conditional): If + S + V(s/es), S + will / won't + V nguyên mẫu.",
+          "3. Ví dụ: If we plant more trees, the schoolyard will be greener."
+        ],
+        "verbQuiz": [
+          {
+            "question": "We should protect ___ Earth because it is our only home.",
+            "options": ["the", "a", "an"],
+            "answer": "the",
+            "hint": "'Earth' là hành tinh duy nhất nên luôn đi với mạo từ 'the'."
+          },
+          {
+            "question": "If Nam ___ (turn) off the tap, he will save clean water.",
+            "options": ["turns", "will turn", "turned"],
+            "answer": "turns",
+            "hint": "Mệnh đề chứa 'If' ở điều kiện loại 1 chia hiện tại đơn ('turns')."
+          },
+          {
+            "question": "If people drop rubbish in rivers, the water ___ clean.",
+            "options": ["won't be", "isn't", "wasn't"],
+            "answer": "won't be",
+            "hint": "Mệnh đề kết quả dùng 'will / won't + V nguyên mẫu' ('won't be')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["If", "we", "recycle", "cans", "parks", "will", "shine"],
+            "correct": "If we recycle cans parks will shine"
+          },
+          {
+            "words": ["Bring", "a", "reusable", "bottle", "to", "school"],
+            "correct": "Bring a reusable bottle to school"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice giving friendly warnings to protect the environment!",
+        "usefulExpressions": [
+          "Don't leave the water tap running!",
+          "If you do that, we will waste lots of water.",
+          "Thanks for reminding me! I'll turn it off now."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What do you reuse or recycle at home?",
+            "expectedKeywords": ["reuse", "recycle", "bottle", "bag", "paper", "can", "box"]
+          },
+          {
+            "teacherPrompt": "What will happen if students plant more trees at school?",
+            "expectedKeywords": ["will", "cooler", "greener", "cleaner", "air", "shade", "trees"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read tips from a teen green magazine on creative ways to reuse old things.",
+        "readingPassage": "Instead of throwing away old items, students can give them a second life. You can wrap schoolbooks with clean calendar paper and turn tin cans into bright pencil holders. At the end of each term, classes can swap uniforms and storybooks.",
+        "readingQuiz": [
+          {
+            "question": "What can students use to wrap schoolbooks?",
+            "options": ["Clean calendar paper", "Wet leaves", "Foil trays"],
+            "answer": "Clean calendar paper"
+          },
+          {
+            "question": "What can old tin cans become?",
+            "options": ["Bright pencil holders", "Rain boots", "Bicycles"],
+            "answer": "Bright pencil holders"
+          },
+          {
+            "question": "What can classes swap at the end of each term?",
+            "options": ["Uniforms and storybooks", "Lunch boxes", "Bus tickets"],
+            "answer": "Uniforms and storybooks"
+          }
+        ],
+        "speakingPrompt": "Share 2 green tips in 2 sentences (Example: We can reuse glass jars for pencils. If we swap old books, we will save paper)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Mi describing her school's 3Rs Club, then write 2 ideas to make your school greener.",
+        "listeningScript": "Our school started a 3Rs Club last autumn with thirty members. Every Friday afternoon, we place recycling bins in every hallway and water young trees behind the gym. Next month, we will hold a used book fair.",
+        "listeningQuiz": [
+          {
+            "question": "How many members are in the 3Rs Club?",
+            "options": ["Thirty members", "Ten members", "Ninety members"],
+            "answer": "Thirty members"
+          },
+          {
+            "question": "When do members water young trees behind the gym?",
+            "options": ["Every Friday afternoon", "Every Sunday night", "Once a year"],
+            "answer": "Every Friday afternoon"
+          },
+          {
+            "question": "What event will the club hold next month?",
+            "options": ["A used book fair", "A boat race", "A cooking contest"],
+            "answer": "A used book fair"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words with 2 ideas to make your school greener using 'If' and 'will'.",
+          "requiredKeywords": ["school", "If", "will", "recycle"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 11! Answer 5 quick questions to earn your Unit 11 Badge!",
+        "finalQuiz": [
+          {
+            "question": "Using fewer plastic bags helps ___ daily rubbish.",
+            "options": ["reduce", "increase", "paint"],
+            "answer": "reduce"
+          },
+          {
+            "question": "Take ___ reusable cloth bag when visiting the market.",
+            "options": ["a", "an", "some"],
+            "answer": "a"
+          },
+          {
+            "question": "If Lan ___ to school, she will stay healthy and save fuel.",
+            "options": ["cycles", "will cycle", "cycled"],
+            "answer": "cycles"
+          },
+          {
+            "question": "If we sort paper and cans, our town ___ cleaner.",
+            "options": ["will be", "was", "did"],
+            "answer": "will be"
+          },
+          {
+            "question": "Old envelopes can be ___ as scrap paper for Maths notes.",
+            "options": ["reused", "burned", "lost"],
+            "answer": "reused"
+          }
+        ],
+        "projectTitle": "Green Planet Hero Badge",
+        "projectTask": "Explain how to turn 1 used item into something useful in 3 sentences to unlock the Unit 11 Golden Star!"
+      }
+    },
+        {
+      "lessonNumber": 12,
+      "title": "Robots",
+      "background": "bg_u12.png",
+      "partImages": {
+        "2": ["u12_p2_tasks.png", "u12_p2_pronunciation.png"],
+        "3": ["u12_p3_superlatives.png"],
+        "4": ["u12_p4_agreement.png"],
+        "5": ["u12_p5_robot_show.png", "u12_p5_space_doctor.png"],
+        "6": ["u12_p6_helper_robot.png"],
+        "7": ["u12_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Unit 12: Robots! Let's listen to Nick, Phong, and Dr Adams at the International Robot Show.",
+        "dialogue": [
+          {
+            "speaker": "Nick",
+            "english": "Look at H8! It is the fastest home robot in this hall.",
+            "image": "u12_s1_robot_hall.png"
+          },
+          {
+            "speaker": "Dr Adams",
+            "english": "H8 can do the dishes, iron clothes, and guard the house at night.",
+            "image": "u12_s2_home_robot.png"
+          },
+          {
+            "speaker": "Phong",
+            "english": "It can even understand feelings and help children practise English!",
+            "image": "u12_s3_study_robot.png"
+          }
+        ],
+        "keyWords": ["guard", "iron", "feelings", "useful", "broken"],
+        "trueFalseQuestions": [
+          {
+            "question": "H8 can do the dishes, iron clothes, and guard the house.",
+            "answer": true
+          },
+          {
+            "question": "Phong says H8 cannot help children practise English.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn robot action verbs and falling tone in statements.",
+        "vocabGroups": [
+          "home chores: do the dishes, iron clothes, make the bed, tidy toys",
+          "care & safety: guard the house, understand feelings, pick fruit, water plants",
+          "heavy work: lift heavy boxes, repair broken machines, build bridges, move rocks",
+          "adjectives: useful, smart, fast, strong"
+        ],
+        "pronunciationRule": "Câu trần thuật kể sự thật thường hạ giọng nhẹ ở cuối câu (Robots can lift heavy boxes.↘).",
+        "matchingQuiz": [
+          {
+            "question": "Factory robots are strong enough to ___ heavy steel boxes.",
+            "options": ["lift", "whisper", "sleep"],
+            "answer": "lift"
+          },
+          {
+            "question": "A mechanic uses small tools to ___ a broken machine.",
+            "options": ["repair", "forget", "water"],
+            "answer": "repair"
+          },
+          {
+            "question": "Security robots ___ the building quietly after midnight.",
+            "options": ["guard", "cook", "draw"],
+            "answer": "guard"
+          }
+        ],
+        "pronunciationWords": ["guard", "repair", "useful", "strong"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we learn superlative adjectives with short adjectives (the + adj-est).",
+        "grammarCards": [
+          "1. So sánh nhất với tính từ ngắn (1 âm tiết): S + be + the + adj-est (the tallest, the fastest, the strongest).",
+          "2. Quy tắc chính tả: Gấp đôi phụ âm cuối với từ 1 nguyên âm + 1 phụ âm (the biggest, the hottest); đổi 'y' -> 'iest' (the heaviest).",
+          "3. Ví dụ: WB2 is the strongest robot in the exhibition."
+        ],
+        "verbQuiz": [
+          {
+            "question": "WB2 is ___ (strong) robot in the whole show.",
+            "options": ["the strongest", "stronger", "strong"],
+            "answer": "the strongest",
+            "hint": "So sánh nhất trong cả triển lãm dùng 'the + adj-est' ('the strongest')."
+          },
+          {
+            "question": "Mini-Bot weighs only 200 grams. It is ___ (light) model here.",
+            "options": ["the lightest", "lighter", "lightest"],
+            "answer": "the lightest",
+            "hint": "So sánh nhất bắt buộc có mạo từ 'the' đứng trước ('the lightest')."
+          },
+          {
+            "question": "That cargo crate is ___ (heavy) box inside the warehouse.",
+            "options": ["the heaviest", "the heavyest", "heavier"],
+            "answer": "the heaviest",
+            "hint": "Tính từ tận cùng bằng 'y' đổi thành 'iest' ('the heaviest')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["This", "is", "the", "fastest", "robot", "here"],
+            "correct": "This is the fastest robot here"
+          },
+          {
+            "words": ["Worker", "robots", "lift", "the", "heaviest", "rocks"],
+            "correct": "Worker robots lift the heaviest rocks"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice expressing agreement and disagreement politely!",
+        "usefulExpressions": [
+          "I agree with you. Teacher robots are very helpful.",
+          "I don't agree. Robots cannot replace warm human care.",
+          "That's a good point about space robots!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What tasks can a home robot do for your family?",
+            "expectedKeywords": ["clean", "dishes", "iron", "water", "cook", "guard", "help"]
+          },
+          {
+            "teacherPrompt": "Do you agree that robots will work in every school?",
+            "expectedKeywords": ["agree", "don't", "yes", "no", "help", "students", "teachers"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read about four types of robots at the International Robot Show.",
+        "readingPassage": "Home robots cook meals and tidy rooms. Teacher robots help students revise Maths and languages at home. Worker robots build tall bridges and move heavy blocks. Space robots travel to distant planets and build research stations where humans cannot breathe.",
+        "readingQuiz": [
+          {
+            "question": "Which robots help students revise Maths at home?",
+            "options": ["Teacher robots", "Worker robots", "Space robots"],
+            "answer": "Teacher robots"
+          },
+          {
+            "question": "What do worker robots build?",
+            "options": ["Tall bridges", "Paper planes", "Flower pots"],
+            "answer": "Tall bridges"
+          },
+          {
+            "question": "Where do space robots build research stations?",
+            "options": ["On distant planets", "Inside supermarkets", "Under school desks"],
+            "answer": "On distant planets"
+          }
+        ],
+        "speakingPrompt": "Describe your ideal robot in 2 sentences (Example: My robot is the smartest helper at home. It can tidy my desk and read stories)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Khang and Vy talking about what robots can do, then write a paragraph about a robot you want.",
+        "listeningScript": "Khang wants a strong worker robot to pick ripe oranges in his grandfather's orchard. Vy prefers a small doctor robot that checks temperatures and reminds grandparents to drink warm water on time.",
+        "listeningQuiz": [
+          {
+            "question": "What fruit will Khang's robot pick?",
+            "options": ["Ripe oranges", "Green coconuts", "Red cherries"],
+            "answer": "Ripe oranges"
+          },
+          {
+            "question": "Where will Khang's robot work?",
+            "options": ["His grandfather's orchard", "A train station", "A swimming pool"],
+            "answer": "His grandfather's orchard"
+          },
+          {
+            "question": "What does Vy's doctor robot remind grandparents to drink?",
+            "options": ["Warm water", "Iced soda", "Sour juice"],
+            "answer": "Warm water"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 30-50 words about a robot you would like to have (name, type, what it can and cannot do).",
+          "requiredKeywords": ["robot", "can", "the", "help"],
+          "minWords": 25
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Unit 12! Answer 5 quick questions to complete Grade 6 and earn your Badge!",
+        "finalQuiz": [
+          {
+            "question": "Doctor robots are very ___ in busy hospitals.",
+            "options": ["useful", "broken", "sleepy"],
+            "answer": "useful"
+          },
+          {
+            "question": "That metal crane is ___ machine in the factory.",
+            "options": ["the tallest", "taller", "tall"],
+            "answer": "the tallest"
+          },
+          {
+            "question": "Home robots can ___ shirts neatly before school.",
+            "options": ["iron", "climb", "bark"],
+            "answer": "iron"
+          },
+          {
+            "question": "Blue-Bot solved the puzzle in two seconds. It is ___.",
+            "options": ["the fastest", "faster", "the fast"],
+            "answer": "the fastest"
+          },
+          {
+            "question": "Engineers quickly fixed the ___ wheel on the rover.",
+            "options": ["broken", "sunny", "tasty"],
+            "answer": "broken"
+          }
+        ],
+        "projectTitle": "Grade 6 Master Robot Badge",
+        "projectTask": "Design a robot that helps your school and describe 3 things it can do to unlock the Unit 12 Golden Star!"
+      }
     }
   ]
 }
