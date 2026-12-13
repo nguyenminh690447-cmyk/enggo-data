@@ -437,6 +437,14 @@
       "lessonNumber": 3,
       "title": "My Friends",
       "background": "bg_u3.png",
+      "partImages": {
+        "2": ["u3_p2_traits.png", "u3_p2_pronunciation.png"],
+        "3": ["u3_p3_continuous.png"],
+        "4": ["u3_p4_describe.png"],
+        "5": ["u3_p5_camp_sports.png", "u3_p5_camp_art.png"],
+        "6": ["u3_p6_chi_maths.png"],
+        "7": ["u3_p7_badge_star.png"]
+      },
       "part1_getting_started": {
         "maxScore": 10,
         "teacherIntro": "Welcome to Unit 3: My Friends! Let's listen to Phong, Nam, and Mai at a sunny park picnic.",
@@ -644,6 +652,14 @@
       "lessonNumber": 4,
       "title": "My Neighbourhood",
       "background": "bg_u4.png",
+      "partImages": {
+        "2": ["u4_p2_places.png", "u4_p2_pronunciation.png"],
+        "3": ["u4_p3_compare.png"],
+        "4": ["u4_p4_map_guide.png"],
+        "5": ["u4_p5_danang_suburb.png", "u4_p5_seafood.png"],
+        "6": ["u4_p6_hcmc_alley.png"],
+        "7": ["u4_p7_badge_star.png"]
+      },
       "part1_getting_started": {
         "maxScore": 10,
         "teacherIntro": "Welcome to Unit 4: My Neighbourhood! Let's walk around Hoi An with Nick, Phong, and Khang.",
@@ -851,6 +867,14 @@
       "lessonNumber": 5,
       "title": "Natural Wonders of Viet Nam",
       "background": "bg_u5.png",
+      "partImages": {
+        "2": ["u5_p2_gear.png", "u5_p2_pronunciation.png"],
+        "3": ["u5_p3_rules.png"],
+        "4": ["u5_p4_tour_plan.png"],
+        "5": ["u5_p5_halong_caves.png", "u5_p5_muine_dunes.png"],
+        "6": ["u5_p6_phuquoc.png"],
+        "7": ["u5_p7_badge_star.png"]
+      },
       "part1_getting_started": {
         "maxScore": 10,
         "teacherIntro": "Welcome to Unit 5: Natural Wonders of Viet Nam! Let's listen to Alice, Elena, and Nick planning a trip.",
@@ -1058,6 +1082,14 @@
       "lessonNumber": 6,
       "title": "Our Tet Holiday",
       "background": "bg_u6.png",
+      "partImages": {
+        "2": ["u6_p2_traditions.png", "u6_p2_pronunciation.png"],
+        "3": ["u6_p3_advice.png"],
+        "4": ["u6_p4_wishes.png"],
+        "5": ["u6_p5_fireworks_lion.png", "u6_p5_banh_chung.png"],
+        "6": ["u6_p6_apricot_shop.png"],
+        "7": ["u6_p7_badge_star.png"]
+      },
       "part1_getting_started": {
         "maxScore": 10,
         "teacherIntro": "Welcome to Unit 6: Our Tet Holiday! Let's listen to Linda and Phong preparing for Lunar New Year.",
