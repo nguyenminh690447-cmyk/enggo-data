@@ -4,7 +4,7 @@
   "lessons": [
     {
       "lessonNumber": 1,
-      "title": "Unit 1: Red Desk Friends",
+      "title": "Topic 1: Red Desk Friends",
       "background": "bg_unit6.png",
       "sentences": [
         {
@@ -57,7 +57,7 @@
     },
     {
       "lessonNumber": 2,
-      "title": "Unit 2: Sunny Recess Fun",
+      "title": "Topic 2: Sunny Recess Fun",
       "background": "bg_unit1.png",
       "sentences": [
         {
