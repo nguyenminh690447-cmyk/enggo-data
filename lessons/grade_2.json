@@ -4,100 +4,100 @@
   "lessons": [
     {
       "lessonNumber": 1,
-      "title": "Unit 1: At my birthday party",
-      "background": "bg_unit1.png",
+      "title": "Topic 1: Smart Class Quiz",
+      "background": "bg_unit5.png",
       "sentences": [
         {
-        "id": "g2_l1_s1",
-        "english": "P, P, P.",
-        "image": "p.png"
+          "id": "g2_l1_s1",
+          "english": "Q, Q, Q.",
+          "image": "q.png"
         },
         {
           "id": "g2_l1_s2",
-          "english": "Pasta.",
-          "image": "pasta.png"
+          "english": "Question.",
+          "image": "question.png"
         },
         {
           "id": "g2_l1_s3",
-          "english": "Pizza.",
-          "image": "pizza.png"
+          "english": "Square.",
+          "image": "square.png"
         },
         {
           "id": "g2_l1_s4",
-          "english": "Popcorn.",
-          "image": "popcorn.png"
+          "english": "Quiz.",
+          "image": "quiz.png"
         },
         {
           "id": "g2_l1_s5",
-          "english": "Birthday cake.",
-          "image": "birthday_cake.png"
+          "english": "Answering a question.",
+          "image": "answering_question.png"
         },
         {
           "id": "g2_l1_s6",
-          "english": "The pasta is yummy.",
-          "image": "pasta.png"
+          "english": "Maya is answering a question.",
+          "image": "answering_question.png"
         },
         {
           "id": "g2_l1_s7",
-          "english": "I like pizza and popcorn.",
-          "image": "pizza.png"
+          "english": "Khoa draws a green square.",
+          "image": "square.png"
         },
         {
           "id": "g2_l1_s8",
-          "english": "How old are you? I'm seven.",
-          "image": "birthday_cake.png"
+          "english": "Linh and Ben love the fun quiz.",
+          "image": "quiz.png"
         }
       ],
       "vocabulary": [
-        "Pasta",
-        "Pizza",
-        "Popcorn",
-        "Birthday cake"
+        "Question",
+        "Square",
+        "Quiz",
+        "Answering a question"
       ]
     },
     {
       "lessonNumber": 2,
-      "title": "Unit 2: In the backyard",
+      "title": "Topic 2: Backyard Playtime",
       "background": "bg_unit2.png",
       "sentences": [
-         {
+        {
           "id": "g2_l2_s1",
           "english": "K, K, K.",
           "image": "k.png"
         },
         {
-          "id": "g2_l2_s1",
+          "id": "g2_l2_s2",
           "english": "Kite.",
           "image": "kite.png"
         },
         {
-          "id": "g2_l2_s2",
+          "id": "g2_l2_s3",
           "english": "Kitten.",
           "image": "kitten.png"
         },
         {
-          "id": "g2_l2_s3",
+          "id": "g2_l2_s4",
           "english": "Riding a bike.",
           "image": "riding_a_bike.png"
         },
         {
-          "id": "g2_l2_s4",
+          "id": "g2_l2_s5",
           "english": "One, two, three kittens.",
           "image": "kittens_count.png"
         },
         {
-          "id": "g2_l2_s5",
-          "english": "What is she doing? She's flying a kite.",
+          "id": "g2_l2_s6",
+          "english": "Linh is flying a bright kite.",
           "image": "kite.png"
         },
         {
-          "id": "g2_l2_s6",
-          "english": "What is he doing? He's riding a bike.",
+          "id": "g2_l2_s7",
+          "english": "Ben is riding a bike fast.",
           "image": "riding_a_bike.png"
         },
         {
-          "id": "g2_l2_s7",
-          "english": "Is she playing with a kitten? Yes, she is.",
+          "id": "g2_l2_s8",
+          "english": "Maya holds a cute kitten.",
           "image": "kitten.png"
         }
       ],
@@ -108,758 +108,6 @@
         "One two three"
       ]
     },
-        {
-      "lessonNumber": 3,
-      "title": "Unit 3: At the seaside",
-      "background": "bg_unit3.png",
-      "sentences": [
-        {
-          "id": "g2_l3_s1",
-          "english": "S, S, S.",
-          "image": "s.png"
-        },
-        {
-          "id": "g2_l3_s2",
-          "english": "Sail.",
-          "image": "sail.png"
-        },
-        {
-          "id": "g2_l3_s3",
-          "english": "Sand.",
-          "image": "sand.png"
-        },
-        {
-          "id": "g2_l3_s4",
-          "english": "Sea.",
-          "image": "sea.png"
-        },
-        {
-          "id": "g2_l3_s5",
-          "english": "Sandy beach.",
-          "image": "sandy_beach.png"
-        },
-        {
-          "id": "g2_l3_s6",
-          "english": "I can see the sail.",
-          "image": "sail.png"
-        },
-        {
-          "id": "g2_l3_s7",
-          "english": "Let's look at the sea.",
-          "image": "sea.png"
-        },
-        {
-          "id": "g2_l3_s8",
-          "english": "What can you see? I can see a sandy beach.",
-          "image": "sandy_beach.png"
-        }
-      ],
-      "vocabulary": [
-        "S",
-        "Sail",
-        "Sand",
-        "Sea",
-        "Sandy beach"
-      ]
-    },
-        {
-      "lessonNumber": 4,
-      "title": "Unit 4: In the countryside",
-      "background": "bg_unit4.png",
-      "sentences": [
-        {
-          "id": "g2_l4_s1",
-          "english": "R, R, R.",
-          "image": "r.png"
-        },
-        {
-          "id": "g2_l4_s2",
-          "english": "Rainbow.",
-          "image": "rainbow.png"
-        },
-        {
-          "id": "g2_l4_s3",
-          "english": "River.",
-          "image": "river.png"
-        },
-        {
-          "id": "g2_l4_s4",
-          "english": "Road.",
-          "image": "road.png"
-        },
-        {
-          "id": "g2_l4_s5",
-          "english": "Four, five.",
-          "image": "four_five.png"
-        },
-        {
-          "id": "g2_l4_s6",
-          "english": "What can you see? I can see a rainbow.",
-          "image": "rainbow.png"
-        },
-        {
-          "id": "g2_l4_s7",
-          "english": "There is a river in the countryside.",
-          "image": "river.png"
-        },
-        {
-          "id": "g2_l4_s8",
-          "english": "Look at the long road.",
-          "image": "road.png"
-        }
-      ],
-      "vocabulary": [
-        "R",
-        "Rainbow",
-        "River",
-        "Road",
-        "Four five"
-      ]
-    },
-        {
-      "lessonNumber": 5,
-      "title": "Unit 5: In the classroom",
-      "background": "bg_unit5.png",
-      "sentences": [
-        {
-          "id": "g2_l5_s1",
-          "english": "Q, Q, Q.",
-          "image": "q.png"
-        },
-        {
-          "id": "g2_l5_s2",
-          "english": "Question.",
-          "image": "question.png"
-        },
-        {
-          "id": "g2_l5_s3",
-          "english": "Square.",
-          "image": "square.png"
-        },
-        {
-          "id": "g2_l5_s4",
-          "english": "Quiz.",
-          "image": "quiz.png"
-        },
-        {
-          "id": "g2_l5_s5",
-          "english": "Answering a question.",
-          "image": "answering_question.png"
-        },
-        {
-          "id": "g2_l5_s6",
-          "english": "What is she doing? She is answering a question.",
-          "image": "answering_question.png"
-        },
-        {
-          "id": "g2_l5_s7",
-          "english": "He is colouring a square.",
-          "image": "square.png"
-        },
-        {
-          "id": "g2_l5_s8",
-          "english": "They are doing a quiz.",
-          "image": "quiz.png"
-        }
-      ],
-      "vocabulary": [
-        "Q",
-        "Question",
-        "Square",
-        "Quiz",
-        "Answering a question"
-      ]
-    },
-       {
-      "lessonNumber": 6,
-      "title": "Unit 6: On the farm",
-      "background": "bg_unit6.png",
-      "sentences": [
-        {
-          "id": "g2_l6_s1",
-          "english": "X, X, X.",
-          "image": "x.png"
-        },
-        {
-          "id": "g2_l6_s2",
-          "english": "Box.",
-          "image": "box.png"
-        },
-        {
-          "id": "g2_l6_s3",
-          "english": "Fox.",
-          "image": "fox.png"
-        },
-        {
-          "id": "g2_l6_s4",
-          "english": "Ox.",
-          "image": "ox.png"
-        },
-        {
-          "id": "g2_l6_s5",
-          "english": "Six, seven.",
-          "image": "six_seven.png"
-        },
-        {
-          "id": "g2_l6_s6",
-          "english": "Is there a fox? Yes, there is.",
-          "image": "fox.png"
-        },
-        {
-          "id": "g2_l6_s7",
-          "english": "Is there an ox on the farm? Yes, there is.",
-          "image": "ox.png"
-        },
-        {
-          "id": "g2_l6_s8",
-          "english": "How many boxes? Seven boxes.",
-          "image": "box.png"
-        }
-      ],
-      "vocabulary": [
-        "X",
-        "Box",
-        "Fox",
-        "Ox",
-        "Six seven"
-      ]
-    },
-          {
-      "lessonNumber": 7,
-      "title": "Unit 7: In the kitchen",
-      "background": "bg_unit7.png",
-      "sentences": [
-        {
-          "id": "g2_l7_s1",
-          "english": "J, J, J.",
-          "image": "letter_j.png"
-        },
-        {
-          "id": "g2_l7_s2",
-          "english": "Jam.",
-          "image": "jam.png"
-        },
-        {
-          "id": "g2_l7_s3",
-          "english": "Juice.",
-          "image": "juice.png"
-        },
-        {
-          "id": "g2_l7_s4",
-          "english": "Jelly.",
-          "image": "jelly.png"
-        },
-        {
-          "id": "g2_l7_s5",
-          "english": "A jar of jam.",
-          "image": "jam.png"
-        },
-        {
-          "id": "g2_l7_s6",
-          "english": "I like apple juice.",
-          "image": "juice.png"
-        },
-        {
-          "id": "g2_l7_s7",
-          "english": "Pass me the jam, please.",
-          "image": "pass_jam.png"
-        },
-        {
-          "id": "g2_l7_s8",
-          "english": "Here you are.",
-          "image": "here_you_are.png"
-        }
-      ],
-      "vocabulary": [
-        "J",
-        "Jam",
-        "Juice",
-        "Jelly"
-      ]
-    },
-    {
-      "lessonNumber": 8,
-      "title": "Unit 8: In the village",
-      "background": "bg_unit8.png",
-      "sentences": [
-        {
-          "id": "g2_l8_s1",
-          "english": "V, V, V.",
-          "image": "letter_v.png"
-        },
-        {
-          "id": "g2_l8_s2",
-          "english": "Van.",
-          "image": "van.png"
-        },
-        {
-          "id": "g2_l8_s3",
-          "english": "Village.",
-          "image": "village.png"
-        },
-        {
-          "id": "g2_l8_s4",
-          "english": "Volleyball.",
-          "image": "volleyball.png"
-        },
-        {
-          "id": "g2_l8_s5",
-          "english": "A blue van.",
-          "image": "van.png"
-        },
-        {
-          "id": "g2_l8_s6",
-          "english": "They are playing volleyball.",
-          "image": "volleyball.png"
-        },
-        {
-          "id": "g2_l8_s7",
-          "english": "Can you draw a van?",
-          "image": "draw_van.png"
-        },
-        {
-          "id": "g2_l8_s8",
-          "english": "Yes, I can.",
-          "image": "yes_i_can.png"
-        }
-      ],
-      "vocabulary": [
-        "V",
-        "Van",
-        "Village",
-        "Volleyball"
-      ]
-    },
-    {
-      "lessonNumber": 9,
-      "title": "Unit 9: In the grocery store",
-      "background": "bg_unit9.png",
-      "sentences": [
-        {
-          "id": "g2_l9_s1",
-          "english": "Y, Y, Y.",
-          "image": "letter_y.png"
-        },
-        {
-          "id": "g2_l9_s2",
-          "english": "Yam.",
-          "image": "yams.png"
-        },
-        {
-          "id": "g2_l9_s3",
-          "english": "Yogurt.",
-          "image": "yogurt.png"
-        },
-        {
-          "id": "g2_l9_s4",
-          "english": "Yo-yo.",
-          "image": "yoyo.png"
-        },
-        {
-          "id": "g2_l9_s5",
-          "english": "Two brown yams.",
-          "image": "yams.png"
-        },
-        {
-          "id": "g2_l9_s6",
-          "english": "A colorful yo-yo.",
-          "image": "yoyo.png"
-        },
-        {
-          "id": "g2_l9_s7",
-          "english": "What do you want?",
-          "image": "what_do_you_want.png"
-        },
-        {
-          "id": "g2_l9_s8",
-          "english": "I want some yogurt.",
-          "image": "want_yogurt.png"
-        }
-      ],
-      "vocabulary": [
-        "Y",
-        "Yam",
-        "Yogurt",
-        "Yo-yo"
-      ]
-    },
-    {
-      "lessonNumber": 10,
-      "title": "Unit 10: At the zoo",
-      "background": "bg_unit10.png",
-      "sentences": [
-        {
-          "id": "g2_l10_s1",
-          "english": "Z, Z, Z.",
-          "image": "letter_z.png"
-        },
-        {
-          "id": "g2_l10_s2",
-          "english": "Zebra.",
-          "image": "zebra.png"
-        },
-        {
-          "id": "g2_l10_s3",
-          "english": "Zebu.",
-          "image": "zebu.png"
-        },
-        {
-          "id": "g2_l10_s4",
-          "english": "Zoo.",
-          "image": "zoo.png"
-        },
-        {
-          "id": "g2_l10_s5",
-          "english": "A striped zebra.",
-          "image": "zebra.png"
-        },
-        {
-          "id": "g2_l10_s6",
-          "english": "A brown zebu.",
-          "image": "zebu.png"
-        },
-        {
-          "id": "g2_l10_s7",
-          "english": "Do you like the zebra?",
-          "image": "like_zebra.png"
-        },
-        {
-          "id": "g2_l10_s8",
-          "english": "Yes, I do.",
-          "image": "yes_i_do.png"
-        }
-      ],
-      "vocabulary": [
-        "Z",
-        "Zebra",
-        "Zebu",
-        "Zoo"
-      ]
-    },
-        {
-      "lessonNumber": 11,
-      "title": "Unit 11: In the playground",
-      "background": "bg_unit11.png",
-      "sentences": [
-        {
-          "id": "g2_l11_s1",
-          "english": "Dr, Dr, Dr.",
-          "image": "dr.png"
-        },
-        {
-          "id": "g2_l11_s2",
-          "english": "Driving.",
-          "image": "driving.png"
-        },
-        {
-          "id": "g2_l11_s3",
-          "english": "Drawing.",
-          "image": "drawing.png"
-        },
-        {
-          "id": "g2_l11_s4",
-          "english": "Drink.",
-          "image": "drink.png"
-        },
-        {
-          "id": "g2_l11_s5",
-          "english": "Eight, nine.",
-          "image": "eight_nine.png"
-        },
-        {
-          "id": "g2_l11_s6",
-          "english": "He's driving a toy car.",
-          "image": "driving.png"
-        },
-        {
-          "id": "g2_l11_s7",
-          "english": "She's drawing a picture.",
-          "image": "drawing.png"
-        },
-        {
-          "id": "g2_l11_s8",
-          "english": "What is she doing? She's having a drink.",
-          "image": "drink.png"
-        }
-      ],
-      "vocabulary": [
-        "Dr",
-        "Driving",
-        "Drawing",
-        "Drink",
-        "Eight nine"
-      ]
-    },
-        {
-      "lessonNumber": 12,
-      "title": "Unit 12: At the cafe",
-      "background": "bg_unit12.png",
-      "sentences": [
-        {
-          "id": "g2_l12_s1",
-          "english": "Tr, Tr, Tr.",
-          "image": "tr.png"
-        },
-        {
-          "id": "g2_l12_s2",
-          "english": "Table.",
-          "image": "table.png"
-        },
-        {
-          "id": "g2_l12_s3",
-          "english": "Train.",
-          "image": "train.png"
-        },
-        {
-          "id": "g2_l12_s4",
-          "english": "Truck.",
-          "image": "truck.png"
-        },
-        {
-          "id": "g2_l12_s5",
-          "english": "Ten.",
-          "image": "ten.png"
-        },
-        {
-          "id": "g2_l12_s6",
-          "english": "The train is on the table.",
-          "image": "train.png"
-        },
-        {
-          "id": "g2_l12_s7",
-          "english": "Look at the big red truck.",
-          "image": "truck.png"
-        },
-        {
-          "id": "g2_l12_s8",
-          "english": "How many trucks? Ten trucks.",
-          "image": "ten.png"
-        }
-      ],
-      "vocabulary": [
-        "Tr",
-        "Table",
-        "Train",
-        "Truck",
-        "Ten"
-      ]
-    },
-        {
-      "lessonNumber": 13,
-      "title": "Unit 13: In the maths class",
-      "background": "bg_unit13.png",
-      "sentences": [
-        {
-          "id": "g2_l13_s1",
-          "english": "N, N, N.",
-          "image": "n.png"
-        },
-        {
-          "id": "g2_l13_s2",
-          "english": "Eleven.",
-          "image": "eleven.png"
-        },
-        {
-          "id": "g2_l13_s3",
-          "english": "Thirteen.",
-          "image": "thirteen.png"
-        },
-        {
-          "id": "g2_l13_s4",
-          "english": "Fourteen.",
-          "image": "fourteen.png"
-        },
-        {
-          "id": "g2_l13_s5",
-          "english": "Fifteen.",
-          "image": "fifteen.png"
-        },
-        {
-          "id": "g2_l13_s6",
-          "english": "What number is it? It's eleven.",
-          "image": "eleven.png"
-        },
-        {
-          "id": "g2_l13_s7",
-          "english": "I can see thirteen stars.",
-          "image": "thirteen.png"
-        },
-        {
-          "id": "g2_l13_s8",
-          "english": "There are fifteen pencils.",
-          "image": "fifteen.png"
-        }
-      ],
-      "vocabulary": [
-        "N",
-        "Eleven",
-        "Thirteen",
-        "Fourteen",
-        "Fifteen"
-      ]
-    },
-        {
-      "lessonNumber": 14,
-      "title": "Unit 14: At home",
-      "background": "bg_unit14.png",
-      "sentences": [
-        {
-          "id": "g2_l14_s1",
-          "english": "Er, Er, Er.",
-          "image": "er.png"
-        },
-        {
-          "id": "g2_l14_s2",
-          "english": "Brother.",
-          "image": "brother.png"
-        },
-        {
-          "id": "g2_l14_s3",
-          "english": "Sister.",
-          "image": "sister.png"
-        },
-        {
-          "id": "g2_l14_s4",
-          "english": "Grandmother.",
-          "image": "grandmother.png"
-        },
-        {
-          "id": "g2_l14_s5",
-          "english": "Twelve.",
-          "image": "twelve.png"
-        },
-        {
-          "id": "g2_l14_s6",
-          "english": "This is my little brother.",
-          "image": "brother.png"
-        },
-        {
-          "id": "g2_l14_s7",
-          "english": "My sister is twelve years old.",
-          "image": "sister.png"
-        },
-        {
-          "id": "g2_l14_s8",
-          "english": "I love my grandmother.",
-          "image": "grandmother.png"
-        }
-      ],
-      "vocabulary": [
-        "Er",
-        "Brother",
-        "Sister",
-        "Grandmother",
-        "Twelve"
-      ]
-    },
-         {
-      "lessonNumber": 15,
-      "title": "Unit 15: In the clothes shop",
-      "background": "bg_unit15.png",
-      "sentences": [
-        {
-          "id": "g2_l15_s1",
-          "english": "Sh, Sh, Sh.",
-          "image": "sh.png"
-        },
-        {
-          "id": "g2_l15_s2",
-          "english": "Shirt.",
-          "image": "shirt.png"
-        },
-        {
-          "id": "g2_l15_s3",
-          "english": "Shoes.",
-          "image": "shoes.png"
-        },
-        {
-          "id": "g2_l15_s4",
-          "english": "Shorts.",
-          "image": "shorts.png"
-        },
-        {
-          "id": "g2_l15_s5",
-          "english": "Sixteen, seventeen.",
-          "image": "sixteen_seventeen.png"
-        },
-        {
-          "id": "g2_l15_s6",
-          "english": "Where are the shoes? Over there.",
-          "image": "shoes.png"
-        },
-        {
-          "id": "g2_l15_s7",
-          "english": "I like this blue shirt.",
-          "image": "shirt.png"
-        },
-        {
-          "id": "g2_l15_s8",
-          "english": "How many shorts? Seventeen shorts.",
-          "image": "shorts.png"
-        }
-      ],
-      "vocabulary": [
-        "Sh",
-        "Shirt",
-        "Shoes",
-        "Shorts",
-        "Sixteen seventeen"
-      ]
-    },
-        {
-      "lessonNumber": 16,
-      "title": "Unit 16: At the campsite",
-      "background": "bg_unit16.png",
-      "sentences": [
-        {
-          "id": "g2_l16_s1",
-          "english": "T, T, T.",
-          "image": "t.png"
-        },
-        {
-          "id": "g2_l16_s2",
-          "english": "Tent.",
-          "image": "tent.png"
-        },
-        {
-          "id": "g2_l16_s3",
-          "english": "Teapot.",
-          "image": "teapot.png"
-        },
-        {
-          "id": "g2_l16_s4",
-          "english": "Blanket.",
-          "image": "blanket.png"
-        },
-        {
-          "id": "g2_l16_s5",
-          "english": "Eighteen, nineteen, twenty.",
-          "image": "eighteen_twenty.png"
-        },
-        {
-          "id": "g2_l16_s6",
-          "english": "The teapot is near the tent.",
-          "image": "teapot.png"
-        },
-        {
-          "id": "g2_l16_s7",
-          "english": "Is the blanket in the tent? Yes, it is.",
-          "image": "blanket.png"
-        },
-        {
-          "id": "g2_l16_s8",
-          "english": "There are twenty stars in the sky.",
-          "image": "tent.png"
-        }
-      ],
-      "vocabulary": [
-        "T",
-        "Tent",
-        "Teapot",
-        "Blanket",
-        "Eighteen nineteen twenty"
-      ]
-    }
   ]
 }
 
