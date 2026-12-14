@@ -213,9 +213,703 @@
         "Popcorn",
         "Birthday cake"
       ]
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Topic 5: Happy Village Match",
+      "background": "bg_unit8.png",
+      "sentences": [
+        {
+          "id": "g2_l5_s1",
+          "english": "V, V, V.",
+          "image": "letter_v.png"
+        },
+        {
+          "id": "g2_l5_s2",
+          "english": "Van.",
+          "image": "van.png"
+        },
+        {
+          "id": "g2_l5_s3",
+          "english": "Village.",
+          "image": "village.png"
+        },
+        {
+          "id": "g2_l5_s4",
+          "english": "Volleyball.",
+          "image": "volleyball.png"
+        },
+        {
+          "id": "g2_l5_s5",
+          "english": "A blue van.",
+          "image": "van.png"
+        },
+        {
+          "id": "g2_l5_s6",
+          "english": "Khoa and Ben play volleyball.",
+          "image": "volleyball.png"
+        },
+        {
+          "id": "g2_l5_s7",
+          "english": "Linh visits a peaceful village.",
+          "image": "village.png"
+        },
+        {
+          "id": "g2_l5_s8",
+          "english": "Maya waves at the blue van.",
+          "image": "draw_van.png"
+        }
+      ],
+      "vocabulary": [
+        "Van",
+        "Village",
+        "Volleyball"
+      ]
+    },
+       {
+      "lessonNumber": 6,
+      "title": "Topic 6: Rainbow Valley Walk",
+      "background": "bg_unit4.png",
+      "sentences": [
+        {
+          "id": "g2_l6_s1",
+          "english": "R, R, R.",
+          "image": "r.png"
+        },
+        {
+          "id": "g2_l6_s2",
+          "english": "Rainbow.",
+          "image": "rainbow.png"
+        },
+        {
+          "id": "g2_l6_s3",
+          "english": "River.",
+          "image": "river.png"
+        },
+        {
+          "id": "g2_l6_s4",
+          "english": "Road.",
+          "image": "road.png"
+        },
+        {
+          "id": "g2_l6_s5",
+          "english": "Four, five.",
+          "image": "four_five.png"
+        },
+        {
+          "id": "g2_l6_s6",
+          "english": "Maya points at a bright rainbow.",
+          "image": "rainbow.png"
+        },
+        {
+          "id": "g2_l6_s7",
+          "english": "Ben rests beside the clear river.",
+          "image": "river.png"
+        },
+        {
+          "id": "g2_l6_s8",
+          "english": "Linh and Khoa walk along the road.",
+          "image": "road.png"
+        }
+      ],
+      "vocabulary": [
+        "Rainbow",
+        "River",
+        "Road",
+        "Four five"
+      ]
+    },
+        {
+      "lessonNumber": 7,
+      "title": "Topic 7: Safari Park Friends",
+      "background": "bg_unit10.png",
+      "sentences": [
+        {
+          "id": "g2_l7_s1",
+          "english": "Z, Z, Z.",
+          "image": "letter_z.png"
+        },
+        {
+          "id": "g2_l7_s2",
+          "english": "Zebra.",
+          "image": "zebra.png"
+        },
+        {
+          "id": "g2_l7_s3",
+          "english": "Zebu.",
+          "image": "zebu.png"
+        },
+        {
+          "id": "g2_l7_s4",
+          "english": "Zoo.",
+          "image": "zoo.png"
+        },
+        {
+          "id": "g2_l7_s5",
+          "english": "A striped zebra.",
+          "image": "zebra.png"
+        },
+        {
+          "id": "g2_l7_s6",
+          "english": "Linh watches a striped zebra.",
+          "image": "zebra.png"
+        },
+        {
+          "id": "g2_l7_s7",
+          "english": "Khoa feeds a gentle brown zebu.",
+          "image": "zebu.png"
+        },
+        {
+          "id": "g2_l7_s8",
+          "english": "Maya and Ben explore the big zoo.",
+          "image": "zoo.png"
+        }
+      ],
+      "vocabulary": [
+        "Zebra",
+        "Zebu",
+        "Zoo"
+      ]
+    },
+       {
+      "lessonNumber": 8,
+      "title": "Topic 8: Sweet Snack Corner",
+      "background": "bg_unit7.png",
+      "sentences": [
+        {
+          "id": "g2_l8_s1",
+          "english": "J, J, J.",
+          "image": "letter_j.png"
+        },
+        {
+          "id": "g2_l8_s2",
+          "english": "Jam.",
+          "image": "jam.png"
+        },
+        {
+          "id": "g2_l8_s3",
+          "english": "Juice.",
+          "image": "juice.png"
+        },
+        {
+          "id": "g2_l8_s4",
+          "english": "Jelly.",
+          "image": "jelly.png"
+        },
+        {
+          "id": "g2_l8_s5",
+          "english": "A jar of jam.",
+          "image": "jam.png"
+        },
+        {
+          "id": "g2_l8_s6",
+          "english": "Ben drinks cool apple juice.",
+          "image": "juice.png"
+        },
+        {
+          "id": "g2_l8_s7",
+          "english": "Maya scoops sweet red jelly.",
+          "image": "jelly.png"
+        },
+        {
+          "id": "g2_l8_s8",
+          "english": "Linh and Khoa share strawberry jam.",
+          "image": "pass_jam.png"
+        }
+      ],
+      "vocabulary": [
+        "Jam",
+        "Juice",
+        "Jelly"
+      ]
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Topic 9: Toy Express Table",
+      "background": "bg_unit12.png",
+      "sentences": [
+        {
+          "id": "g2_l9_s1",
+          "english": "Tr, Tr, Tr.",
+          "image": "tr.png"
+        },
+        {
+          "id": "g2_l9_s2",
+          "english": "Table.",
+          "image": "table.png"
+        },
+        {
+          "id": "g2_l9_s3",
+          "english": "Train.",
+          "image": "train.png"
+        },
+        {
+          "id": "g2_l9_s4",
+          "english": "Truck.",
+          "image": "truck.png"
+        },
+        {
+          "id": "g2_l9_s5",
+          "english": "Ten.",
+          "image": "ten.png"
+        },
+        {
+          "id": "g2_l9_s6",
+          "english": "Khoa sets a wooden train on the table.",
+          "image": "train.png"
+        },
+        {
+          "id": "g2_l9_s7",
+          "english": "Ben pushes a bright red truck.",
+          "image": "truck.png"
+        },
+        {
+          "id": "g2_l9_s8",
+          "english": "Linh and Maya count ten tiny toys.",
+          "image": "ten.png"
+        }
+      ],
+      "vocabulary": [
+        "Table",
+        "Train",
+        "Truck",
+        "Ten"
+      ]
+    },
+       {
+      "lessonNumber": 10,
+      "title": "Topic 10: Morning Market Basket",
+      "background": "bg_unit9.png",
+      "sentences": [
+        {
+          "id": "g2_l10_s1",
+          "english": "Y, Y, Y.",
+          "image": "letter_y.png"
+        },
+        {
+          "id": "g2_l10_s2",
+          "english": "Yam.",
+          "image": "yams.png"
+        },
+        {
+          "id": "g2_l10_s3",
+          "english": "Yogurt.",
+          "image": "yogurt.png"
+        },
+        {
+          "id": "g2_l10_s4",
+          "english": "Yo-yo.",
+          "image": "yoyo.png"
+        },
+        {
+          "id": "g2_l10_s5",
+          "english": "Two brown yams.",
+          "image": "yams.png"
+        },
+        {
+          "id": "g2_l10_s6",
+          "english": "Maya picks two fresh brown yams.",
+          "image": "yams.png"
+        },
+        {
+          "id": "g2_l10_s7",
+          "english": "Linh chooses cool strawberry yogurt.",
+          "image": "want_yogurt.png"
+        },
+        {
+          "id": "g2_l10_s8",
+          "english": "Khoa and Ben spin a bright yo-yo.",
+          "image": "yoyo.png"
+        }
+      ],
+      "vocabulary": [
+        "Yam",
+        "Yogurt",
+        "Yo-yo"
+      ]
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Topic 11: Sunny Style Boutique",
+      "background": "bg_unit15.png",
+      "sentences": [
+        {
+          "id": "g2_l11_s1",
+          "english": "Sh, Sh, Sh.",
+          "image": "sh.png"
+        },
+        {
+          "id": "g2_l11_s2",
+          "english": "Shirt.",
+          "image": "shirt.png"
+        },
+        {
+          "id": "g2_l11_s3",
+          "english": "Shoes.",
+          "image": "shoes.png"
+        },
+        {
+          "id": "g2_l11_s4",
+          "english": "Shorts.",
+          "image": "shorts.png"
+        },
+        {
+          "id": "g2_l11_s5",
+          "english": "Sixteen, seventeen.",
+          "image": "sixteen_seventeen.png"
+        },
+        {
+          "id": "g2_l11_s6",
+          "english": "Khoa tries on a neat blue shirt.",
+          "image": "shirt.png"
+        },
+        {
+          "id": "g2_l11_s7",
+          "english": "Linh picks a pair of white shoes.",
+          "image": "shoes.png"
+        },
+        {
+          "id": "g2_l11_s8",
+          "english": "Ben and Maya fold seventeen shorts.",
+          "image": "shorts.png"
+        }
+      ],
+      "vocabulary": [
+        "Shirt",
+        "Shoes",
+        "Shorts",
+        "Sixteen seventeen"
+      ]
+    },
+       {
+      "lessonNumber": 12,
+      "title": "Topic 12: Green Barn Adventure",
+      "background": "bg_unit6.png",
+      "sentences": [
+        {
+          "id": "g2_l12_s1",
+          "english": "X, X, X.",
+          "image": "x.png"
+        },
+        {
+          "id": "g2_l12_s2",
+          "english": "Box.",
+          "image": "box.png"
+        },
+        {
+          "id": "g2_l12_s3",
+          "english": "Fox.",
+          "image": "fox.png"
+        },
+        {
+          "id": "g2_l12_s4",
+          "english": "Ox.",
+          "image": "ox.png"
+        },
+        {
+          "id": "g2_l12_s5",
+          "english": "Six, seven.",
+          "image": "six_seven.png"
+        },
+        {
+          "id": "g2_l12_s6",
+          "english": "Maya spots a clever red fox.",
+          "image": "fox.png"
+        },
+        {
+          "id": "g2_l12_s7",
+          "english": "Ben feeds a strong brown ox.",
+          "image": "ox.png"
+        },
+        {
+          "id": "g2_l12_s8",
+          "english": "Linh and Khoa stack seven wooden boxes.",
+          "image": "box.png"
+        }
+      ],
+      "vocabulary": [
+        "Box",
+        "Fox",
+        "Ox",
+        "Six seven"
+      ]
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Topic 13: Warm Family Evening",
+      "background": "bg_unit14.png",
+      "sentences": [
+        {
+          "id": "g2_l13_s1",
+          "english": "Er, Er, Er.",
+          "image": "er.png"
+        },
+        {
+          "id": "g2_l13_s2",
+          "english": "Brother.",
+          "image": "brother.png"
+        },
+        {
+          "id": "g2_l13_s3",
+          "english": "Sister.",
+          "image": "sister.png"
+        },
+        {
+          "id": "g2_l13_s4",
+          "english": "Grandmother.",
+          "image": "grandmother.png"
+        },
+        {
+          "id": "g2_l13_s5",
+          "english": "Twelve.",
+          "image": "twelve.png"
+        },
+        {
+          "id": "g2_l13_s6",
+          "english": "Khoa plays games with his little brother.",
+          "image": "brother.png"
+        },
+        {
+          "id": "g2_l13_s7",
+          "english": "Linh helps her kind sister at home.",
+          "image": "sister.png"
+        },
+        {
+          "id": "g2_l13_s8",
+          "english": "Maya and Ben visit their sweet grandmother.",
+          "image": "grandmother.png"
+        }
+      ],
+      "vocabulary": [
+        "Brother",
+        "Sister",
+        "Grandmother",
+        "Twelve"
+      ]
+    },
+       {
+      "lessonNumber": 14,
+      "title": "Topic 14: Creative Park Afternoon",
+      "background": "bg_unit11.png",
+      "sentences": [
+        {
+          "id": "g2_l14_s1",
+          "english": "Dr, Dr, Dr.",
+          "image": "dr.png"
+        },
+        {
+          "id": "g2_l14_s2",
+          "english": "Driving.",
+          "image": "driving.png"
+        },
+        {
+          "id": "g2_l14_s3",
+          "english": "Drawing.",
+          "image": "drawing.png"
+        },
+        {
+          "id": "g2_l14_s4",
+          "english": "Drink.",
+          "image": "drink.png"
+        },
+        {
+          "id": "g2_l14_s5",
+          "english": "Eight, nine.",
+          "image": "eight_nine.png"
+        },
+        {
+          "id": "g2_l14_s6",
+          "english": "Ben is driving a red toy car.",
+          "image": "driving.png"
+        },
+        {
+          "id": "g2_l14_s7",
+          "english": "Maya is drawing nine bright stars.",
+          "image": "drawing.png"
+        },
+        {
+          "id": "g2_l14_s8",
+          "english": "Linh and Khoa enjoy a fresh drink.",
+          "image": "drink.png"
+        }
+      ],
+      "vocabulary": [
+        "Driving",
+        "Drawing",
+        "Drink",
+        "Eight nine"
+      ]
+    },
+        {
+      "lessonNumber": 15,
+      "title": "Topic 15: Starry Camp Night",
+      "background": "bg_unit16.png",
+      "sentences": [
+        {
+          "id": "g2_l15_s1",
+          "english": "T, T, T.",
+          "image": "t.png"
+        },
+        {
+          "id": "g2_l15_s2",
+          "english": "Tent.",
+          "image": "tent.png"
+        },
+        {
+          "id": "g2_l15_s3",
+          "english": "Teapot.",
+          "image": "teapot.png"
+        },
+        {
+          "id": "g2_l15_s4",
+          "english": "Blanket.",
+          "image": "blanket.png"
+        },
+        {
+          "id": "g2_l15_s5",
+          "english": "Eighteen, nineteen, twenty.",
+          "image": "eighteen_twenty.png"
+        },
+        {
+          "id": "g2_l15_s6",
+          "english": "Linh sets up a cozy blue tent.",
+          "image": "tent.png"
+        },
+        {
+          "id": "g2_l15_s7",
+          "english": "Khoa warms water in a silver teapot.",
+          "image": "teapot.png"
+        },
+        {
+          "id": "g2_l15_s8",
+          "english": "Maya and Ben share a soft blanket.",
+          "image": "blanket.png"
+        }
+      ],
+      "vocabulary": [
+        "Tent",
+        "Teapot",
+        "Blanket",
+        "Eighteen nineteen twenty"
+      ]
+    },
+       {
+      "lessonNumber": 16,
+      "title": "Topic 16: Magic Number Club",
+      "background": "bg_unit13.png",
+      "sentences": [
+        {
+          "id": "g2_l16_s1",
+          "english": "N, N, N.",
+          "image": "n.png"
+        },
+        {
+          "id": "g2_l16_s2",
+          "english": "Eleven.",
+          "image": "eleven.png"
+        },
+        {
+          "id": "g2_l16_s3",
+          "english": "Thirteen.",
+          "image": "thirteen.png"
+        },
+        {
+          "id": "g2_l16_s4",
+          "english": "Fourteen.",
+          "image": "fourteen.png"
+        },
+        {
+          "id": "g2_l16_s5",
+          "english": "Fifteen.",
+          "image": "fifteen.png"
+        },
+        {
+          "id": "g2_l16_s6",
+          "english": "Ben counts eleven yellow stars.",
+          "image": "eleven.png"
+        },
+        {
+          "id": "g2_l16_s7",
+          "english": "Maya solves thirteen fun puzzles.",
+          "image": "thirteen.png"
+        },
+        {
+          "id": "g2_l16_s8",
+          "english": "Linh and Khoa collect fifteen pencils.",
+          "image": "fifteen.png"
+        }
+      ],
+      "vocabulary": [
+        "Eleven",
+        "Thirteen",
+        "Fourteen",
+        "Fifteen"
+      ]
+    },
+        ,
+    {
+      "lessonNumber": 17,
+      "title": "Topic 17: Grand Level 2 Review",
+      "background": "bg_unit1.png",
+      "sentences": [
+        {
+          "id": "g2_l17_s1",
+          "english": "Pizza.",
+          "image": "pizza.png"
+        },
+        {
+          "id": "g2_l17_s2",
+          "english": "Kite.",
+          "image": "kite.png"
+        },
+        {
+          "id": "g2_l17_s3",
+          "english": "Zebra.",
+          "image": "zebra.png"
+        },
+        {
+          "id": "g2_l17_s4",
+          "english": "Train.",
+          "image": "train.png"
+        },
+        {
+          "id": "g2_l17_s5",
+          "english": "Linh flies a colorful kite.",
+          "image": "kite.png"
+        },
+        {
+          "id": "g2_l17_s6",
+          "english": "Khoa shares yummy hot pizza.",
+          "image": "pizza.png"
+        },
+        {
+          "id": "g2_l17_s7",
+          "english": "Maya spots a striped zebra.",
+          "image": "zebra.png"
+        },
+        {
+          "id": "g2_l17_s8",
+          "english": "Ben builds a cozy blue tent.",
+          "image": "tent.png"
+        },
+        {
+          "id": "g2_l17_s9",
+          "english": "We are ready for Level 3!",
+          "image": "quiz.png"
+        }
+      ],
+      "vocabulary": [
+        "Pizza",
+        "Kite",
+        "Zebra",
+        "Train",
+        "Tent",
+        "Quiz"
+      ]
     }
   ]
 }
+
 
     
 
