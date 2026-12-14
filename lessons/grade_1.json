@@ -909,6 +909,67 @@
         "Foot",
         "Football"
       ]
+    },
+        ,
+    {
+      "lessonNumber": 17,
+      "title": "Topic 17: Grand Level 1 Review",
+      "background": "bg_unit1.png",
+      "sentences": [
+        {
+          "id": "g1_l17_s1",
+          "english": "Book.",
+          "image": "book.png"
+        },
+        {
+          "id": "g1_l17_s2",
+          "english": "Apple.",
+          "image": "apple.png"
+        },
+        {
+          "id": "g1_l17_s3",
+          "english": "Cat.",
+          "image": "cat.png"
+        },
+        {
+          "id": "g1_l17_s4",
+          "english": "Dog.",
+          "image": "dog.png"
+        },
+        {
+          "id": "g1_l17_s5",
+          "english": "Linh reads a blue book.",
+          "image": "book.png"
+        },
+        {
+          "id": "g1_l17_s6",
+          "english": "Maya eats a sweet apple.",
+          "image": "apple.png"
+        },
+        {
+          "id": "g1_l17_s7",
+          "english": "Khoa shares a birthday cake.",
+          "image": "cake.png"
+        },
+        {
+          "id": "g1_l17_s8",
+          "english": "Ben kicks a big ball.",
+          "image": "ball.png"
+        },
+        {
+          "id": "g1_l17_s9",
+          "english": "We love learning English!",
+          "image": "bell.png"
+        }
+      ],
+      "vocabulary": [
+        "Book",
+        "Apple",
+        "Cat",
+        "Dog",
+        "Cake",
+        "Ball"
+      ]
     }
   ]
 }
