@@ -4,77 +4,17 @@
   "lessons": [
     {
       "lessonNumber": 1,
-      "title": "All about me!",
-      "background": "bg_g5_u1.png",
-      "sentences": [
-        { "id": "g5_u1_s1", "english": "Can you tell me about yourself?", "image": "g5_u1_yourself.png" },
-        { "id": "g5_u1_s2", "english": "I'm in Class 5A. I live in the countryside.", "image": "g5_u1_countryside.png" },
-        { "id": "g5_u1_s3", "english": "What's your favourite colour?", "image": "g5_u1_colour.png" },
-        { "id": "g5_u1_s4", "english": "It's yellow. I also love pink and blue.", "image": "g5_u1_yellow_pink.png" },
-        { "id": "g5_u1_s5", "english": "What's your favourite animal?", "image": "g5_u1_animal.png" },
-        { "id": "g5_u1_s6", "english": "It's a dolphin. Dolphins are very friendly.", "image": "g5_u1_dolphin.png" },
-        { "id": "g5_u1_s7", "english": "What's your favourite food and sport?", "image": "g5_u1_food_sport.png" },
-        { "id": "g5_u1_s8", "english": "My favourite food is sandwich and my favourite sport is table tennis.", "image": "g5_u1_sandwich_tennis.png" }
-      ],
-      "vocabulary": [
-        "city",
-        "countryside",
-        "dolphin",
-        "sandwich",
-        "table tennis",
-        "colour",
-        "animal",
-        "favourite"
-      ],
-      "grammar": [
-        "1. Ask and answer about personal info: Can you tell me about yourself? -> I'm in Class 5A. I live in the city / countryside.",
-        "2. Ask about favourite things: What's your favourite + [colour / animal / food / sport]? -> It's + [noun].",
-        "3. Possessive adjective 'My': My favourite food is sandwich."
-      ]
-    },
-    {
-      "lessonNumber": 2,
-      "title": "Our homes",
-      "background": "bg_g5_u2.png",
-      "sentences": [
-        { "id": "g5_u2_s1", "english": "Do you live in this house?", "image": "g5_u2_house.png" },
-        { "id": "g5_u2_s2", "english": "No, I don't. I live in that tall building.", "image": "g5_u2_building.png" },
-        { "id": "g5_u2_s3", "english": "Do you live in that modern flat?", "image": "g5_u2_flat.png" },
-        { "id": "g5_u2_s4", "english": "Yes, I do. My flat is on the tenth floor.", "image": "g5_u2_tower.png" },
-        { "id": "g5_u2_s5", "english": "What's your address?", "image": "g5_u2_address.png" },
-        { "id": "g5_u2_s6", "english": "It's 65 Le Loi Street.", "image": "g5_u2_street.png" },
-        { "id": "g5_u2_s7", "english": "Where do your grandparents live?", "image": "g5_u2_grandparents.png" },
-        { "id": "g5_u2_s8", "english": "They live at 116 Hoa Binh Road.", "image": "g5_u2_road.png" }
-      ],
-      "vocabulary": [
-        "house",
-        "building",
-        "flat",
-        "tower",
-        "address",
-        "street",
-        "road",
-        "village"
-      ],
-      "grammar": [
-        "1. Yes/No questions about where you live: Do you live in this / that + [house / flat / building]? -> Yes, I do. / No, I don't.",
-        "2. Ask for an address: What's your address? -> It's + [house number] + [Street / Road / Village].",
-        "3. Prepositions of address: Use 'in' for a flat/building/village, 'on' for a street/road/floor, and 'at' for an exact house number."
-      ]
-    },
-        {
-      "lessonNumber": 3,
-      "title": "My foreign friends",
+      "title": "Topic 1: International Friends & Traits",
       "background": "bg_g5_u3.png",
       "sentences": [
-        { "id": "g5_u3_s1", "english": "What nationality is he?", "image": "g5_u3_nationality.png" },
-        { "id": "g5_u3_s2", "english": "He's Australian. He comes from Australia.", "image": "g5_u3_australian.png" },
-        { "id": "g5_u3_s3", "english": "What nationality is she?", "image": "g5_u3_girl_flag.png" },
-        { "id": "g5_u3_s4", "english": "She's Malaysian. She's very friendly.", "image": "g5_u3_malaysian.png" },
-        { "id": "g5_u3_s5", "english": "What's your new friend like?", "image": "g5_u3_new_friend.png" },
-        { "id": "g5_u3_s6", "english": "He's active and helpful. He loves sports.", "image": "g5_u3_active.png" },
-        { "id": "g5_u3_s7", "english": "What's your Japanese friend like?", "image": "g5_u3_japanese.png" },
-        { "id": "g5_u3_s8", "english": "She's clever and kind. She helps everyone.", "image": "g5_u3_clever.png" }
+        { "id": "g5_l1_s1", "english": "Linh, what nationality is our new teammate?", "image": "g5_u3_nationality.png" },
+        { "id": "g5_l1_s2", "english": "He's Australian. He comes from sunny Australia.", "image": "g5_u3_australian.png" },
+        { "id": "g5_l1_s3", "english": "What nationality is Maya's pen pal?", "image": "g5_u3_girl_flag.png" },
+        { "id": "g5_l1_s4", "english": "She's Malaysian. She's super friendly to everyone.", "image": "g5_u3_malaysian.png" },
+        { "id": "g5_l1_s5", "english": "What's Ben's new friend in Class 5A like?", "image": "g5_u3_new_friend.png" },
+        { "id": "g5_l1_s6", "english": "He's active and helpful. He loves team sports.", "image": "g5_u3_active.png" },
+        { "id": "g5_l1_s7", "english": "What's Khoa's Japanese friend like?", "image": "g5_u3_japanese.png" },
+        { "id": "g5_l1_s8", "english": "She's clever and kind. She helps classmates study.", "image": "g5_u3_clever.png" }
       ],
       "vocabulary": [
         "Australian",
@@ -93,18 +33,48 @@
       ]
     },
     {
-      "lessonNumber": 4,
-      "title": "Our free-time activities",
+      "lessonNumber": 2,
+      "title": "Topic 2: Personal Profiles & Favourites",
+      "background": "bg_g5_u1.png",
+      "sentences": [
+        { "id": "g5_l2_s1", "english": "Hi Khoa! Can you tell Mr. Alex about yourself?", "image": "g5_u1_yourself.png" },
+        { "id": "g5_l2_s2", "english": "I'm in Class 5A. I live in the green countryside.", "image": "g5_u1_countryside.png" },
+        { "id": "g5_l2_s3", "english": "Maya, what's your favourite colour?", "image": "g5_u1_colour.png" },
+        { "id": "g5_l2_s4", "english": "It's bright yellow. I also love pink and blue.", "image": "g5_u1_yellow_pink.png" },
+        { "id": "g5_l2_s5", "english": "What's Linh's favourite sea animal?", "image": "g5_u1_animal.png" },
+        { "id": "g5_l2_s6", "english": "It's a dolphin. Dolphins are smart and friendly.", "image": "g5_u1_dolphin.png" },
+        { "id": "g5_l2_s7", "english": "What's Ben's favourite food and sport?", "image": "g5_u1_food_sport.png" },
+        { "id": "g5_l2_s8", "english": "His favourite food is sandwich and his favourite sport is table tennis.", "image": "g5_u1_sandwich_tennis.png" }
+      ],
+      "vocabulary": [
+        "city",
+        "countryside",
+        "dolphin",
+        "sandwich",
+        "table tennis",
+        "colour",
+        "animal",
+        "favourite"
+      ],
+      "grammar": [
+        "1. Ask and answer about personal info: Can you tell me about yourself? -> I'm in Class 5A. I live in the city / countryside.",
+        "2. Ask about favourite things: What's your favourite + [colour / animal / food / sport]? -> It's + [noun].",
+        "3. Possessive adjectives 'My / His / Her': My favourite food is sandwich."
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Topic 3: Hobbies & Weekend Habits",
       "background": "bg_g5_u4.png",
       "sentences": [
-        { "id": "g5_u4_s1", "english": "What do you like doing in your free time?", "image": "g5_u4_free_time.png" },
-        { "id": "g5_u4_s2", "english": "I like playing the violin in my room.", "image": "g5_u4_violin.png" },
-        { "id": "g5_u4_s3", "english": "I like surfing the Internet at the weekend.", "image": "g5_u4_internet.png" },
-        { "id": "g5_u4_s4", "english": "I like going for a walk in the park.", "image": "g5_u4_walk.png" },
-        { "id": "g5_u4_s5", "english": "What do you do at the weekend?", "image": "g5_u4_weekend.png" },
-        { "id": "g5_u4_s6", "english": "I usually water the flowers in the garden.", "image": "g5_u4_flowers.png" },
-        { "id": "g5_u4_s7", "english": "I often read stories and watch cartoons.", "image": "g5_u4_cartoons.png" },
-        { "id": "g5_u4_s8", "english": "I always ride my bike around the lake.", "image": "g5_u4_ride_bike.png" }
+        { "id": "g5_l3_s1", "english": "Maya, what do you like doing in your free time?", "image": "g5_u4_free_time.png" },
+        { "id": "g5_l3_s2", "english": "I like playing the violin in my quiet room.", "image": "g5_u4_violin.png" },
+        { "id": "g5_l3_s3", "english": "Khoa likes surfing the Internet at the weekend.", "image": "g5_u4_internet.png" },
+        { "id": "g5_l3_s4", "english": "Linh and Ben like going for a walk in the park.", "image": "g5_u4_walk.png" },
+        { "id": "g5_l3_s5", "english": "What do you usually do at the weekend, Linh?", "image": "g5_u4_weekend.png" },
+        { "id": "g5_l3_s6", "english": "I usually water the flowers in our garden.", "image": "g5_u4_flowers.png" },
+        { "id": "g5_l3_s7", "english": "Ben often reads adventure stories and watches cartoons.", "image": "g5_u4_cartoons.png" },
+        { "id": "g5_l3_s8", "english": "Khoa always rides his bike around the lake.", "image": "g5_u4_ride_bike.png" }
       ],
       "vocabulary": [
         "play the violin",
@@ -122,19 +92,80 @@
         "3. Adverbs of frequency order: always (100%) -> usually (80%) -> often (60%) -> sometimes (30%)."
       ]
     },
-        {
+
+       {
+      "lessonNumber": 4,
+      "title": "Topic 4: Homes & Street Addresses",
+      "background": "bg_g5_u2.png",
+      "sentences": [
+        { "id": "g5_l4_s1", "english": "Ben, do you live in this cosy house?", "image": "g5_u2_house.png" },
+        { "id": "g5_l4_s2", "english": "No, I don't. I live in that tall building.", "image": "g5_u2_building.png" },
+        { "id": "g5_l4_s3", "english": "Maya, do you live in that modern flat?", "image": "g5_u2_flat.png" },
+        { "id": "g5_l4_s4", "english": "Yes, I do. My flat is on the tenth floor.", "image": "g5_u2_tower.png" },
+        { "id": "g5_l4_s5", "english": "What's your home address, Linh?", "image": "g5_u2_address.png" },
+        { "id": "g5_l4_s6", "english": "It's 65 Le Loi Street, near our school.", "image": "g5_u2_street.png" },
+        { "id": "g5_l4_s7", "english": "Where do Khoa's grandparents live?", "image": "g5_u2_grandparents.png" },
+        { "id": "g5_l4_s8", "english": "They live at 116 Hoa Binh Road.", "image": "g5_u2_road.png" }
+      ],
+      "vocabulary": [
+        "house",
+        "building",
+        "flat",
+        "tower",
+        "address",
+        "street",
+        "road",
+        "village"
+      ],
+      "grammar": [
+        "1. Yes/No questions about where you live: Do you live in this / that + [house / flat / building]? -> Yes, I do. / No, I don't.",
+        "2. Ask for an address: What's your address? -> It's + [house number] + [Street / Road / Village].",
+        "3. Prepositions of address: Use 'in' for a flat/building/village, 'on' for a street/road/floor, and 'at' for an exact house number."
+      ]
+    },
+       {
       "lessonNumber": 5,
-      "title": "My future job",
+      "title": "Topic 5: Finding Rooms at School",
+      "background": "bg_g5_u6.png",
+      "sentences": [
+        { "id": "g5_l5_s1", "english": "Excuse me, Linh, where's the art room?", "image": "g5_u6_art_room.png" },
+        { "id": "g5_l5_s2", "english": "It's on the second floor, right above our class.", "image": "g5_u6_second_floor.png" },
+        { "id": "g5_l5_s3", "english": "Where's the music room for Maya's violin practice?", "image": "g5_u6_music_room.png" },
+        { "id": "g5_l5_s4", "english": "It's on the third floor, next to the library.", "image": "g5_u6_third_floor.png" },
+        { "id": "g5_l5_s5", "english": "Could you tell Khoa the way to the computer room, please?", "image": "g5_u6_computer_room.png" },
+        { "id": "g5_l5_s6", "english": "Go upstairs and turn left. It's on your right.", "image": "g5_u6_go_upstairs.png" },
+        { "id": "g5_l5_s7", "english": "Could you tell Ben the way to Class 5B?", "image": "g5_u6_classroom.png" },
+        { "id": "g5_l5_s8", "english": "Go along the bright corridor and turn right.", "image": "g5_u6_corridor.png" }
+      ],
+      "vocabulary": [
+        "ground floor",
+        "first floor",
+        "second floor",
+        "third floor",
+        "art room",
+        "music room",
+        "go upstairs",
+        "go along"
+      ],
+      "grammar": [
+        "1. Ask and answer about room locations: Where's the + [room]? -> It's on the + [ground / first / second / third] + floor.",
+        "2. Ask politely for directions: Could you tell me the way to the + [room], please?",
+        "3. Give directions at school: Go upstairs / Go downstairs / Go along the corridor / Turn left / Turn right."
+      ]
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Topic 6: Future Careers & Goals",
       "background": "bg_g5_u5.png",
       "sentences": [
-        { "id": "g5_u5_s1", "english": "What would you like to be in the future?", "image": "g5_u5_future_job.png" },
-        { "id": "g5_u5_s2", "english": "I'd like to be a firefighter.", "image": "g5_u5_firefighter.png" },
-        { "id": "g5_u5_s3", "english": "Why would you like to be a firefighter?", "image": "g5_u5_why_fire.png" },
-        { "id": "g5_u5_s4", "english": "Because I'd like to help people and put out fires.", "image": "g5_u5_help_people.png" },
-        { "id": "g5_u5_s5", "english": "What would your sister like to be?", "image": "g5_u5_sister.png" },
-        { "id": "g5_u5_s6", "english": "She'd like to be a gardener. She loves plants.", "image": "g5_u5_gardener.png" },
-        { "id": "g5_u5_s7", "english": "Would you like to be a reporter or a writer?", "image": "g5_u5_reporter_writer.png" },
-        { "id": "g5_u5_s8", "english": "I'd like to be a writer because I love writing stories.", "image": "g5_u5_writer.png" }
+        { "id": "g5_l6_s1", "english": "Khoa, what would you like to be in the future?", "image": "g5_u5_future_job.png" },
+        { "id": "g5_l6_s2", "english": "I'd like to be a brave firefighter.", "image": "g5_u5_firefighter.png" },
+        { "id": "g5_l6_s3", "english": "Why would you like to be a firefighter, Khoa?", "image": "g5_u5_why_fire.png" },
+        { "id": "g5_l6_s4", "english": "Because I'd like to help people and put out fires.", "image": "g5_u5_help_people.png" },
+        { "id": "g5_l6_s5", "english": "What would Linh's older sister like to be?", "image": "g5_u5_sister.png" },
+        { "id": "g5_l6_s6", "english": "She'd like to be a gardener because she loves plants.", "image": "g5_u5_gardener.png" },
+        { "id": "g5_l6_s7", "english": "Would Maya like to be a reporter or a writer?", "image": "g5_u5_reporter_writer.png" },
+        { "id": "g5_l6_s8", "english": "She'd like to be a writer because she loves writing stories.", "image": "g5_u5_writer.png" }
       ],
       "vocabulary": [
         "firefighter",
@@ -153,48 +184,48 @@
       ]
     },
     {
-      "lessonNumber": 6,
-      "title": "Our school rooms",
-      "background": "bg_g5_u6.png",
+      "lessonNumber": 7,
+      "title": "Topic 7: Classroom Items & Positions",
+      "background": "bg_g5_u8.png",
       "sentences": [
-        { "id": "g5_u6_s1", "english": "Where's the art room?", "image": "g5_u6_art_room.png" },
-        { "id": "g5_u6_s2", "english": "It's on the second floor.", "image": "g5_u6_second_floor.png" },
-        { "id": "g5_u6_s3", "english": "Where's the music room?", "image": "g5_u6_music_room.png" },
-        { "id": "g5_u6_s4", "english": "It's on the third floor, next to the library.", "image": "g5_u6_third_floor.png" },
-        { "id": "g5_u6_s5", "english": "Could you tell me the way to the computer room, please?", "image": "g5_u6_computer_room.png" },
-        { "id": "g5_u6_s6", "english": "Go upstairs and turn left. It's on your right.", "image": "g5_u6_go_upstairs.png" },
-        { "id": "g5_u6_s7", "english": "Could you tell me the way to Class 5B?", "image": "g5_u6_classroom.png" },
-        { "id": "g5_u6_s8", "english": "Go along the corridor and turn right.", "image": "g5_u6_corridor.png" }
+        { "id": "g5_l7_s1", "english": "Ben, where are the world maps?", "image": "g5_u8_maps.png" },
+        { "id": "g5_l7_s2", "english": "They're beside the big whiteboard.", "image": "g5_u8_beside_board.png" },
+        { "id": "g5_l7_s3", "english": "Linh, where are our colourful crayons?", "image": "g5_u8_crayons.png" },
+        { "id": "g5_l7_s4", "english": "They're on the table, in front of the pencil case.", "image": "g5_u8_on_table.png" },
+        { "id": "g5_l7_s5", "english": "Whose glue stick is this on the floor?", "image": "g5_u8_glue_stick.png" },
+        { "id": "g5_l7_s6", "english": "It's Maya's. It fell under her desk.", "image": "g5_u8_under_desk.png" },
+        { "id": "g5_l7_s7", "english": "Whose plastic set square is this?", "image": "g5_u8_set_square.png" },
+        { "id": "g5_l7_s8", "english": "It's Khoa's. It's on the shelf above the bookcase.", "image": "g5_u8_bookcase.png" }
       ],
       "vocabulary": [
-        "ground floor",
-        "first floor",
-        "second floor",
-        "third floor",
-        "art room",
-        "music room",
-        "go upstairs",
-        "go along"
+        "map",
+        "crayon",
+        "glue stick",
+        "set square",
+        "beside",
+        "under",
+        "above",
+        "in front of"
       ],
       "grammar": [
-        "1. Ask and answer about room locations: Where's the + [room]? -> It's on the + [ground / first / second / third] + floor.",
-        "2. Ask politely for directions: Could you tell me the way to the + [room], please?",
-        "3. Give directions at school: Go upstairs / Go downstairs / Go along the corridor / Turn left / Turn right."
+        "1. Ask and answer about locations of plural objects: Where are the + [plural noun]? -> They're + [beside / under / above / in front of] + the + [object].",
+        "2. Ask and answer about possession: Whose + [singular noun] + is this? -> It's + [Name]'s (e.g., It's Maya's / Khoa's).",
+        "3. Prepositions of place: beside (bên cạnh), under (ở dưới), above (ở phía trên), in front of (ở phía trước)."
       ]
     },
-        {
-      "lessonNumber": 7,
-      "title": "Our favourite school activities",
+    {
+      "lessonNumber": 8,
+      "title": "Topic 8: Favourite Class Activities",
       "background": "bg_g5_u7.png",
       "sentences": [
-        { "id": "g5_u7_s1", "english": "What school activity does he like?", "image": "g5_u7_school_activity.png" },
-        { "id": "g5_u7_s2", "english": "He likes solving maths problems.", "image": "g5_u7_maths_problems.png" },
-        { "id": "g5_u7_s3", "english": "What school activity does she like?", "image": "g5_u7_girl_activity.png" },
-        { "id": "g5_u7_s4", "english": "She likes doing projects with her classmates.", "image": "g5_u7_doing_projects.png" },
-        { "id": "g5_u7_s5", "english": "Why does he like reading books?", "image": "g5_u7_reading_books.png" },
-        { "id": "g5_u7_s6", "english": "Because he thinks it's interesting.", "image": "g5_u7_interesting.png" },
-        { "id": "g5_u7_s7", "english": "Why does she like playing games?", "image": "g5_u7_playing_games.png" },
-        { "id": "g5_u7_s8", "english": "Because she thinks it's fun and good for group work.", "image": "g5_u7_group_work.png" }
+        { "id": "g5_l8_s1", "english": "What school activity does Khoa like best?", "image": "g5_u7_school_activity.png" },
+        { "id": "g5_l8_s2", "english": "He likes solving tricky maths problems.", "image": "g5_u7_maths_problems.png" },
+        { "id": "g5_l8_s3", "english": "What school activity does Linh like?", "image": "g5_u7_girl_activity.png" },
+        { "id": "g5_l8_s4", "english": "She likes doing science projects with her classmates.", "image": "g5_u7_doing_projects.png" },
+        { "id": "g5_l8_s5", "english": "Why does Ben like reading library books?", "image": "g5_u7_reading_books.png" },
+        { "id": "g5_l8_s6", "english": "Because he thinks it's super interesting.", "image": "g5_u7_interesting.png" },
+        { "id": "g5_l8_s7", "english": "Why does Maya like playing team games?", "image": "g5_u7_playing_games.png" },
+        { "id": "g5_l8_s8", "english": "Because she thinks it's fun and good for group work.", "image": "g5_u7_group_work.png" }
       ],
       "vocabulary": [
         "solve maths problems",
@@ -213,48 +244,48 @@
       ]
     },
     {
-      "lessonNumber": 8,
-      "title": "In our classroom",
-      "background": "bg_g5_u8.png",
+      "lessonNumber": 9,
+      "title": "Topic 9: School Field Trips",
+      "background": "bg_g5_u10.png",
       "sentences": [
-        { "id": "g5_u8_s1", "english": "Where are the maps?", "image": "g5_u8_maps.png" },
-        { "id": "g5_u8_s2", "english": "They're beside the board.", "image": "g5_u8_beside_board.png" },
-        { "id": "g5_u8_s3", "english": "Where are the crayons?", "image": "g5_u8_crayons.png" },
-        { "id": "g5_u8_s4", "english": "They're on the table, in front of the pencil case.", "image": "g5_u8_on_table.png" },
-        { "id": "g5_u8_s5", "english": "Whose glue stick is this?", "image": "g5_u8_glue_stick.png" },
-        { "id": "g5_u8_s6", "english": "It's Huong's. It's under the desk.", "image": "g5_u8_under_desk.png" },
-        { "id": "g5_u8_s7", "english": "Whose set square is this?", "image": "g5_u8_set_square.png" },
-        { "id": "g5_u8_s8", "english": "It's Minh's. It's above the bookcase.", "image": "g5_u8_bookcase.png" }
+        { "id": "g5_l9_s1", "english": "Did Khoa and Ben go to Ba Na Hills last month?", "image": "g5_u10_ba_na_hills.png" },
+        { "id": "g5_l9_s2", "english": "Yes, they did. The Golden Bridge was really wonderful.", "image": "g5_u10_golden_bridge.png" },
+        { "id": "g5_l9_s3", "english": "Did Linh and Maya go to Hoan Kiem Lake?", "image": "g5_u10_hoan_kiem.png" },
+        { "id": "g5_l9_s4", "english": "No, they didn't. They went to Suoi Tien Theme Park.", "image": "g5_u10_theme_park.png" },
+        { "id": "g5_l9_s5", "english": "What did Mr. Alex's class do at Bai Dinh Pagoda?", "image": "g5_u10_pagoda.png" },
+        { "id": "g5_l9_s6", "english": "They visited the old buildings and took group photos.", "image": "g5_u10_old_buildings.png" },
+        { "id": "g5_l9_s7", "english": "What did Ben and Maya do on the green farm?", "image": "g5_u10_farm.png" },
+        { "id": "g5_l9_s8", "english": "They planted young trees and walked around the lake.", "image": "g5_u10_planted_trees.png" }
       ],
       "vocabulary": [
-        "map",
-        "crayon",
-        "glue stick",
-        "set square",
-        "beside",
-        "under",
-        "above",
-        "in front of"
+        "Ba Na Hills",
+        "Bai Dinh Pagoda",
+        "Hoan Kiem Lake",
+        "Suoi Tien Theme Park",
+        "visit",
+        "old buildings",
+        "plant trees",
+        "walk around the lake"
       ],
       "grammar": [
-        "1. Ask and answer about locations of plural objects: Where are the + [plural noun]? -> They're + [beside / under / above / in front of] + the + [object].",
-        "2. Ask and answer about possession: Whose + [singular noun] + is this? -> It's + [Name]'s (e.g., It's Minh's / Huong's).",
-        "3. Prepositions of place: beside (bên cạnh), under (ở dưới), above (ở phía trên), in front of (ở phía trước)."
+        "1. Past simple Yes/No questions with 'Did': Did they go to + [place]? -> Yes, they did. / No, they didn't.",
+        "2. Ask and answer about past trip activities: What did they do there? -> They + [visited the old buildings / planted trees / walked around the lake].",
+        "3. Irregular past verb: go -> went (e.g., They went to Ba Na Hills)."
       ]
     },
-        {
-      "lessonNumber": 9,
-      "title": "Our outdoor activities",
+    {
+      "lessonNumber": 10,
+      "title": "Topic 10: Weekend Outdoor Fun",
       "background": "bg_g5_u9.png",
       "sentences": [
-        { "id": "g5_u9_s1", "english": "Were you at the campsite last weekend?", "image": "g5_u9_campsite.png" },
-        { "id": "g5_u9_s2", "english": "Yes, we were. We had a lot of fun.", "image": "g5_u9_camping_fun.png" },
-        { "id": "g5_u9_s3", "english": "Were you at the aquarium yesterday?", "image": "g5_u9_aquarium.png" },
-        { "id": "g5_u9_s4", "english": "No, we weren't. We were at the theatre.", "image": "g5_u9_theatre.png" },
-        { "id": "g5_u9_s5", "english": "What did you do yesterday?", "image": "g5_u9_yesterday.png" },
-        { "id": "g5_u9_s6", "english": "We listened to music and danced around the campfire.", "image": "g5_u9_campfire.png" },
-        { "id": "g5_u9_s7", "english": "What did you do at the funfair?", "image": "g5_u9_funfair.png" },
-        { "id": "g5_u9_s8", "english": "We watched the fish and played games together.", "image": "g5_u9_watched_fish.png" }
+        { "id": "g5_l10_s1", "english": "Linh, were you and Ben at the campsite last weekend?", "image": "g5_u9_campsite.png" },
+        { "id": "g5_l10_s2", "english": "Yes, we were. We had a lot of fun outdoors.", "image": "g5_u9_camping_fun.png" },
+        { "id": "g5_l10_s3", "english": "Were Khoa and Maya at the aquarium yesterday?", "image": "g5_u9_aquarium.png" },
+        { "id": "g5_l10_s4", "english": "No, we weren't. We were at the city theatre.", "image": "g5_u9_theatre.png" },
+        { "id": "g5_l10_s5", "english": "What did you do at camp yesterday evening, Ben?", "image": "g5_u9_yesterday.png" },
+        { "id": "g5_l10_s6", "english": "We listened to music and danced around the campfire.", "image": "g5_u9_campfire.png" },
+        { "id": "g5_l10_s7", "english": "What did Maya and Linh do at the funfair?", "image": "g5_u9_funfair.png" },
+        { "id": "g5_l10_s8", "english": "We watched the colourful fish and played games together.", "image": "g5_u9_watched_fish.png" }
       ],
       "vocabulary": [
         "campsite",
@@ -273,48 +304,48 @@
       ]
     },
     {
-      "lessonNumber": 10,
-      "title": "Our school trip",
-      "background": "bg_g5_u10.png",
+      "lessonNumber": 11,
+      "title": "Topic 11: Tet Holiday Traditions",
+      "background": "bg_g5_u12.png",
       "sentences": [
-        { "id": "g5_u10_s1", "english": "Did they go to Ba Na Hills last month?", "image": "g5_u10_ba_na_hills.png" },
-        { "id": "g5_u10_s2", "english": "Yes, they did. It was really wonderful.", "image": "g5_u10_golden_bridge.png" },
-        { "id": "g5_u10_s3", "english": "Did they go to Hoan Kiem Lake?", "image": "g5_u10_hoan_kiem.png" },
-        { "id": "g5_u10_s4", "english": "No, they didn't. They went to Suoi Tien Theme Park.", "image": "g5_u10_theme_park.png" },
-        { "id": "g5_u10_s5", "english": "What did they do at Bai Dinh Pagoda?", "image": "g5_u10_pagoda.png" },
-        { "id": "g5_u10_s6", "english": "They visited the old buildings and took photos.", "image": "g5_u10_old_buildings.png" },
-        { "id": "g5_u10_s7", "english": "What did they do on the farm?", "image": "g5_u10_farm.png" },
-        { "id": "g5_u10_s8", "english": "They planted trees and walked around the lake.", "image": "g5_u10_planted_trees.png" }
+        { "id": "g5_l11_s1", "english": "Linh, will you make banh chung for Tet this year?", "image": "g5_u12_banh_chung.png" },
+        { "id": "g5_l11_s2", "english": "Yes, I will. I'll make it with my grandparents.", "image": "g5_u12_make_cake.png" },
+        { "id": "g5_l11_s3", "english": "Will Khoa and Maya decorate the living room?", "image": "g5_u12_decorate.png" },
+        { "id": "g5_l11_s4", "english": "Yes, we will. We'll buy peach blossoms and kumquat trees.", "image": "g5_u12_peach_blossom.png" },
+        { "id": "g5_l11_s5", "english": "Where will Ben go during the Tet holiday?", "image": "g5_u12_where_go.png" },
+        { "id": "g5_l11_s6", "english": "I'll go to Linh's grandparents' house in the countryside.", "image": "g5_u12_visit_grandparents.png" },
+        { "id": "g5_l11_s7", "english": "What will you and Maya do at Tet, Khoa?", "image": "g5_u12_tet_activities.png" },
+        { "id": "g5_l11_s8", "english": "We'll visit a flower festival and watch a fireworks show.", "image": "g5_u12_fireworks.png" }
       ],
       "vocabulary": [
-        "Ba Na Hills",
-        "Bai Dinh Pagoda",
-        "Hoan Kiem Lake",
-        "Suoi Tien Theme Park",
-        "visit",
-        "old buildings",
-        "plant trees",
-        "walk around the lake"
+        "make banh chung",
+        "decorate the house",
+        "do the shopping",
+        "make spring rolls",
+        "flower festival",
+        "fireworks show",
+        "new clothes",
+        "grandparents' house"
       ],
       "grammar": [
-        "1. Past simple Yes/No questions with 'Did': Did they go to + [place]? -> Yes, they did. / No, they didn't.",
-        "2. Ask and answer about past trip activities: What did they do there? -> They + [visited the old buildings / planted trees / walked around the lake].",
-        "3. Irregular past verb: go -> went (e.g., They went to Ba Na Hills)."
+        "1. Future simple Yes/No questions with 'Will': Will you + [V-inf] (e.g., make banh chung / decorate the house)? -> Yes, I will. / No, I won't.",
+        "2. Ask and answer about future Tet plans: Where will you go at Tet? -> I'll go to + [place]. / What will you do at Tet? -> I'll + [V-inf].",
+        "3. Short forms: I'll = I will; We'll = We will; won't = will not."
       ]
     },
-        {
-      "lessonNumber": 11,
-      "title": "Family time",
+    {
+      "lessonNumber": 12,
+      "title": "Topic 12: Family Beach Vacations",
       "background": "bg_g5_u11.png",
       "sentences": [
-        { "id": "g5_u11_s1", "english": "Did you swim in the sea yesterday?", "image": "g5_u11_swim_sea.png" },
-        { "id": "g5_u11_s2", "english": "Yes, I did. I swam with my father.", "image": "g5_u11_swam_father.png" },
-        { "id": "g5_u11_s3", "english": "Did you take photos with your family?", "image": "g5_u11_take_photos.png" },
-        { "id": "g5_u11_s4", "english": "Yes, we did. We took a lot of nice photos.", "image": "g5_u11_family_photo.png" },
-        { "id": "g5_u11_s5", "english": "What did your family do in Ha Long Bay?", "image": "g5_u11_ha_long_bay.png" },
-        { "id": "g5_u11_s6", "english": "We took a boat trip around the bay.", "image": "g5_u11_boat_trip.png" },
-        { "id": "g5_u11_s7", "english": "What did you do on the beach?", "image": "g5_u11_beach.png" },
-        { "id": "g5_u11_s8", "english": "We collected seashells and ate seafood.", "image": "g5_u11_seashells_seafood.png" }
+        { "id": "g5_l12_s1", "english": "Khoa, did you swim in the blue sea yesterday?", "image": "g5_u11_swim_sea.png" },
+        { "id": "g5_l12_s2", "english": "Yes, I did. I swam happily with my father.", "image": "g5_u11_swam_father.png" },
+        { "id": "g5_l12_s3", "english": "Did Maya take photos with her family on the trip?", "image": "g5_u11_take_photos.png" },
+        { "id": "g5_l12_s4", "english": "Yes, we did. We took a lot of nice photos.", "image": "g5_u11_family_photo.png" },
+        { "id": "g5_l12_s5", "english": "What did Ben's family do in Ha Long Bay?", "image": "g5_u11_ha_long_bay.png" },
+        { "id": "g5_l12_s6", "english": "We took a boat trip around the rocky islands.", "image": "g5_u11_boat_trip.png" },
+        { "id": "g5_l12_s7", "english": "What did Linh and Maya do on the sandy beach?", "image": "g5_u11_beach.png" },
+        { "id": "g5_l12_s8", "english": "We collected pretty seashells and ate fresh seafood.", "image": "g5_u11_seashells_seafood.png" }
       ],
       "vocabulary": [
         "swim",
@@ -333,48 +364,48 @@
       ]
     },
     {
-      "lessonNumber": 12,
-      "title": "Our Tet holiday",
-      "background": "bg_g5_u12.png",
+      "lessonNumber": 13,
+      "title": "Topic 13: Healthy Daily Habits",
+      "background": "bg_g5_u14.png",
       "sentences": [
-        { "id": "g5_u12_s1", "english": "Will you make banh chung for Tet?", "image": "g5_u12_banh_chung.png" },
-        { "id": "g5_u12_s2", "english": "Yes, I will. I'll make it with my grandparents.", "image": "g5_u12_make_cake.png" },
-        { "id": "g5_u12_s3", "english": "Will you decorate the house?", "image": "g5_u12_decorate.png" },
-        { "id": "g5_u12_s4", "english": "Yes, I will. We'll buy peach blossoms and kumquat trees.", "image": "g5_u12_peach_blossom.png" },
-        { "id": "g5_u12_s5", "english": "Where will you go at Tet?", "image": "g5_u12_where_go.png" },
-        { "id": "g5_u12_s6", "english": "I'll go to my grandparents' house in the countryside.", "image": "g5_u12_visit_grandparents.png" },
-        { "id": "g5_u12_s7", "english": "What will you do at Tet?", "image": "g5_u12_tet_activities.png" },
-        { "id": "g5_u12_s8", "english": "I'll go to a flower festival and watch a fireworks show.", "image": "g5_u12_fireworks.png" }
+        { "id": "g5_l13_s1", "english": "How does Ben stay strong and healthy?", "image": "g5_u14_stay_healthy.png" },
+        { "id": "g5_l13_s2", "english": "He does morning exercise in the park regularly.", "image": "g5_u14_morning_exercise.png" },
+        { "id": "g5_l13_s3", "english": "How does Maya stay fit and energetic?", "image": "g5_u14_girl_healthy.png" },
+        { "id": "g5_l13_s4", "english": "She eats healthy food and drinks fresh orange juice.", "image": "g5_u14_healthy_food.png" },
+        { "id": "g5_l13_s5", "english": "How often does Khoa do morning yoga?", "image": "g5_u14_do_yoga.png" },
+        { "id": "g5_l13_s6", "english": "He does yoga three times a week.", "image": "g5_u14_three_times.png" },
+        { "id": "g5_l13_s7", "english": "How often does Linh play badminton?", "image": "g5_u14_badminton.png" },
+        { "id": "g5_l13_s8", "english": "She plays badminton twice a week with her mom.", "image": "g5_u14_twice_week.png" }
       ],
       "vocabulary": [
-        "make banh chung",
-        "decorate the house",
-        "do the shopping",
-        "make spring rolls",
-        "flower festival",
-        "fireworks show",
-        "new clothes",
-        "grandparents' house"
+        "do morning exercise",
+        "play badminton",
+        "do yoga",
+        "eat healthy food",
+        "drink fresh juice",
+        "once a week",
+        "twice a week",
+        "three times a week"
       ],
       "grammar": [
-        "1. Future simple Yes/No questions with 'Will': Will you + [V-inf] (e.g., make banh chung / decorate the house)? -> Yes, I will. / No, I won't.",
-        "2. Ask and answer about future Tet plans: Where will you go at Tet? -> I'll go to + [place]. / What will you do at Tet? -> I'll + [V-inf].",
-        "3. Short forms: I'll = I will; We'll = We will; won't = will not."
+        "1. Ask and answer about healthy habits: How does + [he / she] + stay healthy? -> He / She + [does morning exercise / eats healthy food].",
+        "2. Ask and answer about frequency: How often does + [he / she] + [verb]? -> He / She + [verb-s/es] + [once / twice / three times] + a week.",
+        "3. Frequency expressions: once a week (1 lần/tuần), twice a week (2 lần/tuần), three times a week (3 lần/tuần)."
       ]
     },
-        {
-      "lessonNumber": 13,
-      "title": "Our special days",
+    {
+      "lessonNumber": 14,
+      "title": "Topic 14: School Celebrations & Parties",
       "background": "bg_g5_u13.png",
       "sentences": [
-        { "id": "g5_u13_s1", "english": "What will you do on Children's Day?", "image": "g5_u13_childrens_day.png" },
-        { "id": "g5_u13_s2", "english": "We'll dance and sing together at school.", "image": "g5_u13_dance_sing.png" },
-        { "id": "g5_u13_s3", "english": "What will you do on Teachers' Day?", "image": "g5_u13_teachers_day.png" },
-        { "id": "g5_u13_s4", "english": "We'll give flowers and cards to our teachers.", "image": "g5_u13_give_flowers.png" },
-        { "id": "g5_u13_s5", "english": "What food and drinks will you have at the party?", "image": "g5_u13_party_food.png" },
-        { "id": "g5_u13_s6", "english": "We'll have pizza, burgers, and apple juice.", "image": "g5_u13_pizza_burgers.png" },
-        { "id": "g5_u13_s7", "english": "What will you have on Sports Day?", "image": "g5_u13_sports_day.png" },
-        { "id": "g5_u13_s8", "english": "We'll have chips, fruit, and milk tea.", "image": "g5_u13_chips_milk_tea.png" }
+        { "id": "g5_l14_s1", "english": "Linh, what will you and Ben do on Children's Day?", "image": "g5_u13_childrens_day.png" },
+        { "id": "g5_l14_s2", "english": "We'll dance and sing joyful songs together at school.", "image": "g5_u13_dance_sing.png" },
+        { "id": "g5_l14_s3", "english": "What will Khoa and Maya do on Teachers' Day?", "image": "g5_u13_teachers_day.png" },
+        { "id": "g5_l14_s4", "english": "We'll give fresh flowers and cards to Mr. Alex.", "image": "g5_u13_give_flowers.png" },
+        { "id": "g5_l14_s5", "english": "What food and drinks will we have at the class party?", "image": "g5_u13_party_food.png" },
+        { "id": "g5_l14_s6", "english": "We'll have crispy pizza, burgers, and apple juice.", "image": "g5_u13_pizza_burgers.png" },
+        { "id": "g5_l14_s7", "english": "What snacks will Maya bring on Sports Day?", "image": "g5_u13_sports_day.png" },
+        { "id": "g5_l14_s8", "english": "We'll have crunchy chips, sweet fruit, and milk tea.", "image": "g5_u13_chips_milk_tea.png" }
       ],
       "vocabulary": [
         "Children's Day",
@@ -393,50 +424,54 @@
       ]
     },
     {
-      "lessonNumber": 14,
-      "title": "Staying healthy",
-      "background": "bg_g5_u14.png",
+      "lessonNumber": 15,
+      "title": "Topic 15: Four Seasons & Outfits",
+      "background": "bg_g5_u16.png",
       "sentences": [
-        { "id": "g5_u14_s1", "english": "How does he stay healthy?", "image": "g5_u14_stay_healthy.png" },
-        { "id": "g5_u14_s2", "english": "He does morning exercise regularly.", "image": "g5_u14_morning_exercise.png" },
-        { "id": "g5_u14_s3", "english": "How does she stay healthy?", "image": "g5_u14_girl_healthy.png" },
-        { "id": "g5_u14_s4", "english": "She eats healthy food and drinks fresh juice.", "image": "g5_u14_healthy_food.png" },
-        { "id": "g5_u14_s5", "english": "How often does he do yoga?", "image": "g5_u14_do_yoga.png" },
-        { "id": "g5_u14_s6", "english": "He does yoga three times a week.", "image": "g5_u14_three_times.png" },
-        { "id": "g5_u14_s7", "english": "How often does she play badminton?", "image": "g5_u14_badminton.png" },
-        { "id": "g5_u14_s8", "english": "She plays badminton twice a week with her mom.", "image": "g5_u14_twice_week.png" }
+        { "id": "g5_l15_s1", "english": "Linh, how's the weather in Ha Noi in spring?", "image": "g5_u16_spring_weather.png" },
+        { "id": "g5_l15_s2", "english": "It's warm and sunny with colourful blooming flowers.", "image": "g5_u16_warm_sunny.png" },
+        { "id": "g5_l15_s3", "english": "How's the weather in Ho Chi Minh City in summer?", "image": "g5_u16_summer_weather.png" },
+        { "id": "g5_l15_s4", "english": "It's very hot and sunny during the daytime.", "image": "g5_u16_hot_sunny.png" },
+        { "id": "g5_l15_s5", "english": "In autumn, Ben enjoys the cool and windy weather.", "image": "g5_u16_autumn_windy.png" },
+        { "id": "g5_l15_s6", "english": "In winter, it's cold and cloudy in the northern mountains.", "image": "g5_u16_winter_cold.png" },
+        { "id": "g5_l15_s7", "english": "What does Maya usually wear in cold winter?", "image": "g5_u16_wear_winter.png" },
+        { "id": "g5_l15_s8", "english": "She wears a warm coat, a jumper, and a soft scarf.", "image": "g5_u16_coat_scarf.png" },
+        { "id": "g5_l15_s9", "english": "What does Khoa usually wear in sunny summer?", "image": "g5_u16_wear_summer.png" },
+        { "id": "g5_l15_s10", "english": "He wears a light T-shirt, shorts, and a sun hat.", "image": "g5_u16_tshirt_shorts.png" }
       ],
       "vocabulary": [
-        "do morning exercise",
-        "play badminton",
-        "do yoga",
-        "eat healthy food",
-        "drink fresh juice",
-        "once a week",
-        "twice a week",
-        "three times a week"
+        "spring",
+        "summer",
+        "autumn",
+        "winter",
+        "warm",
+        "cool",
+        "windy",
+        "cloudy",
+        "jumper",
+        "trousers"
       ],
       "grammar": [
-        "1. Ask and answer about healthy habits: How does + [he / she] + stay healthy? -> He / She + [V-s/es] (e.g., He does morning exercise / She eats healthy food).",
-        "2. Ask and answer about frequency: How often does + [he / she] + [V-inf]? -> He / She + [V-s/es] + [once / twice / three times a week / every day].",
-        "3. Frequency expressions: 1 time = once; 2 times = twice; 3 times = three times."
+        "1. Ask and answer about the weather in each season: How's the weather in + [place] + in + [season]? -> It's + [warm / hot / cool / cold / sunny / windy / cloudy].",
+        "2. Ask and answer about seasonal clothes: What do you usually wear in + [season]? -> I wear + [a coat / a jumper / a T-shirt / shorts / trousers].",
+        "3. Preposition 'in' with seasons: Always use 'in' before seasons (in spring, in summer, in autumn, in winter)."
       ]
     },
-        {
-      "lessonNumber": 15,
-      "title": "Our health",
+    {
+      "lessonNumber": 16,
+      "title": "Topic 16: Health Care & Advice",
       "background": "bg_g5_u15.png",
       "sentences": [
-        { "id": "g5_u15_s1", "english": "What's the matter with you?", "image": "g5_u15_matter.png" },
-        { "id": "g5_u15_s2", "english": "I have a headache and I feel very tired.", "image": "g5_u15_headache.png" },
-        { "id": "g5_u15_s3", "english": "What's the matter with him?", "image": "g5_u15_boy_sick.png" },
-        { "id": "g5_u15_s4", "english": "He has a toothache because he eats too many sweets.", "image": "g5_u15_toothache.png" },
-        { "id": "g5_u15_s5", "english": "She has a sore throat and a bad cough.", "image": "g5_u15_sore_throat.png" },
-        { "id": "g5_u15_s6", "english": "He has a stomach ache after eating cold food.", "image": "g5_u15_stomach_ache.png" },
-        { "id": "g5_u15_s7", "english": "You should go to the dentist right away.", "image": "g5_u15_dentist.png" },
-        { "id": "g5_u15_s8", "english": "Thanks for your advice. I will go today.", "image": "g5_u15_advice.png" },
-        { "id": "g5_u15_s9", "english": "You shouldn't eat sweets or drink cold water.", "image": "g5_u15_no_sweets.png" },
-        { "id": "g5_u15_s10", "english": "You should take a rest and drink warm water.", "image": "g5_u15_take_rest.png" }
+        { "id": "g5_l16_s1", "english": "Ben, you look pale! What's the matter with you?", "image": "g5_u15_matter.png" },
+        { "id": "g5_l16_s2", "english": "I have a bad headache and I feel very tired.", "image": "g5_u15_headache.png" },
+        { "id": "g5_l16_s3", "english": "What's the matter with Khoa this morning?", "image": "g5_u15_boy_sick.png" },
+        { "id": "g5_l16_s4", "english": "He has a toothache because he eats too many sweets.", "image": "g5_u15_toothache.png" },
+        { "id": "g5_l16_s5", "english": "Maya has a sore throat and a loud cough today.", "image": "g5_u15_sore_throat.png" },
+        { "id": "g5_l16_s6", "english": "Ben has a stomach ache after eating cold ice cream.", "image": "g5_u15_stomach_ache.png" },
+        { "id": "g5_l16_s7", "english": "Khoa, you should go to the dentist right away.", "image": "g5_u15_dentist.png" },
+        { "id": "g5_l16_s8", "english": "Thanks for your advice, Linh. I will go today.", "image": "g5_u15_advice.png" },
+        { "id": "g5_l16_s9", "english": "You shouldn't eat sweets or drink icy water.", "image": "g5_u15_no_sweets.png" },
+        { "id": "g5_l16_s10", "english": "Maya should take a rest and drink warm honey water.", "image": "g5_u15_take_rest.png" }
       ],
       "vocabulary": [
         "headache",
@@ -457,54 +492,54 @@
       ]
     },
     {
-      "lessonNumber": 16,
-      "title": "Seasons and the weather",
-      "background": "bg_g5_u16.png",
+      "lessonNumber": 17,
+      "title": "Topic 17: Travel & Transport Modes",
+      "background": "bg_g5_u18.png",
       "sentences": [
-        { "id": "g5_u16_s1", "english": "How's the weather in Ha Noi in spring?", "image": "g5_u16_spring_weather.png" },
-        { "id": "g5_u16_s2", "english": "It's warm and sunny with colorful flowers.", "image": "g5_u16_warm_sunny.png" },
-        { "id": "g5_u16_s3", "english": "How's the weather in Ho Chi Minh City in summer?", "image": "g5_u16_summer_weather.png" },
-        { "id": "g5_u16_s4", "english": "It's very hot and sunny during the day.", "image": "g5_u16_hot_sunny.png" },
-        { "id": "g5_u16_s5", "english": "In autumn, the weather is cool and windy.", "image": "g5_u16_autumn_windy.png" },
-        { "id": "g5_u16_s6", "english": "In winter, it's cold and cloudy in the north.", "image": "g5_u16_winter_cold.png" },
-        { "id": "g5_u16_s7", "english": "What do you usually wear in winter?", "image": "g5_u16_wear_winter.png" },
-        { "id": "g5_u16_s8", "english": "I wear a warm coat, a jumper, and a scarf.", "image": "g5_u16_coat_scarf.png" },
-        { "id": "g5_u16_s9", "english": "What do you usually wear in summer?", "image": "g5_u16_wear_summer.png" },
-        { "id": "g5_u16_s10", "english": "I wear a light T-shirt, shorts, and a sun hat.", "image": "g5_u16_tshirt_shorts.png" }
+        { "id": "g5_l17_s1", "english": "Khoa, where do you want to visit this summer?", "image": "g5_u18_where_visit.png" },
+        { "id": "g5_l17_s2", "english": "I want to visit Dragon Bridge in Da Nang with Ben.", "image": "g5_u18_dragon_bridge.png" },
+        { "id": "g5_l17_s3", "english": "Where does Maya want to visit in Ho Chi Minh City?", "image": "g5_u18_hcmc.png" },
+        { "id": "g5_l17_s4", "english": "She wants to visit Ho Chi Minh City Museum and Ben Thanh Market.", "image": "g5_u18_museum.png" },
+        { "id": "g5_l17_s5", "english": "Linh, how can we get to Ngo Mon Square in Hue?", "image": "g5_u18_ngo_mon.png" },
+        { "id": "g5_l17_s6", "english": "We can get there by bicycle or on foot.", "image": "g5_u18_by_bicycle.png" },
+        { "id": "g5_l17_s7", "english": "How can Ben get to Ha Noi Opera House?", "image": "g5_u18_opera_house.png" },
+        { "id": "g5_l17_s8", "english": "He can get there by green bus or by taxi.", "image": "g5_u18_by_bus_taxi.png" },
+        { "id": "g5_l17_s9", "english": "How can Maya and Linh get to Phu Quoc Island?", "image": "g5_u18_phu_quoc.png" },
+        { "id": "g5_l17_s10", "english": "We can get there fast by plane or by ferry.", "image": "g5_u18_by_plane.png" }
       ],
       "vocabulary": [
-        "spring",
-        "summer",
-        "autumn",
-        "winter",
-        "warm",
-        "cool",
-        "windy",
-        "cloudy",
-        "jumper",
-        "trousers"
+        "Dragon Bridge",
+        "Ngo Mon Square",
+        "Ha Noi Opera House",
+        "Ho Chi Minh City Museum",
+        "by bus",
+        "by bicycle",
+        "by taxi",
+        "by plane",
+        "by ferry",
+        "on foot"
       ],
       "grammar": [
-        "1. Ask and answer about the weather in each season: How's the weather in + [place] + in + [season]? -> It's + [warm / hot / cool / cold / sunny / windy / cloudy].",
-        "2. Ask and answer about seasonal clothes: What do you usually wear in + [season]? -> I wear + [a coat / a jumper / a T-shirt / shorts / trousers].",
-        "3. Preposition 'in' with seasons: Always use 'in' before seasons (in spring, in summer, in autumn, in winter)."
+        "1. Ask and answer about places someone wants to visit: Where do you want to visit? -> I want to visit + [place].",
+        "2. Ask and answer about means of transport: How can I / we get to + [place]? -> You / We can get there + [by bus / by bicycle / by taxi / by plane / on foot].",
+        "3. Prepositions with transport: Use 'by' + vehicle without articles (by bus, by taxi, by plane), and 'on foot' for walking."
       ]
     },
-        {
-      "lessonNumber": 17,
-      "title": "Stories for children",
+    {
+      "lessonNumber": 18,
+      "title": "Topic 18: Classic Fables & Characters",
       "background": "bg_g5_u17.png",
       "sentences": [
-        { "id": "g5_u17_s1", "english": "Who are the main characters in the story?", "image": "g5_u17_characters.png" },
-        { "id": "g5_u17_s2", "english": "They're Snow White and the seven dwarfs.", "image": "g5_u17_snow_white.png" },
-        { "id": "g5_u17_s3", "english": "Who are the main characters in The Tortoise and the Hare?", "image": "g5_u17_tortoise_hare.png" },
-        { "id": "g5_u17_s4", "english": "They're the slow tortoise and the fast hare.", "image": "g5_u17_race.png" },
-        { "id": "g5_u17_s5", "english": "How did the ant work in the story?", "image": "g5_u17_ant_work.png" },
-        { "id": "g5_u17_s6", "english": "He worked very hard to gather food for winter.", "image": "g5_u17_hard_working.png" },
-        { "id": "g5_u17_s7", "english": "How did the grasshopper sing?", "image": "g5_u17_grasshopper.png" },
-        { "id": "g5_u17_s8", "english": "He sang happily all summer long.", "image": "g5_u17_sang_happily.png" },
-        { "id": "g5_u17_s9", "english": "How did the tortoise run in the race?", "image": "g5_u17_tortoise_run.png" },
-        { "id": "g5_u17_s10", "english": "He ran slowly but won the race in the end.", "image": "g5_u17_won_race.png" }
+        { "id": "g5_l18_s1", "english": "Maya, who are the main characters in your storybook?", "image": "g5_u17_characters.png" },
+        { "id": "g5_l18_s2", "english": "They're Snow White and the seven kind dwarfs.", "image": "g5_u17_snow_white.png" },
+        { "id": "g5_l18_s3", "english": "Who are the main characters in The Tortoise and the Hare?", "image": "g5_u17_tortoise_hare.png" },
+        { "id": "g5_l18_s4", "english": "They're the patient slow tortoise and the fast hare.", "image": "g5_u17_race.png" },
+        { "id": "g5_l18_s5", "english": "Ben, how did the little ant work in the fable?", "image": "g5_u17_ant_work.png" },
+        { "id": "g5_l18_s6", "english": "He worked very hard to gather food for cold winter.", "image": "g5_u17_hard_working.png" },
+        { "id": "g5_l18_s7", "english": "How did the grasshopper sing in Linh's story?", "image": "g5_u17_grasshopper.png" },
+        { "id": "g5_l18_s8", "english": "He sang happily in the sun all summer long.", "image": "g5_u17_sang_happily.png" },
+        { "id": "g5_l18_s9", "english": "Khoa, how did the tortoise run in the forest race?", "image": "g5_u17_tortoise_run.png" },
+        { "id": "g5_l18_s10", "english": "He ran slowly and steadily, and won the race!", "image": "g5_u17_won_race.png" }
       ],
       "vocabulary": [
         "Snow White",
@@ -525,54 +560,54 @@
       ]
     },
     {
-      "lessonNumber": 18,
-      "title": "Means of transport",
-      "background": "bg_g5_u18.png",
+      "lessonNumber": 19,
+      "title": "Topic 19: Summer Holiday Plans",
+      "background": "bg_g5_u20.png",
       "sentences": [
-        { "id": "g5_u18_s1", "english": "Where do you want to visit this summer?", "image": "g5_u18_where_visit.png" },
-        { "id": "g5_u18_s2", "english": "I want to visit Dragon Bridge in Da Nang.", "image": "g5_u18_dragon_bridge.png" },
-        { "id": "g5_u18_s3", "english": "Where do you want to visit in Ho Chi Minh City?", "image": "g5_u18_hcmc.png" },
-        { "id": "g5_u18_s4", "english": "I want to visit Ho Chi Minh City Museum and Ben Thanh Market.", "image": "g5_u18_museum.png" },
-        { "id": "g5_u18_s5", "english": "How can I get to Ngo Mon Square?", "image": "g5_u18_ngo_mon.png" },
-        { "id": "g5_u18_s6", "english": "You can get there by bicycle or on foot.", "image": "g5_u18_by_bicycle.png" },
-        { "id": "g5_u18_s7", "english": "How can I get to Ha Noi Opera House?", "image": "g5_u18_opera_house.png" },
-        { "id": "g5_u18_s8", "english": "You can get there by bus or by taxi.", "image": "g5_u18_by_bus_taxi.png" },
-        { "id": "g5_u18_s9", "english": "How can we get to Phu Quoc Island?", "image": "g5_u18_phu_quoc.png" },
-        { "id": "g5_u18_s10", "english": "We can get there by plane or by ferry.", "image": "g5_u18_by_plane.png" }
+        { "id": "g5_l19_s1", "english": "Khoa, where are you going to visit this summer?", "image": "g5_u20_summer_plan.png" },
+        { "id": "g5_l19_s2", "english": "I'm going to visit Phong Nha Cave with my family.", "image": "g5_u20_phong_nha.png" },
+        { "id": "g5_l19_s3", "english": "Where is Maya going to visit this summer holiday?", "image": "g5_u20_girl_travel.png" },
+        { "id": "g5_l19_s4", "english": "She's going to visit Dam Sen Aquarium in Ho Chi Minh City.", "image": "g5_u20_aquarium.png" },
+        { "id": "g5_l19_s5", "english": "Linh, what are you going to do this summer?", "image": "g5_u20_what_do.png" },
+        { "id": "g5_l19_s6", "english": "I'm going to join a music club and learn to swim.", "image": "g5_u20_music_club.png" },
+        { "id": "g5_l19_s7", "english": "What are Ben and Khoa going to do in the countryside?", "image": "g5_u20_countryside.png" },
+        { "id": "g5_l19_s8", "english": "They're going to visit an eco-farm and go camping.", "image": "g5_u20_eco_farm.png" },
+        { "id": "g5_l19_s9", "english": "Are you going to practise swimming every morning, Ben?", "image": "g5_u20_swimming.png" },
+        { "id": "g5_l19_s10", "english": "Yes, I am! We're going to have a wonderful summer holiday.", "image": "g5_u20_wonderful_summer.png" }
       ],
       "vocabulary": [
-        "Dragon Bridge",
-        "Ngo Mon Square",
-        "Ha Noi Opera House",
-        "Ho Chi Minh City Museum",
-        "by bus",
-        "by bicycle",
-        "by taxi",
-        "by plane",
-        "by ferry",
-        "on foot"
+        "Phong Nha Cave",
+        "Dam Sen Aquarium",
+        "Huong River",
+        "Phu Quoc Island",
+        "join a music club",
+        "visit an eco-farm",
+        "go camping",
+        "practise swimming",
+        "summer holiday",
+        "wonderful"
       ],
       "grammar": [
-        "1. Ask and answer about places someone wants to visit: Where do you want to visit? -> I want to visit + [place].",
-        "2. Ask and answer about means of transport: How can I / we get to + [place]? -> You / We can get there + [by bus / by bicycle / by taxi / by plane / on foot].",
-        "3. Prepositions with transport: Use 'by' + vehicle without articles (by bus, by taxi, by plane), and 'on foot' for walking."
+        "1. Ask and answer about planned destinations with 'be going to': Where are you going to visit this summer? -> I'm going to visit + [place].",
+        "2. Ask and answer about planned summer activities: What are you going to do this summer? -> I'm going to + [V-inf] (e.g., join a music club, go camping).",
+        "3. Structure of 'be going to': S + am / is / are + going to + V-inf (used for definite future plans and intentions)."
       ]
     },
-        {
-      "lessonNumber": 19,
-      "title": "Places of interest",
+    {
+      "lessonNumber": 20,
+      "title": "Topic 20: Famous Landmarks & Distances",
       "background": "bg_g5_u19.png",
       "sentences": [
-        { "id": "g5_u19_s1", "english": "What do you think of Ban Gioc Waterfall?", "image": "g5_u19_ban_gioc.png" },
-        { "id": "g5_u19_s2", "english": "I think it's really peaceful and beautiful.", "image": "g5_u19_peaceful.png" },
-        { "id": "g5_u19_s3", "english": "What do you think of Hoi An Old Town?", "image": "g5_u19_hoi_an.png" },
-        { "id": "g5_u19_s4", "english": "I think it's exciting with colorful lanterns at night.", "image": "g5_u19_lanterns.png" },
-        { "id": "g5_u19_s5", "english": "What do you think of Sydney Opera House?", "image": "g5_u19_sydney.png" },
-        { "id": "g5_u19_s6", "english": "I think it's fantastic and very famous.", "image": "g5_u19_fantastic.png" },
-        { "id": "g5_u19_s7", "english": "How far is it from Ha Noi to Hoa Binh?", "image": "g5_u19_how_far.png" },
-        { "id": "g5_u19_s8", "english": "It's about seventy kilometres.", "image": "g5_u19_seventy_km.png" },
-        { "id": "g5_u19_s9", "english": "How far is it from Da Nang to Hoi An?", "image": "g5_u19_da_nang_hoi_an.png" },
-        { "id": "g5_u19_s10", "english": "It's about twenty-nine kilometres by bus.", "image": "g5_u19_twenty_nine_km.png" }
+        { "id": "g5_l20_s1", "english": "Linh, what do you think of Ban Gioc Waterfall?", "image": "g5_u19_ban_gioc.png" },
+        { "id": "g5_l20_s2", "english": "I think it's really peaceful and breathtaking.", "image": "g5_u19_peaceful.png" },
+        { "id": "g5_l20_s3", "english": "What does Maya think of Hoi An Old Town?", "image": "g5_u19_hoi_an.png" },
+        { "id": "g5_l20_s4", "english": "She thinks it's exciting with colourful lanterns at night.", "image": "g5_u19_lanterns.png" },
+        { "id": "g5_l20_s5", "english": "Ben, what do you think of Sydney Opera House?", "image": "g5_u19_sydney.png" },
+        { "id": "g5_l20_s6", "english": "I think it's fantastic and world-famous.", "image": "g5_u19_fantastic.png" },
+        { "id": "g5_l20_s7", "english": "Khoa, how far is it from Ha Noi to Hoa Binh?", "image": "g5_u19_how_far.png" },
+        { "id": "g5_l20_s8", "english": "It's about seventy kilometres by car.", "image": "g5_u19_seventy_km.png" },
+        { "id": "g5_l20_s9", "english": "How far is it from Da Nang to Hoi An?", "image": "g5_u19_da_nang_hoi_an.png" },
+        { "id": "g5_l20_s10", "english": "It's about twenty-nine kilometres by bus.", "image": "g5_u19_twenty_nine_km.png" }
       ],
       "vocabulary": [
         "Ban Gioc Waterfall",
@@ -593,38 +628,35 @@
       ]
     },
     {
-      "lessonNumber": 20,
-      "title": "Our summer holidays",
-      "background": "bg_g5_u20.png",
+      "lessonNumber": 21,
+      "title": "Topic 21: Grand Level 5 Review",
+      "background": "bg_g5_u1.png",
       "sentences": [
-        { "id": "g5_u20_s1", "english": "Where are you going to visit this summer?", "image": "g5_u20_summer_plan.png" },
-        { "id": "g5_u20_s2", "english": "I'm going to visit Phong Nha Cave with my family.", "image": "g5_u20_phong_nha.png" },
-        { "id": "g5_u20_s3", "english": "Where is she going to visit this summer?", "image": "g5_u20_girl_travel.png" },
-        { "id": "g5_u20_s4", "english": "She's going to visit Dam Sen Aquarium in Ho Chi Minh City.", "image": "g5_u20_aquarium.png" },
-        { "id": "g5_u20_s5", "english": "What are you going to do this summer?", "image": "g5_u20_what_do.png" },
-        { "id": "g5_u20_s6", "english": "I'm going to join a music club and learn to swim.", "image": "g5_u20_music_club.png" },
-        { "id": "g5_u20_s7", "english": "What are they going to do in the countryside?", "image": "g5_u20_countryside.png" },
-        { "id": "g5_u20_s8", "english": "They're going to visit an eco-farm and go camping.", "image": "g5_u20_eco_farm.png" },
-        { "id": "g5_u20_s9", "english": "Are you going to practise swimming every morning?", "image": "g5_u20_swimming.png" },
-        { "id": "g5_u20_s10", "english": "Yes, I am! We're going to have a wonderful summer holiday.", "image": "g5_u20_wonderful_summer.png" }
+        { "id": "g5_l21_s1", "english": "Welcome to our Grand Level 5 Review with Mr. Alex!", "image": "g5_u1_yourself.png" },
+        { "id": "g5_l21_s2", "english": "Linh, Khoa, Maya, and Ben are active friends in Class 5A.", "image": "g5_u3_active.png" },
+        { "id": "g5_l21_s3", "english": "Maya likes playing the violin and wants to be a writer.", "image": "g5_u5_writer.png" },
+        { "id": "g5_l21_s4", "english": "Last month, our class visited Ba Na Hills and planted trees.", "image": "g5_u10_planted_trees.png" },
+        { "id": "g5_l21_s5", "english": "At Tet, we'll make banh chung and watch a fireworks show.", "image": "g5_u12_fireworks.png" },
+        { "id": "g5_l21_s6", "english": "To stay healthy, Khoa does yoga and eats nutritious food.", "image": "g5_u14_healthy_food.png" },
+        { "id": "g5_l21_s7", "english": "This summer, we're going to visit Phong Nha Cave by bus.", "image": "g5_u20_phong_nha.png" },
+        { "id": "g5_l21_s8", "english": "Congratulations! You graduated from Primary Level 1 to 5!", "image": "g5_u20_wonderful_summer.png" }
       ],
       "vocabulary": [
+        "active",
+        "writer",
+        "plant trees",
+        "fireworks show",
+        "eat healthy food",
         "Phong Nha Cave",
-        "Dam Sen Aquarium",
-        "Huong River",
-        "Phu Quoc Island",
-        "join a music club",
-        "visit an eco-farm",
-        "go camping",
-        "practise swimming",
-        "summer holiday",
+        "by bus",
         "wonderful"
       ],
       "grammar": [
-        "1. Ask and answer about planned destinations with 'be going to': Where are you going to visit this summer? -> I'm going to visit + [place].",
-        "2. Ask and answer about planned summer activities: What are you going to do this summer? -> I'm going to + [V-inf] (e.g., join a music club, go camping).",
-        "3. Structure of 'be going to': S + am / is / are + going to + V-inf (used for definite future plans and intentions)."
+        "1. Review of Tenses: Present Simple (habits), Past Simple (finished trips), Future Simple 'will' (predictions/plans), and 'be going to' (fixed intentions).",
+        "2. Review of Questions: What nationality...?, What would you like to be...?, How often...?, What's the matter...?, How far is it...?",
+        "3. Ready for Junior Level 6: Great job completing all 5 Primary Levels of EngGo!"
       ]
     }
   ]
 }
+
