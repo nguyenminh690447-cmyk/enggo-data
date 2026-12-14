@@ -4,100 +4,47 @@
   "lessons": [
     {
       "lessonNumber": 1,
-      "title": "Unit 1: Hello",
-      "background": "bg_unit1.png",
-      "sentences": [
-        {
-          "id": "g3_l1_s1",
-          "english": "Hello.",
-          "image": "hello.png"
-        },
-        {
-          "id": "g3_l1_s2",
-          "english": "Goodbye.",
-          "image": "goodbye.png"
-        },
-        {
-          "id": "g3_l1_s3",
-          "english": "Fine.",
-          "image": "fine_thanks.png"
-        },
-        {
-          "id": "g3_l1_s4",
-          "english": "Thank you.",
-          "image": "thank_you.png"
-        },
-        {
-          "id": "g3_l1_s5",
-          "english": "Hello, I'm Mai.",
-          "image": "hello.png"
-        },
-        {
-          "id": "g3_l1_s6",
-          "english": "Hi, Mai. How are you?",
-          "image": "hello.png"
-        },
-        {
-          "id": "g3_l1_s7",
-          "english": "I'm fine, thank you.",
-          "image": "fine_thanks.png"
-        },
-        {
-          "id": "g3_l1_s8",
-          "english": "Goodbye, see you later.",
-          "image": "goodbye.png"
-        }
-      ],
-      "vocabulary": [
-        "Hello",
-        "Goodbye",
-        "Fine",
-        "Thank you"
-      ]
-    },
-        {
-      "lessonNumber": 2,
-      "title": "Unit 2: Our names",
+      "title": "Topic 1: Name Tag & Age",
       "background": "bg_unit2.png",
       "sentences": [
         {
-          "id": "g3_l2_s1",
+          "id": "g3_l1_s1",
           "english": "Name.",
           "image": "what_name.png"
         },
         {
-          "id": "g3_l2_s2",
+          "id": "g3_l1_s2",
           "english": "Seven.",
           "image": "seven_years.png"
         },
         {
-          "id": "g3_l2_s3",
+          "id": "g3_l1_s3",
           "english": "Eight.",
           "image": "eight_years.png"
         },
         {
-          "id": "g3_l2_s4",
+          "id": "g3_l1_s4",
           "english": "Nine.",
           "image": "nine_years.png"
         },
         {
-          "id": "g3_l2_s5",
-          "english": "What's your name?",
+          "id": "g3_l1_s5",
+          "english": "Hi! What is your name?",
           "image": "what_name.png"
         },
         {
-          "id": "g3_l2_s6",
-          "english": "My name's Nam.",
+          "id": "g3_l1_s6",
+          "english": "My name is Khoa.",
           "image": "what_name.png"
         },
         {
-          "id": "g3_l2_s7",
-          "english": "How old are you?",
+          "id": "g3_l1_s7",
+          "english": "How old are you, Maya?",
           "image": "eight_years.png"
         },
         {
-          "id": "g3_l2_s8",
-          "english": "I'm eight years old.",
+          "id": "g3_l1_s8",
+          "english": "I am eight years old.",
           "image": "eight_years.png"
         }
       ],
@@ -108,49 +55,49 @@
         "Nine"
       ]
     },
-        {
-      "lessonNumber": 3,
-      "title": "Unit 3: Our friends",
+       {
+      "lessonNumber": 2,
+      "title": "Topic 2: Meet My Classmates",
       "background": "bg_unit3.png",
       "sentences": [
         {
-          "id": "g3_l3_s1",
+          "id": "g3_l2_s1",
           "english": "Friend.",
           "image": "friends.png"
         },
         {
-          "id": "g3_l3_s2",
+          "id": "g3_l2_s2",
           "english": "Teacher.",
           "image": "teacher.png"
         },
         {
-          "id": "g3_l3_s3",
+          "id": "g3_l2_s3",
           "english": "This is Linh.",
           "image": "this_is_friend.png"
         },
         {
-          "id": "g3_l3_s4",
-          "english": "That is Minh.",
+          "id": "g3_l2_s4",
+          "english": "That is Ben.",
           "image": "that_is_friend.png"
         },
         {
-          "id": "g3_l3_s5",
-          "english": "Is this your friend?",
+          "id": "g3_l2_s5",
+          "english": "Is this your new friend?",
           "image": "this_is_friend.png"
         },
         {
-          "id": "g3_l3_s6",
-          "english": "Yes, it is. She is my friend.",
+          "id": "g3_l2_s6",
+          "english": "Yes, she is my best friend.",
           "image": "friends.png"
         },
         {
-          "id": "g3_l3_s7",
-          "english": "Is that your teacher?",
+          "id": "g3_l2_s7",
+          "english": "Is that our English teacher?",
           "image": "teacher.png"
         },
         {
-          "id": "g3_l3_s8",
-          "english": "Yes, it is. He is Mr Long.",
+          "id": "g3_l2_s8",
+          "english": "Yes, he is Mr. Alex.",
           "image": "teacher.png"
         }
       ],
@@ -161,156 +108,49 @@
         "That"
       ]
     },
-        {
-      "lessonNumber": 4,
-      "title": "Unit 4: Our bodies",
-      "background": "bg_unit4.png",
-      "sentences": [
-        {
-          "id": "g3_l4_s1",
-          "english": "Eye.",
-          "image": "eye.png"
-        },
-        {
-          "id": "g3_l4_s2",
-          "english": "Ear.",
-          "image": "ear.png"
-        },
-        {
-          "id": "g3_l4_s3",
-          "english": "Nose.",
-          "image": "nose.png"
-        },
-        {
-          "id": "g3_l4_s4",
-          "english": "Mouth.",
-          "image": "mouth.png"
-        },
-        {
-          "id": "g3_l4_s5",
-          "english": "Hand.",
-          "image": "hand.png"
-        },
-        {
-          "id": "g3_l4_s6",
-          "english": "What is this? It is a nose.",
-          "image": "nose.png"
-        },
-        {
-          "id": "g3_l4_s7",
-          "english": "Touch your eyes.",
-          "image": "eye.png"
-        },
-        {
-          "id": "g3_l4_s8",
-          "english": "Open your mouth, please.",
-          "image": "mouth.png"
-        }
-      ],
-      "vocabulary": [
-        "Eye",
-        "Ear",
-        "Nose",
-        "Mouth",
-        "Hand"
-      ]
-    },
-        {
-      "lessonNumber": 5,
-      "title": "Unit 5: My hobbies",
-      "background": "bg_unit5.png",
-      "sentences": [
-        {
-          "id": "g3_l5_s1",
-          "english": "Singing.",
-          "image": "singing.png"
-        },
-        {
-          "id": "g3_l5_s2",
-          "english": "Swimming.",
-          "image": "swimming.png"
-        },
-        {
-          "id": "g3_l5_s3",
-          "english": "Running.",
-          "image": "running.png"
-        },
-        {
-          "id": "g3_l5_s4",
-          "english": "Cooking.",
-          "image": "cooking.png"
-        },
-        {
-          "id": "g3_l5_s5",
-          "english": "What's your hobby?",
-          "image": "singing.png"
-        },
-        {
-          "id": "g3_l5_s6",
-          "english": "I like singing and dancing.",
-          "image": "singing.png"
-        },
-        {
-          "id": "g3_l5_s7",
-          "english": "Do you like swimming?",
-          "image": "swimming.png"
-        },
-        {
-          "id": "g3_l5_s8",
-          "english": "Yes, I do. I like running too.",
-          "image": "running.png"
-        }
-      ],
-      "vocabulary": [
-        "Singing",
-        "Swimming",
-        "Running",
-        "Cooking"
-      ]
-    },
-        {
-      "lessonNumber": 6,
-      "title": "Unit 6: Our school",
+       {
+      "lessonNumber": 3,
+      "title": "Topic 3: Explore Our Campus",
       "background": "bg_unit6.png",
       "sentences": [
         {
-          "id": "g3_l6_s1",
+          "id": "g3_l3_s1",
           "english": "School.",
           "image": "school.png"
         },
         {
-          "id": "g3_l6_s2",
+          "id": "g3_l3_s2",
           "english": "Classroom.",
           "image": "classroom.png"
         },
         {
-          "id": "g3_l6_s3",
+          "id": "g3_l3_s3",
           "english": "Library.",
           "image": "library.png"
         },
         {
-          "id": "g3_l6_s4",
+          "id": "g3_l3_s4",
           "english": "Music room.",
           "image": "music_room.png"
         },
         {
-          "id": "g3_l6_s5",
-          "english": "Is this our school?",
+          "id": "g3_l3_s5",
+          "english": "Welcome to our bright school!",
           "image": "school.png"
         },
         {
-          "id": "g3_l6_s6",
-          "english": "Yes, it is. It's big and nice.",
-          "image": "school.png"
+          "id": "g3_l3_s6",
+          "english": "Khoa and Ben clean the classroom.",
+          "image": "classroom.png"
         },
         {
-          "id": "g3_l6_s7",
-          "english": "Is that the library?",
+          "id": "g3_l3_s7",
+          "english": "Is Linh reading in the library?",
           "image": "library.png"
         },
         {
-          "id": "g3_l6_s8",
-          "english": "No, it isn't. It's the music room.",
+          "id": "g3_l3_s8",
+          "english": "No, she is singing in the music room.",
           "image": "music_room.png"
         }
       ],
@@ -321,103 +161,103 @@
         "Music room"
       ]
     },
-        {
-      "lessonNumber": 7,
-      "title": "Unit 7: Classroom instructions",
-      "background": "bg_unit7.png",
+       {
+      "lessonNumber": 4,
+      "title": "Topic 4: Warm Daily Greetings",
+      "background": "bg_unit1.png",
       "sentences": [
         {
-          "id": "g3_l7_s1",
-          "english": "Open your book.",
-          "image": "open_book.png"
+          "id": "g3_l4_s1",
+          "english": "Hello.",
+          "image": "hello.png"
         },
         {
-          "id": "g3_l7_s2",
-          "english": "Close your book.",
-          "image": "close_book.png"
+          "id": "g3_l4_s2",
+          "english": "Goodbye.",
+          "image": "goodbye.png"
         },
         {
-          "id": "g3_l7_s3",
-          "english": "Stand up.",
-          "image": "stand_up.png"
+          "id": "g3_l4_s3",
+          "english": "Fine.",
+          "image": "fine_thanks.png"
         },
         {
-          "id": "g3_l7_s4",
-          "english": "Sit down.",
-          "image": "sit_down.png"
+          "id": "g3_l4_s4",
+          "english": "Thank you.",
+          "image": "thank_you.png"
         },
         {
-          "id": "g3_l7_s5",
-          "english": "Open your book, please.",
-          "image": "open_book.png"
+          "id": "g3_l4_s5",
+          "english": "Hello, I am Maya!",
+          "image": "hello.png"
         },
         {
-          "id": "g3_l7_s6",
-          "english": "Stand up and say hello.",
-          "image": "stand_up.png"
+          "id": "g3_l4_s6",
+          "english": "Hi, Maya! How are you today?",
+          "image": "hello.png"
         },
         {
-          "id": "g3_l7_s7",
-          "english": "May I come in, teacher?",
-          "image": "stand_up.png"
+          "id": "g3_l4_s7",
+          "english": "I am fine, thank you very much.",
+          "image": "fine_thanks.png"
         },
         {
-          "id": "g3_l7_s8",
-          "english": "Yes, you can. Sit down, please.",
-          "image": "sit_down.png"
+          "id": "g3_l4_s8",
+          "english": "Goodbye, Ben! See you tomorrow.",
+          "image": "goodbye.png"
         }
       ],
       "vocabulary": [
-        "Open",
-        "Close",
-        "Stand up",
-        "Sit down"
+        "Hello",
+        "Goodbye",
+        "Fine",
+        "Thank you"
       ]
     },
-        {
-      "lessonNumber": 8,
-      "title": "Unit 8: My school things",
+       {
+      "lessonNumber": 5,
+      "title": "Topic 5: Smart Pencil Case",
       "background": "bg_unit8.png",
       "sentences": [
         {
-          "id": "g3_l8_s1",
+          "id": "g3_l5_s1",
           "english": "Pen.",
           "image": "pen.png"
         },
         {
-          "id": "g3_l8_s2",
+          "id": "g3_l5_s2",
           "english": "Ruler.",
           "image": "ruler.png"
         },
         {
-          "id": "g3_l8_s3",
+          "id": "g3_l5_s3",
           "english": "Pencil.",
           "image": "pencil.png"
         },
         {
-          "id": "g3_l8_s4",
+          "id": "g3_l5_s4",
           "english": "Eraser.",
           "image": "eraser.png"
         },
         {
-          "id": "g3_l8_s5",
-          "english": "I have a blue pen.",
+          "id": "g3_l5_s5",
+          "english": "Khoa has a new blue pen.",
           "image": "pen.png"
         },
         {
-          "id": "g3_l8_s6",
-          "english": "I have a long ruler.",
+          "id": "g3_l5_s6",
+          "english": "Linh measures with a long ruler.",
           "image": "ruler.png"
         },
         {
-          "id": "g3_l8_s7",
-          "english": "Do you have an eraser?",
+          "id": "g3_l5_s7",
+          "english": "Do you have a soft eraser, Ben?",
           "image": "eraser.png"
         },
         {
-          "id": "g3_l8_s8",
-          "english": "Yes, I do. Here it is.",
-          "image": "eraser.png"
+          "id": "g3_l5_s8",
+          "english": "Yes, I do. Maya has a yellow pencil.",
+          "image": "pencil.png"
         }
       ],
       "vocabulary": [
@@ -428,48 +268,102 @@
       ]
     },
         {
-      "lessonNumber": 9,
-      "title": "Unit 9: Colours",
+      "lessonNumber": 6,
+      "title": "Topic 6: Body Action Game",
+      "background": "bg_unit4.png",
+      "sentences": [
+        {
+          "id": "g3_l6_s1",
+          "english": "Eye.",
+          "image": "eye.png"
+        },
+        {
+          "id": "g3_l6_s2",
+          "english": "Ear.",
+          "image": "ear.png"
+        },
+        {
+          "id": "g3_l6_s3",
+          "english": "Nose.",
+          "image": "nose.png"
+        },
+        {
+          "id": "g3_l6_s4",
+          "english": "Mouth.",
+          "image": "mouth.png"
+        },
+        {
+          "id": "g3_l6_s5",
+          "english": "Hand.",
+          "image": "hand.png"
+        },
+        {
+          "id": "g3_l6_s6",
+          "english": "What is this? It is a small nose.",
+          "image": "nose.png"
+        },
+        {
+          "id": "g3_l6_s7",
+          "english": "Maya says, touch your eyes and ears!",
+          "image": "eye.png"
+        },
+        {
+          "id": "g3_l6_s8",
+          "english": "Ben waves his hand and opens his mouth.",
+          "image": "hand.png"
+        }
+      ],
+      "vocabulary": [
+        "Eye",
+        "Ear",
+        "Nose",
+        "Mouth",
+        "Hand"
+      ]
+    },
+       {
+      "lessonNumber": 7,
+      "title": "Topic 7: Bright Paint Palette",
       "background": "bg_unit9.png",
       "sentences": [
         {
-          "id": "g3_l9_s1",
+          "id": "g3_l7_s1",
           "english": "Red.",
           "image": "red.png"
         },
         {
-          "id": "g3_l9_s2",
+          "id": "g3_l7_s2",
           "english": "Blue.",
           "image": "blue.png"
         },
         {
-          "id": "g3_l9_s3",
+          "id": "g3_l7_s3",
           "english": "Yellow.",
           "image": "yellow.png"
         },
         {
-          "id": "g3_l9_s4",
+          "id": "g3_l7_s4",
           "english": "Green.",
           "image": "green.png"
         },
         {
-          "id": "g3_l9_s5",
-          "english": "What colour is it? It is red.",
+          "id": "g3_l7_s5",
+          "english": "What colour is Linh's cap? It is red.",
           "image": "red.png"
         },
         {
-          "id": "g3_l9_s6",
-          "english": "My school bag is blue.",
+          "id": "g3_l7_s6",
+          "english": "Khoa paints a big blue ocean.",
           "image": "blue.png"
         },
         {
-          "id": "g3_l9_s7",
-          "english": "What colour are they?",
+          "id": "g3_l7_s7",
+          "english": "What colour are Maya's flowers?",
           "image": "yellow.png"
         },
         {
-          "id": "g3_l9_s8",
-          "english": "They are yellow and green.",
+          "id": "g3_l7_s8",
+          "english": "They are bright yellow and green.",
           "image": "green.png"
         }
       ],
@@ -480,9 +374,115 @@
         "Green"
       ]
     },
+       {
+      "lessonNumber": 8,
+      "title": "Topic 8: Ready for Lesson",
+      "background": "bg_unit7.png",
+      "sentences": [
         {
+          "id": "g3_l8_s1",
+          "english": "Open your book.",
+          "image": "open_book.png"
+        },
+        {
+          "id": "g3_l8_s2",
+          "english": "Close your book.",
+          "image": "close_book.png"
+        },
+        {
+          "id": "g3_l8_s3",
+          "english": "Stand up.",
+          "image": "stand_up.png"
+        },
+        {
+          "id": "g3_l8_s4",
+          "english": "Sit down.",
+          "image": "sit_down.png"
+        },
+        {
+          "id": "g3_l8_s5",
+          "english": "Please open your English book, Ben.",
+          "image": "open_book.png"
+        },
+        {
+          "id": "g3_l8_s6",
+          "english": "Let's stand up and greet our guests.",
+          "image": "stand_up.png"
+        },
+        {
+          "id": "g3_l8_s7",
+          "english": "May I come in, Mr. Alex?",
+          "image": "stand_up.png"
+        },
+        {
+          "id": "g3_l8_s8",
+          "english": "Yes, Linh. Please sit down here.",
+          "image": "sit_down.png"
+        }
+      ],
+      "vocabulary": [
+        "Open",
+        "Close",
+        "Stand up",
+        "Sit down"
+      ]
+    },
+       {
+      "lessonNumber": 9,
+      "title": "Topic 9: Weekend Talent Club",
+      "background": "bg_unit5.png",
+      "sentences": [
+        {
+          "id": "g3_l9_s1",
+          "english": "Singing.",
+          "image": "singing.png"
+        },
+        {
+          "id": "g3_l9_s2",
+          "english": "Swimming.",
+          "image": "swimming.png"
+        },
+        {
+          "id": "g3_l9_s3",
+          "english": "Running.",
+          "image": "running.png"
+        },
+        {
+          "id": "g3_l9_s4",
+          "english": "Cooking.",
+          "image": "cooking.png"
+        },
+        {
+          "id": "g3_l9_s5",
+          "english": "What is your favorite hobby, Maya?",
+          "image": "singing.png"
+        },
+        {
+          "id": "g3_l9_s6",
+          "english": "Linh loves singing sweet songs.",
+          "image": "singing.png"
+        },
+        {
+          "id": "g3_l9_s7",
+          "english": "Does Ben enjoy swimming in summer?",
+          "image": "swimming.png"
+        },
+        {
+          "id": "g3_l9_s8",
+          "english": "Yes, and Khoa likes running fast.",
+          "image": "running.png"
+        }
+      ],
+      "vocabulary": [
+        "Singing",
+        "Swimming",
+        "Running",
+        "Cooking"
+      ]
+    },
+       {
       "lessonNumber": 10,
-      "title": "Unit 10: Break time activities",
+      "title": "Topic 10: Schoolyard Recess Games",
       "background": "bg_unit10.png",
       "sentences": [
         {
@@ -507,22 +507,22 @@
         },
         {
           "id": "g3_l10_s5",
-          "english": "I play football at break time.",
+          "english": "Khoa and Ben play football after class.",
           "image": "football.png"
         },
         {
           "id": "g3_l10_s6",
-          "english": "I play badminton with my friend.",
+          "english": "Linh plays badminton with Maya.",
           "image": "badminton.png"
         },
         {
           "id": "g3_l10_s7",
-          "english": "What do you do at break time?",
+          "english": "What do you do during recess?",
           "image": "chess.png"
         },
         {
           "id": "g3_l10_s8",
-          "english": "I play chess and chat with friends.",
+          "english": "We play chess and chat happily.",
           "image": "chatting.png"
         }
       ],
@@ -535,153 +535,47 @@
     },
         {
       "lessonNumber": 11,
-      "title": "Unit 11: My family",
-      "background": "bg_unit11.png",
-      "sentences": [
-        {
-          "id": "g3_l11_s1",
-          "english": "Father.",
-          "image": "father.png"
-        },
-        {
-          "id": "g3_l11_s2",
-          "english": "Mother.",
-          "image": "mother.png"
-        },
-        {
-          "id": "g3_l11_s3",
-          "english": "Brother.",
-          "image": "brother.png"
-        },
-        {
-          "id": "g3_l11_s4",
-          "english": "Sister.",
-          "image": "sister.png"
-        },
-        {
-          "id": "g3_l11_s5",
-          "english": "Who's this? It's my father.",
-          "image": "father.png"
-        },
-        {
-          "id": "g3_l11_s6",
-          "english": "Who's that? It's my mother.",
-          "image": "mother.png"
-        },
-        {
-          "id": "g3_l11_s7",
-          "english": "How old is your brother?",
-          "image": "brother.png"
-        },
-        {
-          "id": "g3_l11_s8",
-          "english": "He's twelve years old.",
-          "image": "brother.png"
-        }
-      ],
-      "vocabulary": [
-        "Father",
-        "Mother",
-        "Brother",
-        "Sister"
-      ]
-    },
-        {
-      "lessonNumber": 12,
-      "title": "Unit 12: Jobs",
-      "background": "bg_unit12.png",
-      "sentences": [
-        {
-          "id": "g3_l12_s1",
-          "english": "Doctor.",
-          "image": "doctor.png"
-        },
-        {
-          "id": "g3_l12_s2",
-          "english": "Driver.",
-          "image": "driver.png"
-        },
-        {
-          "id": "g3_l12_s3",
-          "english": "Worker.",
-          "image": "worker.png"
-        },
-        {
-          "id": "g3_l12_s4",
-          "english": "Nurse.",
-          "image": "nurse.png"
-        },
-        {
-          "id": "g3_l12_s5",
-          "english": "What's his job? He's a doctor.",
-          "image": "doctor.png"
-        },
-        {
-          "id": "g3_l12_s6",
-          "english": "What's her job? She's a nurse.",
-          "image": "nurse.png"
-        },
-        {
-          "id": "g3_l12_s7",
-          "english": "Is he a driver? Yes, he is.",
-          "image": "driver.png"
-        },
-        {
-          "id": "g3_l12_s8",
-          "english": "My father is a factory worker.",
-          "image": "worker.png"
-        }
-      ],
-      "vocabulary": [
-        "Doctor",
-        "Driver",
-        "Worker",
-        "Nurse"
-      ]
-    },
-        {
-      "lessonNumber": 13,
-      "title": "Unit 13: My house",
+      "title": "Topic 11: Tour Around Home",
       "background": "bg_unit13.png",
       "sentences": [
         {
-          "id": "g3_l13_s1",
+          "id": "g3_l11_s1",
           "english": "House.",
           "image": "house.png"
         },
         {
-          "id": "g3_l13_s2",
+          "id": "g3_l11_s2",
           "english": "Living room.",
           "image": "living_room.png"
         },
         {
-          "id": "g3_l13_s3",
+          "id": "g3_l11_s3",
           "english": "Bedroom.",
           "image": "bedroom.png"
         },
         {
-          "id": "g3_l13_s4",
+          "id": "g3_l11_s4",
           "english": "Kitchen.",
           "image": "kitchen.png"
         },
         {
-          "id": "g3_l13_s5",
-          "english": "Come in and look at my house.",
+          "id": "g3_l11_s5",
+          "english": "Welcome to Linh's lovely house!",
           "image": "house.png"
         },
         {
-          "id": "g3_l13_s6",
-          "english": "Where's the living room? It's here.",
+          "id": "g3_l11_s6",
+          "english": "Where is the living room? It is here.",
           "image": "living_room.png"
         },
         {
-          "id": "g3_l13_s7",
-          "english": "Where's the kitchen? It's over there.",
+          "id": "g3_l11_s7",
+          "english": "Where is the kitchen? It is right there.",
           "image": "kitchen.png"
         },
         {
-          "id": "g3_l13_s8",
-          "english": "My bedroom is small and nice.",
+          "id": "g3_l11_s8",
+          "english": "Maya thinks the bedroom is very cozy.",
           "image": "bedroom.png"
         }
       ],
@@ -692,49 +586,102 @@
         "Kitchen"
       ]
     },
+       {
+      "lessonNumber": 12,
+      "title": "Topic 12: Family Photo Album",
+      "background": "bg_unit11.png",
+      "sentences": [
         {
-      "lessonNumber": 14,
-      "title": "Unit 14: My bedroom",
+          "id": "g3_l12_s1",
+          "english": "Father.",
+          "image": "father.png"
+        },
+        {
+          "id": "g3_l12_s2",
+          "english": "Mother.",
+          "image": "mother.png"
+        },
+        {
+          "id": "g3_l12_s3",
+          "english": "Brother.",
+          "image": "brother.png"
+        },
+        {
+          "id": "g3_l12_s4",
+          "english": "Sister.",
+          "image": "sister.png"
+        },
+        {
+          "id": "g3_l12_s5",
+          "english": "Who is this? He is Khoa's father.",
+          "image": "father.png"
+        },
+        {
+          "id": "g3_l12_s6",
+          "english": "Who is that? She is Ben's mother.",
+          "image": "mother.png"
+        },
+        {
+          "id": "g3_l12_s7",
+          "english": "How old is Maya's brother?",
+          "image": "brother.png"
+        },
+        {
+          "id": "g3_l12_s8",
+          "english": "He is twelve, and her sister is six.",
+          "image": "sister.png"
+        }
+      ],
+      "vocabulary": [
+        "Father",
+        "Mother",
+        "Brother",
+        "Sister"
+      ]
+    },
+       {
+      "lessonNumber": 13,
+      "title": "Topic 13: Tidy Study Corner",
       "background": "bg_unit14.png",
       "sentences": [
         {
-          "id": "g3_l14_s1",
+          "id": "g3_l13_s1",
           "english": "Bed.",
           "image": "bed.png"
         },
         {
-          "id": "g3_l14_s2",
+          "id": "g3_l13_s2",
           "english": "Desk.",
           "image": "desk.png"
         },
         {
-          "id": "g3_l14_s3",
+          "id": "g3_l13_s3",
           "english": "Lamp.",
           "image": "lamp.png"
         },
         {
-          "id": "g3_l14_s4",
+          "id": "g3_l13_s4",
           "english": "Window.",
           "image": "window.png"
         },
         {
-          "id": "g3_l14_s5",
-          "english": "There is a bed in the room.",
+          "id": "g3_l13_s5",
+          "english": "There is a neat bed in Ben's room.",
           "image": "bed.png"
         },
         {
-          "id": "g3_l14_s6",
-          "english": "There is a desk near the window.",
+          "id": "g3_l13_s6",
+          "english": "Khoa puts his desk near the window.",
           "image": "desk.png"
         },
         {
-          "id": "g3_l14_s7",
-          "english": "There are two lamps on the desk.",
+          "id": "g3_l13_s7",
+          "english": "There are two small lamps on the desk.",
           "image": "lamp.png"
         },
         {
-          "id": "g3_l14_s8",
-          "english": "Look at the big sunny window.",
+          "id": "g3_l13_s8",
+          "english": "Linh opens the wide sunny window.",
           "image": "window.png"
         }
       ],
@@ -745,155 +692,102 @@
         "Window"
       ]
     },
+       {
+      "lessonNumber": 14,
+      "title": "Topic 14: Community Helpers",
+      "background": "bg_unit12.png",
+      "sentences": [
         {
+          "id": "g3_l14_s1",
+          "english": "Doctor.",
+          "image": "doctor.png"
+        },
+        {
+          "id": "g3_l14_s2",
+          "english": "Driver.",
+          "image": "driver.png"
+        },
+        {
+          "id": "g3_l14_s3",
+          "english": "Worker.",
+          "image": "worker.png"
+        },
+        {
+          "id": "g3_l14_s4",
+          "english": "Nurse.",
+          "image": "nurse.png"
+        },
+        {
+          "id": "g3_l14_s5",
+          "english": "What is his job? He is a kind doctor.",
+          "image": "doctor.png"
+        },
+        {
+          "id": "g3_l14_s6",
+          "english": "What is her job? She is a helpful nurse.",
+          "image": "nurse.png"
+        },
+        {
+          "id": "g3_l14_s7",
+          "english": "Is Maya's uncle a bus driver? Yes, he is.",
+          "image": "driver.png"
+        },
+        {
+          "id": "g3_l14_s8",
+          "english": "Linh's father is a skilled worker.",
+          "image": "worker.png"
+        }
+      ],
+      "vocabulary": [
+        "Doctor",
+        "Driver",
+        "Worker",
+        "Nurse"
+      ]
+    },
+       {
       "lessonNumber": 15,
-      "title": "Unit 15: At the dining table",
-      "background": "bg_unit15.png",
-      "sentences": [
-        {
-          "id": "g3_l15_s1",
-          "english": "Bread.",
-          "image": "bread.png"
-        },
-        {
-          "id": "g3_l15_s2",
-          "english": "Rice.",
-          "image": "rice.png"
-        },
-        {
-          "id": "g3_l15_s3",
-          "english": "Chicken.",
-          "image": "chicken.png"
-        },
-        {
-          "id": "g3_l15_s4",
-          "english": "Milk.",
-          "image": "milk.png"
-        },
-        {
-          "id": "g3_l15_s5",
-          "english": "Would you like some bread?",
-          "image": "bread.png"
-        },
-        {
-          "id": "g3_l15_s6",
-          "english": "Yes, please. I love bread.",
-          "image": "bread.png"
-        },
-        {
-          "id": "g3_l15_s7",
-          "english": "Would you like some milk?",
-          "image": "milk.png"
-        },
-        {
-          "id": "g3_l15_s8",
-          "english": "No, thanks. I'd like some rice.",
-          "image": "rice.png"
-        }
-      ],
-      "vocabulary": [
-        "Bread",
-        "Rice",
-        "Chicken",
-        "Milk"
-      ]
-    },
-        {
-      "lessonNumber": 16,
-      "title": "Unit 16: My pets",
-      "background": "bg_unit16.png",
-      "sentences": [
-        {
-          "id": "g3_l16_s1",
-          "english": "Bird.",
-          "image": "bird.png"
-        },
-        {
-          "id": "g3_l16_s2",
-          "english": "Rabbit.",
-          "image": "rabbit.png"
-        },
-        {
-          "id": "g3_l16_s3",
-          "english": "Goldfish.",
-          "image": "goldfish.png"
-        },
-        {
-          "id": "g3_l16_s4",
-          "english": "Parrot.",
-          "image": "parrot.png"
-        },
-        {
-          "id": "g3_l16_s5",
-          "english": "Do you have any pets?",
-          "image": "rabbit.png"
-        },
-        {
-          "id": "g3_l16_s6",
-          "english": "Yes, I do. I have a white rabbit.",
-          "image": "rabbit.png"
-        },
-        {
-          "id": "g3_l16_s7",
-          "english": "How many goldfish do you have?",
-          "image": "goldfish.png"
-        },
-        {
-          "id": "g3_l16_s8",
-          "english": "I have three goldfish and a parrot.",
-          "image": "parrot.png"
-        }
-      ],
-      "vocabulary": [
-        "Bird",
-        "Rabbit",
-        "Goldfish",
-        "Parrot"
-      ]
-    },
-        {
-      "lessonNumber": 17,
-      "title": "Unit 17: Our toys",
+      "title": "Topic 15: Toy Box Parade",
       "background": "bg_unit17.png",
       "sentences": [
         {
-          "id": "g3_l17_s1",
+          "id": "g3_l15_s1",
           "english": "Car.",
           "image": "toy_car.png"
         },
         {
-          "id": "g3_l17_s2",
+          "id": "g3_l15_s2",
           "english": "Doll.",
           "image": "doll.png"
         },
         {
-          "id": "g3_l17_s3",
+          "id": "g3_l15_s3",
           "english": "Plane.",
           "image": "toy_plane.png"
         },
         {
-          "id": "g3_l17_s4",
+          "id": "g3_l15_s4",
           "english": "Teddy bear.",
           "image": "teddy_bear.png"
         },
         {
-          "id": "g3_l17_s5",
-          "english": "He has a red toy car.",
+          "id": "g3_l15_s5",
+          "english": "Ben races a fast red toy car.",
           "image": "toy_car.png"
         },
         {
-          "id": "g3_l17_s6",
-          "english": "She has two cute dolls.",
+          "id": "g3_l15_s6",
+          "english": "Maya combs her pretty little doll.",
           "image": "doll.png"
         },
         {
-          "id": "g3_l17_s7",
-          "english": "How many planes do you have?",
+          "id": "g3_l15_s7",
+          "english": "How many toy planes does Khoa have?",
           "image": "toy_plane.png"
         },
         {
-          "id": "g3_l17_s8",
-          "english": "I have a brown teddy bear.",
+          "id": "g3_l15_s8",
+          "english": "Linh hugs a soft brown teddy bear.",
           "image": "teddy_bear.png"
         }
       ],
@@ -904,102 +798,102 @@
         "Teddy bear"
       ]
     },
-        {
-      "lessonNumber": 18,
-      "title": "Unit 18: Playing and doing",
-      "background": "bg_unit18.png",
+       {
+      "lessonNumber": 16,
+      "title": "Topic 16: Tasty Family Dinner",
+      "background": "bg_unit15.png",
       "sentences": [
         {
-          "id": "g3_l18_s1",
-          "english": "Reading.",
-          "image": "reading.png"
+          "id": "g3_l16_s1",
+          "english": "Bread.",
+          "image": "bread.png"
         },
         {
-          "id": "g3_l18_s2",
-          "english": "Writing.",
-          "image": "writing.png"
+          "id": "g3_l16_s2",
+          "english": "Rice.",
+          "image": "rice.png"
         },
         {
-          "id": "g3_l18_s3",
-          "english": "Listening.",
-          "image": "listening.png"
+          "id": "g3_l16_s3",
+          "english": "Chicken.",
+          "image": "chicken.png"
         },
         {
-          "id": "g3_l18_s4",
-          "english": "Watching TV.",
-          "image": "watching_tv.png"
+          "id": "g3_l16_s4",
+          "english": "Milk.",
+          "image": "milk.png"
         },
         {
-          "id": "g3_l18_s5",
-          "english": "What are you doing?",
-          "image": "reading.png"
+          "id": "g3_l16_s5",
+          "english": "Would you like some warm bread, Khoa?",
+          "image": "bread.png"
         },
         {
-          "id": "g3_l18_s6",
-          "english": "I'm reading a comic book.",
-          "image": "reading.png"
+          "id": "g3_l16_s6",
+          "english": "Yes, please! Ben likes crispy chicken too.",
+          "image": "chicken.png"
         },
         {
-          "id": "g3_l18_s7",
-          "english": "I'm writing in my notebook.",
-          "image": "writing.png"
+          "id": "g3_l16_s7",
+          "english": "Would you like a glass of milk, Linh?",
+          "image": "milk.png"
         },
         {
-          "id": "g3_l18_s8",
-          "english": "I'm listening to music.",
-          "image": "listening.png"
+          "id": "g3_l16_s8",
+          "english": "No, thanks. Maya would like some rice.",
+          "image": "rice.png"
         }
       ],
       "vocabulary": [
-        "Reading",
-        "Writing",
-        "Listening",
-        "Watching TV"
+        "Bread",
+        "Rice",
+        "Chicken",
+        "Milk"
       ]
     },
-        {
-      "lessonNumber": 19,
-      "title": "Unit 19: Outdoor activities",
+       {
+      "lessonNumber": 17,
+      "title": "Topic 17: Sunny Park Adventures",
       "background": "bg_unit19.png",
       "sentences": [
         {
-          "id": "g3_l19_s1",
+          "id": "g3_l17_s1",
           "english": "Cycling.",
           "image": "cycling.png"
         },
         {
-          "id": "g3_l19_s2",
+          "id": "g3_l17_s2",
           "english": "Flying a kite.",
           "image": "flying_kite.png"
         },
         {
-          "id": "g3_l19_s3",
+          "id": "g3_l17_s3",
           "english": "Skating.",
           "image": "skating.png"
         },
         {
-          "id": "g3_l19_s4",
+          "id": "g3_l17_s4",
           "english": "Skipping.",
           "image": "skipping.png"
         },
         {
-          "id": "g3_l19_s5",
-          "english": "What is he doing? He's cycling.",
+          "id": "g3_l17_s5",
+          "english": "What is Khoa doing? He is cycling.",
           "image": "cycling.png"
         },
         {
-          "id": "g3_l19_s6",
-          "english": "What is she doing? She's skipping.",
+          "id": "g3_l17_s6",
+          "english": "What is Linh doing? She is skipping.",
           "image": "skipping.png"
         },
         {
-          "id": "g3_l19_s7",
-          "english": "They are flying kites in the park.",
+          "id": "g3_l17_s7",
+          "english": "Ben and Maya are flying kites together.",
           "image": "flying_kite.png"
         },
         {
-          "id": "g3_l19_s8",
-          "english": "My brother is skating with friends.",
+          "id": "g3_l17_s8",
+          "english": "Look! Ben is skating on the smooth path.",
           "image": "skating.png"
         }
       ],
@@ -1010,50 +904,103 @@
         "Skipping"
       ]
     },
+       {
+      "lessonNumber": 18,
+      "title": "Topic 18: Cute Animal Pals",
+      "background": "bg_unit16.png",
+      "sentences": [
         {
-      "lessonNumber": 20,
-      "title": "Unit 20: At the zoo",
+          "id": "g3_l18_s1",
+          "english": "Bird.",
+          "image": "bird.png"
+        },
+        {
+          "id": "g3_l18_s2",
+          "english": "Rabbit.",
+          "image": "rabbit.png"
+        },
+        {
+          "id": "g3_l18_s3",
+          "english": "Goldfish.",
+          "image": "goldfish.png"
+        },
+        {
+          "id": "g3_l18_s4",
+          "english": "Parrot.",
+          "image": "parrot.png"
+        },
+        {
+          "id": "g3_l18_s5",
+          "english": "Do you have any pets at home, Linh?",
+          "image": "rabbit.png"
+        },
+        {
+          "id": "g3_l18_s6",
+          "english": "Yes, I do. I feed a fluffy white rabbit.",
+          "image": "rabbit.png"
+        },
+        {
+          "id": "g3_l18_s7",
+          "english": "How many goldfish does Ben keep?",
+          "image": "goldfish.png"
+        },
+        {
+          "id": "g3_l18_s8",
+          "english": "Maya watches a clever green parrot and a bird.",
+          "image": "parrot.png"
+        }
+      ],
+      "vocabulary": [
+        "Bird",
+        "Rabbit",
+        "Goldfish",
+        "Parrot"
+      ]
+    },
+       {
+      "lessonNumber": 19,
+      "title": "Topic 19: Wild Safari Discovery",
       "background": "bg_unit20.png",
       "sentences": [
         {
-          "id": "g3_l20_s1",
+          "id": "g3_l19_s1",
           "english": "Elephant.",
           "image": "elephant.png"
         },
         {
-          "id": "g3_l20_s2",
+          "id": "g3_l19_s2",
           "english": "Monkey.",
           "image": "monkey.png"
         },
         {
-          "id": "g3_l20_s3",
+          "id": "g3_l19_s3",
           "english": "Peacock.",
           "image": "peacock.png"
         },
         {
-          "id": "g3_l20_s4",
+          "id": "g3_l19_s4",
           "english": "Tiger.",
           "image": "tiger.png"
         },
         {
-          "id": "g3_l20_s5",
-          "english": "What can you see at the zoo?",
+          "id": "g3_l19_s5",
+          "english": "What can Khoa see at the wildlife park?",
           "image": "elephant.png"
         },
         {
-          "id": "g3_l20_s6",
-          "english": "I can see a big grey elephant.",
+          "id": "g3_l19_s6",
+          "english": "Ben spots a giant grey elephant.",
           "image": "elephant.png"
         },
         {
-          "id": "g3_l20_s7",
-          "english": "What is the monkey doing?",
+          "id": "g3_l19_s7",
+          "english": "Maya watches a funny brown monkey.",
           "image": "monkey.png"
         },
         {
-          "id": "g3_l20_s8",
-          "english": "It is swinging from a tree.",
-          "image": "monkey.png"
+          "id": "g3_l19_s8",
+          "english": "Linh admires a colorful peacock and a tiger.",
+          "image": "peacock.png"
         }
       ],
       "vocabulary": [
@@ -1062,20 +1009,121 @@
         "Peacock",
         "Tiger"
       ]
+    },
+        {
+      "lessonNumber": 20,
+      "title": "Topic 20: Cozy Home Activities",
+      "background": "bg_unit18.png",
+      "sentences": [
+        {
+          "id": "g3_l20_s1",
+          "english": "Reading.",
+          "image": "reading.png"
+        },
+        {
+          "id": "g3_l20_s2",
+          "english": "Writing.",
+          "image": "writing.png"
+        },
+        {
+          "id": "g3_l20_s3",
+          "english": "Listening.",
+          "image": "listening.png"
+        },
+        {
+          "id": "g3_l20_s4",
+          "english": "Watching TV.",
+          "image": "watching_tv.png"
+        },
+        {
+          "id": "g3_l20_s5",
+          "english": "What are you doing now, Maya?",
+          "image": "reading.png"
+        },
+        {
+          "id": "g3_l20_s6",
+          "english": "Linh is reading an exciting story book.",
+          "image": "reading.png"
+        },
+        {
+          "id": "g3_l20_s7",
+          "english": "Khoa is writing notes in his new book.",
+          "image": "writing.png"
+        },
+        {
+          "id": "g3_l20_s8",
+          "english": "Ben is listening to music before watching TV.",
+          "image": "listening.png"
+        }
+      ],
+      "vocabulary": [
+        "Reading",
+        "Writing",
+        "Listening",
+        "Watching TV"
+      ]
+    },
+        ,
+    {
+      "lessonNumber": 21,
+      "title": "Topic 21: Grand Level 3 Review",
+      "background": "bg_unit1.png",
+      "sentences": [
+        {
+          "id": "g3_l21_s1",
+          "english": "School.",
+          "image": "school.png"
+        },
+        {
+          "id": "g3_l21_s2",
+          "english": "Football.",
+          "image": "football.png"
+        },
+        {
+          "id": "g3_l21_s3",
+          "english": "Rabbit.",
+          "image": "rabbit.png"
+        },
+        {
+          "id": "g3_l21_s4",
+          "english": "Elephant.",
+          "image": "elephant.png"
+        },
+        {
+          "id": "g3_l21_s5",
+          "english": "Linh loves studying at our bright school.",
+          "image": "school.png"
+        },
+        {
+          "id": "g3_l21_s6",
+          "english": "Khoa plays football with his classmates.",
+          "image": "football.png"
+        },
+        {
+          "id": "g3_l21_s7",
+          "english": "Maya feeds a cute white rabbit at home.",
+          "image": "rabbit.png"
+        },
+        {
+          "id": "g3_l21_s8",
+          "english": "Ben spots a giant grey elephant at the zoo.",
+          "image": "elephant.png"
+        },
+        {
+          "id": "g3_l21_s9",
+          "english": "We are excited to start Level 4!",
+          "image": "hello.png"
+        }
+      ],
+      "vocabulary": [
+        "School",
+        "Football",
+        "Rabbit",
+        "Elephant",
+        "Reading",
+        "Hello"
+      ]
     }
   ]
 }
 
-
-
-
-
-
-
-
-
-
-
-    
-
-    
