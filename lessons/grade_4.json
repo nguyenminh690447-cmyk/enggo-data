@@ -4,82 +4,37 @@
   "lessons": [
     {
       "lessonNumber": 1,
-      "title": "Unit 1: My friends",
-      "background": "g4_u1_bg.png",
-      "sentences": [
-        {
-          "id": "g4_l1_s1",
-          "english": "Where are you from?",
-          "image": "g4_u1_vietnam.png"
-        },
-        {
-          "id": "g4_l1_s2",
-          "english": "I'm from Vietnam.",
-          "image": "g4_u1_vietnam.png"
-        },
-        {
-          "id": "g4_l1_s3",
-          "english": "Where is he from?",
-          "image": "g4_u1_america.png"
-        },
-        {
-          "id": "g4_l1_s4",
-          "english": "He's from America.",
-          "image": "g4_u1_america.png"
-        },
-        {
-          "id": "g4_l1_s5",
-          "english": "Where is she from?",
-          "image": "g4_u1_england.png"
-        },
-        {
-          "id": "g4_l1_s6",
-          "english": "She's from England.",
-          "image": "g4_u1_england.png"
-        }
-      ],
-      "vocabulary": [
-        "Vietnam",
-        "America",
-        "England",
-        "Australia",
-        "Japan",
-        "Malaysia"
-      ]
-    },
-    {
-      "lessonNumber": 2,
-      "title": "Unit 2: Time and daily routines",
+      "title": "Topic 1: Morning Clock Routine",
       "background": "g4_u2_bg.png",
       "sentences": [
         {
-          "id": "g4_l2_s1",
-          "english": "What time is it?",
+          "id": "g4_l1_s1",
+          "english": "Hey Khoa, what time is it now?",
           "image": "g4_u2_clock.png"
         },
         {
-          "id": "g4_l2_s2",
-          "english": "It's six o'clock.",
+          "id": "g4_l1_s2",
+          "english": "Look at the clock, Ben! It's six o'clock.",
           "image": "g4_u2_clock.png"
         },
         {
-          "id": "g4_l2_s3",
-          "english": "What time do you get up?",
+          "id": "g4_l1_s3",
+          "english": "What time do you get up, Linh?",
           "image": "g4_u2_get_up.png"
         },
         {
-          "id": "g4_l2_s4",
-          "english": "I get up at six fifteen.",
+          "id": "g4_l1_s4",
+          "english": "I usually get up early at six fifteen.",
           "image": "g4_u2_get_up.png"
         },
         {
-          "id": "g4_l2_s5",
-          "english": "What time do you go to school?",
+          "id": "g4_l1_s5",
+          "english": "What time does Maya go to school?",
           "image": "g4_u2_go_to_school.png"
         },
         {
-          "id": "g4_l2_s6",
-          "english": "I go to school at seven o'clock.",
+          "id": "g4_l1_s6",
+          "english": "Maya and I go to school at seven o'clock.",
           "image": "g4_u2_go_to_school.png"
         }
       ],
@@ -93,38 +48,128 @@
       ]
     },
         {
+      "lessonNumber": 2,
+      "title": "Topic 2: Global Friends Club",
+      "background": "g4_u1_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l2_s1",
+          "english": "Hi Linh! Where are you from?",
+          "image": "g4_u1_vietnam.png"
+        },
+        {
+          "id": "g4_l2_s2",
+          "english": "I'm from Vietnam, and Khoa is too!",
+          "image": "g4_u1_vietnam.png"
+        },
+        {
+          "id": "g4_l2_s3",
+          "english": "Where is our new friend Ben from?",
+          "image": "g4_u1_america.png"
+        },
+        {
+          "id": "g4_l2_s4",
+          "english": "Ben is from America.",
+          "image": "g4_u1_america.png"
+        },
+        {
+          "id": "g4_l2_s5",
+          "english": "Where is Maya from?",
+          "image": "g4_u1_england.png"
+        },
+        {
+          "id": "g4_l2_s6",
+          "english": "She's from England.",
+          "image": "g4_u1_england.png"
+        }
+      ],
+      "vocabulary": [
+        "Vietnam",
+        "America",
+        "England",
+        "Australia",
+        "Japan",
+        "Malaysia"
+      ]
+    },
+       {
       "lessonNumber": 3,
-      "title": "Unit 3: My week",
-      "background": "g4_u3_bg.png",
+      "title": "Topic 3: Fun Skills & Talents",
+      "background": "g4_u5_bg.png",
       "sentences": [
         {
           "id": "g4_l3_s1",
-          "english": "What day is it today?",
-          "image": "g4_u3_monday.png"
+          "english": "Ben, can you ride a bike in the park?",
+          "image": "g4_u5_ride_a_bike.png"
         },
         {
           "id": "g4_l3_s2",
-          "english": "It's Monday.",
-          "image": "g4_u3_monday.png"
+          "english": "Yes, I can ride a bike very fast!",
+          "image": "g4_u5_ride_a_bike.png"
         },
         {
           "id": "g4_l3_s3",
-          "english": "What do you do on Fridays?",
-          "image": "g4_u3_study_at_school.png"
+          "english": "Can you swim, Khoa?",
+          "image": "g4_u5_swim.png"
         },
         {
           "id": "g4_l3_s4",
-          "english": "I study at school.",
-          "image": "g4_u3_study_at_school.png"
+          "english": "No, I can't, but Linh is teaching me.",
+          "image": "g4_u5_swim.png"
         },
         {
           "id": "g4_l3_s5",
-          "english": "What do you do at the weekend?",
-          "image": "g4_u3_do_housework.png"
+          "english": "Can Maya play the piano?",
+          "image": "g4_u5_play_the_piano.png"
         },
         {
           "id": "g4_l3_s6",
-          "english": "I do housework and listen to music.",
+          "english": "Yes, she can, and she can cook well too.",
+          "image": "g4_u5_cook.png"
+        }
+      ],
+      "vocabulary": [
+        "ride a bike",
+        "swim",
+        "play the piano",
+        "cook",
+        "roller skate",
+        "play badminton"
+      ]
+    },
+       {
+      "lessonNumber": 4,
+      "title": "Topic 4: Days & Weekend Plans",
+      "background": "g4_u3_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l4_s1",
+          "english": "Good morning Maya, what day is it today?",
+          "image": "g4_u3_monday.png"
+        },
+        {
+          "id": "g4_l4_s2",
+          "english": "It's Monday! Let's get ready for class.",
+          "image": "g4_u3_monday.png"
+        },
+        {
+          "id": "g4_l4_s3",
+          "english": "What do you and Khoa do on Fridays?",
+          "image": "g4_u3_study_at_school.png"
+        },
+        {
+          "id": "g4_l4_s4",
+          "english": "We study at school all day.",
+          "image": "g4_u3_study_at_school.png"
+        },
+        {
+          "id": "g4_l4_s5",
+          "english": "What do you do at the weekend, Ben?",
+          "image": "g4_u3_do_housework.png"
+        },
+        {
+          "id": "g4_l4_s6",
+          "english": "I do housework and listen to music with Linh.",
           "image": "g4_u3_listen_to_music.png"
         }
       ],
@@ -138,39 +183,84 @@
         "listen to music"
       ]
     },
-    {
-      "lessonNumber": 4,
-      "title": "Unit 4: My birthday party",
+       {
+      "lessonNumber": 5,
+      "title": "Topic 5: Exploring Our Campus",
+      "background": "g4_u6_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l5_s1",
+          "english": "Hey Ben, where is our new school?",
+          "image": "g4_u6_village.png"
+        },
+        {
+          "id": "g4_l5_s2",
+          "english": "It's in the peaceful green village.",
+          "image": "g4_u6_village.png"
+        },
+        {
+          "id": "g4_l5_s3",
+          "english": "How many computer rooms are there, Linh?",
+          "image": "g4_u6_computer_room.png"
+        },
+        {
+          "id": "g4_l5_s4",
+          "english": "There are two modern computer rooms.",
+          "image": "g4_u6_computer_room.png"
+        },
+        {
+          "id": "g4_l5_s5",
+          "english": "Is there a library for Maya and Khoa?",
+          "image": "g4_u6_library.png"
+        },
+        {
+          "id": "g4_l5_s6",
+          "english": "Yes, there is, and there is a big playground too.",
+          "image": "g4_u6_playground.png"
+        }
+      ],
+      "vocabulary": [
+        "village",
+        "city",
+        "computer room",
+        "library",
+        "playground",
+        "garden"
+      ]
+    },
+       {
+      "lessonNumber": 6,
+      "title": "Topic 6: Birthday Snacks & Treats",
       "background": "g4_u4_bg.png",
       "sentences": [
         {
-          "id": "g4_l4_s1",
-          "english": "When's your birthday?",
+          "id": "g4_l6_s1",
+          "english": "When is your birthday party, Maya?",
           "image": "g4_u4_birthday_cake.png"
         },
         {
-          "id": "g4_l4_s2",
-          "english": "It's in May.",
+          "id": "g4_l6_s2",
+          "english": "It's in May! Come celebrate with me.",
           "image": "g4_u4_birthday_cake.png"
         },
         {
-          "id": "g4_l4_s3",
-          "english": "What do you want to eat?",
+          "id": "g4_l6_s3",
+          "english": "What do you want to eat, Khoa?",
           "image": "g4_u4_chips.png"
         },
         {
-          "id": "g4_l4_s4",
-          "english": "I want some chips and grapes.",
+          "id": "g4_l6_s4",
+          "english": "I want some crunchy chips and sweet grapes.",
           "image": "g4_u4_grapes.png"
         },
         {
-          "id": "g4_l4_s5",
-          "english": "What do you want to drink?",
+          "id": "g4_l6_s5",
+          "english": "What do Ben and Linh want to drink?",
           "image": "g4_u4_juice.png"
         },
         {
-          "id": "g4_l4_s6",
-          "english": "I want some juice and lemonade.",
+          "id": "g4_l6_s6",
+          "english": "We want some fresh juice and cold lemonade.",
           "image": "g4_u4_lemonade.png"
         }
       ],
@@ -186,173 +276,38 @@
       ]
     },
         {
-      "lessonNumber": 5,
-      "title": "Unit 5: Things we can do",
-      "background": "g4_u5_bg.png",
-      "sentences": [
-        {
-          "id": "g4_l5_s1",
-          "english": "Can you ride a bike?",
-          "image": "g4_u5_ride_a_bike.png"
-        },
-        {
-          "id": "g4_l5_s2",
-          "english": "Yes, I can.",
-          "image": "g4_u5_ride_a_bike.png"
-        },
-        {
-          "id": "g4_l5_s3",
-          "english": "Can you swim?",
-          "image": "g4_u5_swim.png"
-        },
-        {
-          "id": "g4_l5_s4",
-          "english": "No, I can't.",
-          "image": "g4_u5_swim.png"
-        },
-        {
-          "id": "g4_l5_s5",
-          "english": "Can she play the piano?",
-          "image": "g4_u5_play_the_piano.png"
-        },
-        {
-          "id": "g4_l5_s6",
-          "english": "Yes, she can, and she can cook.",
-          "image": "g4_u5_cook.png"
-        }
-      ],
-      "vocabulary": [
-        "ride a bike",
-        "swim",
-        "play the piano",
-        "cook",
-        "roller skate",
-        "play badminton"
-      ]
-    },
-    {
-      "lessonNumber": 6,
-      "title": "Unit 6: Our school facilities",
-      "background": "g4_u6_bg.png",
-      "sentences": [
-        {
-          "id": "g4_l6_s1",
-          "english": "Where's your school?",
-          "image": "g4_u6_village.png"
-        },
-        {
-          "id": "g4_l6_s2",
-          "english": "It's in the village.",
-          "image": "g4_u6_village.png"
-        },
-        {
-          "id": "g4_l6_s3",
-          "english": "How many computer rooms are there at your school?",
-          "image": "g4_u6_computer_room.png"
-        },
-        {
-          "id": "g4_l6_s4",
-          "english": "There are two computer rooms.",
-          "image": "g4_u6_computer_room.png"
-        },
-        {
-          "id": "g4_l6_s5",
-          "english": "Is there a library at your school?",
-          "image": "g4_u6_library.png"
-        },
-        {
-          "id": "g4_l6_s6",
-          "english": "Yes, there is, and there is a big playground.",
-          "image": "g4_u6_playground.png"
-        }
-      ],
-      "vocabulary": [
-        "village",
-        "city",
-        "computer room",
-        "library",
-        "playground",
-        "garden"
-      ]
-    },
-        {
       "lessonNumber": 7,
-      "title": "Unit 7: Our timetables",
-      "background": "g4_u7_bg.png",
-      "sentences": [
-        {
-          "id": "g4_l7_s1",
-          "english": "What subjects do you have today?",
-          "image": "g4_u7_timetable.png"
-        },
-        {
-          "id": "g4_l7_s2",
-          "english": "I have Vietnamese, Maths and English.",
-          "image": "g4_u7_vietnamese.png"
-        },
-        {
-          "id": "g4_l7_s3",
-          "english": "When do you have Science?",
-          "image": "g4_u7_science.png"
-        },
-        {
-          "id": "g4_l7_s4",
-          "english": "I have it on Tuesdays and Thursdays.",
-          "image": "g4_u7_science.png"
-        },
-        {
-          "id": "g4_l7_s5",
-          "english": "When do you have History and Geography?",
-          "image": "g4_u7_history_geography.png"
-        },
-        {
-          "id": "g4_l7_s6",
-          "english": "I have it on Wednesdays and Fridays.",
-          "image": "g4_u7_history_geography.png"
-        }
-      ],
-      "vocabulary": [
-        "Vietnamese",
-        "Maths",
-        "English",
-        "Science",
-        "History and Geography",
-        "Music"
-      ]
-    },
-    {
-      "lessonNumber": 8,
-      "title": "Unit 8: My favourite subjects",
+      "title": "Topic 7: Dream Jobs & Subjects",
       "background": "g4_u8_bg.png",
       "sentences": [
         {
-          "id": "g4_l8_s1",
-          "english": "What's your favourite subject?",
+          "id": "g4_l7_s1",
+          "english": "Maya, what is your favourite school subject?",
           "image": "g4_u8_art.png"
         },
         {
-          "id": "g4_l8_s2",
-          "english": "It's Art.",
+          "id": "g4_l7_s2",
+          "english": "My favourite subject is Art!",
           "image": "g4_u8_art.png"
         },
         {
-          "id": "g4_l8_s3",
-          "english": "Why do you like Art?",
+          "id": "g4_l7_s3",
+          "english": "Why do you like Art so much, Maya?",
           "image": "g4_u8_painter.png"
         },
         {
-          "id": "g4_l8_s4",
-          "english": "Because I want to be a painter.",
+          "id": "g4_l7_s4",
+          "english": "Because I want to be a famous painter.",
           "image": "g4_u8_painter.png"
         },
         {
-          "id": "g4_l8_s5",
-          "english": "Why do you like English?",
+          "id": "g4_l7_s5",
+          "english": "Why does Linh love studying English?",
           "image": "g4_u8_english_teacher.png"
         },
         {
-          "id": "g4_l8_s6",
-          "english": "Because I want to be an English teacher.",
+          "id": "g4_l7_s6",
+          "english": "Because she wants to be an English teacher.",
           "image": "g4_u8_english_teacher.png"
         }
       ],
@@ -366,161 +321,92 @@
       ]
     },
         {
+      "lessonNumber": 8,
+      "title": "Topic 8: Weekly Class Schedule",
+      "background": "g4_u7_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l8_s1",
+          "english": "Khoa, what subjects do we have today?",
+          "image": "g4_u7_timetable.png"
+        },
+        {
+          "id": "g4_l8_s2",
+          "english": "We have Vietnamese, Maths and English.",
+          "image": "g4_u7_vietnamese.png"
+        },
+        {
+          "id": "g4_l8_s3",
+          "english": "When does Ben have Science class?",
+          "image": "g4_u7_science.png"
+        },
+        {
+          "id": "g4_l8_s4",
+          "english": "He has Science on Tuesdays and Thursdays.",
+          "image": "g4_u7_science.png"
+        },
+        {
+          "id": "g4_l8_s5",
+          "english": "When do Linh and Maya have History and Geography?",
+          "image": "g4_u7_history_geography.png"
+        },
+        {
+          "id": "g4_l8_s6",
+          "english": "They have it on Wednesdays and Fridays.",
+          "image": "g4_u7_history_geography.png"
+        }
+      ],
+      "vocabulary": [
+        "Vietnamese",
+        "Maths",
+        "English",
+        "Science",
+        "History and Geography",
+        "Music"
+      ]
+    },
+        {
       "lessonNumber": 9,
-      "title": "Unit 9: Our sports day",
-      "background": "g4_u9_bg.png",
-      "sentences": [
-        {
-          "id": "g4_l9_s1",
-          "english": "Is your sports day in May?",
-          "image": "g4_u9_sports_day.png"
-        },
-        {
-          "id": "g4_l9_s2",
-          "english": "Yes, it is.",
-          "image": "g4_u9_sports_day.png"
-        },
-        {
-          "id": "g4_l9_s3",
-          "english": "Is your sports day in June?",
-          "image": "g4_u9_calendar_event.png"
-        },
-        {
-          "id": "g4_l9_s4",
-          "english": "No, it isn't. It's in July.",
-          "image": "g4_u9_calendar_event.png"
-        },
-        {
-          "id": "g4_l9_s5",
-          "english": "When's your sports day?",
-          "image": "g4_u9_running_race.png"
-        },
-        {
-          "id": "g4_l9_s6",
-          "english": "It's in September.",
-          "image": "g4_u9_running_race.png"
-        },
-        {
-          "id": "g4_l9_s7",
-          "english": "What do you do on sports day?",
-          "image": "g4_u9_play_football.png"
-        },
-        {
-          "id": "g4_l9_s8",
-          "english": "We play football and tug of war.",
-          "image": "g4_u9_tug_of_war.png"
-        }
-      ],
-      "vocabulary": [
-        "sports day",
-        "June",
-        "July",
-        "August",
-        "September",
-        "November",
-        "play football",
-        "tug of war"
-      ]
-    },
-    {
-      "lessonNumber": 10,
-      "title": "Unit 10: Our summer holidays",
-      "background": "g4_u10_bg.png",
-      "sentences": [
-        {
-          "id": "g4_l10_s1",
-          "english": "Were you at the zoo yesterday?",
-          "image": "g4_u10_zoo.png"
-        },
-        {
-          "id": "g4_l10_s2",
-          "english": "Yes, I was.",
-          "image": "g4_u10_zoo.png"
-        },
-        {
-          "id": "g4_l10_s3",
-          "english": "Were you on the beach last weekend?",
-          "image": "g4_u10_beach.png"
-        },
-        {
-          "id": "g4_l10_s4",
-          "english": "No, I wasn't. I was at the campsite.",
-          "image": "g4_u10_campsite.png"
-        },
-        {
-          "id": "g4_l10_s5",
-          "english": "Where were you last summer?",
-          "image": "g4_u10_countryside.png"
-        },
-        {
-          "id": "g4_l10_s6",
-          "english": "I was in the countryside.",
-          "image": "g4_u10_countryside.png"
-        },
-        {
-          "id": "g4_l10_s7",
-          "english": "Where were they yesterday?",
-          "image": "g4_u10_aquarium.png"
-        },
-        {
-          "id": "g4_l10_s8",
-          "english": "They were at the aquarium.",
-          "image": "g4_u10_aquarium.png"
-        }
-      ],
-      "vocabulary": [
-        "zoo",
-        "beach",
-        "campsite",
-        "countryside",
-        "aquarium",
-        "London",
-        "Sydney",
-        "Tokyo"
-      ]
-    },
-        {
-      "lessonNumber": 11,
-      "title": "Unit 11: My home",
+      "title": "Topic 9: Streets & Neighbourhoods",
       "background": "g4_u11_bg.png",
       "sentences": [
         {
-          "id": "g4_l11_s1",
-          "english": "Where do you live?",
+          "id": "g4_l9_s1",
+          "english": "Hey Khoa, where do you live now?",
           "image": "g4_u11_street.png"
         },
         {
-          "id": "g4_l11_s2",
-          "english": "I live in Tran Hung Dao Street.",
+          "id": "g4_l9_s2",
+          "english": "I live in green Tran Hung Dao Street.",
           "image": "g4_u11_street.png"
         },
         {
-          "id": "g4_l11_s3",
-          "english": "What's your address?",
+          "id": "g4_l9_s3",
+          "english": "What's your house address, Ben?",
           "image": "g4_u11_house_number.png"
         },
         {
-          "id": "g4_l11_s4",
+          "id": "g4_l9_s4",
           "english": "It's eighty-one Tran Hung Dao Street.",
           "image": "g4_u11_house_number.png"
         },
         {
-          "id": "g4_l11_s5",
-          "english": "Where does she live?",
+          "id": "g4_l9_s5",
+          "english": "Where does Maya live with her family?",
           "image": "g4_u11_road.png"
         },
         {
-          "id": "g4_l11_s6",
-          "english": "She lives in Quang Trung Road.",
+          "id": "g4_l9_s6",
+          "english": "She lives in wide Quang Trung Road.",
           "image": "g4_u11_road.png"
         },
         {
-          "id": "g4_l11_s7",
-          "english": "What's the village like?",
+          "id": "g4_l9_s7",
+          "english": "What's Linh's hometown village like?",
           "image": "g4_u11_quiet_village.png"
         },
         {
-          "id": "g4_l11_s8",
+          "id": "g4_l9_s8",
           "english": "It's a quiet village, and the city is busy.",
           "image": "g4_u11_busy_city.png"
         }
@@ -536,44 +422,158 @@
         "noisy"
       ]
     },
-    {
+       {
+      "lessonNumber": 10,
+      "title": "Topic 10: School Sports Festival",
+      "background": "g4_u9_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l10_s1",
+          "english": "Ben, is our sports day in May?",
+          "image": "g4_u9_sports_day.png"
+        },
+        {
+          "id": "g4_l10_s2",
+          "english": "Yes, it is! Let's train hard.",
+          "image": "g4_u9_sports_day.png"
+        },
+        {
+          "id": "g4_l10_s3",
+          "english": "Is Maya's sports day in June?",
+          "image": "g4_u9_calendar_event.png"
+        },
+        {
+          "id": "g4_l10_s4",
+          "english": "No, it isn't. It's in sunny July.",
+          "image": "g4_u9_calendar_event.png"
+        },
+        {
+          "id": "g4_l10_s5",
+          "english": "When is Khoa's school sports day?",
+          "image": "g4_u9_running_race.png"
+        },
+        {
+          "id": "g4_l10_s6",
+          "english": "It's in September with a big running race.",
+          "image": "g4_u9_running_race.png"
+        },
+        {
+          "id": "g4_l10_s7",
+          "english": "What do Linh and Ben do on sports day?",
+          "image": "g4_u9_play_football.png"
+        },
+        {
+          "id": "g4_l10_s8",
+          "english": "We play football and tug of war together.",
+          "image": "g4_u9_tug_of_war.png"
+        }
+      ],
+      "vocabulary": [
+        "sports day",
+        "June",
+        "July",
+        "August",
+        "September",
+        "November",
+        "play football",
+        "tug of war"
+      ]
+    },
+       {
+      "lessonNumber": 11,
+      "title": "Topic 11: Describing Our Friends",
+      "background": "g4_u13_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l11_s1",
+          "english": "Ben, what does Khoa's older brother look like?",
+          "image": "g4_u13_tall.png"
+        },
+        {
+          "id": "g4_l11_s2",
+          "english": "He's very tall and strong.",
+          "image": "g4_u13_tall.png"
+        },
+        {
+          "id": "g4_l11_s3",
+          "english": "What does Linh's little sister look like?",
+          "image": "g4_u13_slim.png"
+        },
+        {
+          "id": "g4_l11_s4",
+          "english": "She's short and slim.",
+          "image": "g4_u13_slim.png"
+        },
+        {
+          "id": "g4_l11_s5",
+          "english": "What does our friend Maya look like?",
+          "image": "g4_u13_long_hair.png"
+        },
+        {
+          "id": "g4_l11_s6",
+          "english": "She has long hair and big eyes.",
+          "image": "g4_u13_big_eyes.png"
+        },
+        {
+          "id": "g4_l11_s7",
+          "english": "What does Khoa look like?",
+          "image": "g4_u13_short_hair.png"
+        },
+        {
+          "id": "g4_l11_s8",
+          "english": "He has short hair and a round face.",
+          "image": "g4_u13_round_face.png"
+        }
+      ],
+      "vocabulary": [
+        "tall",
+        "short",
+        "slim",
+        "big",
+        "long hair",
+        "short hair",
+        "round face",
+        "big eyes"
+      ]
+    },
+       {
       "lessonNumber": 12,
-      "title": "Unit 12: Jobs",
+      "title": "Topic 12: Community Helpers & Jobs",
       "background": "g4_u12_bg.png",
       "sentences": [
         {
           "id": "g4_l12_s1",
-          "english": "What does your father do?",
+          "english": "Khoa, what does your father do?",
           "image": "g4_u12_policeman.png"
         },
         {
           "id": "g4_l12_s2",
-          "english": "He's a policeman.",
+          "english": "He's a brave policeman in our town.",
           "image": "g4_u12_policeman.png"
         },
         {
           "id": "g4_l12_s3",
-          "english": "What does your mother do?",
+          "english": "What does Ben's mother do?",
           "image": "g4_u12_nurse.png"
         },
         {
           "id": "g4_l12_s4",
-          "english": "She's a nurse.",
+          "english": "She's a kind nurse who helps patients.",
           "image": "g4_u12_nurse.png"
         },
         {
           "id": "g4_l12_s5",
-          "english": "Where does he work?",
+          "english": "Where does Linh's uncle work?",
           "image": "g4_u12_farm.png"
         },
         {
           "id": "g4_l12_s6",
-          "english": "He's a farmer and he works on a farm.",
+          "english": "He's a farmer and he works on a big farm.",
           "image": "g4_u12_farm.png"
         },
         {
           "id": "g4_l12_s7",
-          "english": "Where does she work?",
+          "english": "Where does Maya's aunt work?",
           "image": "g4_u12_hospital.png"
         },
         {
@@ -593,162 +593,48 @@
         "farm"
       ]
     },
-        {
+       {
       "lessonNumber": 13,
-      "title": "Unit 13: Appearance",
-      "background": "g4_u13_bg.png",
-      "sentences": [
-        {
-          "id": "g4_l13_s1",
-          "english": "What does your brother look like?",
-          "image": "g4_u13_tall.png"
-        },
-        {
-          "id": "g4_l13_s2",
-          "english": "He's very tall.",
-          "image": "g4_u13_tall.png"
-        },
-        {
-          "id": "g4_l13_s3",
-          "english": "What does your sister look like?",
-          "image": "g4_u13_slim.png"
-        },
-        {
-          "id": "g4_l13_s4",
-          "english": "She's short and slim.",
-          "image": "g4_u13_slim.png"
-        },
-        {
-          "id": "g4_l13_s5",
-          "english": "What does she look like?",
-          "image": "g4_u13_long_hair.png"
-        },
-        {
-          "id": "g4_l13_s6",
-          "english": "She has long hair and big eyes.",
-          "image": "g4_u13_big_eyes.png"
-        },
-        {
-          "id": "g4_l13_s7",
-          "english": "What does he look like?",
-          "image": "g4_u13_short_hair.png"
-        },
-        {
-          "id": "g4_l13_s8",
-          "english": "He has short hair and a round face.",
-          "image": "g4_u13_round_face.png"
-        }
-      ],
-      "vocabulary": [
-        "tall",
-        "short",
-        "slim",
-        "big",
-        "long hair",
-        "short hair",
-        "round face",
-        "big eyes"
-      ]
-    },
-    {
-      "lessonNumber": 14,
-      "title": "Unit 14: Daily activities",
-      "background": "g4_u14_bg.png",
-      "sentences": [
-        {
-          "id": "g4_l14_s1",
-          "english": "When do you watch TV?",
-          "image": "g4_u14_watch_tv.png"
-        },
-        {
-          "id": "g4_l14_s2",
-          "english": "I watch TV in the evening.",
-          "image": "g4_u14_watch_tv.png"
-        },
-        {
-          "id": "g4_l14_s3",
-          "english": "What do you do in the morning?",
-          "image": "g4_u14_clean_the_floor.png"
-        },
-        {
-          "id": "g4_l14_s4",
-          "english": "I clean the floor and wash the clothes.",
-          "image": "g4_u14_wash_the_clothes.png"
-        },
-        {
-          "id": "g4_l14_s5",
-          "english": "What do you do in the afternoon?",
-          "image": "g4_u14_help_with_cooking.png"
-        },
-        {
-          "id": "g4_l14_s6",
-          "english": "I help my mum with the cooking.",
-          "image": "g4_u14_help_with_cooking.png"
-        },
-        {
-          "id": "g4_l14_s7",
-          "english": "What do you do after dinner?",
-          "image": "g4_u14_wash_the_dishes.png"
-        },
-        {
-          "id": "g4_l14_s8",
-          "english": "I wash the dishes and read books.",
-          "image": "g4_u14_wash_the_dishes.png"
-        }
-      ],
-      "vocabulary": [
-        "watch TV",
-        "read books",
-        "clean the floor",
-        "wash the clothes",
-        "wash the dishes",
-        "help with the cooking",
-        "in the morning",
-        "in the evening"
-      ]
-    },
-        {
-      "lessonNumber": 15,
-      "title": "Unit 15: My family's weekends",
+      "title": "Topic 13: Weekend Family Outings",
       "background": "g4_u15_bg.png",
       "sentences": [
         {
-          "id": "g4_l15_s1",
-          "english": "Where does he go on Saturdays?",
+          "id": "g4_l13_s1",
+          "english": "Where does Khoa go on Saturday mornings?",
           "image": "g4_u15_swimming_pool.png"
         },
         {
-          "id": "g4_l15_s2",
-          "english": "He goes to the swimming pool.",
+          "id": "g4_l13_s2",
+          "english": "He goes to the cool swimming pool with Ben.",
           "image": "g4_u15_swimming_pool.png"
         },
         {
-          "id": "g4_l15_s3",
-          "english": "Where does she go on Sundays?",
+          "id": "g4_l13_s3",
+          "english": "Where does Maya go on Sunday afternoons?",
           "image": "g4_u15_cinema.png"
         },
         {
-          "id": "g4_l15_s4",
-          "english": "She goes to the cinema.",
+          "id": "g4_l13_s4",
+          "english": "She goes to the cinema with Linh.",
           "image": "g4_u15_cinema.png"
         },
         {
-          "id": "g4_l15_s5",
-          "english": "What does he do on Sundays?",
+          "id": "g4_l13_s5",
+          "english": "What does Ben's dad do on Sundays?",
           "image": "g4_u15_play_tennis.png"
         },
         {
-          "id": "g4_l15_s6",
-          "english": "He plays tennis and watches films.",
+          "id": "g4_l13_s6",
+          "english": "He plays tennis and watches films at home.",
           "image": "g4_u15_watch_films.png"
         },
         {
-          "id": "g4_l15_s7",
-          "english": "What does your mother do at the weekend?",
+          "id": "g4_l13_s7",
+          "english": "What does Linh's mother do at the weekend?",
           "image": "g4_u15_shopping_centre.png"
         },
         {
-          "id": "g4_l15_s8",
+          "id": "g4_l13_s8",
           "english": "She goes to the shopping centre and cooks meals.",
           "image": "g4_u15_cook_meals.png"
         }
@@ -764,49 +650,106 @@
         "do yoga"
       ]
     },
-    {
-      "lessonNumber": 16,
-      "title": "Unit 16: Weather",
+        {
+      "lessonNumber": 14,
+      "title": "Topic 14: Summer Holiday Memories",
+      "background": "g4_u10_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l14_s1",
+          "english": "Linh, were you at the zoo yesterday?",
+          "image": "g4_u10_zoo.png"
+        },
+        {
+          "id": "g4_l14_s2",
+          "english": "Yes, I was! I saw many cute animals.",
+          "image": "g4_u10_zoo.png"
+        },
+        {
+          "id": "g4_l14_s3",
+          "english": "Were you on the beach last weekend, Ben?",
+          "image": "g4_u10_beach.png"
+        },
+        {
+          "id": "g4_l14_s4",
+          "english": "No, I wasn't. I was at the forest campsite.",
+          "image": "g4_u10_campsite.png"
+        },
+        {
+          "id": "g4_l14_s5",
+          "english": "Where were you last summer, Khoa?",
+          "image": "g4_u10_countryside.png"
+        },
+        {
+          "id": "g4_l14_s6",
+          "english": "I was in the peaceful countryside with my grandparents.",
+          "image": "g4_u10_countryside.png"
+        },
+        {
+          "id": "g4_l14_s7",
+          "english": "Where were Maya and Linh yesterday?",
+          "image": "g4_u10_aquarium.png"
+        },
+        {
+          "id": "g4_l14_s8",
+          "english": "They were at the big blue aquarium.",
+          "image": "g4_u10_aquarium.png"
+        }
+      ],
+      "vocabulary": [
+        "zoo",
+        "beach",
+        "campsite",
+        "countryside",
+        "aquarium",
+        "London",
+        "Sydney",
+        "Tokyo"
+      ]
+    },
+       {
+      "lessonNumber": 15,
+      "title": "Topic 15: Weather & Town Outings",
       "background": "g4_u16_bg.png",
       "sentences": [
         {
-          "id": "g4_l16_s1",
-          "english": "What was the weather like yesterday?",
+          "id": "g4_l15_s1",
+          "english": "Ben, what was the weather like yesterday?",
           "image": "g4_u16_sunny.png"
         },
         {
-          "id": "g4_l16_s2",
-          "english": "It was sunny and windy.",
+          "id": "g4_l15_s2",
+          "english": "It was bright, sunny and windy.",
           "image": "g4_u16_windy.png"
         },
         {
-          "id": "g4_l16_s3",
-          "english": "What's the weather like today?",
+          "id": "g4_l15_s3",
+          "english": "What's the weather like outside today, Linh?",
           "image": "g4_u16_rainy.png"
         },
         {
-          "id": "g4_l16_s4",
-          "english": "It's cloudy and rainy.",
+          "id": "g4_l15_s4",
+          "english": "It's grey, cloudy and rainy now.",
           "image": "g4_u16_cloudy.png"
         },
         {
-          "id": "g4_l16_s5",
-          "english": "Do you want to go to the bookshop?",
+          "id": "g4_l15_s5",
+          "english": "Khoa, do you want to go to the bookshop?",
           "image": "g4_u16_bookshop.png"
         },
         {
-          "id": "g4_l16_s6",
-          "english": "Great! Let's go to the bookshop.",
+          "id": "g4_l15_s6",
+          "english": "Great! Let's go to the bookshop with Maya.",
           "image": "g4_u16_bookshop.png"
         },
         {
-          "id": "g4_l16_s7",
-          "english": "Do you want to go to the bakery?",
+          "id": "g4_l15_s7",
+          "english": "Do you want to walk to the bakery, Ben?",
           "image": "g4_u16_bakery.png"
         },
         {
-          "id": "g4_l16_s8",
-          "english": "Sorry, I can't. It's rainy outside.",
+          "id": "g4_l15_s8",
+          "english": "Sorry, I can't. It's very rainy outside.",
           "image": "g4_u16_bakery.png"
         }
       ],
@@ -822,104 +765,104 @@
       ]
     },
         {
-      "lessonNumber": 17,
-      "title": "Unit 17: In the city",
-      "background": "g4_u17_bg.png",
+      "lessonNumber": 16,
+      "title": "Topic 16: Helping at Home Daily",
+      "background": "g4_u14_bg.png",
       "sentences": [
         {
-          "id": "g4_l17_s1",
-          "english": "What does it say?",
-          "image": "g4_u17_stop.png"
+          "id": "g4_l16_s1",
+          "english": "Maya, when do you usually watch TV?",
+          "image": "g4_u14_watch_tv.png"
         },
         {
-          "id": "g4_l17_s2",
-          "english": "It says stop.",
-          "image": "g4_u17_stop.png"
+          "id": "g4_l16_s2",
+          "english": "I watch TV in the evening after finishing homework.",
+          "image": "g4_u14_watch_tv.png"
         },
         {
-          "id": "g4_l17_s3",
-          "english": "How can I get to the bookshop?",
-          "image": "g4_u17_go_straight.png"
+          "id": "g4_l16_s3",
+          "english": "What do you do in the morning, Linh?",
+          "image": "g4_u14_clean_the_floor.png"
         },
         {
-          "id": "g4_l17_s4",
-          "english": "Go straight and turn left.",
-          "image": "g4_u17_turn_left.png"
+          "id": "g4_l16_s4",
+          "english": "I clean the floor and wash the clothes.",
+          "image": "g4_u14_wash_the_clothes.png"
         },
         {
-          "id": "g4_l17_s5",
-          "english": "How can I get to the bakery?",
-          "image": "g4_u17_turn_right.png"
+          "id": "g4_l16_s5",
+          "english": "What do you do in the afternoon, Khoa?",
+          "image": "g4_u14_help_with_cooking.png"
         },
         {
-          "id": "g4_l17_s6",
-          "english": "Turn right and go straight.",
-          "image": "g4_u17_turn_right.png"
+          "id": "g4_l16_s6",
+          "english": "I help my mum with the cooking in the kitchen.",
+          "image": "g4_u14_help_with_cooking.png"
         },
         {
-          "id": "g4_l17_s7",
-          "english": "How can I get to the cinema?",
-          "image": "g4_u17_turn_round.png"
+          "id": "g4_l16_s7",
+          "english": "What does Ben do after family dinner?",
+          "image": "g4_u14_wash_the_dishes.png"
         },
         {
-          "id": "g4_l17_s8",
-          "english": "Turn round and go straight ahead.",
-          "image": "g4_u17_turn_round.png"
+          "id": "g4_l16_s8",
+          "english": "He washes the dishes and reads storybooks.",
+          "image": "g4_u14_wash_the_dishes.png"
         }
       ],
       "vocabulary": [
-        "stop",
-        "go straight",
-        "turn left",
-        "turn right",
-        "turn round",
-        "on the left",
-        "on the right",
-        "traffic lights"
+        "watch TV",
+        "read books",
+        "clean the floor",
+        "wash the clothes",
+        "wash the dishes",
+        "help with the cooking",
+        "in the morning",
+        "in the evening"
       ]
     },
-    {
-      "lessonNumber": 18,
-      "title": "Unit 18: At the shopping centre",
+        {
+      "lessonNumber": 17,
+      "title": "Topic 17: Shopping Mall & Prices",
       "background": "g4_u18_bg.png",
       "sentences": [
         {
-          "id": "g4_l18_s1",
-          "english": "Where's the bookshop?",
+          "id": "g4_l17_s1",
+          "english": "Excuse me, Ben, where is the bookshop?",
           "image": "g4_u18_near_bakery.png"
         },
         {
-          "id": "g4_l18_s2",
-          "english": "It's near the bakery.",
+          "id": "g4_l17_s2",
+          "english": "It's right near the warm bakery.",
           "image": "g4_u18_near_bakery.png"
         },
         {
-          "id": "g4_l18_s3",
-          "english": "Where's the gift shop?",
+          "id": "g4_l17_s3",
+          "english": "Where is the cute gift shop, Maya?",
           "image": "g4_u18_gift_shop.png"
         },
         {
-          "id": "g4_l18_s4",
-          "english": "It's opposite the sports shop.",
+          "id": "g4_l17_s4",
+          "english": "It's opposite the big sports shop.",
           "image": "g4_u18_gift_shop.png"
         },
         {
-          "id": "g4_l18_s5",
-          "english": "How much is the T-shirt?",
+          "id": "g4_l17_s5",
+          "english": "Khoa, how much is this blue T-shirt?",
           "image": "g4_u18_tshirt.png"
         },
         {
-          "id": "g4_l18_s6",
+          "id": "g4_l17_s6",
           "english": "It's sixty thousand dong.",
           "image": "g4_u18_tshirt.png"
         },
         {
-          "id": "g4_l18_s7",
-          "english": "How much is the skirt?",
+          "id": "g4_l17_s7",
+          "english": "How much is that pink skirt for Linh?",
           "image": "g4_u18_skirt.png"
         },
         {
-          "id": "g4_l18_s8",
+          "id": "g4_l17_s8",
           "english": "It's ninety thousand dong.",
           "image": "g4_u18_skirt.png"
         }
@@ -936,47 +879,161 @@
       ]
     },
        {
+      "lessonNumber": 18,
+      "title": "Topic 18: City Signs & Directions",
+      "background": "g4_u17_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l18_s1",
+          "english": "Look at that red sign, Khoa! What does it say?",
+          "image": "g4_u17_stop.png"
+        },
+        {
+          "id": "g4_l18_s2",
+          "english": "It says stop! Let's wait carefully.",
+          "image": "g4_u17_stop.png"
+        },
+        {
+          "id": "g4_l18_s3",
+          "english": "Linh, how can I get to the city bookshop?",
+          "image": "g4_u17_go_straight.png"
+        },
+        {
+          "id": "g4_l18_s4",
+          "english": "Go straight ahead and turn left at the corner.",
+          "image": "g4_u17_turn_left.png"
+        },
+        {
+          "id": "g4_l18_s5",
+          "english": "How can Ben get to the sweet bakery?",
+          "image": "g4_u17_turn_right.png"
+        },
+        {
+          "id": "g4_l18_s6",
+          "english": "Turn right and go straight down the street.",
+          "image": "g4_u17_turn_right.png"
+        },
+        {
+          "id": "g4_l18_s7",
+          "english": "How can Maya get to the cinema from here?",
+          "image": "g4_u17_turn_round.png"
+        },
+        {
+          "id": "g4_l18_s8",
+          "english": "Turn round and go straight ahead.",
+          "image": "g4_u17_turn_round.png"
+        }
+      ],
+      "vocabulary": [
+        "stop",
+        "go straight",
+        "turn left",
+        "turn right",
+        "turn round",
+        "on the left",
+        "on the right",
+        "traffic lights"
+      ]
+    },
+        {
       "lessonNumber": 19,
-      "title": "Unit 19: The animal world",
-      "background": "g4_u19_bg.png",
+      "title": "Topic 19: Summer Camp Adventures",
+      "background": "g4_u20_bg.png",
       "sentences": [
         {
           "id": "g4_l19_s1",
-          "english": "What are these animals?",
-          "image": "g4_u19_giraffes.png"
+          "english": "Look at Khoa over there! What's he doing?",
+          "image": "g4_u20_putting_up_tent.png"
         },
         {
           "id": "g4_l19_s2",
-          "english": "They're giraffes.",
-          "image": "g4_u19_giraffes.png"
+          "english": "He's putting up a big blue tent with Ben.",
+          "image": "g4_u20_putting_up_tent.png"
         },
         {
           "id": "g4_l19_s3",
-          "english": "What are those animals?",
-          "image": "g4_u19_hippos.png"
+          "english": "What's Maya doing under the tall tree?",
+          "image": "g4_u20_telling_a_story.png"
         },
         {
           "id": "g4_l19_s4",
-          "english": "They're hippos.",
-          "image": "g4_u19_hippos.png"
+          "english": "She's telling a funny adventure story.",
+          "image": "g4_u20_telling_a_story.png"
         },
         {
           "id": "g4_l19_s5",
-          "english": "Why do you like peacocks?",
-          "image": "g4_u19_peacock.png"
+          "english": "What are Mr. Alex and the students doing?",
+          "image": "g4_u20_building_campfire.png"
         },
         {
           "id": "g4_l19_s6",
-          "english": "Because they dance beautifully.",
-          "image": "g4_u19_peacock.png"
+          "english": "They're building a warm evening campfire.",
+          "image": "g4_u20_building_campfire.png"
         },
         {
           "id": "g4_l19_s7",
-          "english": "Why do you like lions?",
-          "image": "g4_u19_lion.png"
+          "english": "What are you and Linh doing at summer camp?",
+          "image": "g4_u20_taking_a_photo.png"
         },
         {
           "id": "g4_l19_s8",
+          "english": "We're taking a photo and singing around the campfire.",
+          "image": "g4_u20_singing_campfire.png"
+        }
+      ],
+      "vocabulary": [
+        "putting up a tent",
+        "building a campfire",
+        "telling a story",
+        "taking a photo",
+        "playing tug of war",
+        "playing card games",
+        "singing songs",
+        "dancing around the campfire"
+      ]
+    },
+    {
+      "lessonNumber": 20,
+      "title": "Topic 20: Amazing Wildlife Safari",
+      "background": "g4_u19_bg.png",
+      "sentences": [
+        {
+          "id": "g4_l20_s1",
+          "english": "Linh, what are these tall spotted animals?",
+          "image": "g4_u19_giraffes.png"
+        },
+        {
+          "id": "g4_l20_s2",
+          "english": "They're friendly giraffes eating green leaves.",
+          "image": "g4_u19_giraffes.png"
+        },
+        {
+          "id": "g4_l20_s3",
+          "english": "What are those big animals in the river, Ben?",
+          "image": "g4_u19_hippos.png"
+        },
+        {
+          "id": "g4_l20_s4",
+          "english": "They're giant hippos cooling off in the water.",
+          "image": "g4_u19_hippos.png"
+        },
+        {
+          "id": "g4_l20_s5",
+          "english": "Why does Maya love colourful peacocks?",
+          "image": "g4_u19_peacock.png"
+        },
+        {
+          "id": "g4_l20_s6",
+          "english": "Because they dance beautifully in the sun.",
+          "image": "g4_u19_peacock.png"
+        },
+        {
+          "id": "g4_l20_s7",
+          "english": "Why does Khoa like strong golden lions?",
+          "image": "g4_u19_lion.png"
+        },
+        {
+          "id": "g4_l20_s8",
           "english": "Because they roar loudly and run quickly.",
           "image": "g4_u19_lion.png"
         }
@@ -992,63 +1049,62 @@
         "dance beautifully"
       ]
     },
-    {
-      "lessonNumber": 20,
-      "title": "Unit 20: At summer camp",
-      "background": "g4_u20_bg.png",
+        {
+      "lessonNumber": 21,
+      "title": "Topic 21: Grand Level 4 Review",
+      "background": "g4_u9_bg.png",
       "sentences": [
         {
-          "id": "g4_l20_s1",
-          "english": "What's he doing?",
-          "image": "g4_u20_putting_up_tent.png"
+          "id": "g4_l21_s1",
+          "english": "Welcome to our Grand Level 4 Review with Mr. Alex!",
+          "image": "g4_u1_vietnam.png"
         },
         {
-          "id": "g4_l20_s2",
-          "english": "He's putting up a tent.",
-          "image": "g4_u20_putting_up_tent.png"
+          "id": "g4_l21_s2",
+          "english": "Linh and Khoa get up early and go to school at seven.",
+          "image": "g4_u2_go_to_school.png"
         },
         {
-          "id": "g4_l20_s3",
-          "english": "What's she doing?",
-          "image": "g4_u20_telling_a_story.png"
+          "id": "g4_l21_s3",
+          "english": "Maya loves Art because she wants to be a painter.",
+          "image": "g4_u8_painter.png"
         },
         {
-          "id": "g4_l20_s4",
-          "english": "She's telling a story.",
-          "image": "g4_u20_telling_a_story.png"
+          "id": "g4_l21_s4",
+          "english": "Ben's mother is a kind nurse who works in a hospital.",
+          "image": "g4_u12_nurse.png"
         },
         {
-          "id": "g4_l20_s5",
-          "english": "What are they doing?",
+          "id": "g4_l21_s5",
+          "english": "Last summer, our friends were at the beach and campsite.",
+          "image": "g4_u10_campsite.png"
+        },
+        {
+          "id": "g4_l21_s6",
+          "english": "When it is sunny, we go straight and turn left to the park.",
+          "image": "g4_u17_turn_left.png"
+        },
+        {
+          "id": "g4_l21_s7",
+          "english": "At summer camp, we build a campfire and watch peacocks dance.",
           "image": "g4_u20_building_campfire.png"
         },
         {
-          "id": "g4_l20_s6",
-          "english": "They're building a campfire.",
-          "image": "g4_u20_building_campfire.png"
-        },
-        {
-          "id": "g4_l20_s7",
-          "english": "What are you doing at summer camp?",
-          "image": "g4_u20_taking_a_photo.png"
-        },
-        {
-          "id": "g4_l20_s8",
-          "english": "We're taking a photo and singing around the campfire.",
-          "image": "g4_u20_singing_campfire.png"
+          "id": "g4_l21_s8",
+          "english": "Congratulations! You finished all topics of Level 4!",
+          "image": "g4_u9_sports_day.png"
         }
       ],
       "vocabulary": [
-        "putting up a tent",
-        "building a campfire",
-        "telling a story",
-        "taking a photo",
-        "playing tug of war",
-        "playing card games",
-        "singing songs",
-        "dancing around the campfire"
+        "Vietnam",
+        "go to school",
+        "painter",
+        "nurse",
+        "campsite",
+        "sunny",
+        "turn left",
+        "building a campfire"
       ]
     }
-
   ]
 }
