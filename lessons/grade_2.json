@@ -108,6 +108,112 @@
         "One two three"
       ]
     },
+        {
+      "lessonNumber": 3,
+      "title": "Topic 3: Sunny Ocean Trip",
+      "background": "bg_unit3.png",
+      "sentences": [
+        {
+          "id": "g2_l3_s1",
+          "english": "S, S, S.",
+          "image": "s.png"
+        },
+        {
+          "id": "g2_l3_s2",
+          "english": "Sail.",
+          "image": "sail.png"
+        },
+        {
+          "id": "g2_l3_s3",
+          "english": "Sand.",
+          "image": "sand.png"
+        },
+        {
+          "id": "g2_l3_s4",
+          "english": "Sea.",
+          "image": "sea.png"
+        },
+        {
+          "id": "g2_l3_s5",
+          "english": "Sandy beach.",
+          "image": "sandy_beach.png"
+        },
+        {
+          "id": "g2_l3_s6",
+          "english": "Khoa spots a white sail.",
+          "image": "sail.png"
+        },
+        {
+          "id": "g2_l3_s7",
+          "english": "Linh walks on the warm sand.",
+          "image": "sand.png"
+        },
+        {
+          "id": "g2_l3_s8",
+          "english": "Maya and Ben love the blue sea.",
+          "image": "sandy_beach.png"
+        }
+      ],
+      "vocabulary": [
+        "Sail",
+        "Sand",
+        "Sea",
+        "Sandy beach"
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Topic 4: Yummy Party Feast",
+      "background": "bg_unit1.png",
+      "sentences": [
+        {
+          "id": "g2_l4_s1",
+          "english": "P, P, P.",
+          "image": "p.png"
+        },
+        {
+          "id": "g2_l4_s2",
+          "english": "Pasta.",
+          "image": "pasta.png"
+        },
+        {
+          "id": "g2_l4_s3",
+          "english": "Pizza.",
+          "image": "pizza.png"
+        },
+        {
+          "id": "g2_l4_s4",
+          "english": "Popcorn.",
+          "image": "popcorn.png"
+        },
+        {
+          "id": "g2_l4_s5",
+          "english": "Birthday cake.",
+          "image": "birthday_cake.png"
+        },
+        {
+          "id": "g2_l4_s6",
+          "english": "Ben enjoys a plate of hot pasta.",
+          "image": "pasta.png"
+        },
+        {
+          "id": "g2_l4_s7",
+          "english": "Linh shares pizza and sweet popcorn.",
+          "image": "pizza.png"
+        },
+        {
+          "id": "g2_l4_s8",
+          "english": "Maya and Khoa cut the birthday cake.",
+          "image": "birthday_cake.png"
+        }
+      ],
+      "vocabulary": [
+        "Pasta",
+        "Pizza",
+        "Popcorn",
+        "Birthday cake"
+      ]
+    }
   ]
 }
 
