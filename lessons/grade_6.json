@@ -1,10 +1,225 @@
-{
+    {
   "grade": 6,
   "level": "Secondary",
   "lessons": [
     {
       "lessonNumber": 1,
-      "title": "My New School",
+      "title": "Topic 1: Friends & Personalities",
+      "background": "bg_u3.png",
+      "partImages": {
+        "2": ["u3_p2_traits.png", "u3_p2_pronunciation.png"],
+        "3": ["u3_p3_continuous.png"],
+        "4": ["u3_p4_describe.png"],
+        "5": ["u3_p5_camp_sports.png", "u3_p5_camp_art.png"],
+        "6": ["u3_p6_chi_maths.png"],
+        "7": ["u3_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 1: Friends & Personalities! Let's listen to Khoa, Ben, and Linh at a sunny park picnic.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Look! Linh and Maya are walking over to join our weekend picnic.",
+            "image": "u3_s1_picnic.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Maya has long dark hair, a round face, and she wears glasses.",
+            "image": "u3_s2_glasses.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "She is super friendly and clever. Can you pass me the biscuits, Khoa?",
+            "image": "u3_s3_biscuits.png"
+          }
+        ],
+        "keyWords": ["glasses", "cheek", "shoulder", "friendly", "clever"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya has long dark hair and wears glasses.",
+            "answer": true
+          },
+          {
+            "question": "Linh says Maya is shy and unfriendly.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's explore personality adjectives and master two sounds: /b/ and /p/.",
+        "vocabGroups": [
+          "appearance: curly hair, straight hair, blonde, slim",
+          "positive traits: confident, caring, creative, active",
+          "study habits: hard-working, clever, careful, patient",
+          "social traits: friendly, funny, kind, talkative"
+        ],
+        "pronunciationRule": "Âm /b/ rung dây thanh quản (big, bear, blonde). Âm /p/ bật hơi nhẹ, không rung cổ họng (picnic, patient, pony).",
+        "matchingQuiz": [
+          {
+            "question": "Linh always helps sick classmates. She is very ___.",
+            "options": ["caring", "lazy", "noisy"],
+            "answer": "caring"
+          },
+          {
+            "question": "Ben draws new comic stories every week. He is ___.",
+            "options": ["creative", "shy", "sleepy"],
+            "answer": "creative"
+          },
+          {
+            "question": "Maya studies two hours every evening. She is ___.",
+            "options": ["hard-working", "bored", "careless"],
+            "answer": "hard-working"
+          }
+        ],
+        "pronunciationWords": ["big", "blonde", "picnic", "patient"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today Mr. Alex guides us through the Present Continuous tense for actions happening right now.",
+        "grammarCards": [
+          "1. Hiện tại tiếp diễn (Present Continuous): S + am/is/are + V-ing (diễn tả hành động đang xảy ra ngay lúc nói).",
+          "2. Phủ định & Nghi vấn: S + am/is/are + not + V-ing | Am/Is/Are + S + V-ing?",
+          "3. Dấu hiệu nhận biết: now, right now, at the moment, Look!, Listen!"
+        ],
+        "verbQuiz": [
+          {
+            "question": "Look! Maya ___ (read) a storybook under the oak tree.",
+            "options": ["reads", "is reading", "reading"],
+            "answer": "is reading",
+            "hint": "Có dấu hiệu 'Look!' và chủ ngữ số ít 'Maya' nên dùng 'is reading'."
+          },
+          {
+            "question": "We ___ (not play) video games right now.",
+            "options": ["aren't playing", "don't play", "isn't playing"],
+            "answer": "aren't playing",
+            "hint": "Có 'right now' và chủ ngữ số nhiều 'We' nên dùng 'aren't playing'."
+          },
+          {
+            "question": "___ Khoa and Ben taking picnic photos at the moment?",
+            "options": ["Do", "Is", "Are"],
+            "answer": "Are",
+            "hint": "Hai người 'Khoa and Ben' là số nhiều, đi với 'Are' trước chủ ngữ."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Maya", "is", "drawing", "a", "picture", "now"],
+            "correct": "Maya is drawing a picture now"
+          },
+          {
+            "words": ["They", "are", "playing", "in", "the", "park"],
+            "correct": "They are playing in the park"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice asking about appearance ('What does he look like?') and personality ('What is he like?').",
+        "usefulExpressions": [
+          "What does your best friend look like?",
+          "Maya is tall and has curly hair.",
+          "What is Khoa like? He is funny and kind."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What does your best friend look like?",
+            "expectedKeywords": ["tall", "short", "slim", "hair", "glasses", "face", "has", "is"]
+          },
+          {
+            "teacherPrompt": "What is your best friend like?",
+            "expectedKeywords": ["kind", "friendly", "funny", "clever", "caring", "active", "nice"]
+          }
+        ]
+      },
+            "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read about the EngGo Discovery Camp and three campers: Ben, Khoa, and Linh.",
+        "readingPassage": "At the EngGo Discovery Camp, students join exciting outdoor team games every day. Ben is active and loves ball sports. Khoa is hard-working and often reads science books in the camp library. Linh is creative and enjoys painting colourful flowers around the tent.",
+        "readingQuiz": [
+          {
+            "question": "Who loves outdoor ball sports at the camp?",
+            "options": ["Ben", "Khoa", "Linh"],
+            "answer": "Ben"
+          },
+          {
+            "question": "Where does Khoa often read science books?",
+            "options": ["In the kitchen", "In the camp library", "At the gate"],
+            "answer": "In the camp library"
+          },
+          {
+            "question": "What does Linh enjoy doing at camp?",
+            "options": ["Playing football", "Cooking soup", "Painting colourful flowers"],
+            "answer": "Painting colourful flowers"
+          }
+        ],
+        "speakingPrompt": "Talk about one friend in 2 sentences (Example: My friend Khoa is active. He is playing football now)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Linh describing her best friend Maya, then write a short diary entry about your friend.",
+        "listeningScript": "My best friend is Maya. She is twelve years old and sits next to me in Mr. Alex's class. Maya has short curly hair and bright eyes. She is very patient and always explains hard Maths problems to me.",
+        "listeningQuiz": [
+          {
+            "question": "Where does Maya sit in class?",
+            "options": ["Next to Linh", "Behind the door", "In the back row"],
+            "answer": "Next to Linh"
+          },
+          {
+            "question": "What kind of hair does Maya have?",
+            "options": ["Long blonde hair", "Short curly hair", "Straight brown hair"],
+            "answer": "Short curly hair"
+          },
+          {
+            "question": "Which subject does Maya help Linh with?",
+            "options": ["History", "Music", "Maths"],
+            "answer": "Maths"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 35-50 words about your best friend (name, hair or glasses, personality, shared hobby).",
+          "requiredKeywords": ["friend", "hair", "kind", "like"],
+          "minWords": 35
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Final test for Topic 1! Answer 5 quick questions to earn your Topic 1 Star Badge!",
+        "projectTitle": "Best Friend Yearbook Card",
+        "projectTask": "Create a profile card for your best friend with 3 personality adjectives, 2 appearance features, and what they are doing right now.",
+        "finalQuiz": [
+          {
+            "question": "An ___ student likes joining sports and club games.",
+            "options": ["active", "quiet", "sleepy"],
+            "answer": "active"
+          },
+          {
+            "question": "Which word starts with the /p/ sound?",
+            "options": ["bear", "blonde", "picnic"],
+            "answer": "picnic"
+          },
+          {
+            "question": "Look! Linh ___ a photo of our picnic right now.",
+            "options": ["takes", "is taking", "take"],
+            "answer": "is taking"
+          },
+          {
+            "question": "Maya is very ___. She always listens and helps her friends.",
+            "options": ["caring", "lazy", "noisy"],
+            "answer": "caring"
+          },
+          {
+            "question": "What ___ Khoa and Ben doing at the moment?",
+            "options": ["do", "is", "are"],
+            "answer": "are"
+          }
+        ]
+      }
+    },
+     {
+      "lessonNumber": 2,
+      "title": "Topic 2: Campus & Classmates",
       "background": "bg_u1.png",
       "partImages": {
         "2": ["u1_p2_activities.png", "u1_p2_pronunciation.png"],
@@ -16,39 +231,39 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 1: My New School! Let's listen to Phong, Vy, and Duy on their first day at school.",
+        "teacherIntro": "Welcome to Topic 2: Campus & Classmates! Let's listen to Linh, Khoa, and Ben on their exciting first morning at secondary school.",
         "dialogue": [
           {
-            "speaker": "Vy",
-            "english": "Hi Phong! Are you ready for our first day at the new school?",
+            "speaker": "Linh",
+            "english": "Hi Khoa! Are you ready for our first morning at our new campus?",
             "image": "u1_s1_school_gate.png"
           },
           {
-            "speaker": "Phong",
-            "english": "Yes! I have a new uniform, a calculator, and a compass.",
+            "speaker": "Khoa",
+            "english": "Yes! I have a neat uniform, a calculator, and a new compass.",
             "image": "u1_s2_school_things.png"
           },
           {
-            "speaker": "Duy",
-            "english": "Look! We are in the same class. Let's go to the classroom together!",
+            "speaker": "Ben",
+            "english": "Look at the board! Maya and all of us are in Class 6A together!",
             "image": "u1_s3_classmates.png"
           }
         ],
         "keyWords": ["uniform", "calculator", "compass", "textbook", "pencil sharpener"],
         "trueFalseQuestions": [
           {
-            "question": "Phong has a new uniform and a calculator.",
+            "question": "Khoa has a new uniform, a calculator, and a compass.",
             "answer": true
           },
           {
-            "question": "Vy, Phong, and Duy are in different classes.",
+            "question": "Linh, Khoa, and Ben are in different classrooms.",
             "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn school verbs and practice two sounds: /a:/ as in 'art' and /ʌ/ as in 'study'.",
+        "teacherIntro": "Let's learn school activity verbs and master two sounds: /ɑː/ as in 'art' and /ʌ/ as in 'study'.",
         "vocabGroups": [
           "play: football, music, badminton",
           "do: homework, judo, exercise",
@@ -58,12 +273,12 @@
         "pronunciationRule": "Âm /ɑː/ mở rộng miệng (smart, art, carton). Âm /ʌ/ ngắn, dứt khoát (subject, study, Monday).",
         "matchingQuiz": [
           {
-            "question": "Choose the right verb: '___ judo and homework'",
+            "question": "Choose the right verb: '___ judo and daily homework'",
             "options": ["play", "do", "have"],
             "answer": "do"
           },
           {
-            "question": "Choose the right verb: '___ school lunch'",
+            "question": "Choose the right verb: '___ healthy school lunch'",
             "options": ["study", "play", "have"],
             "answer": "have"
           },
@@ -77,30 +292,30 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn the Present Simple tense and Adverbs of Frequency.",
+        "teacherIntro": "Today Mr. Alex guides us through the Present Simple tense and Adverbs of Frequency.",
         "grammarCards": [
-          "1. Hiện tại đơn (Present Simple): S + V(s/es). Ngôi He/She/It thêm s/es (Ví dụ: He walks to school).",
+          "1. Hiện tại đơn (Present Simple): S + V(s/es). Ngôi He/She/It thêm s/es (Ví dụ: Ben walks to school).",
           "2. Trạng từ tần suất: always -> usually -> often -> sometimes -> rarely -> never.",
-          "3. Vị trí: Đứng TRƯỚC động từ thường (I often ride a bike) và SAU động từ to be (She is always early)."
+          "3. Vị trí: Đứng TRƯỚC động từ thường (Khoa often rides a bike) và SAU động từ to be (Linh is always early)."
         ],
         "verbQuiz": [
           {
-            "question": "My brother ___ (walk) to school every morning.",
+            "question": "Khoa ___ (walk) to the campus every morning.",
             "options": ["walk", "walks", "walking"],
             "answer": "walks",
-            "hint": "Chủ ngữ 'My brother' là ngôi thứ 3 số ít (He) nên động từ thêm 's'."
+            "hint": "Chủ ngữ 'Khoa' là ngôi thứ 3 số ít (He) nên động từ thêm 's'."
           },
           {
-            "question": "They ___ (not play) football on Mondays.",
+            "question": "Ben and Maya ___ (not play) football on Mondays.",
             "options": ["doesn't play", "don't play", "not play"],
             "answer": "don't play",
-            "hint": "Chủ ngữ 'They' số nhiều dùng trợ động từ 'don't'."
+            "hint": "Chủ ngữ số nhiều 'Ben and Maya' dùng trợ động từ 'don't'."
           },
           {
-            "question": "___ Vy like her new English teacher?",
+            "question": "___ Linh like her new English teacher, Mr. Alex?",
             "options": ["Do", "Is", "Does"],
             "answer": "Does",
-            "hint": "Câu hỏi với động từ thường 'like' và chủ ngữ 'Vy' dùng 'Does'."
+            "hint": "Câu hỏi với động từ thường 'like' và chủ ngữ 'Linh' dùng 'Does'."
           }
         ],
         "scrambleSentences": [
@@ -109,23 +324,23 @@
             "correct": "I always do my homework"
           },
           {
-            "words": ["She", "is", "never", "late", "for", "school"],
-            "correct": "She is never late for school"
+            "words": ["Maya", "is", "never", "late", "for", "school"],
+            "correct": "Maya is never late for school"
           }
         ]
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice introducing a new friend and answering questions about your school!",
+        "teacherIntro": "Let's practice introducing a new friend and answering Mr. Alex's questions about your campus!",
         "usefulExpressions": [
-          "This is my new friend, Duy.",
+          "Hi Linh, this is my new friend, Ben.",
           "Nice to meet you!",
-          "My school is big and green."
+          "Our school campus is big and green."
         ],
         "aiChatQuestions": [
           {
             "teacherPrompt": "Hello! What is your new school's name?",
-            "expectedKeywords": ["school", "my", "is", "secondary"]
+            "expectedKeywords": ["school", "my", "is", "secondary", "enggo"]
           },
           {
             "teacherPrompt": "Do you like your new classmates? Why?",
@@ -135,60 +350,62 @@
       },
       "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read about three special schools: Sunrise in Australia, An Son in Bac Giang, and Dream in Ha Noi.",
-        "readingPassage": "Sunrise is a boarding school in Sydney. Students study and live there. An Son is a lower secondary school in Bac Giang with green mountains around. Dream is an international school in Ha Noi where students learn English with foreign teachers.",
+        "teacherIntro": "Read about three inspiring schools: Starlight in Australia, Green Valley in the highlands, and EngGo Global.",
+        "readingPassage": "Starlight is a modern boarding school in Sydney where students study and live together. Green Valley is a peaceful secondary school surrounded by green mountains and fresh air. EngGo Global is an international school where Linh, Khoa, Maya, and Ben learn English and science with creative teachers.",
         "readingQuiz": [
           {
-            "question": "Where is Sunrise boarding school?",
-            "options": ["In Ha Noi", "In Sydney", "In Bac Giang"],
+            "question": "Where is Starlight boarding school located?",
+            "options": ["In Ha Noi", "In Sydney", "In the mountains"],
             "answer": "In Sydney"
           },
           {
-            "question": "What is around An Son school?",
-            "options": ["Green mountains", "The sea", "Tall buildings"],
+            "question": "What surrounds Green Valley school?",
+            "options": ["Green mountains", "The ocean", "Tall skyscrapers"],
             "answer": "Green mountains"
           },
           {
-            "question": "Who teaches English at Dream school?",
-            "options": ["Robot teachers", "Foreign teachers", "Parents"],
-            "answer": "Foreign teachers"
+            "question": "Who studies English and science at EngGo Global?",
+            "options": ["Only teachers", "Linh, Khoa, Maya, and Ben", "Parents"],
+            "answer": "Linh, Khoa, Maya, and Ben"
           }
         ],
-        "speakingPrompt": "Which school do you want to study at? Say 2 sentences (Example: I want to study at Dream School because I like English)."
+        "speakingPrompt": "Which school do you want to study at? Say 2 sentences (Example: I want to study at EngGo Global because I love learning English with friends)."
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen carefully to Janet talking about Palmer School, then write a short paragraph about your school.",
-        "listeningScript": "Hi, my name is Janet. I am eleven years old and I go to Palmer School in America. My school has about 500 students. My favourite subject is Science because we do fun experiments.",
+        "teacherIntro": "Listen carefully to Maya talking about Oakwood Science School, then write a short paragraph about your school.",
+        "listeningScript": "Hi, I'm Maya! I am eleven years old and I study at Oakwood Science School. Our campus has about 500 friendly students. My favourite subject is Science because Mr. Alex helps us do fun experiments in the lab.",
         "listeningQuiz": [
           {
-            "question": "How old is Janet?",
+            "question": "How old is Maya?",
             "options": ["10 years old", "11 years old", "12 years old"],
             "answer": "11 years old"
           },
           {
-            "question": "How many students does Palmer School have?",
+            "question": "How many students study at Oakwood Science School?",
             "options": ["About 500", "About 300", "About 800"],
             "answer": "About 500"
           },
           {
-            "question": "What is Janet's favourite subject?",
+            "question": "What is Maya's favourite subject?",
             "options": ["History", "Art", "Science"],
             "answer": "Science"
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words about your school (name, teachers, friends, favourite subject).",
+          "prompt": "Write 35-50 words about your school (name, teachers, friends, favourite subject).",
           "requiredKeywords": ["school", "students", "teachers", "subject"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test! Complete 5 quick questions to earn your Unit 1 Badge!",
+        "teacherIntro": "Final challenge! Complete 5 quick questions to earn your Topic 2 Star Badge!",
+        "projectTitle": "Design Your Dream Campus Poster",
+        "projectTask": "Draw a map of your ideal school campus with 4 special rooms (library, science lab, sports yard, art studio) and write 3 sentences introducing it.",
         "finalQuiz": [
           {
-            "question": "We use a ___ to draw circles in Maths.",
+            "question": "We use a ___ to draw neat circles in Maths.",
             "options": ["compass", "rubber", "ruler"],
             "answer": "compass"
           },
@@ -198,28 +415,26 @@
             "answer": "Monday"
           },
           {
-            "question": "Lan ___ to school by bicycle every day.",
-            "options": ["go", "goes", "going"],
-            "answer": "goes"
+            "question": "Linh ___ to school with Maya every morning.",
+            "options": ["walk", "walks", "walking"],
+            "answer": "walks"
           },
           {
-            "question": "I ___ judo with my friends after school.",
-            "options": ["do", "play", "have"],
+            "question": "Khoa and Ben ___ judo after class on Thursdays.",
+            "options": ["play", "do", "have"],
             "answer": "do"
           },
           {
-            "question": "He ___ late for class. He is very punctual.",
-            "options": ["is never", "never is", "are never"],
-            "answer": "is never"
+            "question": "Our teacher Mr. Alex is ___ kind and helpful.",
+            "options": ["always", "never", "rarely"],
+            "answer": "always"
           }
-        ],
-        "projectTitle": "My Dream School Badge",
-        "projectTask": "Describe your dream school in 3 sentences to unlock the Unit 1 Golden Star!"
+        ]
       }
     },
-           {
-      "lessonNumber": 2,
-      "title": "My House",
+        {
+      "lessonNumber": 3,
+      "title": "Topic 3: Homes & Living Spaces",
       "background": "bg_u2.png",
       "partImages": {
         "2": ["u2_p2_furniture.png", "u2_p2_pronunciation.png"],
@@ -231,39 +446,39 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 2: My House! Let's listen to Mi and Nick talking about their homes.",
+        "teacherIntro": "Welcome to Topic 3: Homes & Living Spaces! Let's listen to Maya and Ben talking about their homes.",
         "dialogue": [
           {
-            "speaker": "Mi",
-            "english": "Wow, your town house is so big! How many rooms are there?",
+            "speaker": "Maya",
+            "english": "Wow, Ben, your town house is so bright! How many rooms are there?",
             "image": "u2_s1_town_house.png"
           },
           {
-            "speaker": "Nick",
+            "speaker": "Ben",
             "english": "There are five rooms: a living room, a kitchen, two bedrooms, and a bathroom.",
             "image": "u2_s2_rooms.png"
           },
           {
-            "speaker": "Mi",
-            "english": "We are moving to a new flat next month, and my cousin lives nearby.",
+            "speaker": "Maya",
+            "english": "My family is moving to a modern flat next month, and Linh lives nearby!",
             "image": "u2_s3_new_flat.png"
           }
         ],
         "keyWords": ["town house", "country house", "flat", "living room", "kitchen"],
         "trueFalseQuestions": [
           {
-            "question": "Nick lives in a town house with five rooms.",
+            "question": "Ben lives in a town house with five rooms.",
             "answer": true
           },
           {
-            "question": "Mi is moving to a country house next month.",
+            "question": "Maya is moving to a country house next month.",
             "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn rooms and furniture, and practice final sounds /s/ and /z/.",
+        "teacherIntro": "Let's learn rooms and furniture words, and practice final sounds /s/ and /z/.",
         "vocabGroups": [
           "living room: sofa, television, lamp, picture",
           "bedroom: bed, wardrobe, chest of drawers, desk",
@@ -278,7 +493,7 @@
             "answer": "fridge"
           },
           {
-            "question": "I hang my shirts and school uniform in the ___.",
+            "question": "Khoa hangs his shirts and school uniform in the ___.",
             "options": ["sink", "wardrobe", "cooker"],
             "answer": "wardrobe"
           },
@@ -292,18 +507,18 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn possessive case ('s) and prepositions of place.",
+        "teacherIntro": "Today Mr. Alex teaches us the possessive case ('s) and prepositions of place.",
         "grammarCards": [
-          "1. Sở hữu cách ('s): Thêm 's sau danh từ chỉ người số ít (Elena's room, Nick's house).",
+          "1. Sở hữu cách ('s): Thêm 's sau danh từ chỉ người số ít (Maya's room, Ben's house).",
           "2. Giới từ chỉ vị trí: in (trong), on (trên), under (dưới), behind (sau), in front of (trước), next to (bên cạnh), between (ở giữa hai vật).",
-          "3. Ví dụ: The cat is under the table. The lamp is next to the bed."
+          "3. Ví dụ: The cat is under the table. The lamp is next to Linh's bed."
         ],
         "verbQuiz": [
           {
-            "question": "This is ___ bedroom. It has a big window.",
-            "options": ["Elena", "Elena's", "Elenas"],
-            "answer": "Elena's",
-            "hint": "Dùng sở hữu cách 's sau tên riêng số ít 'Elena'."
+            "question": "This is ___ bedroom. It has a sunny balcony.",
+            "options": ["Maya", "Maya's", "Mayas"],
+            "answer": "Maya's",
+            "hint": "Dùng sở hữu cách 's sau tên riêng số ít 'Maya'."
           },
           {
             "question": "The clock is hanging ___ the wall above the sofa.",
@@ -312,7 +527,7 @@
             "hint": "Vật gắn trên bề mặt tường dùng giới từ 'on'."
           },
           {
-            "question": "My desk sits ___ the window and the wardrobe.",
+            "question": "Khoa's study desk sits ___ the window and the wardrobe.",
             "options": ["in", "between", "on"],
             "answer": "between",
             "hint": "Ở giữa hai vật (the window and the wardrobe) dùng 'between'."
@@ -324,17 +539,17 @@
             "correct": "The cat is under the sofa"
           },
           {
-            "words": ["Nick's", "lamp", "is", "on", "the", "desk"],
-            "correct": "Nick's lamp is on the desk"
+            "words": ["Ben's", "lamp", "is", "on", "the", "desk"],
+            "correct": "Ben's lamp is on the desk"
           }
         ]
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice giving suggestions with 'How about...?' and 'Let's...'!",
+        "teacherIntro": "Let's practice giving decorating suggestions with 'How about...?' and 'Let's...'!",
         "usefulExpressions": [
-          "How about putting a picture on the wall?",
-          "Let's go to the department store.",
+          "How about putting a colourful picture on the wall?",
+          "Let's go to the furniture store with Linh.",
           "Great idea! That looks much brighter."
         ],
         "aiChatQuestions": [
@@ -348,13 +563,13 @@
           }
         ]
       },
-      "part5_skills_1": {
+          "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read about the Crazy House Hotel in Da Lat and its animal-themed rooms.",
-        "readingPassage": "The Crazy House Hotel is in Da Lat, Viet Nam. It has ten unusual rooms named after animals such as the Tiger Room, the Kangaroo Room, and the Bear Room. In the Tiger Room, there is a big tiger on the wall between the bathroom door and the window.",
+        "teacherIntro": "Read about the Crazy House Hotel in Da Lat and its imaginative animal-themed rooms.",
+        "readingPassage": "The Crazy House Hotel is in Da Lat, Viet Nam. It has ten unusual rooms named after animals such as the Tiger Room, the Kangaroo Room, and the Bear Room. In the Tiger Room, there is a big tiger sculpture on the wall between the bathroom door and the window.",
         "readingQuiz": [
           {
-            "question": "Where is the Crazy House Hotel?",
+            "question": "Where is the Crazy House Hotel located?",
             "options": ["In Da Lat", "In Ha Noi", "In Hue"],
             "answer": "In Da Lat"
           },
@@ -369,38 +584,40 @@
             "answer": "On the wall"
           }
         ],
-        "speakingPrompt": "Describe your dream room in 2 sentences (Example: My dream room is a Star Room. There is a big window next to my bed)."
+        "speakingPrompt": "Describe your dream room in 2 sentences (Example: My dream room is a Galaxy Room. There is a big telescope next to my bed)."
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to Mai describing her house, then write a short email about your home.",
-        "listeningScript": "Hi! My name is Mai. I live in a town house in Ha Noi with my parents and younger brother. There are six rooms in our house. I love my bedroom best because it is quiet and has a desk next to the window.",
+        "teacherIntro": "Listen to Linh describing her house, then write a short email about your home.",
+        "listeningScript": "Hi! My name is Linh. I live in a cosy town house with my parents and younger brother. There are six rooms in our house. I love my bedroom best because it is quiet and has a study desk right next to the window.",
         "listeningQuiz": [
           {
-            "question": "What kind of house does Mai live in?",
+            "question": "What kind of house does Linh live in?",
             "options": ["A country house", "A town house", "A flat"],
             "answer": "A town house"
           },
           {
-            "question": "How many rooms are in Mai's house?",
+            "question": "How many rooms are in Linh's house?",
             "options": ["Four rooms", "Six rooms", "Eight rooms"],
             "answer": "Six rooms"
           },
           {
-            "question": "Where is the desk in Mai's bedroom?",
+            "question": "Where is the study desk in Linh's bedroom?",
             "options": ["Next to the window", "Behind the sofa", "In the hall"],
             "answer": "Next to the window"
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words about your house (type of house, rooms, favourite room, furniture).",
+          "prompt": "Write 35-50 words about your house (type of house, rooms, favourite room, furniture).",
           "requiredKeywords": ["house", "rooms", "bedroom", "next to"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 2! Answer 5 quick questions to earn your Unit 2 Badge!",
+        "teacherIntro": "Final test for Topic 3! Answer 5 quick questions to earn your Topic 3 Star Badge!",
+        "projectTitle": "My Dream Room Floor Plan",
+        "projectTask": "Sketch your dream bedroom with 5 pieces of furniture and write 3 sentences using prepositions (next to, on, under, between).",
         "finalQuiz": [
           {
             "question": "We cook dinner on the ___ in the kitchen.",
@@ -413,244 +630,26 @@
             "answer": "lamps"
           },
           {
-            "question": "That bicycle belongs to Nam. It is ___ bicycle.",
-            "options": ["Nam", "Nam's", "Nams"],
-            "answer": "Nam's"
+            "question": "This is ___ new study desk.",
+            "options": ["Khoa", "Khoa's", "Khoas"],
+            "answer": "Khoa's"
           },
           {
-            "question": "My shoes are ___ the bed, so I cannot see them.",
-            "options": ["under", "on", "above"],
-            "answer": "under"
+            "question": "The red armchair is ___ the sofa and the bookshelf.",
+            "options": ["between", "on", "under"],
+            "answer": "between"
           },
           {
-            "question": "___ putting a small plant next to the TV?",
-            "options": ["Let's", "How about", "There is"],
-            "answer": "How about"
-          }
-        ],
-        "projectTitle": "Strange House Designer Badge",
-        "projectTask": "Describe a strange house in 3 sentences to unlock the Unit 2 Golden Star!"
-      }
-    },
-
-        {
-      "lessonNumber": 3,
-      "title": "My Friends",
-      "background": "bg_u3.png",
-      "partImages": {
-        "2": ["u3_p2_traits.png", "u3_p2_pronunciation.png"],
-        "3": ["u3_p3_continuous.png"],
-        "4": ["u3_p4_describe.png"],
-        "5": ["u3_p5_camp_sports.png", "u3_p5_camp_art.png"],
-        "6": ["u3_p6_chi_maths.png"],
-        "7": ["u3_p7_badge_star.png"]
-      },
-      "part1_getting_started": {
-        "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 3: My Friends! Let's listen to Phong, Nam, and Mai at a sunny park picnic.",
-        "dialogue": [
-          {
-            "speaker": "Phong",
-            "english": "Look! Mai and Chau are coming over to join our picnic.",
-            "image": "u3_s1_picnic.png"
-          },
-          {
-            "speaker": "Nam",
-            "english": "Chau has long black hair, a round face, and she wears glasses.",
-            "image": "u3_s2_glasses.png"
-          },
-          {
-            "speaker": "Mai",
-            "english": "She is very friendly and clever. Can you pass me the biscuits?",
-            "image": "u3_s3_biscuits.png"
-          }
-        ],
-        "keyWords": ["glasses", "cheek", "shoulder", "friendly", "clever"],
-        "trueFalseQuestions": [
-          {
-            "question": "Chau has long black hair and wears glasses.",
-            "answer": true
-          },
-          {
-            "question": "Mai says Chau is shy and unfriendly.",
-            "answer": false
+            "question": "Where do we keep cold milk and vegetables fresh?",
+            "options": ["In the fridge", "In the wardrobe", "On the lamp"],
+            "answer": "In the fridge"
           }
         ]
-      },
-      "part2_closer_look_1": {
-        "maxScore": 15,
-        "teacherIntro": "Let's learn personality adjectives and practice two sounds: /b/ and /p/.",
-        "vocabGroups": [
-          "appearance: curly hair, straight hair, blonde, slim",
-          "positive traits: confident, caring, creative, active",
-          "study habits: hard-working, clever, careful, patient",
-          "social traits: friendly, funny, kind, talkative"
-        ],
-        "pronunciationRule": "Âm /b/ rung dây thanh quản (big, bear, blonde). Âm /p/ bật hơi nhẹ, không rung cổ họng (picnic, patient, pony).",
-        "matchingQuiz": [
-          {
-            "question": "Lan always helps sick classmates. She is very ___.",
-            "options": ["caring", "lazy", "noisy"],
-            "answer": "caring"
-          },
-          {
-            "question": "Minh draws new comic stories every week. He is ___.",
-            "options": ["creative", "shy", "sleepy"],
-            "answer": "creative"
-          },
-          {
-            "question": "Vy studies two hours every evening. She is ___.",
-            "options": ["hard-working", "bored", "careless"],
-            "answer": "hard-working"
-          }
-        ],
-        "pronunciationWords": ["big", "blonde", "picnic", "patient"]
-      },
-      "part3_closer_look_2": {
-        "maxScore": 20,
-        "teacherIntro": "Today we practice the Present Continuous tense for actions happening now.",
-        "grammarCards": [
-          "1. Hiện tại tiếp diễn (Present Continuous): S + am/is/are + V-ing (diễn tả hành động đang xảy ra ngay lúc nói).",
-          "2. Phủ định & Nghi vấn: S + am/is/are + not + V-ing | Am/Is/Are + S + V-ing?",
-          "3. Dấu hiệu nhận biết: now, right now, at the moment, Look!, Listen!"
-        ],
-        "verbQuiz": [
-          {
-            "question": "Look! Chau ___ (read) a magazine under the tree.",
-            "options": ["reads", "is reading", "reading"],
-            "answer": "is reading",
-            "hint": "Có dấu hiệu 'Look!' và chủ ngữ số ít 'Chau' nên dùng 'is reading'."
-          },
-          {
-            "question": "We ___ (not play) video games right now.",
-            "options": ["aren't playing", "don't play", "isn't playing"],
-            "answer": "aren't playing",
-            "hint": "Có 'right now' và chủ ngữ số nhiều 'We' nên dùng 'aren't playing'."
-          },
-          {
-            "question": "___ Phong and Nam taking photos at the moment?",
-            "options": ["Do", "Is", "Are"],
-            "answer": "Are",
-            "hint": "Hai người 'Phong and Nam' là số nhiều, đi với 'Are' trước chủ ngữ."
-          }
-        ],
-        "scrambleSentences": [
-          {
-            "words": ["She", "is", "drawing", "a", "picture", "now"],
-            "correct": "She is drawing a picture now"
-          },
-          {
-            "words": ["They", "are", "playing", "in", "the", "park"],
-            "correct": "They are playing in the park"
-          }
-        ]
-      },
-      "part4_communication": {
-        "maxScore": 10,
-        "teacherIntro": "Let's ask about appearance ('What does he look like?') and personality ('What is he like?').",
-        "usefulExpressions": [
-          "What does your best friend look like?",
-          "She is tall and has curly hair.",
-          "What is he like? He is funny and kind."
-        ],
-        "aiChatQuestions": [
-          {
-            "teacherPrompt": "What does your best friend look like?",
-            "expectedKeywords": ["tall", "short", "slim", "hair", "glasses", "face", "has", "is"]
-          },
-          {
-            "teacherPrompt": "What is your best friend like?",
-            "expectedKeywords": ["kind", "friendly", "funny", "clever", "caring", "active", "nice"]
-          }
-        ]
-      },
-      "part5_skills_1": {
-        "maxScore": 15,
-        "teacherIntro": "Read about the Superb Summer Camp and three students: Ba, Bao, and Hoa.",
-        "readingPassage": "At the Superb Summer Camp, students join outdoor team games every day. Ba is active and loves sports. Bao is hard-working and often reads English books in the library. Hoa is creative and likes painting flowers around the camp.",
-        "readingQuiz": [
-          {
-            "question": "Who loves outdoor sports at the camp?",
-            "options": ["Ba", "Bao", "Hoa"],
-            "answer": "Ba"
-          },
-          {
-            "question": "Where does Bao often read English books?",
-            "options": ["In the kitchen", "In the library", "At the gate"],
-            "answer": "In the library"
-          },
-          {
-            "question": "What does Hoa like doing?",
-            "options": ["Playing football", "Cooking soup", "Painting flowers"],
-            "answer": "Painting flowers"
-          }
-        ],
-        "speakingPrompt": "Talk about one friend in 2 sentences (Example: My friend An is active. He is playing football now)."
-      },
-      "part6_skills_2": {
-        "maxScore": 20,
-        "teacherIntro": "Listen to Mi describing her best friend Chi, then write a short diary entry about your friend.",
-        "listeningScript": "My best friend is Chi. She is twelve years old and sits next to me in class. Chi has short curly hair and bright eyes. She is very patient and always explains hard Maths problems to me.",
-        "listeningQuiz": [
-          {
-            "question": "Where does Chi sit in class?",
-            "options": ["Next to Mi", "Behind the door", "In the back row"],
-            "answer": "Next to Mi"
-          },
-          {
-            "question": "What kind of hair does Chi have?",
-            "options": ["Long blonde hair", "Short curly hair", "Straight brown hair"],
-            "answer": "Short curly hair"
-          },
-          {
-            "question": "Which subject does Chi help Mi with?",
-            "options": ["History", "Music", "Maths"],
-            "answer": "Maths"
-          }
-        ],
-        "writingGuide": {
-          "prompt": "Write 30-50 words about your best friend (name, hair or glasses, personality, shared hobby).",
-          "requiredKeywords": ["friend", "hair", "kind", "like"],
-          "minWords": 25
-        }
-      },
-      "part7_looking_back": {
-        "maxScore": 10,
-        "teacherIntro": "Final test for Unit 3! Answer 5 quick questions to earn your Unit 3 Badge!",
-        "finalQuiz": [
-          {
-            "question": "A ___ student likes joining sports and club games.",
-            "options": ["active", "quiet", "sleepy"],
-            "answer": "active"
-          },
-          {
-            "question": "Which word starts with the /p/ sound?",
-            "options": ["bear", "picnic", "blonde"],
-            "answer": "picnic"
-          },
-          {
-            "question": "Listen! The students ___ an English song.",
-            "options": ["sing", "are singing", "sings"],
-            "answer": "are singing"
-          },
-          {
-            "question": "What ___ your cousin like? She is very friendly.",
-            "options": ["is", "does", "has"],
-            "answer": "is"
-          },
-          {
-            "question": "My classmate ___ short black hair and big eyes.",
-            "options": ["is", "has", "are"],
-            "answer": "has"
-          }
-        ],
-        "projectTitle": "Class Yearbook Badge",
-        "projectTask": "Describe your best classmate in 3 sentences to unlock the Unit 3 Golden Star!"
       }
     },
         {
-      "lessonNumber": 4,
-      "title": "My Neighbourhood",
+      "lessonNumber": 5,
+      "title": "Topic 5: Town Streets & Directions",
       "background": "bg_u4.png",
       "partImages": {
         "2": ["u4_p2_places.png", "u4_p2_pronunciation.png"],
@@ -662,20 +661,20 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 4: My Neighbourhood! Let's walk around Hoi An with Nick, Phong, and Khang.",
+        "teacherIntro": "Welcome to Topic 5: Town Streets & Directions! Let's explore a coastal old town with Khoa, Ben, and Linh.",
         "dialogue": [
           {
-            "speaker": "Phong",
-            "english": "Welcome to my neighbourhood! Let's visit the art gallery first.",
+            "speaker": "Khoa",
+            "english": "Welcome to my neighbourhood, Ben! Let's visit the art gallery first.",
             "image": "u4_s1_neighbourhood.png"
           },
           {
-            "speaker": "Nick",
-            "english": "Excuse me, could you tell us the way to Tan Ky House?",
+            "speaker": "Ben",
+            "english": "Excuse me, Linh, could you tell us the way to the Old Heritage House?",
             "image": "u4_s2_directions.png"
           },
           {
-            "speaker": "Khang",
+            "speaker": "Linh",
             "english": "Go straight ahead, then take the second turning on the left.",
             "image": "u4_s3_turn_left.png"
           }
@@ -683,18 +682,18 @@
         "keyWords": ["neighbourhood", "art gallery", "square", "cathedral", "railway station"],
         "trueFalseQuestions": [
           {
-            "question": "Phong wants to visit the art gallery first.",
+            "question": "Khoa wants to visit the art gallery first.",
             "answer": true
           },
           {
-            "question": "Khang tells them to turn right at the first corner.",
+            "question": "Linh tells them to turn right at the first corner.",
             "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn places and adjectives for towns, plus sounds /ɪ/ and /i:/.",
+        "teacherIntro": "Let's learn town places and descriptive adjectives, plus master sounds /ɪ/ and /i:/.",
         "vocabGroups": [
           "places: temple, memorial, palace, market",
           "transport: railway station, bus stop, crossroads, pavement",
@@ -709,12 +708,12 @@
             "answer": "crowded"
           },
           {
-            "question": "My area has shops, parks, and a clinic nearby. It is ___.",
+            "question": "Maya's area has shops, parks, and a clinic nearby. It is ___.",
             "options": ["convenient", "narrow", "boring"],
             "answer": "convenient"
           },
           {
-            "question": "Early mornings in the village are quiet and ___.",
+            "question": "Early mornings by the river are quiet and ___.",
             "options": ["peaceful", "noisy", "heavy"],
             "answer": "peaceful"
           }
@@ -723,7 +722,7 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn comparative adjectives to compare two places.",
+        "teacherIntro": "Today Mr. Alex shows us how to use comparative adjectives to compare two places.",
         "grammarCards": [
           "1. Tính từ ngắn (1 âm tiết): S1 + be + adj-er + than + S2 (wider, cheaper, bigger).",
           "2. Tính từ dài (2 âm tiết trở lên): S1 + be + more + adj + than + S2 (more modern, more peaceful).",
@@ -731,7 +730,7 @@
         ],
         "verbQuiz": [
           {
-            "question": "The new avenue is ___ (wide) than the old lane.",
+            "question": "The new coastal avenue is ___ (wide) than the old lane.",
             "options": ["wide", "wider", "more wide"],
             "answer": "wider",
             "hint": "Tính từ ngắn 'wide' kết thúc bằng 'e' nên chỉ thêm 'r'."
@@ -762,7 +761,7 @@
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice asking for and giving clear street directions.",
+        "teacherIntro": "Let's practice asking for and giving clear street directions with Ben and Maya.",
         "usefulExpressions": [
           "Could you tell me the way to the post office?",
           "Walk past the cinema and cross the street.",
@@ -779,23 +778,23 @@
           }
         ]
       },
-      "part5_skills_1": {
+            "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read Khang's blog about his suburb near Da Nang.",
-        "readingPassage": "Khang lives in a green suburb of Da Nang. He loves it because there are many parks, sandy beaches, and fresh seafood restaurants. The streets are wider and cleaner than before, though the area is getting busier in summer.",
+        "teacherIntro": "Read Khoa's travel blog about his green coastal suburb in Da Nang.",
+        "readingPassage": "Khoa lives in a green coastal suburb of Da Nang. He loves it because there are sunny parks, sandy beaches, and fresh seafood restaurants. The streets are wider and cleaner than before, though the neighbourhood gets busier in summer.",
         "readingQuiz": [
           {
-            "question": "Where does Khang live?",
-            "options": ["In a suburb of Da Nang", "In central Ha Noi", "On a mountain"],
+            "question": "Where does Khoa live?",
+            "options": ["In a suburb of Da Nang", "In central Ha Noi", "On a high mountain"],
             "answer": "In a suburb of Da Nang"
           },
           {
-            "question": "What food is fresh in Khang's neighbourhood?",
+            "question": "What food is fresh in Khoa's neighbourhood?",
             "options": ["Seafood", "Fast food", "Cakes"],
             "answer": "Seafood"
           },
           {
-            "question": "When does the area get busier?",
+            "question": "When does the neighbourhood get busier?",
             "options": ["In winter", "In summer", "On Mondays"],
             "answer": "In summer"
           }
@@ -804,16 +803,16 @@
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to Vy talking about her neighbourhood, then write a short paragraph about yours.",
-        "listeningScript": "I live in the suburbs of Ho Chi Minh City. My neighbourhood is convenient with a big market, two schools, and a sunny park. Some small alleys are narrow, yet the neighbours are kind and helpful.",
+        "teacherIntro": "Listen to Maya talking about her neighbourhood, then write a short paragraph about yours.",
+        "listeningScript": "I live in the suburbs of Ho Chi Minh City with my family. My neighbourhood is super convenient with a big market, two schools, and a sunny park. Some small alleys are narrow, yet our neighbours are kind and helpful.",
         "listeningQuiz": [
           {
-            "question": "Where is Vy's neighbourhood?",
+            "question": "Where is Maya's neighbourhood?",
             "options": ["Suburbs of Ho Chi Minh City", "Old town of Hoi An", "Near a harbour"],
             "answer": "Suburbs of Ho Chi Minh City"
           },
           {
-            "question": "How many schools are in Vy's neighbourhood?",
+            "question": "How many schools are in Maya's neighbourhood?",
             "options": ["One school", "Two schools", "Four schools"],
             "answer": "Two schools"
           },
@@ -824,48 +823,48 @@
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words about your neighbourhood (location, places nearby, likes and dislikes).",
+          "prompt": "Write 35-50 words about your neighbourhood (location, places nearby, likes and dislikes).",
           "requiredKeywords": ["neighbourhood", "park", "street", "than"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 4! Answer 5 quick questions to earn your Unit 4 Badge!",
+        "teacherIntro": "Final test for Topic 5! Answer 5 quick questions to earn your Topic 5 Star Badge!",
+        "projectTitle": "My Neighbourhood Map Guide",
+        "projectTask": "Draw a mini map from your house to your school or nearest park, and write 3 sentences comparing your area with the city centre.",
         "finalQuiz": [
           {
-            "question": "Visitors enjoy paintings and statues inside the ___.",
+            "question": "Visitors enjoy paintings and sculptures inside the ___.",
             "options": ["art gallery", "railway station", "bus stop"],
             "answer": "art gallery"
           },
           {
             "question": "Which word has the long /i:/ sound?",
-            "options": ["busy", "historic", "cheap"],
-            "answer": "cheap"
+            "options": ["noisy", "historic", "peaceful"],
+            "answer": "peaceful"
           },
           {
-            "question": "The park is ___ than the crowded main road.",
-            "options": ["more peaceful", "peacefuler", "peaceful"],
-            "answer": "more peaceful"
+            "question": "Our new street is ___ than the old alley.",
+            "options": ["wide", "wider", "more wide"],
+            "answer": "wider"
           },
           {
-            "question": "Go straight, then ___ left at the traffic lights.",
-            "options": ["turn", "past", "cross"],
-            "answer": "turn"
+            "question": "Go straight ahead and ___ the second turning on the left.",
+            "options": ["take", "cross", "past"],
+            "answer": "take"
           },
           {
-            "question": "Small alleyways are often ___ than main avenues.",
-            "options": ["narrower", "more narrow", "narrow"],
-            "answer": "narrower"
+            "question": "The new shopping mall is ___ than the small local shop.",
+            "options": ["modern", "moderner", "more modern"],
+            "answer": "more modern"
           }
-        ],
-        "projectTitle": "Neighbourhood Map Badge",
-        "projectTask": "Guide a visitor to 3 places near your home to unlock the Unit 4 Golden Star!"
+        ]
       }
     },
-        {
-      "lessonNumber": 5,
-      "title": "Natural Wonders of Viet Nam",
+    {
+      "lessonNumber": 4,
+      "title": "Topic 4: Natural Wonders & Eco-Trips",
       "background": "bg_u5.png",
       "partImages": {
         "2": ["u5_p2_gear.png", "u5_p2_pronunciation.png"],
@@ -877,21 +876,21 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 5: Natural Wonders of Viet Nam! Let's listen to Alice, Elena, and Nick planning a trip.",
+        "teacherIntro": "Welcome to Topic 4: Natural Wonders & Eco-Trips! Let's listen to Maya, Linh, and Ben planning an outdoor adventure.",
         "dialogue": [
           {
-            "speaker": "Alice",
+            "speaker": "Maya",
             "english": "Look at these photos of Ha Long Bay! It has thousands of limestone islands.",
             "image": "u5_s1_halong_bay.png"
           },
           {
-            "speaker": "Elena",
-            "english": "Ganh Da Dia in Phu Yen is amazing too. Its dark rocks look like plates.",
+            "speaker": "Linh",
+            "english": "Ganh Da Dia in Phu Yen is amazing too. Its dark rocks look like stacked plates.",
             "image": "u5_s2_ganh_da_dia.png"
           },
           {
-            "speaker": "Nick",
-            "english": "If we visit a cave or mountain, we should bring a backpack and suncream.",
+            "speaker": "Ben",
+            "english": "When we explore a cave or mountain, we must pack a backpack and suncream.",
             "image": "u5_s3_backpack.png"
           }
         ],
@@ -909,7 +908,7 @@
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn nature words and travel items, plus practice the sounds /t/ and /d/.",
+        "teacherIntro": "Let's learn nature landscapes and travel gear words, plus master the sounds /t/ and /d/.",
         "vocabGroups": [
           "landscapes: mountain, forest, valley, desert",
           "water places: waterfall, bay, river, island",
@@ -924,12 +923,12 @@
             "answer": "suncream"
           },
           {
-            "question": "Put a small ___ on your finger if you get a cut.",
+            "question": "Put a small ___ on your finger if you get a scratch while hiking.",
             "options": ["compass", "plaster", "sleeping bag"],
             "answer": "plaster"
           },
           {
-            "question": "Bring a warm ___ when camping overnight in the hills.",
+            "question": "Bring a warm ___ when Khoa and Ben camp overnight in the hills.",
             "options": ["sleeping bag", "sun hat", "mirror"],
             "answer": "sleeping bag"
           }
@@ -938,15 +937,15 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn countable and uncountable nouns, plus 'must' and 'mustn't' for park rules.",
+        "teacherIntro": "Today Mr. Alex teaches us countable and uncountable nouns, plus 'must' and 'mustn't' for eco-park rules.",
         "grammarCards": [
           "1. Danh từ đếm được & không đếm được: Đếm được có số nhiều (islands, rocks, backpacks); không đếm được không thêm s (water, sand, suncream).",
           "2. Lượng từ: many / a few đi với danh từ đếm được số nhiều; much / a little đi với danh từ không đếm được; some / any dùng được cho cả hai.",
-          "3. Quy tắc với must / mustn't: S + must + V (phải làm) | S + mustn't + V (cấm làm, ví dụ: You mustn't drop litter)."
+          "3. Quy tắc với must / mustn't: S + must + V (phải làm) | S + mustn't + V (cấm làm, ví dụ: Visitors mustn't drop litter)."
         ],
         "verbQuiz": [
           {
-            "question": "We only have ___ water left in our bottles.",
+            "question": "Ben only has ___ water left in his bottle.",
             "options": ["a little", "a few", "many"],
             "answer": "a little",
             "hint": "'water' là danh từ không đếm được nên đi với 'a little'."
@@ -958,7 +957,7 @@
             "hint": "Hành vi xả rác bị cấm trong vườn quốc gia nên dùng 'mustn't'."
           },
           {
-            "question": "How ___ islands are there in that bay?",
+            "question": "How ___ islands are there in Ha Long Bay?",
             "options": ["much", "many", "little"],
             "answer": "many",
             "hint": "'islands' là danh từ đếm được số nhiều nên hỏi bằng 'How many'."
@@ -977,10 +976,10 @@
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice making and accepting travel appointments with 'Let's...' and 'Sure!'.",
+        "teacherIntro": "Let's practice making and accepting travel plans with Linh and Khoa using 'Let's...' and 'Sure!'.",
         "usefulExpressions": [
           "It's very sunny today. You must wear a sun hat.",
-          "Let's meet at the tour bus gate at seven.",
+          "Let's meet at the tour bus gate at seven o'clock.",
           "Sure! I will bring my backpack and camera."
         ],
         "aiChatQuestions": [
@@ -996,7 +995,7 @@
       },
       "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read a travel guide comparing Ha Long Bay in Quang Ninh and Mui Ne in Binh Thuan.",
+        "teacherIntro": "Read Mr. Alex's travel guide comparing Ha Long Bay in Quang Ninh and Mui Ne in Binh Thuan.",
         "readingPassage": "Ha Long Bay in Quang Ninh is famous for emerald water and over 1,600 limestone islands with quiet caves. Further south, Mui Ne has golden sand dunes that look like a small desert. Visitors love watching the sunrise and flying kites on the windy beach.",
         "readingQuiz": [
           {
@@ -1019,7 +1018,7 @@
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to a guide introducing Phu Quoc Island, then write a short paragraph about a wonder you know.",
+        "teacherIntro": "Listen to Khoa introducing Phu Quoc Island, then write a short paragraph about a natural wonder you know.",
         "listeningScript": "Phu Quoc is a beautiful island in southern Viet Nam. It has clean white beaches, green national forests, and calm blue sea. Travellers can go swimming, explore forest trails, and enjoy fresh seafood at the night market.",
         "listeningQuiz": [
           {
@@ -1039,48 +1038,48 @@
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words about a natural wonder (name, location, scenery, what visitors must do).",
+          "prompt": "Write 35-50 words about a natural wonder (name, location, scenery, what visitors must do).",
           "requiredKeywords": ["island", "beautiful", "must", "clean"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 5! Answer 5 quick questions to earn your Unit 5 Badge!",
+        "teacherIntro": "Final test for Topic 4! Answer 5 quick questions to earn your Topic 4 Star Badge!",
+        "projectTitle": "Eco-Travel Safety Poster",
+        "projectTask": "Choose one natural wonder in Viet Nam, list 4 travel items to pack in your backpack, and write 3 eco-rules using 'must' and 'mustn't'.",
         "finalQuiz": [
           {
-            "question": "A dry place with lots of sand and very little rain is a ___.",
-            "options": ["desert", "waterfall", "forest"],
+            "question": "You should put ___ on your skin before swimming at the sunny beach.",
+            "options": ["suncream", "plaster", "compass"],
+            "answer": "suncream"
+          },
+          {
+            "question": "Which word starts with the /d/ sound?",
+            "options": ["mountain", "desert", "tour"],
             "answer": "desert"
           },
           {
-            "question": "Which word starts with the /t/ sound?",
-            "options": ["desert", "travel", "guide"],
-            "answer": "travel"
+            "question": "Visitors ___ light fires inside the dry forest.",
+            "options": ["must", "mustn't", "can"],
+            "answer": "mustn't"
           },
           {
-            "question": "Bring ___ apples for our picnic snack.",
-            "options": ["a few", "a little", "much"],
-            "answer": "a few"
+            "question": "We only have ___ suncream left in the tube.",
+            "options": ["a little", "a few", "many"],
+            "answer": "a little"
           },
           {
-            "question": "You ___ follow the guide inside the dark cave.",
-            "options": ["must", "mustn't", "doesn't"],
-            "answer": "must"
-          },
-          {
-            "question": "There isn't ___ sand inside my shoes now.",
-            "options": ["many", "any", "a few"],
-            "answer": "any"
+            "question": "A small adhesive strip for cuts is called a ___.",
+            "options": ["plaster", "sleeping bag", "backpack"],
+            "answer": "plaster"
           }
-        ],
-        "projectTitle": "Nature Explorer Badge",
-        "projectTask": "Present 1 natural wonder of Viet Nam and 2 rules to protect it to unlock the Unit 5 Golden Star!"
+        ]
       }
     },
-        {
-      "lessonNumber": 6,
-      "title": "Our Tet Holiday",
+    {
+      "lessonNumber": 7,
+      "title": "Topic 7: Lunar New Year & Wishes",
       "background": "bg_u6.png",
       "partImages": {
         "2": ["u6_p2_traditions.png", "u6_p2_pronunciation.png"],
@@ -1092,39 +1091,39 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 6: Our Tet Holiday! Let's listen to Linda and Phong preparing for Lunar New Year.",
+        "teacherIntro": "Welcome to Topic 7: Lunar New Year & Wishes! Let's listen to Maya and Khoa getting ready for Tet.",
         "dialogue": [
           {
-            "speaker": "Linda",
-            "english": "Tet is coming soon! How does your family celebrate it, Phong?",
+            "speaker": "Maya",
+            "english": "Tet is coming soon, Khoa! How does your family celebrate it?",
             "image": "u6_s1_tet_market.png"
           },
           {
-            "speaker": "Phong",
-            "english": "We clean and decorate our house with peach blossoms and kumquat trees.",
+            "speaker": "Khoa",
+            "english": "We clean and decorate our home with peach blossoms and kumquat trees.",
             "image": "u6_s2_decorate_home.png"
           },
           {
-            "speaker": "Linda",
-            "english": "That sounds joyful! Children also receive lucky money in red envelopes.",
+            "speaker": "Maya",
+            "english": "That sounds joyful! Kids also receive lucky money in red envelopes from Linh's grandparents.",
             "image": "u6_s3_lucky_money.png"
           }
         ],
         "keyWords": ["celebrate", "decorate", "lucky money", "peach blossom", "gathering"],
         "trueFalseQuestions": [
           {
-            "question": "Phong's family decorates the house with peach blossoms and kumquat trees.",
+            "question": "Khoa's family decorates their home with peach blossoms and kumquat trees.",
             "answer": true
           },
           {
-            "question": "Children get lucky money in black envelopes at Tet.",
+            "question": "Kids receive lucky money in black envelopes at Tet.",
             "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn Tet verbs and traditions, plus practice the sounds /s/ and /ʃ/.",
+        "teacherIntro": "Let's learn Tet verbs and traditions, plus master the sounds /s/ and /ʃ/.",
         "vocabGroups": [
           "home prep: clean the house, decorate rooms, hang lanterns, buy flowers",
           "food & treats: make banh chung, cook special food, share sweets, drink tea",
@@ -1134,7 +1133,7 @@
         "pronunciationRule": "Âm /s/ khép răng nhẹ, luồng hơi thẳng (spring, celebrate, sweet). Âm /ʃ/ tròn môi đẩy hơi (wish, shopping, special).",
         "matchingQuiz": [
           {
-            "question": "Before Tet, families ___ their homes with lanterns and flowers.",
+            "question": "Before Tet, Linh and Ben ___ their homes with lanterns and flowers.",
             "options": ["decorate", "break", "shout"],
             "answer": "decorate"
           },
@@ -1144,7 +1143,7 @@
             "answer": "make"
           },
           {
-            "question": "During the holiday, people travel home to ___ their relatives.",
+            "question": "During the spring holiday, people travel home to ___ their relatives.",
             "options": ["visit", "forget", "throw"],
             "answer": "visit"
           }
@@ -1153,10 +1152,10 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn 'should / shouldn't' for polite advice and 'some / any' for quantities.",
+        "teacherIntro": "Today Mr. Alex guides us through 'should / shouldn't' for polite advice and 'some / any' for quantities.",
         "grammarCards": [
           "1. Lời khuyên với should / shouldn't: S + should + V (nên làm) | S + shouldn't + V (không nên làm).",
-          "2. Dùng 'some' trong câu khẳng định và lời mời lịch sự (Would you like some tea?).",
+          "2. Dùng 'some' trong câu khẳng định và lời mời lịch sự (Would you like some jasmine tea?).",
           "3. Dùng 'any' trong câu phủ định và câu hỏi (We don't have any fireworks. Are there any sweets?)."
         ],
         "verbQuiz": [
@@ -1167,13 +1166,13 @@
             "hint": "Chào hỏi ông bà lễ phép là việc nên làm nên dùng 'should'."
           },
           {
-            "question": "You ___ eat too many sugary sweets before dinner.",
+            "question": "Ben ___ eat too many sugary sweets before dinner.",
             "options": ["should", "shouldn't", "must"],
             "answer": "shouldn't",
             "hint": "Ăn quá nhiều đồ ngọt trước bữa tối là việc không nên làm."
           },
           {
-            "question": "Would you like ___ warm jasmine tea?",
+            "question": "Would you like ___ warm jasmine tea, Maya?",
             "options": ["some", "any", "many"],
             "answer": "some",
             "hint": "Lời mời lịch sự 'Would you like...?' dùng 'some'."
@@ -1192,7 +1191,7 @@
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice saying warm New Year wishes to family and friends!",
+        "teacherIntro": "Let's practice saying warm New Year wishes with Linh, Khoa, Maya, and Ben!",
         "usefulExpressions": [
           "Happy New Year! I wish you good health and happiness.",
           "Thank you! I wish you great success at school.",
@@ -1209,23 +1208,23 @@
           }
         ]
       },
-      "part5_skills_1": {
+           "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read how Russ in America, Wu in China, and Mai in Viet Nam welcome the New Year.",
-        "readingPassage": "Around the world, families welcome the New Year with joy. In America, Russ watches bright fireworks at midnight with friends. In China, Wu enjoys colourful lion dances on the street. In Viet Nam, Mai gathers with relatives to eat banh chung and share warm wishes.",
+        "teacherIntro": "Read how Ben's cousin in America, Maya's aunt in Singapore, and Linh in Viet Nam welcome the New Year.",
+        "readingPassage": "Around the world, families welcome the New Year with joy. In America, Ben's cousin watches bright fireworks at midnight with friends. In Singapore, Maya's aunt enjoys colourful lion dances along the street. In Viet Nam, Linh gathers with relatives to eat banh chung and share warm wishes.",
         "readingQuiz": [
           {
-            "question": "What does Russ watch at midnight in America?",
+            "question": "What does Ben's cousin watch at midnight in America?",
             "options": ["Bright fireworks", "Snowmen", "Boat races"],
             "answer": "Bright fireworks"
           },
           {
-            "question": "What street show does Wu enjoy in China?",
+            "question": "What street show does Maya's aunt enjoy in Singapore?",
             "options": ["Puppet theatre", "Lion dances", "Bike parades"],
             "answer": "Lion dances"
           },
           {
-            "question": "What traditional food does Mai eat with relatives?",
+            "question": "What traditional food does Linh eat with relatives?",
             "options": ["Pizza", "Banh chung", "Noodle soup"],
             "answer": "Banh chung"
           }
@@ -1234,16 +1233,16 @@
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to Nguyen talking about his Tet shopping trip, then write a short email to a penfriend.",
+        "teacherIntro": "Listen to Khoa talking about his Tet flower market trip, then write a short email to a penfriend.",
         "listeningScript": "Yesterday I went shopping with my mother for Tet. We bought yellow apricot blossoms, green dong leaves, and some sweet ginger jam. We did not buy any balloons because we already have red paper lanterns at home.",
         "listeningQuiz": [
           {
-            "question": "Who did Nguyen go shopping with?",
+            "question": "Who did Khoa go shopping with?",
             "options": ["His mother", "His uncle", "His classmate"],
             "answer": "His mother"
           },
           {
-            "question": "What flowers did they buy?",
+            "question": "What flowers did Khoa and his mother buy?",
             "options": ["White roses", "Yellow apricot blossoms", "Blue lotuses"],
             "answer": "Yellow apricot blossoms"
           },
@@ -1254,48 +1253,48 @@
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words telling a friend what people should and shouldn't do at Tet.",
+          "prompt": "Write 35-50 words telling a friend what people should and shouldn't do at Tet.",
           "requiredKeywords": ["Tet", "should", "shouldn't", "family"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 6! Answer 5 quick questions to earn your Unit 6 Badge!",
+        "teacherIntro": "Final test for Topic 7! Answer 5 quick questions to earn your Topic 7 Star Badge!",
+        "projectTitle": "Spring Festival Greeting Card",
+        "projectTask": "Design a New Year greeting card for your family or Mr. Alex with 2 warm wishes and 3 Tet etiquette tips using 'should' and 'shouldn't'.",
         "finalQuiz": [
           {
-            "question": "Relatives put lucky money inside bright red ___.",
-            "options": ["envelopes", "calendars", "notebooks"],
-            "answer": "envelopes"
+            "question": "Before Tet, families ___ their houses with flowers and red lanterns.",
+            "options": ["decorate", "forget", "shout"],
+            "answer": "decorate"
           },
           {
-            "question": "Which word starts with the /ʃ/ sound?",
-            "options": ["spring", "special", "sweet"],
-            "answer": "special"
+            "question": "Which word has the /ʃ/ sound?",
+            "options": ["spring", "celebrate", "wish"],
+            "answer": "wish"
           },
           {
-            "question": "We ___ smile and speak kindly during New Year visits.",
-            "options": ["should", "shouldn't", "doesn't"],
+            "question": "Children ___ help their parents clean the living room before New Year.",
+            "options": ["should", "shouldn't", "aren't"],
             "answer": "should"
           },
           {
-            "question": "Are there ___ kumquat trees in your front yard?",
-            "options": ["some", "any", "a little"],
+            "question": "We don't have ___ firecrackers at home.",
+            "options": ["some", "any", "a"],
             "answer": "any"
           },
           {
-            "question": "Tet is a happy time for every family ___.",
-            "options": ["gathering", "homework", "traffic"],
-            "answer": "gathering"
+            "question": "Would you like ___ sweet ginger jam with your tea?",
+            "options": ["some", "any", "many"],
+            "answer": "some"
           }
-        ],
-        "projectTitle": "Spring Wishes Card Badge",
-        "projectTask": "Say 3 warm New Year wishes for family, teachers, and friends to unlock the Unit 6 Golden Star!"
+        ]
       }
     },
-        {
-      "lessonNumber": 7,
-      "title": "Television",
+       {
+      "lessonNumber": 6,
+      "title": "Topic 6: Screen Time & TV Shows",
       "background": "bg_u7.png",
       "partImages": {
         "2": ["u7_p2_programmes.png", "u7_p2_pronunciation.png"],
@@ -1307,39 +1306,39 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 7: Television! Let's listen to Phong and Hung talking about their favourite TV programmes.",
+        "teacherIntro": "Welcome to Topic 6: Screen Time & TV Shows! Let's listen to Ben and Khoa talking about their favourite evening programmes.",
         "dialogue": [
           {
-            "speaker": "Phong",
-            "english": "What are you watching on TV tonight, Hung?",
+            "speaker": "Ben",
+            "english": "What are you watching on TV tonight, Khoa?",
             "image": "u7_s1_watching_tv.png"
           },
           {
-            "speaker": "Hung",
-            "english": "I love watching animated films and funny talent shows.",
+            "speaker": "Khoa",
+            "english": "I love watching animated films and funny talent shows with Maya.",
             "image": "u7_s2_talent_show.png"
           },
           {
-            "speaker": "Phong",
-            "english": "I prefer educational programmes because they teach me clever facts.",
+            "speaker": "Ben",
+            "english": "I prefer educational programmes because they teach me clever science facts.",
             "image": "u7_s3_educational.png"
           }
         ],
         "keyWords": ["programme", "animated film", "talent show", "educational", "viewer"],
         "trueFalseQuestions": [
           {
-            "question": "Hung loves watching animated films and talent shows.",
+            "question": "Khoa loves watching animated films and talent shows.",
             "answer": true
           },
           {
-            "question": "Phong dislikes educational programmes.",
+            "question": "Ben dislikes educational programmes.",
             "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn TV words and adjectives, plus practice the sounds /θ/ and /ð/.",
+        "teacherIntro": "Let's learn TV vocabulary and adjectives, plus master the sounds /θ/ and /ð/.",
         "vocabGroups": [
           "programmes: cartoon, comedy, game show, sports programme",
           "people on TV: viewer, character, MC, comedian",
@@ -1368,27 +1367,27 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we practice Wh-question words and conjunctions 'and', 'but', and 'so'.",
+        "teacherIntro": "Today Mr. Alex guides us through Wh-question words and conjunctions 'and', 'but', and 'so'.",
         "grammarCards": [
           "1. Từ để hỏi (Wh-questions): What (cái gì), Who (ai), Where (ở đâu), When (khi nào), Why (tại sao), How often (bao lâu một lần).",
           "2. Liên từ nối câu ghép: 'and' (thêm ý tương đồng), 'but' (nối hai ý trái ngược), 'so' (chỉ kết quả).",
-          "3. Ví dụ: The show is funny, so my family watches it. I like cartoons, but my sister prefers music."
+          "3. Ví dụ: The show is funny, so Linh watches it. Ben likes cartoons, but Maya prefers music."
         ],
         "verbQuiz": [
           {
-            "question": "___ days a week do you watch English cartoons?",
+            "question": "___ days a week do you watch English cartoons, Linh?",
             "options": ["How many", "Where", "Who"],
             "answer": "How many",
             "hint": "Danh từ đếm được số nhiều 'days' đi với cụm hỏi số lượng 'How many'."
           },
           {
-            "question": "The film was very late, ___ I went to bed early.",
+            "question": "The film was very late, ___ Khoa went to bed early.",
             "options": ["so", "but", "who"],
             "answer": "so",
             "hint": "Vế sau là kết quả của việc phim chiếu quá muộn nên dùng 'so'."
           },
           {
-            "question": "Phong enjoys football, ___ he rarely watches tennis.",
+            "question": "Ben enjoys football, ___ he rarely watches tennis.",
             "options": ["but", "so", "when"],
             "answer": "but",
             "hint": "Hai vế mang nghĩa tương phản (thích bóng đá nhưng ít xem quần vợt) nên dùng 'but'."
@@ -1407,7 +1406,7 @@
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice asking for and giving opinions about TV programmes!",
+        "teacherIntro": "Let's practice asking for and giving opinions about TV programmes with Maya and Linh!",
         "usefulExpressions": [
           "What do you think of wildlife programmes?",
           "I think they are interesting and educational.",
@@ -1426,7 +1425,7 @@
       },
       "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read a short TV guide introducing four programmes for Friday evening.",
+        "teacherIntro": "Read an EngGo TV guide introducing four programmes for Friday evening.",
         "readingPassage": "At 7:00 PM, Wildlife World takes viewers to African forests to see elephants. At 7:30 PM, Happy Kids shows a bright cartoon about a clever fox. At 8:00 PM, Laugh Together presents short family comedies. At 8:30 PM, Science Club explains simple home experiments.",
         "readingQuiz": [
           {
@@ -1449,68 +1448,68 @@
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to Bob describing his TV habits, then write a short paragraph about yours.",
+        "teacherIntro": "Listen to Ben describing his TV viewing habits, then write a short paragraph about yours.",
         "listeningScript": "I watch television for about one hour every evening after finishing my homework. My favourite channel shows animal documentaries and music contests. I never watch TV during dinner because my family likes chatting together.",
         "listeningQuiz": [
           {
-            "question": "How long does Bob watch TV each evening?",
+            "question": "How long does Ben watch TV each evening?",
             "options": ["About one hour", "Four hours", "Ten minutes"],
             "answer": "About one hour"
           },
           {
-            "question": "When does Bob watch television?",
+            "question": "When does Ben watch television?",
             "options": ["Before waking up", "After finishing homework", "During dinner"],
             "answer": "After finishing homework"
           },
           {
-            "question": "Why does Bob turn off the TV at dinner?",
+            "question": "Why does Ben turn off the TV at dinner?",
             "options": ["His family likes chatting", "The screen is broken", "There are no channels"],
             "answer": "His family likes chatting"
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words about your TV habits (hours per day, favourite programme, why you like it).",
+          "prompt": "Write 35-50 words about your TV habits (hours per day, favourite programme, why you like it).",
           "requiredKeywords": ["watch", "programme", "because", "so"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 7! Answer 5 quick questions to earn your Unit 7 Badge!",
+        "teacherIntro": "Final test for Topic 6! Answer 5 quick questions to earn your Topic 6 Star Badge!",
+        "projectTitle": "Weekend Family TV Guide",
+        "projectTask": "Create a mini Friday evening TV schedule with 3 educational or fun programmes, showing their broadcast times and why your family should watch them.",
         "finalQuiz": [
           {
-            "question": "Millions of ___ watch the final music show live.",
-            "options": ["viewers", "pillows", "desks"],
-            "answer": "viewers"
+            "question": "A funny TV show that makes viewers laugh loudly is a ___.",
+            "options": ["comedy", "weather forecast", "news report"],
+            "answer": "comedy"
           },
           {
-            "question": "Which word starts with the voiceless /θ/ sound?",
-            "options": ["this", "theatre", "weather"],
+            "question": "Which word has the voiceless /θ/ sound?",
+            "options": ["this", "weather", "theatre"],
             "answer": "theatre"
           },
           {
-            "question": "___ do you like that cartoon? Because the fox is clever.",
-            "options": ["Why", "Where", "When"],
-            "answer": "Why"
+            "question": "___ do you watch Wildlife World? — Every Friday at 7 PM.",
+            "options": ["When", "Who", "Where"],
+            "answer": "When"
           },
           {
-            "question": "Nam finished his homework early, ___ he watched a match.",
+            "question": "Linh was tired, ___ she went to sleep early.",
             "options": ["so", "but", "who"],
             "answer": "so"
           },
           {
-            "question": "The quiz is short ___ very entertaining for students.",
-            "options": ["and", "when", "where"],
-            "answer": "and"
+            "question": "Khoa loves animal documentaries, ___ he dislikes boring news.",
+            "options": ["but", "so", "when"],
+            "answer": "but"
           }
-        ],
-        "projectTitle": "Young TV Producer Badge",
-        "projectTask": "Describe an educational TV show for Grade 6 students in 3 sentences to unlock the Unit 7 Golden Star!"
+        ]
       }
     },
-        {
-      "lessonNumber": 8,
-      "title": "Sports and Games",
+    {
+      "lessonNumber": 9,
+      "title": "Topic 9: Sports Arena & Champions",
       "background": "bg_u8.png",
       "partImages": {
         "2": ["u8_p2_equipment.png", "u8_p2_pronunciation.png"],
@@ -1522,39 +1521,39 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 8: Sports and Games! Let's listen to Duong and Mai meeting at the gym.",
+        "teacherIntro": "Welcome to Topic 9: Sports Arena & Champions! Let's listen to Khoa and Linh meeting at the school gym.",
         "dialogue": [
           {
-            "speaker": "Duong",
-            "english": "Hi Mai! This gym is huge and has modern sports equipment.",
+            "speaker": "Khoa",
+            "english": "Hi Linh! This sports gym is huge and has modern equipment.",
             "image": "u8_s1_gym.png"
           },
           {
-            "speaker": "Mai",
-            "english": "Yes! I do karate twice a week, and yesterday I played table tennis.",
+            "speaker": "Linh",
+            "english": "Yes! I do karate twice a week, and yesterday I played table tennis with Maya.",
             "image": "u8_s2_table_tennis.png"
           },
           {
-            "speaker": "Duong",
-            "english": "You are so fit! Let's play badminton together this Saturday.",
+            "speaker": "Khoa",
+            "english": "You are super fit! Let's play badminton with Ben this Saturday.",
             "image": "u8_s3_badminton.png"
           }
         ],
         "keyWords": ["gym", "equipment", "karate", "table tennis", "fit"],
         "trueFalseQuestions": [
           {
-            "question": "Mai does karate twice a week.",
+            "question": "Linh does karate twice a week.",
             "answer": true
           },
           {
-            "question": "Duong invites Mai to play chess on Monday.",
+            "question": "Khoa invites Linh to play chess on Monday.",
             "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn sports equipment and verbs (play, do, go), plus sounds /e/ and /æ/.",
+        "teacherIntro": "Let's learn sports equipment and action verbs (play, do, go), plus sounds /e/ and /æ/.",
         "vocabGroups": [
           "equipment: racket, goggles, ball, boat",
           "play (ball/team games): football, volleyball, badminton, chess",
@@ -1569,12 +1568,12 @@
             "answer": "goggles"
           },
           {
-            "question": "You need a light ___ and a shuttlecock to play badminton.",
+            "question": "Ben needs a light ___ and a shuttlecock to play badminton.",
             "options": ["racket", "boat", "helmet"],
             "answer": "racket"
           },
           {
-            "question": "Every Sunday morning, my father and I ___ cycling in the park.",
+            "question": "Every Sunday morning, Maya and her dad ___ cycling in the park.",
             "options": ["go", "do", "play"],
             "answer": "go"
           }
@@ -1583,7 +1582,7 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn the Past Simple tense and imperatives for sports rules.",
+        "teacherIntro": "Today Mr. Alex guides us through the Past Simple tense and imperatives for sports rules.",
         "grammarCards": [
           "1. Quá khứ đơn (Past Simple): Động từ có quy tắc thêm -ed (played, watched); bất quy tắc học thuộc (go -> went, win -> won, do -> did).",
           "2. Câu phủ định & nghi vấn quá khứ: S + didn't + V | Did + S + V? (dấu hiệu: yesterday, last week, ago).",
@@ -1591,13 +1590,13 @@
         ],
         "verbQuiz": [
           {
-            "question": "Our school team ___ (win) the football match last Sunday.",
+            "question": "Our EngGo team ___ (win) the football match last Sunday.",
             "options": ["win", "won", "winning"],
             "answer": "won",
             "hint": "Có 'last Sunday' là quá khứ đơn; dạng quá khứ bất quy tắc của 'win' là 'won'."
           },
           {
-            "question": "Did you ___ (go) swimming with your brother yesterday?",
+            "question": "Did Khoa ___ (go) swimming with Ben yesterday?",
             "options": ["go", "went", "goes"],
             "answer": "go",
             "hint": "Sau trợ động từ 'Did', động từ luôn trở về nguyên mẫu 'go'."
@@ -1622,10 +1621,10 @@
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice expressing congratulations when a friend wins a game or race!",
+        "teacherIntro": "Let's practice expressing warm congratulations when a classmate wins a game or race!",
         "usefulExpressions": [
-          "Congratulations! You played really well today.",
-          "Thank you so much! That match was exciting.",
+          "Congratulations, Linh! You played really well today.",
+          "Thank you so much, Ben! That match was exciting.",
           "Well done on winning first prize!"
         ],
         "aiChatQuestions": [
@@ -1641,7 +1640,7 @@
       },
       "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read a short biography of Pele, one of the greatest football players in history.",
+        "teacherIntro": "Read Mr. Alex's sports story about Pele, one of the greatest football champions in history.",
         "readingPassage": "Pele was born in Brazil in 1940. His father taught him how to play football at a very young age. Pele joined his first World Cup in 1958 and helped Brazil win three World Cup trophies during his career. Fans around the world called him The King of Football.",
         "readingQuiz": [
           {
@@ -1660,72 +1659,72 @@
             "answer": "Three"
           }
         ],
-        "speakingPrompt": "Talk about a sport you like in 2 sentences (Example: I like badminton because it keeps me fit. Yesterday I played it with my sister)."
+        "speakingPrompt": "Talk about a sport you like in 2 sentences (Example: I like badminton because it keeps me fit. Yesterday I played it with my friend)."
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to Hai talking about his karate club, then write a short paragraph about your favourite sport.",
-        "listeningScript": "My name is Hai and I love karate. I joined the school karate club last year. We practise every Tuesday and Thursday afternoon in the gym. Karate helps me stay strong, calm, and confident.",
+        "teacherIntro": "Listen to Ben talking about his karate club, then write a short paragraph about your favourite sport.",
+        "listeningScript": "My name is Ben and I love karate. I joined the school karate club last year. We practise every Tuesday and Thursday afternoon in the gym. Karate helps me stay strong, calm, and confident.",
         "listeningQuiz": [
           {
-            "question": "When did Hai join the school karate club?",
+            "question": "When did Ben join the school karate club?",
             "options": ["Last year", "Last night", "Five years ago"],
             "answer": "Last year"
           },
           {
-            "question": "Which days does Hai practise karate?",
+            "question": "Which days does Ben practise karate?",
             "options": ["Monday and Friday", "Tuesday and Thursday", "Saturday and Sunday"],
             "answer": "Tuesday and Thursday"
           },
           {
-            "question": "Where does the club practise?",
+            "question": "Where does the karate club practise?",
             "options": ["In the gym", "In the library", "On the beach"],
             "answer": "In the gym"
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words about a sport or game you like (name, players, equipment, why you enjoy it).",
+          "prompt": "Write 35-50 words about a sport or game you like (name, players, equipment, why you enjoy it).",
           "requiredKeywords": ["sport", "play", "players", "fit"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 8! Answer 5 quick questions to earn your Unit 8 Badge!",
+        "teacherIntro": "Final test for Topic 9! Answer 5 quick questions to earn your Topic 9 Star Badge!",
+        "projectTitle": "School Sports Club Poster",
+        "projectTask": "Create a poster for your favourite school sports club (karate, badminton, or swimming), listing the needed equipment and 3 safety rules using imperatives.",
         "finalQuiz": [
           {
-            "question": "A football match usually lasts ninety minutes on a green ___.",
-            "options": ["pitch", "shelf", "kitchen"],
-            "answer": "pitch"
-          },
-          {
-            "question": "Which word has the wide /æ/ sound?",
-            "options": ["tennis", "chess", "racket"],
+            "question": "You need a light ___ and a shuttlecock to play badminton.",
+            "options": ["racket", "goggles", "boat"],
             "answer": "racket"
           },
           {
-            "question": "Last week, Linda ___ cycling around West Lake.",
-            "options": ["went", "go", "goes"],
-            "answer": "went"
+            "question": "Which word has the /æ/ sound?",
+            "options": ["chess", "tennis", "racket"],
+            "answer": "racket"
           },
           {
-            "question": "___ up carefully before starting the race.",
-            "options": ["Warm", "Warmed", "Warming"],
-            "answer": "Warm"
+            "question": "Maya ___ karate at the sports centre yesterday afternoon.",
+            "options": ["do", "did", "does"],
+            "answer": "did"
           },
           {
-            "question": "My brother and I often ___ chess on rainy afternoons.",
-            "options": ["play", "go", "do"],
-            "answer": "play"
+            "question": "___ run near the wet swimming pool!",
+            "options": ["Don't", "Didn't", "Not"],
+            "answer": "Don't"
+          },
+          {
+            "question": "Khoa and Ben ___ cycling around the lake every weekend.",
+            "options": ["go", "do", "play"],
+            "answer": "go"
           }
-        ],
-        "projectTitle": "Fair Play Champion Badge",
-        "projectTask": "Describe one traditional game from your country in 3 sentences to unlock the Unit 8 Golden Star!"
+        ]
       }
     },
-        {
-      "lessonNumber": 9,
-      "title": "Cities of the World",
+    {
+      "lessonNumber": 8,
+      "title": "Topic 8: World Cities & Postcards",
       "background": "bg_u9.png",
       "partImages": {
         "2": ["u9_p2_landmarks.png", "u9_p2_pronunciation.png"],
@@ -1737,32 +1736,32 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 9: Cities of the World! Let's listen to Mai and Tom looking at holiday photos.",
+        "teacherIntro": "Welcome to Topic 8: World Cities & Postcards! Let's listen to Linh and Ben looking at holiday photos.",
         "dialogue": [
           {
-            "speaker": "Mai",
-            "english": "What nice photos, Tom! Which city did you visit last summer?",
+            "speaker": "Linh",
+            "english": "What nice travel photos, Ben! Which city did you visit last summer?",
             "image": "u9_s1_photos.png"
           },
           {
-            "speaker": "Tom",
-            "english": "I visited Sydney and London. Both cities have famous landmarks and clean parks.",
+            "speaker": "Ben",
+            "english": "I visited Sydney and London with Maya. Both cities have famous landmarks and clean parks.",
             "image": "u9_s2_sydney_london.png"
           },
           {
-            "speaker": "Mai",
-            "english": "What a sunny harbour! The street food markets look delicious too.",
+            "speaker": "Linh",
+            "english": "What a sunny harbour! The street food markets look super delicious too.",
             "image": "u9_s3_harbour.png"
           }
         ],
         "keyWords": ["landmark", "harbour", "sunny", "delicious", "helpful"],
         "trueFalseQuestions": [
           {
-            "question": "Tom visited Sydney and London last summer.",
+            "question": "Ben visited Sydney and London last summer.",
             "answer": true
           },
           {
-            "question": "Mai thinks the harbour looks dark and stormy.",
+            "question": "Linh thinks the harbour looks dark and stormy.",
             "answer": false
           }
         ]
@@ -1779,12 +1778,12 @@
         "pronunciationRule": "Âm đôi /əʊ/ khép môi tròn dần về cuối (postcard, boat, snow). Âm đôi /aʊ/ mở rộng miệng rồi thu tròn (town, crowded, tower).",
         "matchingQuiz": [
           {
-            "question": "Local sellers smiled and showed us the bus stop. They were ___.",
+            "question": "Local sellers smiled and showed Khoa the bus stop. They were ___.",
             "options": ["helpful", "sleepy", "angry"],
             "answer": "helpful"
           },
           {
-            "question": "We sent a colourful ___ of the harbour to our grandparents.",
+            "question": "Maya sent a colourful ___ of the harbour to her grandparents.",
             "options": ["postcard", "pillow", "compass"],
             "answer": "postcard"
           },
@@ -1798,15 +1797,15 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn possessive adjectives and possessive pronouns.",
+        "teacherIntro": "Today Mr. Alex guides us through possessive adjectives and possessive pronouns.",
         "grammarCards": [
-          "1. Tính từ sở hữu (đứng trước danh từ): my, your, his, her, its, our, their (Ví dụ: This is my map).",
+          "1. Tính từ sở hữu (đứng trước danh từ): my, your, his, her, its, our, their (Ví dụ: This is Ben's map).",
           "2. Đại từ sở hữu (đứng một mình, thay cho tính từ sở hữu + danh từ): mine, yours, his, hers, ours, theirs.",
-          "3. Ví dụ: Her city is near the sea, and mine is in the mountains."
+          "3. Ví dụ: Linh's city is near the sea, and mine is in the green highlands."
         ],
         "verbQuiz": [
           {
-            "question": "Tom lost his umbrella, so I lent him ___.",
+            "question": "Ben lost his umbrella in London, so Khoa lent him ___.",
             "options": ["my", "mine", "me"],
             "answer": "mine",
             "hint": "Đứng cuối câu không có danh từ đi sau nên dùng đại từ sở hữu 'mine'."
@@ -1818,7 +1817,7 @@
             "hint": "Trước danh từ 'red double-decker buses' dùng tính từ sở hữu 'its' (không có dấu nháy)."
           },
           {
-            "question": "We visited Ha Noi, and they visited ___ hometown in Hue.",
+            "question": "We visited Ha Noi, and Maya and Ben visited ___ hometown in Hue.",
             "options": ["theirs", "their", "them"],
             "answer": "their",
             "hint": "Đứng trước danh từ 'hometown' dùng tính từ sở hữu 'their'."
@@ -1837,7 +1836,7 @@
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice exclamations with 'What + (a/an) + adj + noun!' to express surprise.",
+        "teacherIntro": "Let's practice exclamations with 'What + (a/an) + adj + noun!' to express surprise with Linh and Maya!",
         "usefulExpressions": [
           "What a clean and sunny city!",
           "What delicious street food!",
@@ -1856,8 +1855,8 @@
       },
       "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read Mai's postcard from Stockholm, the capital city of Sweden.",
-        "readingPassage": "Dear Grandpa, Stockholm is fantastic! The city sits on fourteen islands connected by bridges. Today we rented bicycles to ride through Gamla Stan, the old town. In the afternoon, we stopped at a cosy cafe for fika with warm cinnamon buns and tea.",
+        "teacherIntro": "Read Maya's travel postcard from Stockholm, the capital city of Sweden.",
+        "readingPassage": "Dear Linh, Stockholm is fantastic! The city sits on fourteen islands connected by bridges. Today Ben and I rented bicycles to ride through Gamla Stan, the old town. In the afternoon, we stopped at a cosy cafe for fika with warm cinnamon buns and tea.",
         "readingQuiz": [
           {
             "question": "How many islands does Stockholm sit on?",
@@ -1865,12 +1864,12 @@
             "answer": "Fourteen islands"
           },
           {
-            "question": "How did Mai explore Gamla Stan?",
+            "question": "How did Maya and Ben explore Gamla Stan?",
             "options": ["By bicycle", "By plane", "By submarine"],
             "answer": "By bicycle"
           },
           {
-            "question": "What sweet treat did Mai eat during fika?",
+            "question": "What sweet treat did they eat during fika?",
             "options": ["Ice cream", "Cinnamon buns", "Mooncakes"],
             "answer": "Cinnamon buns"
           }
@@ -1879,7 +1878,7 @@
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to a short talk about Bangkok, then write a holiday postcard to a friend.",
+        "teacherIntro": "Listen to Mr. Alex talking about Bangkok, then write a holiday postcard to a friend.",
         "listeningScript": "Bangkok is famous for its colourful floating markets and golden temples. Visitors often take a boat along the river in the morning. The street stalls sell sweet mango sticky rice at low prices.",
         "listeningQuiz": [
           {
@@ -1899,14 +1898,16 @@
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words for a holiday postcard (city name, weather, people, food).",
+          "prompt": "Write 35-50 words for a holiday postcard (city name, weather, people, food).",
           "requiredKeywords": ["city", "sunny", "people", "delicious"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 9! Answer 5 quick questions to earn your Unit 9 Badge!",
+        "teacherIntro": "Final test for Topic 8! Answer 5 quick questions to earn your Topic 8 Star Badge!",
+        "projectTitle": "World City Postcard Design",
+        "projectTask": "Design a travel postcard from your favourite city in Viet Nam or the world, including 1 exclamation sentence ('What a...!') and 2 sentences describing its food and landmarks.",
         "finalQuiz": [
           {
             "question": "Big Ben and the Opera House are famous city ___.",
@@ -1914,248 +1915,134 @@
             "answer": "landmarks"
           },
           {
-            "question": "Which word has the /aʊ/ sound?",
-            "options": ["boat", "snow", "tower"],
+            "question": "Which word has the /aʊ/ diphthong sound?",
+            "options": ["postcard", "boat", "tower"],
             "answer": "tower"
           },
           {
-            "question": "My ticket is blue, and ___ is yellow.",
-            "options": ["yours", "your", "you"],
-            "answer": "yours"
+            "question": "Khoa has a blue travel bag, and this red bag is ___.",
+            "options": ["my", "mine", "me"],
+            "answer": "mine"
           },
           {
-            "question": "What ___ helpful tour guide!",
-            "options": ["a", "an", "some"],
-            "answer": "a"
+            "question": "___ a sunny and friendly city!",
+            "options": ["What", "Who", "Where"],
+            "answer": "What"
           },
           {
-            "question": "The weather was ___ so we walked around the lake.",
-            "options": ["sunny", "stormy", "icy"],
-            "answer": "sunny"
+            "question": "Sydney is famous for ___ white Opera House by the harbour.",
+            "options": ["its", "it's", "theirs"],
+            "answer": "its"
           }
-        ],
-        "projectTitle": "World Traveller Badge",
-        "projectTask": "Describe one famous city landmark in 3 sentences to unlock the Unit 9 Golden Star!"
+        ]
       }
     },
-        {
-      "lessonNumber": 10,
-      "title": "Our Houses in the Future",
-      "background": "bg_u10.png",
-      "partImages": {
-        "2": ["u10_p2_appliances.png", "u10_p2_pronunciation.png"],
-        "3": ["u10_p3_future_robot.png"],
-        "4": ["u10_p4_survey.png"],
-        "5": ["u10_p5_island_house.png", "u10_p5_solar.png"],
-        "6": ["u10_p6_ocean_view.png"],
-        "7": ["u10_p7_badge_star.png"]
-      },
-      "part1_getting_started": {
-        "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 10: Our Houses in the Future! Let's listen to Nick and Phong talking about a UFO-shaped house.",
-        "dialogue": [
-          {
-            "speaker": "Nick",
-            "english": "What are you drawing, Phong? It looks like a flying saucer!",
-            "image": "u10_s1_ufo_drawing.png"
-          },
-          {
-            "speaker": "Phong",
-            "english": "It is my future UFO house in the mountains with solar energy.",
-            "image": "u10_s2_mountain_ufo.png"
-          },
-          {
-            "speaker": "Nick",
-            "english": "Cool! Will you have a smart TV and a robot to water the flowers?",
-            "image": "u10_s3_smart_home.png"
-          }
-        ],
-        "keyWords": ["UFO", "solar energy", "appliance", "smart TV", "robot"],
-        "trueFalseQuestions": [
-          {
-            "question": "Phong is drawing a UFO-shaped house in the mountains.",
-            "answer": true
-          },
-          {
-            "question": "Nick asks about a robot to drive a train.",
-            "answer": false
-          }
-        ]
-      },
-      "part2_closer_look_1": {
-        "maxScore": 15,
-        "teacherIntro": "Let's learn modern home appliances and two-syllable noun stress patterns.",
-        "vocabGroups": [
-          "kitchen machines: electric cooker, dishwasher, wireless fridge, blender",
-          "cleaning helpers: robot vacuum, washing machine, iron, dryer",
-          "smart devices: smart TV, smart clock, voice lamp, computer",
-          "locations: on the ocean, in the sky, on the Moon, underground"
-        ],
-        "pronunciationRule": "Hầu hết danh từ 2 âm tiết có trọng âm rơi vào âm tiết thứ nhất (RO-bot, PIC-ture, KITCH-en, DOC-tor).",
-        "matchingQuiz": [
-          {
-            "question": "A ___ washes and dries our school uniforms automatically.",
-            "options": ["washing machine", "helicopter", "compass"],
-            "answer": "washing machine"
-          },
-          {
-            "question": "We send emails and browse lessons on a wireless ___.",
-            "options": ["computer", "cooker", "pillow"],
-            "answer": "computer"
-          },
-          {
-            "question": "A ___ wakes me up with soft music and weather news.",
-            "options": ["smart clock", "frying pan", "racket"],
-            "answer": "smart clock"
-          }
-        ],
-        "pronunciationWords": ["robot", "picture", "kitchen", "doctor"]
-      },
-      "part3_closer_look_2": {
-        "maxScore": 20,
-        "teacherIntro": "Today we learn 'will / won't' for future predictions and 'might / might not' for possibilities.",
-        "grammarCards": [
-          "1. Tương lai đơn với will / won't: S + will ('ll) / won't + V nguyên mẫu (dự đoán tương lai).",
-          "2. Khả năng xảy ra với might / might not: S + might / might not + V nguyên mẫu (có thể / có lẽ không).",
-          "3. Ví dụ: Robots will clean the floor. We might live in a house on the ocean."
-        ],
-        "verbQuiz": [
-          {
-            "question": "In 2050, home robots ___ (help) families cook dinner.",
-            "options": ["will help", "helped", "helping"],
-            "answer": "will help",
-            "hint": "Mốc thời gian tương lai 'In 2050' dùng 'will + V nguyên mẫu'."
-          },
-          {
-            "question": "I am not sure yet, so we ___ travel to the Moon one day.",
-            "options": ["might", "didn't", "mustn't"],
-            "answer": "might",
-            "hint": "Cụm 'not sure yet' diễn tả khả năng chưa chắc chắn nên dùng 'might'."
-          },
-          {
-            "question": "Solar houses ___ waste electricity because they use sunlight.",
-            "options": ["won't", "will", "did"],
-            "answer": "won't",
-            "hint": "Dùng năng lượng mặt trời nên nhà sẽ không lãng phí điện ('won't')."
-          }
-        ],
-        "scrambleSentences": [
-          {
-            "words": ["Robots", "will", "water", "our", "garden", "flowers"],
-            "correct": "Robots will water our garden flowers"
-          },
-          {
-            "words": ["We", "might", "live", "near", "the", "ocean"],
-            "correct": "We might live near the ocean"
-          }
-        ]
-      },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice expressing surprise when hearing creative ideas about future homes!",
+        "teacherIntro": "Let's practice giving friendly eco-warnings when classmates forget green habits!",
         "usefulExpressions": [
-          "Will your house fly above the clouds?",
-          "Oh, that's great! I'd love to visit it.",
-          "It might even grow vegetables on the roof!"
+          "Hey, don't leave the sink tap dripping!",
+          "If you leave it open, we will waste lots of clean water.",
+          "Good catch, Maya! I'll shut it off right away."
         ],
         "aiChatQuestions": [
           {
-            "teacherPrompt": "Where will your future house be located?",
-            "expectedKeywords": ["will", "mountain", "ocean", "sky", "island", "moon", "city"]
+            "teacherPrompt": "What items do you reuse or recycle at home?",
+            "expectedKeywords": ["reuse", "recycle", "bottle", "jar", "bag", "paper", "can", "box"]
           },
           {
-            "teacherPrompt": "What appliances will help you in your future home?",
-            "expectedKeywords": ["robot", "smart", "tv", "fridge", "cooker", "solar", "help"]
+            "teacherPrompt": "What will happen if students plant more trees around the campus?",
+            "expectedKeywords": ["will", "cooler", "greener", "cleaner", "air", "shade", "trees"]
           }
         ]
       },
       "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read about a green dream house built on a quiet sunny island.",
-        "readingPassage": "My dream house will sit on a quiet island surrounded by blue water and tall trees. Solar panels on the roof will power every appliance inside. A friendly helper robot will clean the rooms, feed the dog, and send messages to my phone.",
+        "teacherIntro": "Read Maya and Ben's campus newsletter on creative ways to give old objects a second life.",
+        "readingPassage": "Instead of tossing old supplies in the bin, students can turn them into useful tools. You can cover notebooks with neat calendar sheets and paint empty tin cans into colorful pen cups. Every semester, classes can also host a swap table for gently used uniforms and storybooks.",
         "readingQuiz": [
           {
-            "question": "Where will the dream house be built?",
-            "options": ["On a quiet island", "Inside a busy station", "Under a bridge"],
-            "answer": "On a quiet island"
+            "question": "What can students use to cover their notebooks?",
+            "options": ["Neat calendar sheets", "Dry leaves", "Foil wrappers"],
+            "answer": "Neat calendar sheets"
           },
           {
-            "question": "What will power the appliances in the house?",
-            "options": ["Solar panels", "Paper lanterns", "Campfires"],
-            "answer": "Solar panels"
+            "question": "What can empty tin cans be painted into?",
+            "options": ["Colorful pen cups", "Rain hats", "Skateboards"],
+            "answer": "Colorful pen cups"
           },
           {
-            "question": "Which pet will the helper robot feed?",
-            "options": ["The parrot", "The dog", "The turtle"],
-            "answer": "The dog"
+            "question": "What items can classes trade at the semester swap table?",
+            "options": ["Uniforms and storybooks", "Lunch trays", "Bus passes"],
+            "answer": "Uniforms and storybooks"
           }
         ],
-        "speakingPrompt": "Describe your dream house in 2 sentences (Example: My future house will be by the sea. It might have a garden on the roof)."
+        "speakingPrompt": "Share 2 eco-friendly ideas in 2 sentences (Example: We can reuse glass jars for pencils. If we swap storybooks, we will save paper)."
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to Linda and Nick discussing their dream houses, then write about yours.",
-        "listeningScript": "Linda wants a bright villa by the ocean with huge glass windows so she can watch dolphins every morning. Nick prefers a wooden cottage in the green hills with solar energy and a quiet reading room.",
+        "teacherIntro": "Listen to Ben talking about the EngGo Green Club, then write 2 ideas to keep your campus clean and green.",
+        "listeningScript": "Our campus launched the EngGo Green Club last September with thirty-two active students. Every Thursday after class, we set up sorting bins in every corridor and water young saplings near the sports field. Next month, we will organize a secondhand book swap.",
         "listeningQuiz": [
           {
-            "question": "What sea animals does Linda hope to watch?",
-            "options": ["Dolphins", "Sharks", "Crabs"],
-            "answer": "Dolphins"
+            "question": "How many students joined the EngGo Green Club?",
+            "options": ["Thirty-two students", "Twelve students", "Ninety students"],
+            "answer": "Thirty-two students"
           },
           {
-            "question": "Where does Nick want his wooden cottage?",
-            "options": ["In the green hills", "In a desert", "On a highway"],
-            "answer": "In the green hills"
+            "question": "When do club members water young saplings near the sports field?",
+            "options": ["Every Thursday after class", "Every Sunday midnight", "Once every winter"],
+            "answer": "Every Thursday after class"
           },
           {
-            "question": "What special room will Nick's cottage have?",
-            "options": ["A quiet reading room", "A bowling hall", "A car garage"],
-            "answer": "A quiet reading room"
+            "question": "What event will the club organize next month?",
+            "options": ["A secondhand book swap", "A boat race", "A baking show"],
+            "answer": "A secondhand book swap"
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words about your dream house (type, location, rooms, future appliances).",
-          "requiredKeywords": ["house", "will", "might", "robot"],
-          "minWords": 25
+          "prompt": "Write 35-55 words with 2 ideas to make your school campus greener using 'If' and 'will'.",
+          "requiredKeywords": ["school", "If", "will", "recycle"],
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 10! Answer 5 quick questions to earn your Unit 10 Badge!",
-        "finalQuiz": [
+        "projectTitle": "EngGo Eco-Campus Action Poster",
+        "projectTask": "Design a 3Rs classroom poster showing 3 items your team will reduce, reuse, or recycle this month.",
+        "teacherIntro": "Final check for Topic 10! Answer 5 quick questions to earn your Topic 10 Star Badge.",
+        "reviewQuiz": [
           {
-            "question": "Roof panels turn sunlight into clean ___ energy.",
-            "options": ["solar", "rainy", "plastic"],
-            "answer": "solar"
+            "question": "Which R means turning empty soda cans into brand-new metal products?",
+            "options": ["Recycle", "Reduce", "Forget"],
+            "answer": "Recycle"
           },
           {
-            "question": "Which two-syllable noun stresses the first syllable?",
-            "options": ["robot", "between", "behind"],
-            "answer": "robot"
+            "question": "Choose the correct article: ___ Earth needs clean rivers and green forests.",
+            "options": ["The", "A", "An"],
+            "answer": "The"
           },
           {
-            "question": "Tomorrow, engineers ___ test the new smart clock.",
-            "options": ["will", "did", "was"],
-            "answer": "will"
+            "question": "Complete the First Conditional: If Ben ___ a cloth bag, he will cut plastic waste.",
+            "options": ["brings", "brought", "will bring"],
+            "answer": "brings"
           },
           {
-            "question": "Take a jacket because it ___ rain on the island tonight.",
-            "options": ["might", "won't", "didn't"],
-            "answer": "might"
+            "question": "What should you do with a dripping water tap in the washroom?",
+            "options": ["Shut it off tightly", "Leave it running", "Cover it with paper"],
+            "answer": "Shut it off tightly"
           },
           {
-            "question": "A wireless TV and smart fridge are modern home ___.",
-            "options": ["appliances", "envelopes", "mountains"],
-            "answer": "appliances"
+            "question": "Which habit saves electricity in an empty classroom?",
+            "options": ["Switching off lights and fans", "Opening the fridge door", "Leaving computers on"],
+            "answer": "Switching off lights and fans"
           }
-        ],
-        "projectTitle": "Future Architect Badge",
-        "projectTask": "Describe 3 smart appliances inside your future house to unlock the Unit 10 Golden Star!"
+        ]
       }
     },
-        {
-      "lessonNumber": 11,
-      "title": "Our Greener World",
+    {
+      "lessonNumber": 10,
+      "title": "Topic 10: Eco-Campus & Green Habits",
       "background": "bg_u11.png",
       "partImages": {
         "2": ["u11_p2_3rs.png", "u11_p2_pronunciation.png"],
@@ -2167,59 +2054,59 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 11: Our Greener World! Let's listen to Mi and Nick talking about reusable shopping bags.",
+        "teacherIntro": "Welcome to Topic 10: Eco-Campus & Green Habits! Listen to Maya and Ben chatting about eco-friendly shopping and biking.",
         "dialogue": [
           {
-            "speaker": "Mi",
-            "english": "Hi Nick! I am buying apples with this reusable cloth bag.",
+            "speaker": "Maya",
+            "english": "Look Ben! I brought this reusable cloth bag for our fruit snacks.",
             "image": "u11_s1_cloth_bag.png"
           },
           {
-            "speaker": "Nick",
-            "english": "That's great! It is much greener than using thin plastic bags.",
+            "speaker": "Ben",
+            "english": "Awesome choice! Skipping single-use plastic keeps our neighborhood spotless.",
             "image": "u11_s2_no_plastic.png"
           },
           {
-            "speaker": "Mi",
-            "english": "If more students cycle to school, the air will be cleaner too.",
+            "speaker": "Maya",
+            "english": "If more classmates ride bicycles every morning, our town air will stay fresh!",
             "image": "u11_s3_cycle_green.png"
           }
         ],
         "keyWords": ["reusable", "plastic", "recycle", "reduce", "environment"],
         "trueFalseQuestions": [
           {
-            "question": "Mi uses a reusable cloth bag when buying apples.",
+            "question": "Maya uses a reusable cloth bag to carry fruit snacks.",
             "answer": true
           },
           {
-            "question": "Mi says cycling makes the air dirtier.",
+            "question": "Maya thinks riding bicycles makes the town air polluted.",
             "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn the 3Rs (reduce, reuse, recycle) and sentence rhythm.",
+        "teacherIntro": "Let's master the 3Rs (reduce, reuse, recycle) and natural sentence rhythm.",
         "vocabGroups": [
-          "reduce: rubbish, noise, electricity, water waste",
-          "reuse: glass bottles, cloth bags, gift boxes, envelopes",
-          "recycle: cans, newspapers, plastic tubs, cardboard",
-          "green habits: plant trees, turn off taps, cycle, sort waste"
+          "reduce: trash, street noise, electricity, water waste",
+          "reuse: glass jars, tote bags, gift boxes, paper folders",
+          "recycle: soda cans, old magazines, plastic tubs, cardboard",
+          "green habits: plant saplings, shut taps, ride bikes, sort litter"
         ],
-        "pronunciationRule": "Nhấn trọng âm vào từ mang nghĩa chính (danh từ, động từ, tính từ) và đọc lướt nhẹ các từ chức năng (a, the, to, will).",
+        "pronunciationRule": "Nhấn mạnh giọng vào từ mang nội dung chính (danh từ, động từ, tính từ) và đọc lướt nhẹ các từ chức năng (a, the, to, will).",
         "matchingQuiz": [
           {
-            "question": "Wash empty glass jars to ___ them for storing seeds.",
+            "question": "Clean empty glass jars so you can ___ them for storing flower seeds.",
             "options": ["reuse", "pollute", "throw"],
             "answer": "reuse"
           },
           {
-            "question": "Turn off classroom lights at break time to ___ electricity.",
+            "question": "Switch off classroom fans during recess to ___ power usage.",
             "options": ["reduce", "waste", "forget"],
             "answer": "reduce"
           },
           {
-            "question": "Put flattened drink cans into the blue bin to ___ them.",
+            "question": "Drop crushed aluminum cans into the blue bin to ___ them.",
             "options": ["recycle", "break", "hide"],
             "answer": "recycle"
           }
@@ -2228,149 +2115,149 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn articles (a, an, the) and the First Conditional.",
+        "teacherIntro": "Today we practice articles (a, an, the) and the First Conditional for real future results.",
         "grammarCards": [
-          "1. Mạo từ: 'a' trước phụ âm (a bottle), 'an' trước nguyên âm (an apple), 'the' cho vật đã xác định hoặc duy nhất (the Earth).",
+          "1. Mạo từ: 'a' trước phụ âm (a tote bag), 'an' trước nguyên âm (an eco-club), 'the' cho vật xác định hoặc duy nhất (the Earth).",
           "2. Câu điều kiện loại 1 (First Conditional): If + S + V(s/es), S + will / won't + V nguyên mẫu.",
-          "3. Ví dụ: If we plant more trees, the schoolyard will be greener."
+          "3. Ví dụ: If we plant more saplings, our campus will stay cool."
         ],
         "verbQuiz": [
           {
-            "question": "We should protect ___ Earth because it is our only home.",
+            "question": "Everyone must care for ___ Earth because it is our shared planet.",
             "options": ["the", "a", "an"],
             "answer": "the",
-            "hint": "'Earth' là hành tinh duy nhất nên luôn đi với mạo từ 'the'."
+            "hint": "'Earth' là hành tinh duy nhất nên luôn dùng mạo từ 'the'."
           },
           {
-            "question": "If Nam ___ (turn) off the tap, he will save clean water.",
-            "options": ["turns", "will turn", "turned"],
-            "answer": "turns",
-            "hint": "Mệnh đề chứa 'If' ở điều kiện loại 1 chia hiện tại đơn ('turns')."
+            "question": "If Khoa ___ (shut) the tap tightly, he will save liters of fresh water.",
+            "options": ["shuts", "will shut", "shutted"],
+            "answer": "shuts",
+            "hint": "Mệnh đề chứa 'If' ở câu điều kiện loại 1 chia hiện tại đơn ('shuts')."
           },
           {
-            "question": "If people drop rubbish in rivers, the water ___ clean.",
-            "options": ["won't be", "isn't", "wasn't"],
-            "answer": "won't be",
-            "hint": "Mệnh đề kết quả dùng 'will / won't + V nguyên mẫu' ('won't be')."
+            "question": "If visitors leave trash on beaches, the ocean ___ clean.",
+            "options": ["won't stay", "doesn't stay", "didn't stay"],
+            "answer": "won't stay",
+            "hint": "Mệnh đề kết quả dùng 'will / won't + V nguyên mẫu' ('won't stay')."
           }
         ],
         "scrambleSentences": [
           {
-            "words": ["If", "we", "recycle", "cans", "parks", "will", "shine"],
-            "correct": "If we recycle cans parks will shine"
+            "words": ["If", "we", "recycle", "paper", "forests", "will", "grow"],
+            "correct": "If we recycle paper forests will grow"
           },
           {
-            "words": ["Bring", "a", "reusable", "bottle", "to", "school"],
-            "correct": "Bring a reusable bottle to school"
+            "words": ["Carry", "a", "reusable", "flask", "to", "class"],
+            "correct": "Carry a reusable flask to class"
           }
         ]
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice giving friendly warnings to protect the environment!",
+        "teacherIntro": "Let's practice giving friendly eco-warnings when classmates forget green habits!",
         "usefulExpressions": [
-          "Don't leave the water tap running!",
-          "If you do that, we will waste lots of water.",
-          "Thanks for reminding me! I'll turn it off now."
+          "Hey, don't leave the sink tap dripping!",
+          "If you leave it open, we will waste lots of clean water.",
+          "Good catch, Maya! I'll shut it off right away."
         ],
         "aiChatQuestions": [
           {
-            "teacherPrompt": "What do you reuse or recycle at home?",
-            "expectedKeywords": ["reuse", "recycle", "bottle", "bag", "paper", "can", "box"]
+            "teacherPrompt": "What items do you reuse or recycle at home?",
+            "expectedKeywords": ["reuse", "recycle", "bottle", "jar", "bag", "paper", "can", "box"]
           },
           {
-            "teacherPrompt": "What will happen if students plant more trees at school?",
+            "teacherPrompt": "What will happen if students plant more trees around the campus?",
             "expectedKeywords": ["will", "cooler", "greener", "cleaner", "air", "shade", "trees"]
           }
         ]
       },
       "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read tips from a teen green magazine on creative ways to reuse old things.",
-        "readingPassage": "Instead of throwing away old items, students can give them a second life. You can wrap schoolbooks with clean calendar paper and turn tin cans into bright pencil holders. At the end of each term, classes can swap uniforms and storybooks.",
+        "teacherIntro": "Read Maya and Ben's campus newsletter on creative ways to give old objects a second life.",
+        "readingPassage": "Instead of tossing old supplies in the bin, students can turn them into useful tools. You can cover notebooks with neat calendar sheets and paint empty tin cans into colorful pen cups. Every semester, classes can also host a swap table for gently used uniforms and storybooks.",
         "readingQuiz": [
           {
-            "question": "What can students use to wrap schoolbooks?",
-            "options": ["Clean calendar paper", "Wet leaves", "Foil trays"],
-            "answer": "Clean calendar paper"
+            "question": "What can students use to cover their notebooks?",
+            "options": ["Neat calendar sheets", "Dry leaves", "Foil wrappers"],
+            "answer": "Neat calendar sheets"
           },
           {
-            "question": "What can old tin cans become?",
-            "options": ["Bright pencil holders", "Rain boots", "Bicycles"],
-            "answer": "Bright pencil holders"
+            "question": "What can empty tin cans be painted into?",
+            "options": ["Colorful pen cups", "Rain hats", "Skateboards"],
+            "answer": "Colorful pen cups"
           },
           {
-            "question": "What can classes swap at the end of each term?",
-            "options": ["Uniforms and storybooks", "Lunch boxes", "Bus tickets"],
+            "question": "What items can classes trade at the semester swap table?",
+            "options": ["Uniforms and storybooks", "Lunch trays", "Bus passes"],
             "answer": "Uniforms and storybooks"
           }
         ],
-        "speakingPrompt": "Share 2 green tips in 2 sentences (Example: We can reuse glass jars for pencils. If we swap old books, we will save paper)."
+        "speakingPrompt": "Share 2 eco-friendly ideas in 2 sentences (Example: We can reuse glass jars for pencils. If we swap storybooks, we will save paper)."
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to Mi describing her school's 3Rs Club, then write 2 ideas to make your school greener.",
-        "listeningScript": "Our school started a 3Rs Club last autumn with thirty members. Every Friday afternoon, we place recycling bins in every hallway and water young trees behind the gym. Next month, we will hold a used book fair.",
+        "teacherIntro": "Listen to Ben talking about the EngGo Green Club, then write 2 ideas to keep your campus clean and green.",
+        "listeningScript": "Our campus launched the EngGo Green Club last September with thirty-two active students. Every Thursday after class, we set up sorting bins in every corridor and water young saplings near the sports field. Next month, we will organize a secondhand book swap.",
         "listeningQuiz": [
           {
-            "question": "How many members are in the 3Rs Club?",
-            "options": ["Thirty members", "Ten members", "Ninety members"],
-            "answer": "Thirty members"
+            "question": "How many students joined the EngGo Green Club?",
+            "options": ["Thirty-two students", "Twelve students", "Ninety students"],
+            "answer": "Thirty-two students"
           },
           {
-            "question": "When do members water young trees behind the gym?",
-            "options": ["Every Friday afternoon", "Every Sunday night", "Once a year"],
-            "answer": "Every Friday afternoon"
+            "question": "When do club members water young saplings near the sports field?",
+            "options": ["Every Thursday after class", "Every Sunday midnight", "Once every winter"],
+            "answer": "Every Thursday after class"
           },
           {
-            "question": "What event will the club hold next month?",
-            "options": ["A used book fair", "A boat race", "A cooking contest"],
-            "answer": "A used book fair"
+            "question": "What event will the club organize next month?",
+            "options": ["A secondhand book swap", "A boat race", "A baking show"],
+            "answer": "A secondhand book swap"
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words with 2 ideas to make your school greener using 'If' and 'will'.",
+          "prompt": "Write 35-55 words with 2 ideas to make your school campus greener using 'If' and 'will'.",
           "requiredKeywords": ["school", "If", "will", "recycle"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 11! Answer 5 quick questions to earn your Unit 11 Badge!",
-        "finalQuiz": [
+        "projectTitle": "EngGo Eco-Campus Action Poster",
+        "projectTask": "Design a 3Rs classroom poster showing 3 items your team will reduce, reuse, or recycle this month.",
+        "teacherIntro": "Final check for Topic 10! Answer 5 quick questions to earn your Topic 10 Star Badge.",
+        "reviewQuiz": [
           {
-            "question": "Using fewer plastic bags helps ___ daily rubbish.",
-            "options": ["reduce", "increase", "paint"],
-            "answer": "reduce"
+            "question": "Which R means turning empty soda cans into brand-new metal products?",
+            "options": ["Recycle", "Reduce", "Forget"],
+            "answer": "Recycle"
           },
           {
-            "question": "Take ___ reusable cloth bag when visiting the market.",
-            "options": ["a", "an", "some"],
-            "answer": "a"
+            "question": "Choose the correct article: ___ Earth needs clean rivers and green forests.",
+            "options": ["The", "A", "An"],
+            "answer": "The"
           },
           {
-            "question": "If Lan ___ to school, she will stay healthy and save fuel.",
-            "options": ["cycles", "will cycle", "cycled"],
-            "answer": "cycles"
+            "question": "Complete the First Conditional: If Ben ___ a cloth bag, he will cut plastic waste.",
+            "options": ["brings", "brought", "will bring"],
+            "answer": "brings"
           },
           {
-            "question": "If we sort paper and cans, our town ___ cleaner.",
-            "options": ["will be", "was", "did"],
-            "answer": "will be"
+            "question": "What should you do with a dripping water tap in the washroom?",
+            "options": ["Shut it off tightly", "Leave it running", "Cover it with paper"],
+            "answer": "Shut it off tightly"
           },
           {
-            "question": "Old envelopes can be ___ as scrap paper for Maths notes.",
-            "options": ["reused", "burned", "lost"],
-            "answer": "reused"
+            "question": "Which habit saves electricity in an empty classroom?",
+            "options": ["Switching off lights and fans", "Opening the fridge door", "Leaving computers on"],
+            "answer": "Switching off lights and fans"
           }
-        ],
-        "projectTitle": "Green Planet Hero Badge",
-        "projectTask": "Explain how to turn 1 used item into something useful in 3 sentences to unlock the Unit 11 Golden Star!"
+        ]
       }
     },
-        {
-      "lessonNumber": 12,
-      "title": "Robots",
+    {
+      "lessonNumber": 11,
+      "title": "Topic 11: Smart Bots & Helper Machines",
       "background": "bg_u12.png",
       "partImages": {
         "2": ["u12_p2_tasks.png", "u12_p2_pronunciation.png"],
@@ -2382,59 +2269,59 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 12: Robots! Let's listen to Nick, Phong, and Dr Adams at the International Robot Show.",
+        "teacherIntro": "Welcome to Topic 11: Smart Bots & Helper Machines! Listen to Khoa, Linh, and Mr. Alex touring the EngGo Tech Expo.",
         "dialogue": [
           {
-            "speaker": "Nick",
-            "english": "Look at H8! It is the fastest home robot in this hall.",
+            "speaker": "Khoa",
+            "english": "Check out M9! It is the quickest household helper in this exhibition hall.",
             "image": "u12_s1_robot_hall.png"
           },
           {
-            "speaker": "Dr Adams",
-            "english": "H8 can do the dishes, iron clothes, and guard the house at night.",
+            "speaker": "Mr. Alex",
+            "english": "M9 can wash dishes, iron uniforms, and guard the front gate after dark.",
             "image": "u12_s2_home_robot.png"
           },
           {
-            "speaker": "Phong",
-            "english": "It can even understand feelings and help children practise English!",
+            "speaker": "Linh",
+            "english": "Amazing! It can also recognize emotions and quiz students on English vocabulary!",
             "image": "u12_s3_study_robot.png"
           }
         ],
         "keyWords": ["guard", "iron", "feelings", "useful", "broken"],
         "trueFalseQuestions": [
           {
-            "question": "H8 can do the dishes, iron clothes, and guard the house.",
+            "question": "M9 can wash dishes, iron uniforms, and guard the front gate.",
             "answer": true
           },
           {
-            "question": "Phong says H8 cannot help children practise English.",
+            "question": "Linh says M9 cannot quiz students on English vocabulary.",
             "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Let's learn robot action verbs and falling tone in statements.",
+        "teacherIntro": "Let's learn action verbs for helper machines and falling intonation in statements.",
         "vocabGroups": [
-          "home chores: do the dishes, iron clothes, make the bed, tidy toys",
-          "care & safety: guard the house, understand feelings, pick fruit, water plants",
-          "heavy work: lift heavy boxes, repair broken machines, build bridges, move rocks",
-          "adjectives: useful, smart, fast, strong"
+          "home chores: wash the dishes, iron uniforms, make the bed, sort toys",
+          "care & safety: guard the gate, recognize feelings, pick fruit, water herbs",
+          "heavy work: lift steel crates, repair broken engines, build bridges, haul rocks",
+          "adjectives: useful, clever, speedy, strong"
         ],
-        "pronunciationRule": "Câu trần thuật kể sự thật thường hạ giọng nhẹ ở cuối câu (Robots can lift heavy boxes.↘).",
+        "pronunciationRule": "Câu trần thuật nêu thông tin thường hạ giọng nhẹ ở cuối câu (Smart bots can haul heavy crates.↘).",
         "matchingQuiz": [
           {
-            "question": "Factory robots are strong enough to ___ heavy steel boxes.",
+            "question": "Warehouse machines are powerful enough to ___ heavy metal crates.",
             "options": ["lift", "whisper", "sleep"],
             "answer": "lift"
           },
           {
-            "question": "A mechanic uses small tools to ___ a broken machine.",
+            "question": "An engineer uses precision tools to ___ a broken motor.",
             "options": ["repair", "forget", "water"],
             "answer": "repair"
           },
           {
-            "question": "Security robots ___ the building quietly after midnight.",
+            "question": "Night-watch bots ___ the school campus quietly after bedtime.",
             "options": ["guard", "cook", "draw"],
             "answer": "guard"
           }
@@ -2443,27 +2330,27 @@
       },
       "part3_closer_look_2": {
         "maxScore": 20,
-        "teacherIntro": "Today we learn superlative adjectives with short adjectives (the + adj-est).",
+        "teacherIntro": "Today we practice superlative adjectives with short adjectives (the + adj-est).",
         "grammarCards": [
-          "1. So sánh nhất với tính từ ngắn (1 âm tiết): S + be + the + adj-est (the tallest, the fastest, the strongest).",
+          "1. So sánh nhất với tính từ ngắn (1 âm tiết): S + be + the + adj-est (the tallest, the quickest, the strongest).",
           "2. Quy tắc chính tả: Gấp đôi phụ âm cuối với từ 1 nguyên âm + 1 phụ âm (the biggest, the hottest); đổi 'y' -> 'iest' (the heaviest).",
-          "3. Ví dụ: WB2 is the strongest robot in the exhibition."
+          "3. Ví dụ: Titan-X is the strongest helper bot at the tech expo."
         ],
         "verbQuiz": [
           {
-            "question": "WB2 is ___ (strong) robot in the whole show.",
+            "question": "Titan-X is ___ (strong) machine in the entire tech expo.",
             "options": ["the strongest", "stronger", "strong"],
             "answer": "the strongest",
             "hint": "So sánh nhất trong cả triển lãm dùng 'the + adj-est' ('the strongest')."
           },
           {
-            "question": "Mini-Bot weighs only 200 grams. It is ___ (light) model here.",
+            "question": "Pocket-Bot weighs just 180 grams. It is ___ (light) design here.",
             "options": ["the lightest", "lighter", "lightest"],
             "answer": "the lightest",
             "hint": "So sánh nhất bắt buộc có mạo từ 'the' đứng trước ('the lightest')."
           },
           {
-            "question": "That cargo crate is ___ (heavy) box inside the warehouse.",
+            "question": "That iron container is ___ (heavy) load inside the factory.",
             "options": ["the heaviest", "the heavyest", "heavier"],
             "answer": "the heaviest",
             "hint": "Tính từ tận cùng bằng 'y' đổi thành 'iest' ('the heaviest')."
@@ -2471,117 +2358,547 @@
         ],
         "scrambleSentences": [
           {
-            "words": ["This", "is", "the", "fastest", "robot", "here"],
-            "correct": "This is the fastest robot here"
+            "words": ["This", "is", "the", "quickest", "bot", "here"],
+            "correct": "This is the quickest bot here"
           },
           {
-            "words": ["Worker", "robots", "lift", "the", "heaviest", "rocks"],
-            "correct": "Worker robots lift the heaviest rocks"
+            "words": ["Builder", "bots", "lift", "the", "heaviest", "blocks"],
+            "correct": "Builder bots lift the heaviest blocks"
           }
         ]
       },
       "part4_communication": {
         "maxScore": 10,
-        "teacherIntro": "Let's practice expressing agreement and disagreement politely!",
+        "teacherIntro": "Let's practice expressing agreement and disagreement politely when discussing technology!",
         "usefulExpressions": [
-          "I agree with you. Teacher robots are very helpful.",
-          "I don't agree. Robots cannot replace warm human care.",
-          "That's a good point about space robots!"
+          "I agree with you. Study bots are super helpful for homework.",
+          "I don't agree. Machines cannot replace real human kindness.",
+          "That's a smart point about space exploration bots!"
         ],
         "aiChatQuestions": [
           {
-            "teacherPrompt": "What tasks can a home robot do for your family?",
+            "teacherPrompt": "What chores can a household robot do for your family?",
             "expectedKeywords": ["clean", "dishes", "iron", "water", "cook", "guard", "help"]
           },
           {
-            "teacherPrompt": "Do you agree that robots will work in every school?",
+            "teacherPrompt": "Do you agree that helper bots will assist in every classroom?",
             "expectedKeywords": ["agree", "don't", "yes", "no", "help", "students", "teachers"]
           }
         ]
       },
       "part5_skills_1": {
         "maxScore": 15,
-        "teacherIntro": "Read about four types of robots at the International Robot Show.",
-        "readingPassage": "Home robots cook meals and tidy rooms. Teacher robots help students revise Maths and languages at home. Worker robots build tall bridges and move heavy blocks. Space robots travel to distant planets and build research stations where humans cannot breathe.",
+        "teacherIntro": "Read Khoa and Linh's tech report on four specialized robots at the EngGo Expo.",
+        "readingPassage": "Home bots prepare healthy meals and tidy bedrooms. Tutor bots help learners review science and English vocabulary after school. Builder bots construct tall bridges and shift heavy concrete slabs. Space bots fly to distant planets and assemble research labs where astronauts cannot breathe without suits.",
         "readingQuiz": [
           {
-            "question": "Which robots help students revise Maths at home?",
-            "options": ["Teacher robots", "Worker robots", "Space robots"],
-            "answer": "Teacher robots"
+            "question": "Which bots help learners review science and English after school?",
+            "options": ["Tutor bots", "Builder bots", "Space bots"],
+            "answer": "Tutor bots"
           },
           {
-            "question": "What do worker robots build?",
-            "options": ["Tall bridges", "Paper planes", "Flower pots"],
+            "question": "What do builder bots construct?",
+            "options": ["Tall bridges", "Paper kites", "Clay pots"],
             "answer": "Tall bridges"
           },
           {
-            "question": "Where do space robots build research stations?",
-            "options": ["On distant planets", "Inside supermarkets", "Under school desks"],
+            "question": "Where do space bots assemble research labs?",
+            "options": ["On distant planets", "Inside grocery stores", "Under classroom chairs"],
             "answer": "On distant planets"
           }
         ],
-        "speakingPrompt": "Describe your ideal robot in 2 sentences (Example: My robot is the smartest helper at home. It can tidy my desk and read stories)."
+        "speakingPrompt": "Describe your dream helper bot in 2 sentences (Example: My bot is the cleverest helper at home. It can organize my bookshelf and tell bedtime stories)."
       },
       "part6_skills_2": {
         "maxScore": 20,
-        "teacherIntro": "Listen to Khang and Vy talking about what robots can do, then write a paragraph about a robot you want.",
-        "listeningScript": "Khang wants a strong worker robot to pick ripe oranges in his grandfather's orchard. Vy prefers a small doctor robot that checks temperatures and reminds grandparents to drink warm water on time.",
+        "teacherIntro": "Listen to Ben and Maya talking about the bots they wish to build, then write a paragraph about your own robot.",
+        "listeningScript": "Ben wants a strong farm bot to harvest sweet mangoes in his uncle's orchard. Maya prefers a compact care bot that checks temperatures and reminds her grandparents to sip warm herbal tea on schedule.",
         "listeningQuiz": [
           {
-            "question": "What fruit will Khang's robot pick?",
-            "options": ["Ripe oranges", "Green coconuts", "Red cherries"],
-            "answer": "Ripe oranges"
+            "question": "What fruit will Ben's farm bot harvest?",
+            "options": ["Sweet mangoes", "Green coconuts", "Sour lemons"],
+            "answer": "Sweet mangoes"
           },
           {
-            "question": "Where will Khang's robot work?",
-            "options": ["His grandfather's orchard", "A train station", "A swimming pool"],
-            "answer": "His grandfather's orchard"
+            "question": "Where will Ben's farm bot work?",
+            "options": ["His uncle's orchard", "A subway station", "A swimming pool"],
+            "answer": "His uncle's orchard"
           },
           {
-            "question": "What does Vy's doctor robot remind grandparents to drink?",
-            "options": ["Warm water", "Iced soda", "Sour juice"],
-            "answer": "Warm water"
+            "question": "What does Maya's care bot remind her grandparents to drink?",
+            "options": ["Warm herbal tea", "Iced cola", "Cold milk"],
+            "answer": "Warm herbal tea"
           }
         ],
         "writingGuide": {
-          "prompt": "Write 30-50 words about a robot you would like to have (name, type, what it can and cannot do).",
+          "prompt": "Write 35-55 words about a helper robot you want to design (its name, type, what it can and cannot do).",
           "requiredKeywords": ["robot", "can", "the", "help"],
-          "minWords": 25
+          "minWords": 35
         }
       },
       "part7_looking_back": {
         "maxScore": 10,
-        "teacherIntro": "Final test for Unit 12! Answer 5 quick questions to complete Grade 6 and earn your Badge!",
-        "finalQuiz": [
+        "projectTitle": "EngGo Future Helper Bot Blueprint",
+        "projectTask": "Sketch a helpful robot for your home or school and label 3 special tasks it can perform.",
+        "teacherIntro": "Final check for Topic 11! Answer 5 quick questions to earn your Topic 11 Star Badge.",
+        "reviewQuiz": [
           {
-            "question": "Doctor robots are very ___ in busy hospitals.",
-            "options": ["useful", "broken", "sleepy"],
-            "answer": "useful"
+            "question": "Which verb means fixing a damaged machine so it works again?",
+            "options": ["Repair", "Whisper", "Water"],
+            "answer": "Repair"
           },
           {
-            "question": "That metal crane is ___ machine in the factory.",
-            "options": ["the tallest", "taller", "tall"],
-            "answer": "the tallest"
-          },
-          {
-            "question": "Home robots can ___ shirts neatly before school.",
-            "options": ["iron", "climb", "bark"],
-            "answer": "iron"
-          },
-          {
-            "question": "Blue-Bot solved the puzzle in two seconds. It is ___.",
-            "options": ["the fastest", "faster", "the fast"],
+            "question": "Choose the correct superlative: M9 is ___ (fast) cleaning bot in the hall.",
+            "options": ["the fastest", "faster", "fastest"],
             "answer": "the fastest"
           },
           {
-            "question": "Engineers quickly fixed the ___ wheel on the rover.",
-            "options": ["broken", "sunny", "tasty"],
-            "answer": "broken"
+            "question": "Choose the correct superlative: This steel box is ___ (heavy) load in the lab.",
+            "options": ["the heaviest", "the heavyest", "heavier"],
+            "answer": "the heaviest"
+          },
+          {
+            "question": "Which type of robot helps astronauts build labs on other planets?",
+            "options": ["Space robots", "Kitchen robots", "Garden robots"],
+            "answer": "Space robots"
+          },
+          {
+            "question": "How do you politely disagree in a class discussion?",
+            "options": ["I don't agree. Humans still need warm care.", "You are totally wrong!", "Stop talking right now."],
+            "answer": "I don't agree. Humans still need warm care."
+          }
+        ]
+      }
+    },
+    {
+      "lessonNumber": 12,
+      "title": "Topic 12: Future Dream Homes",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": ["u10_p2_appliances.png", "u10_p2_pronunciation.png"],
+        "3": ["u10_p3_future_robot.png"],
+        "4": ["u10_p4_survey.png"],
+        "5": ["u10_p5_island_house.png", "u10_p5_solar.png"],
+        "6": ["u10_p6_ocean_view.png"],
+        "7": ["u10_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 12: Future Dream Homes! Listen to Linh and Khoa talking about a futuristic UFO-shaped house.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "What are you sketching, Khoa? That roof looks like a shiny spaceship!",
+            "image": "u10_s1_ufo_drawing.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "It is my future UFO house in the misty mountains powered by solar energy.",
+            "image": "u10_s2_mountain_ufo.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Awesome! Will your home have a smart TV and a robot to water the balcony flowers?",
+            "image": "u10_s3_smart_home.png"
           }
         ],
-        "projectTitle": "Grade 6 Master Robot Badge",
-        "projectTask": "Design a robot that helps your school and describe 3 things it can do to unlock the Unit 12 Golden Star!"
+        "keyWords": ["UFO", "solar energy", "appliance", "smart TV", "robot"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa is sketching a UFO-shaped house in the mountains.",
+            "answer": true
+          },
+          {
+            "question": "Linh asks about a robot to drive a subway train.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn smart home appliances and stress patterns in two-syllable nouns.",
+        "vocabGroups": [
+          "kitchen machines: electric rice cooker, dishwasher, wireless fridge, smoothie blender",
+          "cleaning helpers: robot vacuum, washing machine, steam iron, clothes dryer",
+          "smart devices: smart TV, smart alarm clock, voice lamp, wireless computer",
+          "dream locations: on the ocean, above the clouds, on the Moon, underground"
+        ],
+        "pronunciationRule": "Hầu hết danh từ 2 âm tiết có trọng âm rơi vào âm tiết thứ nhất (RO-bot, PIC-ture, KITCH-en, DOC-tor).",
+        "matchingQuiz": [
+          {
+            "question": "A ___ washes and dries our school uniforms automatically.",
+            "options": ["washing machine", "helicopter", "compass"],
+            "answer": "washing machine"
+          },
+          {
+            "question": "We send messages and attend online classes on a wireless ___.",
+            "options": ["computer", "cooker", "pillow"],
+            "answer": "computer"
+          },
+          {
+            "question": "A ___ wakes Linh up with gentle music and the morning weather forecast.",
+            "options": ["smart clock", "frying pan", "racket"],
+            "answer": "smart clock"
+          }
+        ],
+        "pronunciationWords": ["robot", "picture", "kitchen", "doctor"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we practice 'will / won't' for future predictions and 'might / might not' for possibilities.",
+        "grammarCards": [
+          "1. Tương lai đơn với will / won't: S + will ('ll) / won't + V nguyên mẫu (dự đoán tương lai).",
+          "2. Khả năng xảy ra với might / might not: S + might / might not + V nguyên mẫu (có thể / có lẽ không).",
+          "3. Ví dụ: Smart bots will sweep the floor. Families might live in floating ocean houses."
+        ],
+        "verbQuiz": [
+          {
+            "question": "By 2050, smart kitchen bots ___ (help) families cook healthy dinners.",
+            "options": ["will help", "helped", "helping"],
+            "answer": "will help",
+            "hint": "Mốc thời gian tương lai 'By 2050' dùng 'will + V nguyên mẫu'."
+          },
+          {
+            "question": "I am not certain yet, so our class ___ visit a space station one day.",
+            "options": ["might", "didn't", "mustn't"],
+            "answer": "might",
+            "hint": "Cụm 'not certain yet' diễn tả khả năng chưa chắc chắn nên dùng 'might'."
+          },
+          {
+            "question": "Solar-powered homes ___ waste electricity because rooftop panels collect sunlight.",
+            "options": ["won't", "will", "did"],
+            "answer": "won't",
+            "hint": "Dùng năng lượng mặt trời nên nhà sẽ không lãng phí điện ('won't')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Robots", "will", "water", "our", "rooftop", "flowers"],
+            "correct": "Robots will water our rooftop flowers"
+          },
+          {
+            "words": ["We", "might", "live", "near", "the", "ocean"],
+            "correct": "We might live near the ocean"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice expressing excitement and surprise when hearing creative ideas about future homes!",
+        "usefulExpressions": [
+          "Will your future house float smoothly above the clouds?",
+          "Whoa, that's incredible! I'd love to spend a weekend there.",
+          "It might even grow fresh strawberries on a glass sky-garden!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Where will your future dream house be located?",
+            "expectedKeywords": ["will", "mountain", "ocean", "sky", "island", "moon", "city"]
+          },
+          {
+            "teacherPrompt": "What smart appliances will help you inside your future home?",
+            "expectedKeywords": ["robot", "smart", "tv", "fridge", "cooker", "solar", "help"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read Linh and Khoa's design article about an eco-friendly dream house on a peaceful sunny island.",
+        "readingPassage": "Our future dream villa will sit on a quiet green island surrounded by clear blue waves and tall palm trees. Clean solar panels across the roof will power every smart appliance inside. A cheerful helper bot will sweep the wooden floors, feed our puppy, and send reminders to our tablets.",
+        "readingQuiz": [
+          {
+            "question": "Where will the future dream villa be built?",
+            "options": ["On a quiet green island", "Inside a noisy subway", "Under a highway bridge"],
+            "answer": "On a quiet green island"
+          },
+          {
+            "question": "What will power every smart appliance inside the villa?",
+            "options": ["Clean solar panels", "Paper lanterns", "Wooden campfires"],
+            "answer": "Clean solar panels"
+          },
+          {
+            "question": "Which pet will the cheerful helper bot feed?",
+            "options": ["Our puppy", "Our parrot", "Our goldfish"],
+            "answer": "Our puppy"
+          }
+        ],
+        "speakingPrompt": "Describe your dream house in 2 sentences (Example: My future house will be by the ocean. It might have a solar garden on the roof)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Maya and Ben sharing their dream house plans, then write a short paragraph about yours.",
+        "listeningScript": "Maya hopes to live in a bright seaside villa with wide glass walls so she can spot playful dolphins every morning. Ben prefers a cozy timber cottage in the green hills with solar power and a quiet astronomy deck.",
+        "listeningQuiz": [
+          {
+            "question": "What sea animals does Maya hope to spot every morning?",
+            "options": ["Playful dolphins", "Giant sharks", "Red crabs"],
+            "answer": "Playful dolphins"
+          },
+          {
+            "question": "Where does Ben want his cozy timber cottage?",
+            "options": ["In the green hills", "In a dry desert", "Beside an airport"],
+            "answer": "In the green hills"
+          },
+          {
+            "question": "What special space will Ben's cottage have?",
+            "options": ["A quiet astronomy deck", "A bowling alley", "A truck garage"],
+            "answer": "A quiet astronomy deck"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 35-55 words about your future dream house (type, location, special rooms, and smart appliances).",
+          "requiredKeywords": ["house", "will", "might", "robot"],
+          "minWords": 35
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "projectTitle": "EngGo Future Dream Home Blueprint",
+        "projectTask": "Draw your future dream home and label 3 smart appliances or clean energy features inside it.",
+        "teacherIntro": "Final check for Topic 12! Answer 5 quick questions to earn your Topic 12 Star Badge.",
+        "reviewQuiz": [
+          {
+            "question": "Which smart appliance washes and dries clothes automatically?",
+            "options": ["Washing machine", "Electric kettle", "Voice lamp"],
+            "answer": "Washing machine"
+          },
+          {
+            "question": "Which two-syllable noun has stress on the FIRST syllable?",
+            "options": ["RO-bot", "ma-CHINE", "ho-TEL"],
+            "answer": "RO-bot"
+          },
+          {
+            "question": "Complete the prediction: Solar houses ___ waste grid electricity.",
+            "options": ["won't", "didn't", "aren't"],
+            "answer": "won't"
+          },
+          {
+            "question": "Which modal verb expresses a future possibility that is NOT 100% certain?",
+            "options": ["might", "did", "was"],
+            "answer": "might"
+          },
+          {
+            "question": "What energy source collects sunlight from rooftop panels?",
+            "options": ["Solar energy", "Coal smoke", "Wind chimes"],
+            "answer": "Solar energy"
+          }
+        ]
+      }
+    },
+    {
+      "lessonNumber": 13,
+      "title": "Topic 13: Grand Level 6 Review",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": ["u11_p2_3rs.png", "u12_p2_pronunciation.png"],
+        "3": ["u11_p3_first_conditional.png"],
+        "4": ["u12_p4_agreement.png"],
+        "5": ["u10_p5_island_house.png", "u11_p5_swap_day.png"],
+        "6": ["u12_p6_helper_robot.png"],
+        "7": ["u12_p7_badge_star.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 13: Grand Level 6 Review! Join Mr. Alex, Linh, Khoa, Maya, and Ben for the Level 6 Graduation Showcase.",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Congratulations, team! You have completed all twelve Level 6 topics from campus friends to future homes.",
+            "image": "u12_s1_robot_hall.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "My favorite part was designing eco-friendly campuses and learning how smart bots help families.",
+            "image": "u11_s3_cycle_green.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Let's pass this final Level 6 challenge together and earn our Grand Graduation Badge!",
+            "image": "u10_s3_smart_home.png"
+          }
+        ],
+        "keyWords": ["reusable", "recycle", "appliance", "solar energy", "superlative"],
+        "trueFalseQuestions": [
+          {
+            "question": "The EngGo team has completed all twelve Level 6 topics before this review.",
+            "answer": true
+          },
+          {
+            "question": "Khoa says they have already finished Level 7 and Level 8.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's review key Level 6 vocabulary across green living, helper bots, sports, and future homes.",
+        "vocabGroups": [
+          "green actions: reduce waste, reuse jars, recycle cans, plant saplings",
+          "smart home tech: solar panels, wireless fridge, smart clock, robot vacuum",
+          "helper bot skills: repair engines, guard gates, lift crates, iron clothes",
+          "travel & sports: postcard, stadium, champion, landmark"
+        ],
+        "pronunciationRule": "Ôn tập trọng âm danh từ 2 âm tiết (RO-bot, PIC-ture), nhịp điệu câu nhấn từ chính và hạ giọng cuối câu trần thuật (↘).",
+        "matchingQuiz": [
+          {
+            "question": "Turning empty aluminum cans into new metal items is called ___.",
+            "options": ["recycling", "polluting", "forgetting"],
+            "answer": "recycling"
+          },
+          {
+            "question": "A security machine that watches the school gate at night can ___ the campus.",
+            "options": ["guard", "whisper", "cook"],
+            "answer": "guard"
+          },
+          {
+            "question": "Rooftop ___ collect bright sunlight to power eco-friendly homes.",
+            "options": ["solar panels", "paper kites", "frying pans"],
+            "answer": "solar panels"
+          }
+        ],
+        "pronunciationWords": ["recycle", "robot", "repair", "picture"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Let's review core Level 6 grammar: First Conditional, Will/Might, Superlatives, and Past Simple.",
+        "grammarCards": [
+          "1. Câu điều kiện loại 1: If + S + V(s/es), S + will / won't + V nguyên mẫu.",
+          "2. Tương lai & khả năng: 'will / won't' (dự đoán tương lai) và 'might / might not' (khả năng chưa chắc chắn).",
+          "3. So sánh nhất tính từ ngắn: S + be + the + adj-est (the fastest, the heaviest)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "If Maya ___ (bring) her reusable flask, she will reduce plastic bottles.",
+            "options": ["brings", "brought", "will bring"],
+            "answer": "brings",
+            "hint": "Mệnh đề 'If' ở câu điều kiện loại 1 chia hiện tại đơn ('brings')."
+          },
+          {
+            "question": "M9 is ___ (quick) cleaning bot in the entire EngGo Tech Expo.",
+            "options": ["the quickest", "quicker", "quickest"],
+            "answer": "the quickest",
+            "hint": "So sánh nhất với tính từ ngắn dùng 'the + adj-est' ('the quickest')."
+          },
+          {
+            "question": "Yesterday, Ben and Khoa ___ (visit) the city museum and wrote postcards.",
+            "options": ["visited", "will visit", "visiting"],
+            "answer": "visited",
+            "hint": "Trạng từ quá khứ 'Yesterday' chia động từ quá khứ đơn ('visited')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["If", "we", "plant", "trees", "parks", "will", "shine"],
+            "correct": "If we plant trees parks will shine"
+          },
+          {
+            "words": ["This", "is", "the", "strongest", "robot", "at", "school"],
+            "correct": "This is the strongest robot at school"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's review key Level 6 communication skills: giving eco-warnings, showing surprise, and agreeing politely!",
+        "usefulExpressions": [
+          "Don't leave the classroom lights on! If we switch them off, we will save energy.",
+          "Will your future house float above the clouds? That's awesome!",
+          "I agree with you. Smart helper bots are great, though human care comes first."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What is one green habit you practice every day at school or home?",
+            "expectedKeywords": ["reuse", "recycle", "reduce", "bottle", "bag", "lights", "trees", "water"]
+          },
+          {
+            "teacherPrompt": "What will your dream future home or helper robot look like?",
+            "expectedKeywords": ["will", "might", "robot", "solar", "smart", "house", "help"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read the EngGo Year-End Showcase summary written by Linh, Khoa, Maya, and Ben.",
+        "readingPassage": "This year, our EngGo team explored amazing cities, practiced sports, and launched a 3Rs Green Club on campus. If students keep recycling cans and planting young saplings, our schoolyard will stay fresh all year. In the future, solar-powered homes and clever helper bots might also make daily life cleaner and easier for every family.",
+        "readingQuiz": [
+          {
+            "question": "What club did the EngGo team launch on campus this year?",
+            "options": ["A 3Rs Green Club", "A Chess Club", "A Cooking Club"],
+            "answer": "A 3Rs Green Club"
+          },
+          {
+            "question": "What will happen if students keep recycling cans and planting saplings?",
+            "options": ["The schoolyard will stay fresh", "The library will close", "The weather will snow"],
+            "answer": "The schoolyard will stay fresh"
+          },
+          {
+            "question": "What might make daily life cleaner and easier in the future?",
+            "options": ["Solar-powered homes and helper bots", "Paper airplanes", "Heavy stone walls"],
+            "answer": "Solar-powered homes and helper bots"
+          }
+        ],
+        "speakingPrompt": "Summarize your favorite Level 6 topic in 2 sentences (Example: My favorite topic is Eco-Campus & Green Habits. If we reuse bottles, we will protect the Earth)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Mr. Alex wrapping up Level 6, then write a short reflection on your English journey.",
+        "listeningScript": "From making new friends on campus to designing solar dream homes and helper bots, you have mastered twelve exciting topics in Level 6. Keep practicing your speaking and writing every week, and get ready for brand-new adventures in Level 7!",
+        "listeningQuiz": [
+          {
+            "question": "How many topics have students mastered before the Level 6 review?",
+            "options": ["Twelve topics", "Five topics", "Twenty topics"],
+            "answer": "Twelve topics"
+          },
+          {
+            "question": "What two skills does Mr. Alex remind students to keep practicing every week?",
+            "options": ["Speaking and writing", "Swimming and painting", "Cooking and singing"],
+            "answer": "Speaking and writing"
+          },
+          {
+            "question": "Which level comes right after Level 6?",
+            "options": ["Level 7", "Level 3", "Level 1"],
+            "answer": "Level 7"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 35-55 words about what you learned in Level 6 and your goal for Level 7 (use 'If', 'will', and 'the + adj-est').",
+          "requiredKeywords": ["Level 6", "If", "will", "the"],
+          "minWords": 35
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "projectTitle": "EngGo Level 6 Portfolio & Capstone Card",
+        "projectTask": "Create a summary card highlighting 1 green habit, 1 helper bot feature, and 1 dream home idea you learned in Level 6.",
+        "teacherIntro": "Grand Finale for Level 6! Answer 5 cumulative questions to unlock your Grand Level 6 Graduation Badge.",
+        "reviewQuiz": [
+          {
+            "question": "Complete the First Conditional: If Ben ___ empty glass jars, he will cut plastic waste.",
+            "options": ["reuses", "reused", "will reuse"],
+            "answer": "reuses"
+          },
+          {
+            "question": "Choose the correct superlative: Titan-X is ___ (strong) helper bot at the tech expo.",
+            "options": ["the strongest", "stronger", "strongest"],
+            "answer": "the strongest"
+          },
+          {
+            "question": "Choose the correct future modal: I'm not sure yet, so we ___ visit the Moon one day.",
+            "options": ["might", "did", "was"],
+            "answer": "might"
+          },
+          {
+            "question": "Choose the correct article: Everyone should protect ___ Earth.",
+            "options": ["the", "a", "an"],
+            "answer": "the"
+          },
+          {
+            "question": "Which energy source powers eco-friendly homes using sunlight?",
+            "options": ["Solar energy", "Coal smoke", "Paper fuel"],
+            "answer": "Solar energy"
+          }
+        ]
       }
     }
-  ]
-}
+
+
