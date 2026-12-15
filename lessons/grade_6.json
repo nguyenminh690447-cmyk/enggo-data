@@ -2403,348 +2403,6 @@
           ]
         }
       },
-      {
-        "lessonNumber": 9,
-        "title": "Topic 9: Sports Arena & Champions",
-        "background": "bg_u8.png",
-        "partImages": {
-          "2": [
-            "u8_p2_equipment.png",
-            "u8_p2_pronunciation.png"
-          ],
-          "3": [
-            "u8_p3_past_simple.png"
-          ],
-          "4": [
-            "u8_p4_congrats.png"
-          ],
-          "5": [
-            "u8_p5_pele.png",
-            "u8_p5_stadium.png"
-          ],
-          "6": [
-            "u8_p6_hai_karate.png"
-          ],
-          "7": [
-            "u8_p7_badge_star.png"
-          ]
-        },
-        "part1_getting_started": {
-          "maxScore": 10,
-          "teacherIntro": "Welcome to Topic 9: Sports Arena & Champions! Let's listen to Khoa and Linh meeting at the school gym.",
-          "dialogue": [
-            {
-              "speaker": "Khoa",
-              "english": "Hi Linh! This sports gym is huge and has modern equipment.",
-              "image": "u8_s1_gym.png"
-            },
-            {
-              "speaker": "Linh",
-              "english": "Yes! I do karate twice a week, and yesterday I played table tennis with Maya.",
-              "image": "u8_s2_table_tennis.png"
-            },
-            {
-              "speaker": "Khoa",
-              "english": "You are super fit! Let's play badminton with Ben this Saturday.",
-              "image": "u8_s3_badminton.png"
-            }
-          ],
-          "keyWords": [
-            "gym",
-            "equipment",
-            "karate",
-            "table tennis",
-            "fit"
-          ],
-          "trueFalseQuestions": [
-            {
-              "question": "Linh does karate twice a week.",
-              "answer": true
-            },
-            {
-              "question": "Khoa invites Linh to play chess on Monday.",
-              "answer": false
-            }
-          ]
-        },
-        "part2_closer_look_1": {
-          "maxScore": 15,
-          "teacherIntro": "Let's learn sports equipment and action verbs (play, do, go), plus sounds /e/ and /æ/.",
-          "vocabGroups": [
-            "equipment: racket, goggles, ball, boat",
-            "play (ball/team games): football, volleyball, badminton, chess",
-            "do (martial arts/exercise): karate, aerobics, judo, yoga",
-            "go (V-ing activities): swimming, cycling, running, skiing"
-          ],
-          "pronunciationRule": "Âm /e/ mở miệng vừa, ngắn gọn (chess, tennis, contest). Âm /æ/ mở rộng hàm hơn và kéo khóe miệng sang hai bên (racket, match, active).",
-          "matchingQuiz": [
-            {
-              "question": "Wear swimming ___ to protect your eyes in the pool.",
-              "options": [
-                "goggles",
-                "rackets",
-                "gloves"
-              ],
-              "answer": "goggles"
-            },
-            {
-              "question": "Ben needs a light ___ and a shuttlecock to play badminton.",
-              "options": [
-                "racket",
-                "boat",
-                "helmet"
-              ],
-              "answer": "racket"
-            },
-            {
-              "question": "Every Sunday morning, Maya and her dad ___ cycling in the park.",
-              "options": [
-                "go",
-                "do",
-                "play"
-              ],
-              "answer": "go"
-            }
-          ],
-          "pronunciationWords": [
-            "chess",
-            "tennis",
-            "racket",
-            "match"
-          ]
-        },
-        "part3_closer_look_2": {
-          "maxScore": 20,
-          "teacherIntro": "Today Mr. Alex guides us through the Past Simple tense and imperatives for sports rules.",
-          "grammarCards": [
-            "1. Quá khứ đơn (Past Simple): Động từ có quy tắc thêm -ed (played, watched); bất quy tắc học thuộc (go -> went, win -> won, do -> did).",
-            "2. Câu phủ định & nghi vấn quá khứ: S + didn't + V | Did + S + V? (dấu hiệu: yesterday, last week, ago).",
-            "3. Câu mệnh lệnh (Imperatives): V + ... (Warm up first!) | Don't + V + ... (Don't run near the pool!)."
-          ],
-          "verbQuiz": [
-            {
-              "question": "Our EngGo team ___ (win) the football match last Sunday.",
-              "options": [
-                "win",
-                "won",
-                "winning"
-              ],
-              "answer": "won",
-              "hint": "Có 'last Sunday' là quá khứ đơn; dạng quá khứ bất quy tắc của 'win' là 'won'."
-            },
-            {
-              "question": "Did Khoa ___ (go) swimming with Ben yesterday?",
-              "options": [
-                "go",
-                "went",
-                "goes"
-              ],
-              "answer": "go",
-              "hint": "Sau trợ động từ 'Did', động từ luôn trở về nguyên mẫu 'go'."
-            },
-            {
-              "question": "___ litter on the running track after practice.",
-              "options": [
-                "Don't drop",
-                "Didn't drop",
-                "Not drop"
-              ],
-              "answer": "Don't drop",
-              "hint": "Câu mệnh lệnh phủ định nhắc nhở quy tắc dùng 'Don't + V nguyên mẫu'."
-            }
-          ],
-          "scrambleSentences": [
-            {
-              "words": [
-                "We",
-                "played",
-                "badminton",
-                "at",
-                "school",
-                "yesterday"
-              ],
-              "correct": "We played badminton at school yesterday"
-            },
-            {
-              "words": [
-                "Don't",
-                "forget",
-                "your",
-                "swimming",
-                "goggles"
-              ],
-              "correct": "Don't forget your swimming goggles"
-            }
-          ]
-        },
-        "part4_communication": {
-          "maxScore": 10,
-          "teacherIntro": "Let's practice expressing warm congratulations when a classmate wins a game or race!",
-          "usefulExpressions": [
-            "Congratulations, Linh! You played really well today.",
-            "Thank you so much, Ben! That match was exciting.",
-            "Well done on winning first prize!"
-          ],
-          "aiChatQuestions": [
-            {
-              "teacherPrompt": "What sport or game did you play last weekend?",
-              "expectedKeywords": [
-                "played",
-                "went",
-                "did",
-                "football",
-                "badminton",
-                "swimming",
-                "chess"
-              ]
-            },
-            {
-              "teacherPrompt": "Who is your favourite sports star?",
-              "expectedKeywords": [
-                "favourite",
-                "football",
-                "player",
-                "runner",
-                "like",
-                "fast",
-                "strong"
-              ]
-            }
-          ]
-        },
-        "part5_skills_1": {
-          "maxScore": 15,
-          "teacherIntro": "Read Mr. Alex's sports story about Pele, one of the greatest football champions in history.",
-          "readingPassage": "Pele was born in Brazil in 1940. His father taught him how to play football at a very young age. Pele joined his first World Cup in 1958 and helped Brazil win three World Cup trophies during his career. Fans around the world called him The King of Football.",
-          "readingQuiz": [
-            {
-              "question": "Where was Pele born?",
-              "options": [
-                "In Brazil",
-                "In Spain",
-                "In Japan"
-              ],
-              "answer": "In Brazil"
-            },
-            {
-              "question": "Who taught Pele how to play football?",
-              "options": [
-                "His neighbour",
-                "His father",
-                "His cousin"
-              ],
-              "answer": "His father"
-            },
-            {
-              "question": "How many World Cup trophies did Pele help Brazil win?",
-              "options": [
-                "One",
-                "Two",
-                "Three"
-              ],
-              "answer": "Three"
-            }
-          ],
-          "speakingPrompt": "Talk about a sport you like in 2 sentences (Example: I like badminton because it keeps me fit. Yesterday I played it with my friend)."
-        },
-        "part6_skills_2": {
-          "maxScore": 20,
-          "teacherIntro": "Listen to Ben talking about his karate club, then write a short paragraph about your favourite sport.",
-          "listeningScript": "My name is Ben and I love karate. I joined the school karate club last year. We practise every Tuesday and Thursday afternoon in the gym. Karate helps me stay strong, calm, and confident.",
-          "listeningQuiz": [
-            {
-              "question": "When did Ben join the school karate club?",
-              "options": [
-                "Last year",
-                "Last night",
-                "Five years ago"
-              ],
-              "answer": "Last year"
-            },
-            {
-              "question": "Which days does Ben practise karate?",
-              "options": [
-                "Monday and Friday",
-                "Tuesday and Thursday",
-                "Saturday and Sunday"
-              ],
-              "answer": "Tuesday and Thursday"
-            },
-            {
-              "question": "Where does the karate club practise?",
-              "options": [
-                "In the gym",
-                "In the library",
-                "On the beach"
-              ],
-              "answer": "In the gym"
-            }
-          ],
-          "writingGuide": {
-            "prompt": "Write 35-50 words about a sport or game you like (name, players, equipment, why you enjoy it).",
-            "requiredKeywords": [
-              "sport",
-              "play",
-              "players",
-              "fit"
-            ],
-            "minWords": 35
-          }
-        },
-        "part7_looking_back": {
-          "maxScore": 10,
-          "teacherIntro": "Final test for Topic 9! Answer 5 quick questions to earn your Topic 9 Star Badge!",
-          "projectTitle": "School Sports Club Poster",
-          "projectTask": "Create a poster for your favourite school sports club (karate, badminton, or swimming), listing the needed equipment and 3 safety rules using imperatives.",
-          "finalQuiz": [
-            {
-              "question": "You need a light ___ and a shuttlecock to play badminton.",
-              "options": [
-                "racket",
-                "goggles",
-                "boat"
-              ],
-              "answer": "racket"
-            },
-            {
-              "question": "Which word has the /æ/ sound?",
-              "options": [
-                "chess",
-                "tennis",
-                "racket"
-              ],
-              "answer": "racket"
-            },
-            {
-              "question": "Maya ___ karate at the sports centre yesterday afternoon.",
-              "options": [
-                "do",
-                "did",
-                "does"
-              ],
-              "answer": "did"
-            },
-            {
-              "question": "___ run near the wet swimming pool!",
-              "options": [
-                "Don't",
-                "Didn't",
-                "Not"
-              ],
-              "answer": "Don't"
-            },
-            {
-              "question": "Khoa and Ben ___ cycling around the lake every weekend.",
-              "options": [
-                "go",
-                "do",
-                "play"
-              ],
-              "answer": "go"
-            }
-          ]
-        }
-      },
           {
       "lessonNumber": 8,
       "title": "Topic 8: World Cities & Postcards",
@@ -2985,1382 +2643,1617 @@
         ]
       }
     },
+    ,
+    {
+      "lessonNumber": 9,
+      "title": "Topic 9: Sports Arena & Champions",
+      "background": "bg_u8.png",
+      "partImages": {
+        "2": [
+          "u8_gym.png",
+          "u8_racket.png",
+          "u8_goggles.png",
+          "u8_bicycle.png",
+          "u8_skateboard.png",
+          "u8_karate.png"
+        ],
+        "3": [
+          "u8_champion.png",
+          "u8_stadium.png"
+        ],
+        "4": [
+          "u8_football.png",
+          "u8_swimming.png"
+        ],
+        "5": [
+          "u8_pele.png",
+          "u8_trophy.png"
+        ],
+        "6": [
+          "u8_badminton.png",
+          "u8_marathon.png"
+        ],
+        "7": [
+          "u8_medal.png",
+          "u8_team.png"
+        ]
+      },
+      "part1_getting_started": {
+        "title": "Part 1: Getting Started",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "Hey Linh! You look tired. Did you just finish a morning workout?",
+            "image": "u8_gym.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Yes! I played badminton at the new sports arena with Maya.",
+            "image": "u8_racket.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "That sounds awesome. How often do you guys go there?",
+            "image": "u8_stadium.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "We practice three times a week. What about you, Ben?",
+            "image": "u8_badminton.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "I went swimming yesterday and won a small race at the club!",
+            "image": "u8_goggles.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Congratulations, champion! Let's invite Khoa to join us this Saturday.",
+            "image": "u8_champion.png"
+          }
+        ],
+        "comprehension": [
+          {
+            "question": "Who did Linh play badminton with at the sports arena?",
+            "options": [
+              "Maya",
+              "Ben",
+              "Mr. Alex"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "question": "What sport did Ben do yesterday?",
+            "options": [
+              "Cycling",
+              "Swimming",
+              "Karate"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "title": "Part 2: A Closer Look 1",
+        "vocabulary": [
+          {
+            "word": "gym",
+            "ipa": "/dʒɪm/",
+            "example": "Khoa goes to the school gym every afternoon.",
+            "image": "u8_gym.png"
+          },
+          {
+            "word": "racket",
+            "ipa": "/ˈrækɪt/",
+            "example": "Linh bought a light blue racket for badminton.",
+            "image": "u8_racket.png"
+          },
+          {
+            "word": "goggles",
+            "ipa": "/ˈɡɒɡlz/",
+            "example": "Ben always wears goggles when he swims.",
+            "image": "u8_goggles.png"
+          },
+          {
+            "word": "bicycle",
+            "ipa": "/ˈbaɪsɪkl/",
+            "example": "Maya rides her bicycle around the park on Sundays.",
+            "image": "u8_bicycle.png"
+          },
+          {
+            "word": "skateboard",
+            "ipa": "/ˈskeɪtbɔːd/",
+            "example": "Ben can do cool tricks on his wooden skateboard.",
+            "image": "u8_skateboard.png"
+          },
+          {
+            "word": "karate",
+            "ipa": "/kəˈrɑːti/",
+            "example": "Linh is practicing karate kicks with her teammates.",
+            "image": "u8_karate.png"
+          }
+        ],
+        "pronunciation": {
+          "focus": "/e/ and /æ/",
+          "pairs": [
+            {
+              "word1": "chess",
+              "word2": "match",
+              "example": "Khoa won the chess match against Ben."
+            },
+            {
+              "word1": "pedal",
+              "word2": "paddle",
+              "example": "Push the bicycle pedal faster to win the race."
+            }
+          ]
+        }
+      },
+      "part3_closer_look_2": {
+        "title": "Part 3: A Closer Look 2",
+        "grammarTopic": "Past Simple & Imperatives",
+        "rules": [
+          "Use the Past Simple to talk about finished sports events in the past (e.g., Ben won the race yesterday).",
+          "Use Imperatives to give instructions or advice in sports (e.g., Wear your helmet! Don't run near the pool!)."
+        ],
+        "exercises": [
+          {
+            "question": "Yesterday, Khoa ______ two goals in the school football match.",
+            "options": [
+              "score",
+              "scored",
+              "scoring"
+            ],
+            "answerIndex": 1,
+            "image": "u8_stadium.png"
+          },
+          {
+            "question": "______ your goggles before jumping into the swimming pool!",
+            "options": [
+              "Put on",
+              "Putting on",
+              "Putted on"
+            ],
+            "answerIndex": 0,
+            "image": "u8_champion.png"
+          },
+          {
+            "question": "Linh and Maya ______ tired after the karate class last Friday.",
+            "options": [
+              "was",
+              "were",
+              "are"
+            ],
+            "answerIndex": 1,
+            "image": "u8_stadium.png"
+          }
+        ]
+      },
+      "part4_communication": {
+        "title": "Part 4: Communication",
+        "everydayEnglish": "Expressing and responding to congratulations",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Congratulations on winning the first prize in the swimming contest, Ben!",
+            "image": "u8_swimming.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Thank you so much, Mr. Alex! I practiced hard every morning.",
+            "image": "u8_swimming.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "You swam like a real champion! Let's celebrate with some fresh juice.",
+            "image": "u8_football.png"
+          }
+        ],
+        "quiz": [
+          {
+            "question": "What do you say when your friend wins a sports medal?",
+            "options": [
+              "Congratulations!",
+              "Never mind!",
+              "Good night!"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "title": "Part 5: Skills 1",
+        "reading": {
+          "passageTitle": "A Legend of World Football",
+          "text": "Edson Arantes do Nascimento, known worldwide as Pele, was born in Brazil in 1940. His father taught him how to play football at a very young age. At just seventeen, Pele helped Brazil win its first World Cup trophy in 1958. During his amazing career, he scored more than 1,200 goals and became a true hero for millions of young players around the globe.",
+          "image": "u8_pele.png",
+          "questions": [
+            {
+              "question": "Where was Pele born?",
+              "options": [
+                "Argentina",
+                "Brazil",
+                "Spain"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "How old was Pele when he won his first World Cup?",
+              "options": [
+                "15",
+                "17",
+                "20"
+              ],
+              "answerIndex": 1
+            }
+          ]
+        },
+        "speaking": {
+          "prompt": "Talk about your favorite sport or a famous sports champion you admire.",
+          "sampleAnswer": "I really enjoy playing football with Khoa and Ben after school. My favorite champion is Pele because he worked hard and scored over 1,200 goals.",
+          "image": "u8_trophy.png"
+        }
+      },
+      "part6_skills_2": {
+        "title": "Part 6: Skills 2",
+        "listening": {
+          "audioScript": "Hi everyone, my name is Khoa. Last weekend, our school organized an exciting marathon around the green park. Ben ran very fast and finished in second place, while Linh and Maya cheered loudly at the finish line. Everyone received a shiny participation medal and felt proud of their teamwork.",
+          "image": "u8_marathon.png",
+          "questions": [
+            {
+              "question": "Where did the school marathon take place?",
+              "options": [
+                "Inside the gym",
+                "Around the green park",
+                "At the swimming pool"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "Which place did Ben finish in the marathon?",
+              "options": [
+                "First place",
+                "Second place",
+                "Third place"
+              ],
+              "answerIndex": 1
+            }
+          ]
+        },
+        "writing": {
+          "prompt": "Write a short paragraph (about 35–45 words) about a sport or game you played recently with your friends.",
+          "minWords": 35,
+          "sampleAnswer": "Last Sunday morning, I played badminton with Linh and Maya at our local sports club. The weather was sunny and cool. We practiced serving the shuttlecock for an hour and had a fun match. Playing sports together keeps us healthy and happy.",
+          "image": "u8_badminton.png"
+        }
+      },
+      "part7_looking_back": {
+        "title": "Part 7: Looking Back & Project",
+        "finalQuiz": [
+          {
+            "question": "Choose the correct word: You need a ______ to play badminton or tennis.",
+            "options": [
+              "goggles",
+              "racket",
+              "skateboard"
+            ],
+            "answerIndex": 1,
+            "image": "u8_racket.png"
+          },
+          {
+            "question": "Complete the sentence: Yesterday, Maya ______ her new bicycle to the sports arena.",
+            "options": [
+              "rode",
+              "ride",
+              "riding"
+            ],
+            "answerIndex": 0,
+            "image": "u8_bicycle.png"
+          },
+          {
+            "question": "Choose the right imperative: ______ late for our team practice tomorrow!",
+            "options": [
+              "Not be",
+              "Don't be",
+              "Doesn't be"
+            ],
+            "answerIndex": 1,
+            "image": "u8_team.png"
+          }
+        ],
+        "project": {
+          "projectTitle": "Our Class Sports Poster",
+          "projectTask": "Work with Linh, Khoa, Maya, and Ben to design a colorful poster about your favorite traditional or modern sport, including its rules, equipment, and famous champions.",
+          "image": "u8_medal.png"
+        }
+      }
+    },
+    {
+      "lessonNumber": 10,
+      "title": "Topic 10: Eco-Campus & Green Habits",
+      "background": "bg_u11.png",
+      "partImages": {
+        "2": [
+          "u11_reduce.png",
+          "u11_reuse.png",
+          "u11_recycle.png",
+          "u11_plastic_bag.png",
+          "u11_rubbish_bin.png",
+          "u11_reusable_bottle.png"
+        ],
+        "3": [
+          "u11_solar_panel.png",
+          "u11_plant_tree.png"
+        ],
+        "4": [
+          "u11_green_club.png",
+          "u11_eco_survey.png"
+        ],
+        "5": [
+          "u11_green_tip.png",
+          "u11_paper_bag.png"
+        ],
+        "6": [
+          "u11_clean_park.png",
+          "u11_eco_poster.png"
+        ],
+        "7": [
+          "u11_earth_care.png",
+          "u11_recycle_bin.png"
+        ]
+      },
+      "part1_getting_started": {
+        "title": "Part 1: Getting Started",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Look at all these plastic bottles near the school gate, Ben!",
+            "image": "u11_plastic_bag.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "That's terrible. Let's pick them up and put them into the recycling bin.",
+            "image": "u11_rubbish_bin.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Good idea! I always bring my own reusable bottle to reduce plastic waste.",
+            "image": "u11_reusable_bottle.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Me too! Mr. Alex said our class will start a Green Habits campaign tomorrow.",
+            "image": "u11_recycle.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Awesome! Let's ask Linh and Khoa to help us design eco-friendly posters.",
+            "image": "u11_reuse.png"
+          }
+        ],
+        "comprehension": [
+          {
+            "question": "What does Maya bring to school to reduce plastic waste?",
+            "options": [
+              "A plastic bag",
+              "A reusable bottle",
+              "A paper box"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "Who told Ben about the Green Habits campaign?",
+            "options": [
+              "Mr. Alex",
+              "Linh",
+              "Khoa"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "title": "Part 2: A Closer Look 1",
+        "vocabulary": [
+          {
+            "word": "reduce",
+            "ipa": "/rɪˈdjuːs/",
+            "example": "We should reduce the amount of electricity we use at home.",
+            "image": "u11_reduce.png"
+          },
+          {
+            "word": "reuse",
+            "ipa": "/ˌriːˈjuːz/",
+            "example": "Linh loves to reuse glass jars to hold her colorful pens.",
+            "image": "u11_reuse.png"
+          },
+          {
+            "word": "recycle",
+            "ipa": "/ˌriːˈsaɪkl/",
+            "example": "Our school collects old newspapers so we can recycle them.",
+            "image": "u11_recycle.png"
+          },
+          {
+            "word": "plastic bag",
+            "ipa": "/ˈplæstɪk bæɡ/",
+            "example": "Maya uses a cloth tote instead of a single-use plastic bag.",
+            "image": "u11_plastic_bag.png"
+          },
+          {
+            "word": "rubbish bin",
+            "ipa": "/ˈrʌbɪʃ bɪn/",
+            "example": "Please throw your banana peel into the green rubbish bin.",
+            "image": "u11_rubbish_bin.png"
+          },
+          {
+            "word": "reusable bottle",
+            "ipa": "/ˌriːˈjuːzəbl ˈbɒtl/",
+            "example": "Khoa fills his reusable bottle with fresh water before football practice.",
+            "image": "u11_reusable_bottle.png"
+          }
+        ],
+        "pronunciation": {
+          "focus": "Rhythm in sentences",
+          "pairs": [
+            {
+              "word1": "REDUCE waste",
+              "word2": "REUSE bags",
+              "example": "If we REDUCE waste and REUSE bags, our CAMPUS stays CLEAN."
+            },
+            {
+              "word1": "PLANT trees",
+              "word2": "SAVE water",
+              "example": "STUDENTS in our CLUB always PLANT trees and SAVE water."
+            }
+          ]
+        }
+      },
+      "part3_closer_look_2": {
+        "title": "Part 3: A Closer Look 2",
+        "grammarTopic": "Articles (a/an/the) & First Conditional",
+        "rules": [
+          "Use 'a/an' when mentioning something for the first time, and 'the' when both speaker and listener know which thing is meant (e.g., Maya found a bottle and put the bottle in the bin).",
+          "Use the First Conditional (If + Present Simple, will + V) to talk about real green actions and their results (e.g., If we plant more trees, the schoolyard will be cooler)."
+        ],
+        "exercises": [
+          {
+            "question": "If students ______ more trees around the campus, the air will become fresher.",
+            "options": [
+              "plant",
+              "plants",
+              "planted"
+            ],
+            "answerIndex": 0,
+            "image": "u11_plant_tree.png"
+          },
+          {
+            "question": "Khoa saw ______ interesting solar panel on the roof of the science lab.",
+            "options": [
+              "a",
+              "an",
+              "the"
+            ],
+            "answerIndex": 1,
+            "image": "u11_solar_panel.png"
+          },
+          {
+            "question": "If Ben forgets his reusable bottle, he ______ buy water in a plastic one.",
+            "options": [
+              "won't",
+              "will",
+              "didn't"
+            ],
+            "answerIndex": 1,
+            "image": "u11_plant_tree.png"
+          }
+        ]
+      },
+      "part4_communication": {
+        "title": "Part 4: Communication",
+        "everydayEnglish": "Giving warnings and environmental tips",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Don't leave the classroom lights on when nobody is inside, Khoa!",
+            "image": "u11_green_club.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Oops, sorry Linh! I'll switch them off right now to save energy.",
+            "image": "u11_green_club.png"
+          },
+          {
+            "speaker": "Mr. Alex",
+            "english": "Great teamwork! Let's complete our class Eco-Survey before lunch.",
+            "image": "u11_eco_survey.png"
+          }
+        ],
+        "quiz": [
+          {
+            "question": "What should you say to remind a friend not to waste water?",
+            "options": [
+              "Don't leave the tap running!",
+              "Please open the window!",
+              "Let's buy more plastic cups!"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "title": "Part 5: Skills 1",
+        "reading": {
+          "passageTitle": "Simple Steps for a Greener School",
+          "text": "Every student can help protect the environment through small daily habits. First, bring a reusable water bottle and a lunch box instead of using single-use plastic containers. Second, write on both sides of notebook paper before putting old sheets into the recycling bin. Finally, join your school's Green Club to plant flowers and keep the campus clean and bright.",
+          "image": "u11_green_tip.png",
+          "questions": [
+            {
+              "question": "What should students use instead of single-use plastic containers?",
+              "options": [
+                "Reusable bottles and lunch boxes",
+                "Foam cups and plastic bags",
+                "New paper plates every day"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "question": "How can students save notebook paper according to the passage?",
+              "options": [
+                "Throw it away after one line",
+                "Write on both sides of the paper",
+                "Keep it inside their lockers"
+              ],
+              "answerIndex": 1
+            }
+          ]
+        },
+        "speaking": {
+          "prompt": "Share two green habits you and your friends practice at school or at home.",
+          "sampleAnswer": "At school, Maya and I always sort paper and plastic into different bins. At home, I turn off the fan and lights whenever I leave my bedroom.",
+          "image": "u11_paper_bag.png"
+        }
+      },
+      "part6_skills_2": {
+        "title": "Part 6: Skills 2",
+        "listening": {
+          "audioScript": "Hello everyone, I am Maya. Last Saturday morning, our Green Club members cleaned up the community park next to our school. Ben and Khoa collected empty plastic bottles and put them in blue recycling bags, while Linh and I planted ten young trees along the walking path. Mr. Alex took photos of our clean park to inspire other classes.",
+          "image": "u11_clean_park.png",
+          "questions": [
+            {
+              "question": "When did the Green Club clean up the community park?",
+              "options": [
+                "Last Friday afternoon",
+                "Last Saturday morning",
+                "Last Sunday evening"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "How many young trees did Maya and Linh plant?",
+              "options": [
+                "Five trees",
+                "Ten trees",
+                "Fifteen trees"
+              ],
+              "answerIndex": 1
+            }
+          ]
+        },
+        "writing": {
+          "prompt": "Write a short paragraph (about 35–45 words) about what you will do to make your school greener.",
+          "minWords": 35,
+          "sampleAnswer": "To make my school greener, I will always bring my reusable water bottle instead of buying plastic ones. I will also remind my classmates to turn off the lights after class and join the weekend tree-planting activity with Linh and Ben.",
+          "image": "u11_eco_poster.png"
+        }
+      },
+      "part7_looking_back": {
+        "title": "Part 7: Looking Back & Project",
+        "finalQuiz": [
+          {
+            "question": "Choose the correct word: We can ______ old glass bottles to make flower vases.",
+            "options": [
+              "reuse",
+              "reduce",
+              "throw"
+            ],
+            "answerIndex": 0,
+            "image": "u11_recycle_bin.png"
+          },
+          {
+            "question": "Complete the sentence: If we ______ paper, we will save many trees in the forest.",
+            "options": [
+              "recycled",
+              "recycle",
+              "recycling"
+            ],
+            "answerIndex": 1,
+            "image": "u11_earth_care.png"
+          },
+          {
+            "question": "Choose the right article: Ben found ______ empty can on the grass and put it in the bin.",
+            "options": [
+              "a",
+              "an",
+              "the"
+            ],
+            "answerIndex": 1,
+            "image": "u11_recycle_bin.png"
+          }
+        ],
+        "project": {
+          "projectTitle": "Eco-Campus Recycling Plan",
+          "projectTask": "Team up with Maya, Ben, Linh, and Khoa to design a recycling station guide for your classroom and present three practical ways to reduce plastic waste.",
+          "image": "u11_earth_care.png"
+        }
+      }
+    }
+    ,
+    {
+      "lessonNumber": 11,
+      "title": "Topic 11: Smart Bots & Helper Machines",
+      "background": "bg_u12.png",
+      "partImages": {
+        "2": [
+          "u12_helper_robot.png",
+          "u12_doctor_robot.png",
+          "u12_worker_robot.png",
+          "u12_teacher_robot.png",
+          "u12_space_robot.png",
+          "u12_guard_robot.png"
+        ],
+        "3": [
+          "u12_strong_bot.png",
+          "u12_smart_chip.png"
+        ],
+        "4": [
+          "u12_robot_show.png",
+          "u12_voice_bot.png"
+        ],
+        "5": [
+          "u12_robot_expo.png",
+          "u12_clean_bot.png"
+        ],
+        "6": [
+          "u12_future_lab.png",
+          "u12_design_bot.png"
+        ],
+        "7": [
+          "u12_award_bot.png",
+          "u12_team_bot.png"
+        ]
+      },
+      "part1_getting_started": {
+        "title": "Part 1: Getting Started",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Welcome to the School Tech Fair, Linh and Mr. Alex! Look at my new helper robot.",
+            "image": "u12_helper_robot.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Wow, it looks so cool! What can this smart bot do, Khoa?",
+            "image": "u12_robot_show.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "It can water the classroom plants, carry heavy books, and tidy up our desks!",
+            "image": "u12_worker_robot.png"
+          },
+          {
+            "speaker": "Mr. Alex",
+            "english": "That is impressive, Khoa. Could it also remind students to hand in their homework?",
+            "image": "u12_teacher_robot.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Yes, Mr. Alex! I programmed its voice speaker to announce the daily schedule.",
+            "image": "u12_voice_bot.png"
+          }
+        ],
+        "comprehension": [
+          {
+            "question": "Where are Khoa, Linh, and Mr. Alex looking at the new robot?",
+            "options": [
+              "At the School Tech Fair",
+              "At the sports arena",
+              "At the city museum"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "question": "Which task can Khoa's helper robot do?",
+            "options": [
+              "Cook dinner for the whole school",
+              "Water classroom plants and carry heavy books",
+              "Drive the school bus"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "title": "Part 2: A Closer Look 1",
+        "vocabulary": [
+          {
+            "word": "helper robot",
+            "ipa": "/ˈhelpə ˈrəʊbɒt/",
+            "example": "A helper robot can sweep the floor and wash the dishes at home.",
+            "image": "u12_helper_robot.png"
+          },
+          {
+            "word": "doctor robot",
+            "ipa": "/ˈdɒktə ˈrəʊbɒt/",
+            "example": "A doctor robot helps nurses check patients' temperatures quickly.",
+            "image": "u12_doctor_robot.png"
+          },
+          {
+            "word": "worker robot",
+            "ipa": "/ˈwɜːkə ˈrəʊbɒt/",
+            "example": "In modern factories, a worker robot lifts heavy metal boxes safely.",
+            "image": "u12_worker_robot.png"
+          },
+          {
+            "word": "teacher robot",
+            "ipa": "/ˈtiːtʃə ˈrəʊbɒt/",
+            "example": "Linh practiced English pronunciation with a friendly teacher robot.",
+            "image": "u12_teacher_robot.png"
+          },
+          {
+            "word": "space robot",
+            "ipa": "/speɪs ˈrəʊbɒt/",
+            "example": "Scientists send a space robot to explore rocky planets like Mars.",
+            "image": "u12_space_robot.png"
+          },
+          {
+            "word": "guard robot",
+            "ipa": "/ɡɑːd ˈrəʊbɒt/",
+            "example": "A guard robot patrols the building at night to keep everyone safe.",
+            "image": "u12_guard_robot.png"
+          }
+        ],
+        "pronunciation": {
+          "focus": "Falling tone in statements",
+          "pairs": [
+            {
+              "word1": "Robots are SMART.",
+              "word2": "Machines help US.",
+              "example": "Modern helper robots can clean the house very FAST."
+            },
+            {
+              "word1": "Khoa built a BOT.",
+              "word2": "It works WELL.",
+              "example": "Our science club designed a useful helper MACHINE."
+            }
+          ]
+        }
+      },
+      "part3_closer_look_2": {
+        "title": "Part 3: A Closer Look 2",
+        "grammarTopic": "Superlative Adjectives (Short Adjectives)",
+        "rules": [
+          "Use 'the + short adjective + -est' to compare three or more robots or machines (e.g., Khoa's robot is the fastest machine in the science room).",
+          "Remember spelling rules: 'big' becomes 'the biggest', and 'heavy' becomes 'the heaviest'."
+        ],
+        "exercises": [
+          {
+            "question": "Among all the bots at the expo, this worker robot is the ______.",
+            "options": [
+              "strong",
+              "stronger",
+              "strongest"
+            ],
+            "answerIndex": 2,
+            "image": "u12_strong_bot.png"
+          },
+          {
+            "question": "Mr. Alex showed us the ______ microchip in the computer lab.",
+            "options": [
+              "smallest",
+              "smaller",
+              "small"
+            ],
+            "answerIndex": 0,
+            "image": "u12_smart_chip.png"
+          },
+          {
+            "question": "Which robot is the ______ lifter in the warehouse?",
+            "options": [
+              "heavy",
+              "heavier",
+              "heaviest"
+            ],
+            "answerIndex": 2,
+            "image": "u12_strong_bot.png"
+          }
+        ]
+      },
+      "part4_communication": {
+        "title": "Part 4: Communication",
+        "everydayEnglish": "Expressing agreement and disagreement",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "I think teacher robots will help students practice speaking English every day.",
+            "image": "u12_robot_show.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "I agree with you! They are very patient and can repeat new words anytime.",
+            "image": "u12_voice_bot.png"
+          },
+          {
+            "speaker": "Mr. Alex",
+            "english": "That's true, though human teachers will always inspire creativity in class.",
+            "image": "u12_robot_show.png"
+          }
+        ],
+        "quiz": [
+          {
+            "question": "What is a polite way to agree with your classmate's opinion?",
+            "options": [
+              "I agree with you!",
+              "You are totally wrong!",
+              "I don't care!"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "title": "Part 5: Skills 1",
+        "reading": {
+          "passageTitle": "The International Smart Bot Expo",
+          "text": "Every autumn, young inventors gather at the International Smart Bot Expo to share their latest machines. Visitors can watch helper robots fold laundry, serve warm tea, and guide guests around the hall. One popular team built a compact cleaning bot that picks up tiny pieces of trash on school playgrounds using solar power.",
+          "image": "u12_robot_expo.png",
+          "questions": [
+            {
+              "question": "When does the International Smart Bot Expo take place?",
+              "options": [
+                "Every spring",
+                "Every summer",
+                "Every autumn"
+              ],
+              "answerIndex": 2
+            },
+            {
+              "question": "What powers the compact cleaning bot mentioned in the passage?",
+              "options": [
+                "Solar power",
+                "Gasoline",
+                "Wind turbines"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        },
+        "speaking": {
+          "prompt": "Describe a smart robot you would like to have in your classroom or home.",
+          "sampleAnswer": "I would love to have a helper robot named Robo-Buddy. It could organize my bookshelf, remind me to drink water, and help me check my English spelling.",
+          "image": "u12_clean_bot.png"
+        }
+      },
 
-  {
-    "lessonNumber": 10,
-    "title": "Topic 10: Eco-Campus & Green Habits",
-    "background": "bg_u11.png",
-    "partImages": {
-      "2": [
-        "u11_p2_3rs.png",
-        "u11_p2_pronunciation.png"
-      ],
-      "3": [
-        "u11_p3_first_conditional.png"
-      ],
-      "4": [
-        "u11_p4_warnings.png"
-      ],
-      "5": [
-        "u11_p5_swap_day.png",
-        "u11_p5_pencil_case.png"
-      ],
-      "6": [
-        "u11_p6_green_club.png"
-      ],
-      "7": [
-        "u11_p7_badge_star.png"
-      ]
-    },
-    "part1_getting_started": {
-      "maxScore": 10,
-      "teacherIntro": "Welcome to Topic 10: Eco-Campus & Green Habits! Listen to Maya and Ben chatting about eco-friendly shopping and biking.",
-      "dialogue": [
-        {
-          "speaker": "Maya",
-          "english": "Look Ben! I brought this reusable cloth bag for our fruit snacks.",
-          "image": "u11_s1_cloth_bag.png"
-        },
-        {
-          "speaker": "Ben",
-          "english": "Awesome choice! Skipping single-use plastic keeps our neighborhood spotless.",
-          "image": "u11_s2_no_plastic.png"
-        },
-        {
-          "speaker": "Maya",
-          "english": "If more classmates ride bicycles every morning, our town air will stay fresh!",
-          "image": "u11_s3_cycle_green.png"
-        }
-      ],
-      "keyWords": [
-        "reusable",
-        "plastic",
-        "recycle",
-        "reduce",
-        "environment"
-      ],
-      "trueFalseQuestions": [
-        {
-          "question": "Maya uses a reusable cloth bag to carry fruit snacks.",
-          "answer": true
-        },
-        {
-          "question": "Maya thinks riding bicycles makes the town air polluted.",
-          "answer": false
-        }
-      ]
-    },
-    "part2_closer_look_1": {
-      "maxScore": 15,
-      "teacherIntro": "Let's master the 3Rs (reduce, reuse, recycle) and natural sentence rhythm.",
-      "vocabGroups": [
-        "reduce: trash, street noise, electricity, water waste",
-        "reuse: glass jars, tote bags, gift boxes, paper folders",
-        "recycle: soda cans, old magazines, plastic tubs, cardboard",
-        "green habits: plant saplings, shut taps, ride bikes, sort litter"
-      ],
-      "pronunciationRule": "Nhấn mạnh giọng vào từ mang nội dung chính (danh từ, động từ, tính từ) và đọc lướt nhẹ các từ chức năng (a, the, to, will).",
-      "matchingQuiz": [
-        {
-          "question": "Clean empty glass jars so you can ___ them for storing flower seeds.",
-          "options": [
-            "reuse",
-            "pollute",
-            "throw"
-          ],
-          "answer": "reuse"
-        },
-        {
-          "question": "Switch off classroom fans during recess to ___ power usage.",
-          "options": [
-            "reduce",
-            "waste",
-            "forget"
-          ],
-          "answer": "reduce"
-        },
-        {
-          "question": "Drop crushed aluminum cans into the blue bin to ___ them.",
-          "options": [
-            "recycle",
-            "break",
-            "hide"
-          ],
-          "answer": "recycle"
-        }
-      ],
-      "pronunciationWords": [
-        "reduce",
-        "reuse",
-        "recycle",
-        "plastic"
-      ]
-    },
-    "part3_closer_look_2": {
-      "maxScore": 20,
-      "teacherIntro": "Today we practice articles (a, an, the) and the First Conditional for real future results.",
-      "grammarCards": [
-        "1. Mạo từ: 'a' trước phụ âm (a tote bag), 'an' trước nguyên âm (an eco-club), 'the' cho vật xác định hoặc duy nhất (the Earth).",
-        "2. Câu điều kiện loại 1 (First Conditional): If + S + V(s/es), S + will / won't + V nguyên mẫu.",
-        "3. Ví dụ: If we plant more saplings, our campus will stay cool."
-      ],
-      "verbQuiz": [
-        {
-          "question": "Everyone must care for ___ Earth because it is our shared planet.",
-          "options": [
-            "the",
-            "a",
-            "an"
-          ],
-          "answer": "the",
-          "hint": "'Earth' là hành tinh duy nhất nên luôn dùng mạo từ 'the'."
-        },
-        {
-          "question": "If Khoa ___ (shut) the tap tightly, he will save liters of fresh water.",
-          "options": [
-            "shuts",
-            "will shut",
-            "shutted"
-          ],
-          "answer": "shuts",
-          "hint": "Mệnh đề chứa 'If' ở câu điều kiện loại 1 chia hiện tại đơn ('shuts')."
-        },
-        {
-          "question": "If visitors leave trash on beaches, the ocean ___ clean.",
-          "options": [
-            "won't stay",
-            "doesn't stay",
-            "didn't stay"
-          ],
-          "answer": "won't stay",
-          "hint": "Mệnh đề kết quả dùng 'will / won't + V nguyên mẫu' ('won't stay')."
-        }
-      ],
-      "scrambleSentences": [
-        {
-          "words": [
-            "If",
-            "we",
-            "recycle",
-            "paper",
-            "forests",
-            "will",
-            "grow"
-          ],
-          "correct": "If we recycle paper forests will grow"
-        },
-        {
-          "words": [
-            "Carry",
-            "a",
-            "reusable",
-            "flask",
-            "to",
-            "class"
-          ],
-          "correct": "Carry a reusable flask to class"
-        }
-      ]
-    },
-    "part4_communication": {
-      "maxScore": 10,
-      "teacherIntro": "Let's practice giving friendly eco-warnings when classmates forget green habits!",
-      "usefulExpressions": [
-        "Hey, don't leave the sink tap dripping!",
-        "If you leave it open, we will waste lots of clean water.",
-        "Good catch, Maya! I'll shut it off right away."
-      ],
-      "aiChatQuestions": [
-        {
-          "teacherPrompt": "What items do you reuse or recycle at home?",
-          "expectedKeywords": [
-            "reuse",
-            "recycle",
-            "bottle",
-            "jar",
-            "bag",
-            "paper",
-            "can",
-            "box"
+      "part6_skills_2": {
+        "title": "Part 6: Skills 2",
+        "listening": {
+          "audioScript": "Hi there, I am Linh. Yesterday, Khoa and I visited the Future Robotics Lab with Mr. Alex. We tested a friendly helper bot that can read stories to children and recognize different voices. Our favorite machine was the Garden Bot, which checks soil moisture and waters thirsty flowers automatically.",
+          "image": "u12_future_lab.png",
+          "questions": [
+            {
+              "question": "Who visited the Future Robotics Lab with Linh and Khoa?",
+              "options": [
+                "Maya",
+                "Ben",
+                "Mr. Alex"
+              ],
+              "answerIndex": 2
+            },
+            {
+              "question": "What does the Garden Bot do automatically?",
+              "options": [
+                "Cleans the windows",
+                "Waters thirsty flowers",
+                "Cooks breakfast"
+              ],
+              "answerIndex": 1
+            }
           ]
         },
-        {
-          "teacherPrompt": "What will happen if students plant more trees around the campus?",
-          "expectedKeywords": [
-            "will",
-            "cooler",
-            "greener",
-            "cleaner",
-            "air",
-            "shade",
-            "trees"
-          ]
+        "writing": {
+          "prompt": "Write a short paragraph (about 35–45 words) about a smart robot you want to invent in the future.",
+          "minWords": 35,
+          "sampleAnswer": "In the future, I want to invent a smart study robot called EduBot. It will be small enough to fit on my desk. EduBot can explain hard math problems, practice English speaking with me, and keep my study notes neat.",
+          "image": "u12_design_bot.png"
         }
-      ]
-    },
-    "part5_skills_1": {
-      "maxScore": 15,
-      "teacherIntro": "Read Maya and Ben's campus newsletter on creative ways to give old objects a second life.",
-      "readingPassage": "Instead of tossing old supplies in the bin, students can turn them into useful tools. You can cover notebooks with neat calendar sheets and paint empty tin cans into colorful pen cups. Every semester, classes can also host a swap table for gently used uniforms and storybooks.",
-      "readingQuiz": [
-        {
-          "question": "What can students use to cover their notebooks?",
-          "options": [
-            "Neat calendar sheets",
-            "Dry leaves",
-            "Foil wrappers"
-          ],
-          "answer": "Neat calendar sheets"
-        },
-        {
-          "question": "What can empty tin cans be painted into?",
-          "options": [
-            "Colorful pen cups",
-            "Rain hats",
-            "Skateboards"
-          ],
-          "answer": "Colorful pen cups"
-        },
-        {
-          "question": "What items can classes trade at the semester swap table?",
-          "options": [
-            "Uniforms and storybooks",
-            "Lunch trays",
-            "Bus passes"
-          ],
-          "answer": "Uniforms and storybooks"
-        }
-      ],
-      "speakingPrompt": "Share 2 eco-friendly ideas in 2 sentences (Example: We can reuse glass jars for pencils. If we swap storybooks, we will save paper)."
-    },
-    "part6_skills_2": {
-      "maxScore": 20,
-      "teacherIntro": "Listen to Ben talking about the EngGo Green Club, then write 2 ideas to keep your campus clean and green.",
-      "listeningScript": "Our campus launched the EngGo Green Club last September with thirty-two active students. Every Thursday after class, we set up sorting bins in every corridor and water young saplings near the sports field. Next month, we will organize a secondhand book swap.",
-      "listeningQuiz": [
-        {
-          "question": "How many students joined the EngGo Green Club?",
-          "options": [
-            "Thirty-two students",
-            "Twelve students",
-            "Ninety students"
-          ],
-          "answer": "Thirty-two students"
-        },
-        {
-          "question": "When do club members water young saplings near the sports field?",
-          "options": [
-            "Every Thursday after class",
-            "Every Sunday midnight",
-            "Once every winter"
-          ],
-          "answer": "Every Thursday after class"
-        },
-        {
-          "question": "What event will the club organize next month?",
-          "options": [
-            "A secondhand book swap",
-            "A boat race",
-            "A baking show"
-          ],
-          "answer": "A secondhand book swap"
-        }
-      ],
-      "writingGuide": {
-        "prompt": "Write 35-55 words with 2 ideas to make your school campus greener using 'If' and 'will'.",
-        "requiredKeywords": [
-          "school",
-          "If",
-          "will",
-          "recycle"
+      },
+      "part7_looking_back": {
+        "title": "Part 7: Looking Back & Project",
+        "finalQuiz": [
+          {
+            "question": "Choose the correct word: Scientists use a ______ to explore distant planets in outer space.",
+            "options": [
+              "doctor robot",
+              "space robot",
+              "guard robot"
+            ],
+            "answerIndex": 1,
+            "image": "u12_award_bot.png"
+          },
+          {
+            "question": "Complete the sentence: Out of the four models, Linh's helper bot is the ______.",
+            "options": [
+              "smart",
+              "smarter",
+              "smartest"
+            ],
+            "answerIndex": 2,
+            "image": "u12_team_bot.png"
+          },
+          {
+            "question": "Choose the right adjective form: That blue machine is the ______ robot in the factory.",
+            "options": [
+              "fastest",
+              "faster",
+              "fast"
+            ],
+            "answerIndex": 0,
+            "image": "u12_award_bot.png"
+          }
         ],
-        "minWords": 35
+        "project": {
+          "projectTitle": "Design Your Dream Helper Bot",
+          "projectTask": "Collaborate with Khoa, Linh, and Mr. Alex to draw a blueprint of a helpful robot for your school or home, then list three smart features it can perform.",
+          "image": "u12_team_bot.png"
+        }
       }
-    },
-    "part7_looking_back": {
-      "maxScore": 10,
-      "projectTitle": "EngGo Eco-Campus Action Poster",
-      "projectTask": "Design a 3Rs classroom poster showing 3 items your team will reduce, reuse, or recycle this month.",
-      "teacherIntro": "Final check for Topic 10! Answer 5 quick questions to earn your Topic 10 Star Badge.",
-      "finalQuiz": [
-        {
-          "question": "Which R means turning empty soda cans into brand-new metal products?",
-          "options": [
-            "Recycle",
-            "Reduce",
-            "Forget"
-          ],
-          "answer": "Recycle"
-        },
-        {
-          "question": "Choose the correct article: ___ Earth needs clean rivers and green forests.",
-          "options": [
-            "The",
-            "A",
-            "An"
-          ],
-          "answer": "The"
-        },
-        {
-          "question": "Complete the First Conditional: If Ben ___ a cloth bag, he will cut plastic waste.",
-          "options": [
-            "brings",
-            "brought",
-            "will bring"
-          ],
-          "answer": "brings"
-        },
-        {
-          "question": "What should you do with a dripping water tap in the washroom?",
-          "options": [
-            "Shut it off tightly",
-            "Leave it running",
-            "Cover it with paper"
-          ],
-          "answer": "Shut it off tightly"
-        },
-        {
-          "question": "Which habit saves electricity in an empty classroom?",
-          "options": [
-            "Switching off lights and fans",
-            "Opening the fridge door",
-            "Leaving computers on"
-          ],
-          "answer": "Switching off lights and fans"
-        }
-      ]
     }
-  },
-  {
-    "lessonNumber": 11,
-    "title": "Topic 11: Smart Bots & Helper Machines",
-    "background": "bg_u12.png",
-    "partImages": {
-      "2": [
-        "u12_p2_tasks.png",
-        "u12_p2_pronunciation.png"
-      ],
-      "3": [
-        "u12_p3_superlatives.png"
-      ],
-      "4": [
-        "u12_p4_agreement.png"
-      ],
-      "5": [
-        "u12_p5_robot_show.png",
-        "u12_p5_space_doctor.png"
-      ],
-      "6": [
-        "u12_p6_helper_robot.png"
-      ],
-      "7": [
-        "u12_p7_badge_star.png"
-      ]
-    },
-    "part1_getting_started": {
-      "maxScore": 10,
-      "teacherIntro": "Welcome to Topic 11: Smart Bots & Helper Machines! Listen to Khoa, Linh, and Mr. Alex touring the EngGo Tech Expo.",
-      "dialogue": [
-        {
-          "speaker": "Khoa",
-          "english": "Check out M9! It is the quickest household helper in this exhibition hall.",
-          "image": "u12_s1_robot_hall.png"
-        },
-        {
-          "speaker": "Mr. Alex",
-          "english": "M9 can wash dishes, iron uniforms, and guard the front gate after dark.",
-          "image": "u12_s2_home_robot.png"
-        },
-        {
-          "speaker": "Linh",
-          "english": "Amazing! It can also recognize emotions and quiz students on English vocabulary!",
-          "image": "u12_s3_study_robot.png"
-        }
-      ],
-      "keyWords": [
-        "guard",
-        "iron",
-        "feelings",
-        "useful",
-        "broken"
-      ],
-      "trueFalseQuestions": [
-        {
-          "question": "M9 can wash dishes, iron uniforms, and guard the front gate.",
-          "answer": true
-        },
-        {
-          "question": "Linh says M9 cannot quiz students on English vocabulary.",
-          "answer": false
-        }
-      ]
-    },
-    "part2_closer_look_1": {
-      "maxScore": 15,
-      "teacherIntro": "Let's learn action verbs for helper machines and falling intonation in statements.",
-      "vocabGroups": [
-        "home chores: wash the dishes, iron uniforms, make the bed, sort toys",
-        "care & safety: guard the gate, recognize feelings, pick fruit, water herbs",
-        "heavy work: lift steel crates, repair broken engines, build bridges, haul rocks",
-        "adjectives: useful, clever, speedy, strong"
-      ],
-      "pronunciationRule": "Câu trần thuật nêu thông tin thường hạ giọng nhẹ ở cuối câu (Smart bots can haul heavy crates.↘).",
-      "matchingQuiz": [
-        {
-          "question": "Warehouse machines are powerful enough to ___ heavy metal crates.",
-          "options": [
-            "lift",
-            "whisper",
-            "sleep"
-          ],
-          "answer": "lift"
-        },
-        {
-          "question": "An engineer uses precision tools to ___ a broken motor.",
-          "options": [
-            "repair",
-            "forget",
-            "water"
-          ],
-          "answer": "repair"
-        },
-        {
-          "question": "Night-watch bots ___ the school campus quietly after bedtime.",
-          "options": [
-            "guard",
-            "cook",
-            "draw"
-          ],
-          "answer": "guard"
-        }
-      ],
-      "pronunciationWords": [
-        "guard",
-        "repair",
-        "useful",
-        "strong"
-      ]
-    },
-    "part3_closer_look_2": {
-      "maxScore": 20,
-      "teacherIntro": "Today we practice superlative adjectives with short adjectives (the + adj-est).",
-      "grammarCards": [
-        "1. So sánh nhất với tính từ ngắn (1 âm tiết): S + be + the + adj-est (the tallest, the quickest, the strongest).",
-        "2. Quy tắc chính tả: Gấp đôi phụ âm cuối với từ 1 nguyên âm + 1 phụ âm (the biggest, the hottest); đổi 'y' -> 'iest' (the heaviest).",
-        "3. Ví dụ: Titan-X is the strongest helper bot at the tech expo."
-      ],
-      "verbQuiz": [
-        {
-          "question": "Titan-X is ___ (strong) machine in the entire tech expo.",
-          "options": [
-            "the strongest",
-            "stronger",
-            "strong"
-          ],
-          "answer": "the strongest",
-          "hint": "So sánh nhất trong cả triển lãm dùng 'the + adj-est' ('the strongest')."
-        },
-        {
-          "question": "Pocket-Bot weighs just 180 grams. It is ___ (light) design here.",
-          "options": [
-            "the lightest",
-            "lighter",
-            "lightest"
-          ],
-          "answer": "the lightest",
-          "hint": "So sánh nhất bắt buộc có mạo từ 'the' đứng trước ('the lightest')."
-        },
-        {
-          "question": "That iron container is ___ (heavy) load inside the factory.",
-          "options": [
-            "the heaviest",
-            "the heavyest",
-            "heavier"
-          ],
-          "answer": "the heaviest",
-          "hint": "Tính từ tận cùng bằng 'y' đổi thành 'iest' ('the heaviest')."
-        }
-      ],
-      "scrambleSentences": [
-        {
-          "words": [
-            "This",
-            "is",
-            "the",
-            "quickest",
-            "bot",
-            "here"
-          ],
-          "correct": "This is the quickest bot here"
-        },
-        {
-          "words": [
-            "Builder",
-            "bots",
-            "lift",
-            "the",
-            "heaviest",
-            "blocks"
-          ],
-          "correct": "Builder bots lift the heaviest blocks"
-        }
-      ]
-    },
-    "part4_communication": {
-      "maxScore": 10,
-      "teacherIntro": "Let's practice expressing agreement and disagreement politely when discussing technology!",
-      "usefulExpressions": [
-        "I agree with you. Study bots are super helpful for homework.",
-        "I don't agree. Machines cannot replace real human kindness.",
-        "That's a smart point about space exploration bots!"
-      ],
-      "aiChatQuestions": [
-        {
-          "teacherPrompt": "What chores can a household robot do for your family?",
-          "expectedKeywords": [
-            "clean",
-            "dishes",
-            "iron",
-            "water",
-            "cook",
-            "guard",
-            "help"
-          ]
-        },
-        {
-          "teacherPrompt": "Do you agree that helper bots will assist in every classroom?",
-          "expectedKeywords": [
-            "agree",
-            "don't",
-            "yes",
-            "no",
-            "help",
-            "students",
-            "teachers"
-          ]
-        }
-      ]
-    },
-    "part5_skills_1": {
-      "maxScore": 15,
-      "teacherIntro": "Read Khoa and Linh's tech report on four specialized robots at the EngGo Expo.",
-      "readingPassage": "Home bots prepare healthy meals and tidy bedrooms. Tutor bots help learners review science and English vocabulary after school. Builder bots construct tall bridges and shift heavy concrete slabs. Space bots fly to distant planets and assemble research labs where astronauts cannot breathe without suits.",
-      "readingQuiz": [
-        {
-          "question": "Which bots help learners review science and English after school?",
-          "options": [
-            "Tutor bots",
-            "Builder bots",
-            "Space bots"
-          ],
-          "answer": "Tutor bots"
-        },
-        {
-          "question": "What do builder bots construct?",
-          "options": [
-            "Tall bridges",
-            "Paper kites",
-            "Clay pots"
-          ],
-          "answer": "Tall bridges"
-        },
-        {
-          "question": "Where do space bots assemble research labs?",
-          "options": [
-            "On distant planets",
-            "Inside grocery stores",
-            "Under classroom chairs"
-          ],
-          "answer": "On distant planets"
-        }
-      ],
-      "speakingPrompt": "Describe your dream helper bot in 2 sentences (Example: My bot is the cleverest helper at home. It can organize my bookshelf and tell bedtime stories)."
-    },
-    "part6_skills_2": {
-      "maxScore": 20,
-      "teacherIntro": "Listen to Ben and Maya talking about the bots they wish to build, then write a paragraph about your own robot.",
-      "listeningScript": "Ben wants a strong farm bot to harvest sweet mangoes in his uncle's orchard. Maya prefers a compact care bot that checks temperatures and reminds her grandparents to sip warm herbal tea on schedule.",
-      "listeningQuiz": [
-        {
-          "question": "What fruit will Ben's farm bot harvest?",
-          "options": [
-            "Sweet mangoes",
-            "Green coconuts",
-            "Sour lemons"
-          ],
-          "answer": "Sweet mangoes"
-        },
-        {
-          "question": "Where will Ben's farm bot work?",
-          "options": [
-            "His uncle's orchard",
-            "A subway station",
-            "A swimming pool"
-          ],
-          "answer": "His uncle's orchard"
-        },
-        {
-          "question": "What does Maya's care bot remind her grandparents to drink?",
-          "options": [
-            "Warm herbal tea",
-            "Iced cola",
-            "Cold milk"
-          ],
-          "answer": "Warm herbal tea"
-        }
-      ],
-      "writingGuide": {
-        "prompt": "Write 35-55 words about a helper robot you want to design (its name, type, what it can and cannot do).",
-        "requiredKeywords": [
-          "robot",
-          "can",
-          "the",
-          "help"
+    ,
+    {
+      "lessonNumber": 12,
+      "title": "Topic 12: Future Dream Homes",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": [
+          "u10_smart_tv.png",
+          "u10_dishwasher.png",
+          "u10_wireless_tv.png",
+          "u10_hi_tech_fridge.png",
+          "u10_washing_machine.png",
+          "u10_electric_cooker.png"
         ],
-        "minWords": 35
-      }
-    },
-    "part7_looking_back": {
-      "maxScore": 10,
-      "projectTitle": "EngGo Future Helper Bot Blueprint",
-      "projectTask": "Sketch a helpful robot for your home or school and label 3 special tasks it can perform.",
-      "teacherIntro": "Final check for Topic 11! Answer 5 quick questions to earn your Topic 11 Star Badge.",
-      "finalQuiz": [
-        {
-          "question": "Which verb means fixing a damaged machine so it works again?",
-          "options": [
-            "Repair",
-            "Whisper",
-            "Water"
-          ],
-          "answer": "Repair"
-        },
-        {
-          "question": "Choose the correct superlative: M9 is ___ (fast) cleaning bot in the hall.",
-          "options": [
-            "the fastest",
-            "faster",
-            "fastest"
-          ],
-          "answer": "the fastest"
-        },
-        {
-          "question": "Choose the correct superlative: This steel box is ___ (heavy) load in the lab.",
-          "options": [
-            "the heaviest",
-            "the heavyest",
-            "heavier"
-          ],
-          "answer": "the heaviest"
-        },
-        {
-          "question": "Which type of robot helps astronauts build labs on other planets?",
-          "options": [
-            "Space robots",
-            "Kitchen robots",
-            "Garden robots"
-          ],
-          "answer": "Space robots"
-        },
-        {
-          "question": "How do you politely disagree in a class discussion?",
-          "options": [
-            "I don't agree. Humans still need warm care.",
-            "You are totally wrong!",
-            "Stop talking right now."
-          ],
-          "answer": "I don't agree. Humans still need warm care."
-        }
-      ]
-    }
-  },
-  {
-    "lessonNumber": 12,
-    "title": "Topic 12: Future Dream Homes",
-    "background": "bg_u10.png",
-    "partImages": {
-      "2": [
-        "u10_p2_appliances.png",
-        "u10_p2_pronunciation.png"
-      ],
-      "3": [
-        "u10_p3_future_robot.png"
-      ],
-      "4": [
-        "u10_p4_survey.png"
-      ],
-      "5": [
-        "u10_p5_island_house.png",
-        "u10_p5_solar.png"
-      ],
-      "6": [
-        "u10_p6_ocean_view.png"
-      ],
-      "7": [
-        "u10_p7_badge_star.png"
-      ]
-    },
-    "part1_getting_started": {
-      "maxScore": 10,
-      "teacherIntro": "Welcome to Topic 12: Future Dream Homes! Listen to Linh and Khoa talking about a futuristic UFO-shaped house.",
-      "dialogue": [
-        {
-          "speaker": "Linh",
-          "english": "What are you sketching, Khoa? That roof looks like a shiny spaceship!",
-          "image": "u10_s1_ufo_drawing.png"
-        },
-        {
-          "speaker": "Khoa",
-          "english": "It is my future UFO house in the misty mountains powered by solar energy.",
-          "image": "u10_s2_mountain_ufo.png"
-        },
-        {
-          "speaker": "Linh",
-          "english": "Awesome! Will your home have a smart TV and a robot to water the balcony flowers?",
-          "image": "u10_s3_smart_home.png"
-        }
-      ],
-      "keyWords": [
-        "UFO",
-        "solar energy",
-        "appliance",
-        "smart TV",
-        "robot"
-      ],
-      "trueFalseQuestions": [
-        {
-          "question": "Khoa is sketching a UFO-shaped house in the mountains.",
-          "answer": true
-        },
-        {
-          "question": "Linh asks about a robot to drive a subway train.",
-          "answer": false
-        }
-      ]
-    },
-    "part2_closer_look_1": {
-      "maxScore": 15,
-      "teacherIntro": "Let's learn smart home appliances and stress patterns in two-syllable nouns.",
-      "vocabGroups": [
-        "kitchen machines: electric rice cooker, dishwasher, wireless fridge, smoothie blender",
-        "cleaning helpers: robot vacuum, washing machine, steam iron, clothes dryer",
-        "smart devices: smart TV, smart alarm clock, voice lamp, wireless computer",
-        "dream locations: on the ocean, above the clouds, on the Moon, underground"
-      ],
-      "pronunciationRule": "Hầu hết danh từ 2 âm tiết có trọng âm rơi vào âm tiết thứ nhất (RO-bot, PIC-ture, KITCH-en, DOC-tor).",
-      "matchingQuiz": [
-        {
-          "question": "A ___ washes and dries our school uniforms automatically.",
-          "options": [
-            "washing machine",
-            "helicopter",
-            "compass"
-          ],
-          "answer": "washing machine"
-        },
-        {
-          "question": "We send messages and attend online classes on a wireless ___.",
-          "options": [
-            "computer",
-            "cooker",
-            "pillow"
-          ],
-          "answer": "computer"
-        },
-        {
-          "question": "A ___ wakes Linh up with gentle music and the morning weather forecast.",
-          "options": [
-            "smart clock",
-            "frying pan",
-            "racket"
-          ],
-          "answer": "smart clock"
-        }
-      ],
-      "pronunciationWords": [
-        "robot",
-        "picture",
-        "kitchen",
-        "doctor"
-      ]
-    },
-    "part3_closer_look_2": {
-      "maxScore": 20,
-      "teacherIntro": "Today we practice 'will / won't' for future predictions and 'might / might not' for possibilities.",
-      "grammarCards": [
-        "1. Tương lai đơn với will / won't: S + will ('ll) / won't + V nguyên mẫu (dự đoán tương lai).",
-        "2. Khả năng xảy ra với might / might not: S + might / might not + V nguyên mẫu (có thể / có lẽ không).",
-        "3. Ví dụ: Smart bots will sweep the floor. Families might live in floating ocean houses."
-      ],
-      "verbQuiz": [
-        {
-          "question": "By 2050, smart kitchen bots ___ (help) families cook healthy dinners.",
-          "options": [
-            "will help",
-            "helped",
-            "helping"
-          ],
-          "answer": "will help",
-          "hint": "Mốc thời gian tương lai 'By 2050' dùng 'will + V nguyên mẫu'."
-        },
-        {
-          "question": "I am not certain yet, so our class ___ visit a space station one day.",
-          "options": [
-            "might",
-            "didn't",
-            "mustn't"
-          ],
-          "answer": "might",
-          "hint": "Cụm 'not certain yet' diễn tả khả năng chưa chắc chắn nên dùng 'might'."
-        },
-        {
-          "question": "Solar-powered homes ___ waste electricity because rooftop panels collect sunlight.",
-          "options": [
-            "won't",
-            "will",
-            "did"
-          ],
-          "answer": "won't",
-          "hint": "Dùng năng lượng mặt trời nên nhà sẽ không lãng phí điện ('won't')."
-        }
-      ],
-      "scrambleSentences": [
-        {
-          "words": [
-            "Robots",
-            "will",
-            "water",
-            "our",
-            "rooftop",
-            "flowers"
-          ],
-          "correct": "Robots will water our rooftop flowers"
-        },
-        {
-          "words": [
-            "We",
-            "might",
-            "live",
-            "near",
-            "the",
-            "ocean"
-          ],
-          "correct": "We might live near the ocean"
-        }
-      ]
-    },
-    "part4_communication": {
-      "maxScore": 10,
-      "teacherIntro": "Let's practice expressing excitement and surprise when hearing creative ideas about future homes!",
-      "usefulExpressions": [
-        "Will your future house float smoothly above the clouds?",
-        "Whoa, that's incredible! I'd love to spend a weekend there.",
-        "It might even grow fresh strawberries on a glass sky-garden!"
-      ],
-      "aiChatQuestions": [
-        {
-          "teacherPrompt": "Where will your future dream house be located?",
-          "expectedKeywords": [
-            "will",
-            "mountain",
-            "ocean",
-            "sky",
-            "island",
-            "moon",
-            "city"
-          ]
-        },
-        {
-          "teacherPrompt": "What smart appliances will help you inside your future home?",
-          "expectedKeywords": [
-            "robot",
-            "smart",
-            "tv",
-            "fridge",
-            "cooker",
-            "solar",
-            "help"
-          ]
-        }
-      ]
-    },
-    "part5_skills_1": {
-      "maxScore": 15,
-      "teacherIntro": "Read Linh and Khoa's design article about an eco-friendly dream house on a peaceful sunny island.",
-      "readingPassage": "Our future dream villa will sit on a quiet green island surrounded by clear blue waves and tall palm trees. Clean solar panels across the roof will power every smart appliance inside. A cheerful helper bot will sweep the wooden floors, feed our puppy, and send reminders to our tablets.",
-      "readingQuiz": [
-        {
-          "question": "Where will the future dream villa be built?",
-          "options": [
-            "On a quiet green island",
-            "Inside a noisy subway",
-            "Under a highway bridge"
-          ],
-          "answer": "On a quiet green island"
-        },
-        {
-          "question": "What will power every smart appliance inside the villa?",
-          "options": [
-            "Clean solar panels",
-            "Paper lanterns",
-            "Wooden campfires"
-          ],
-          "answer": "Clean solar panels"
-        },
-        {
-          "question": "Which pet will the cheerful helper bot feed?",
-          "options": [
-            "Our puppy",
-            "Our parrot",
-            "Our goldfish"
-          ],
-          "answer": "Our puppy"
-        }
-      ],
-      "speakingPrompt": "Describe your dream house in 2 sentences (Example: My future house will be by the ocean. It might have a solar garden on the roof)."
-    },
-    "part6_skills_2": {
-      "maxScore": 20,
-      "teacherIntro": "Listen to Maya and Ben sharing their dream house plans, then write a short paragraph about yours.",
-      "listeningScript": "Maya hopes to live in a bright seaside villa with wide glass walls so she can spot playful dolphins every morning. Ben prefers a cozy timber cottage in the green hills with solar power and a quiet astronomy deck.",
-      "listeningQuiz": [
-        {
-          "question": "What sea animals does Maya hope to spot every morning?",
-          "options": [
-            "Playful dolphins",
-            "Giant sharks",
-            "Red crabs"
-          ],
-          "answer": "Playful dolphins"
-        },
-        {
-          "question": "Where does Ben want his cozy timber cottage?",
-          "options": [
-            "In the green hills",
-            "In a dry desert",
-            "Beside an airport"
-          ],
-          "answer": "In the green hills"
-        },
-        {
-          "question": "What special space will Ben's cottage have?",
-          "options": [
-            "A quiet astronomy deck",
-            "A bowling alley",
-            "A truck garage"
-          ],
-          "answer": "A quiet astronomy deck"
-        }
-      ],
-      "writingGuide": {
-        "prompt": "Write 35-55 words about your future dream house (type, location, special rooms, and smart appliances).",
-        "requiredKeywords": [
-          "house",
-          "will",
-          "might",
-          "robot"
+        "3": [
+          "u10_solar_house.png",
+          "u10_sky_house.png"
         ],
-        "minWords": 35
-      }
-    },
-    "part7_looking_back": {
-      "maxScore": 10,
-      "projectTitle": "EngGo Future Dream Home Blueprint",
-      "projectTask": "Draw your future dream home and label 3 smart appliances or clean energy features inside it.",
-      "teacherIntro": "Final check for Topic 12! Answer 5 quick questions to earn your Topic 12 Star Badge.",
-      "finalQuiz": [
-        {
-          "question": "Which smart appliance washes and dries clothes automatically?",
-          "options": [
-            "Washing machine",
-            "Electric kettle",
-            "Voice lamp"
-          ],
-          "answer": "Washing machine"
-        },
-        {
-          "question": "Which two-syllable noun has stress on the FIRST syllable?",
-          "options": [
-            "RO-bot",
-            "ma-CHINE",
-            "ho-TEL"
-          ],
-          "answer": "RO-bot"
-        },
-        {
-          "question": "Complete the prediction: Solar houses ___ waste grid electricity.",
-          "options": [
-            "won't",
-            "didn't",
-            "aren't"
-          ],
-          "answer": "won't"
-        },
-        {
-          "question": "Which modal verb expresses a future possibility that is NOT 100% certain?",
-          "options": [
-            "might",
-            "did",
-            "was"
-          ],
-          "answer": "might"
-        },
-        {
-          "question": "What energy source collects sunlight from rooftop panels?",
-          "options": [
-            "Solar energy",
-            "Coal smoke",
-            "Wind chimes"
-          ],
-          "answer": "Solar energy"
-        }
-      ]
-    }
-  },
-  {
-    "lessonNumber": 13,
-    "title": "Topic 13: Grand Level 6 Review",
-    "background": "bg_u10.png",
-    "partImages": {
-      "2": [
-        "u11_p2_3rs.png",
-        "u12_p2_pronunciation.png"
-      ],
-      "3": [
-        "u11_p3_first_conditional.png"
-      ],
-      "4": [
-        "u12_p4_agreement.png"
-      ],
-      "5": [
-        "u10_p5_island_house.png",
-        "u11_p5_swap_day.png"
-      ],
-      "6": [
-        "u12_p6_helper_robot.png"
-      ],
-      "7": [
-        "u12_p7_badge_star.png"
-      ]
-    },
-    "part1_getting_started": {
-      "maxScore": 10,
-      "teacherIntro": "Welcome to Topic 13: Grand Level 6 Review! Join Mr. Alex, Linh, Khoa, Maya, and Ben for the Level 6 Graduation Showcase.",
-      "dialogue": [
-        {
-          "speaker": "Mr. Alex",
-          "english": "Congratulations, team! You have completed all twelve Level 6 topics from campus friends to future homes.",
-          "image": "u12_s1_robot_hall.png"
-        },
-        {
-          "speaker": "Linh",
-          "english": "My favorite part was designing eco-friendly campuses and learning how smart bots help families.",
-          "image": "u11_s3_cycle_green.png"
-        },
-        {
-          "speaker": "Khoa",
-          "english": "Let's pass this final Level 6 challenge together and earn our Grand Graduation Badge!",
-          "image": "u10_s3_smart_home.png"
-        }
-      ],
-      "keyWords": [
-        "reusable",
-        "recycle",
-        "appliance",
-        "solar energy",
-        "superlative"
-      ],
-      "trueFalseQuestions": [
-        {
-          "question": "The EngGo team has completed all twelve Level 6 topics before this review.",
-          "answer": true
-        },
-        {
-          "question": "Khoa says they have already finished Level 7 and Level 8.",
-          "answer": false
-        }
-      ]
-    },
-    "part2_closer_look_1": {
-      "maxScore": 15,
-      "teacherIntro": "Let's review key Level 6 vocabulary across green living, helper bots, sports, and future homes.",
-      "vocabGroups": [
-        "green actions: reduce waste, reuse jars, recycle cans, plant saplings",
-        "smart home tech: solar panels, wireless fridge, smart clock, robot vacuum",
-        "helper bot skills: repair engines, guard gates, lift crates, iron clothes",
-        "travel & sports: postcard, stadium, champion, landmark"
-      ],
-      "pronunciationRule": "Ôn tập trọng âm danh từ 2 âm tiết (RO-bot, PIC-ture), nhịp điệu câu nhấn từ chính và hạ giọng cuối câu trần thuật (↘).",
-      "matchingQuiz": [
-        {
-          "question": "Turning empty aluminum cans into new metal items is called ___.",
-          "options": [
-            "recycling",
-            "polluting",
-            "forgetting"
-          ],
-          "answer": "recycling"
-        },
-        {
-          "question": "A security machine that watches the school gate at night can ___ the campus.",
-          "options": [
-            "guard",
-            "whisper",
-            "cook"
-          ],
-          "answer": "guard"
-        },
-        {
-          "question": "Rooftop ___ collect bright sunlight to power eco-friendly homes.",
-          "options": [
-            "solar panels",
-            "paper kites",
-            "frying pans"
-          ],
-          "answer": "solar panels"
-        }
-      ],
-      "pronunciationWords": [
-        "recycle",
-        "robot",
-        "repair",
-        "picture"
-      ]
-    },
-    "part3_closer_look_2": {
-      "maxScore": 20,
-      "teacherIntro": "Let's review core Level 6 grammar: First Conditional, Will/Might, Superlatives, and Past Simple.",
-      "grammarCards": [
-        "1. Câu điều kiện loại 1: If + S + V(s/es), S + will / won't + V nguyên mẫu.",
-        "2. Tương lai & khả năng: 'will / won't' (dự đoán tương lai) và 'might / might not' (khả năng chưa chắc chắn).",
-        "3. So sánh nhất tính từ ngắn: S + be + the + adj-est (the fastest, the heaviest)."
-      ],
-      "verbQuiz": [
-        {
-          "question": "If Maya ___ (bring) her reusable flask, she will reduce plastic bottles.",
-          "options": [
-            "brings",
-            "brought",
-            "will bring"
-          ],
-          "answer": "brings",
-          "hint": "Mệnh đề 'If' ở câu điều kiện loại 1 chia hiện tại đơn ('brings')."
-        },
-        {
-          "question": "M9 is ___ (quick) cleaning bot in the entire EngGo Tech Expo.",
-          "options": [
-            "the quickest",
-            "quicker",
-            "quickest"
-          ],
-          "answer": "the quickest",
-          "hint": "So sánh nhất với tính từ ngắn dùng 'the + adj-est' ('the quickest')."
-        },
-        {
-          "question": "Yesterday, Ben and Khoa ___ (visit) the city museum and wrote postcards.",
-          "options": [
-            "visited",
-            "will visit",
-            "visiting"
-          ],
-          "answer": "visited",
-          "hint": "Trạng từ quá khứ 'Yesterday' chia động từ quá khứ đơn ('visited')."
-        }
-      ],
-      "scrambleSentences": [
-        {
-          "words": [
-            "If",
-            "we",
-            "plant",
-            "trees",
-            "parks",
-            "will",
-            "shine"
-          ],
-          "correct": "If we plant trees parks will shine"
-        },
-        {
-          "words": [
-            "This",
-            "is",
-            "the",
-            "strongest",
-            "robot",
-            "at",
-            "school"
-          ],
-          "correct": "This is the strongest robot at school"
-        }
-      ]
-    },
-    "part4_communication": {
-      "maxScore": 10,
-      "teacherIntro": "Let's review key Level 6 communication skills: giving eco-warnings, showing surprise, and agreeing politely!",
-      "usefulExpressions": [
-        "Don't leave the classroom lights on! If we switch them off, we will save energy.",
-        "Will your future house float above the clouds? That's awesome!",
-        "I agree with you. Smart helper bots are great, though human care comes first."
-      ],
-      "aiChatQuestions": [
-        {
-          "teacherPrompt": "What is one green habit you practice every day at school or home?",
-          "expectedKeywords": [
-            "reuse",
-            "recycle",
-            "reduce",
-            "bottle",
-            "bag",
-            "lights",
-            "trees",
-            "water"
-          ]
-        },
-        {
-          "teacherPrompt": "What will your dream future home or helper robot look like?",
-          "expectedKeywords": [
-            "will",
-            "might",
-            "robot",
-            "solar",
-            "smart",
-            "house",
-            "help"
-          ]
-        }
-      ]
-    },
-    "part5_skills_1": {
-      "maxScore": 15,
-      "teacherIntro": "Read the EngGo Year-End Showcase summary written by Linh, Khoa, Maya, and Ben.",
-      "readingPassage": "This year, our EngGo team explored amazing cities, practiced sports, and launched a 3Rs Green Club on campus. If students keep recycling cans and planting young saplings, our schoolyard will stay fresh all year. In the future, solar-powered homes and clever helper bots might also make daily life cleaner and easier for every family.",
-      "readingQuiz": [
-        {
-          "question": "What club did the EngGo team launch on campus this year?",
-          "options": [
-            "A 3Rs Green Club",
-            "A Chess Club",
-            "A Cooking Club"
-          ],
-          "answer": "A 3Rs Green Club"
-        },
-        {
-          "question": "What will happen if students keep recycling cans and planting saplings?",
-          "options": [
-            "The schoolyard will stay fresh",
-            "The library will close",
-            "The weather will snow"
-          ],
-          "answer": "The schoolyard will stay fresh"
-        },
-        {
-          "question": "What might make daily life cleaner and easier in the future?",
-          "options": [
-            "Solar-powered homes and helper bots",
-            "Paper airplanes",
-            "Heavy stone walls"
-          ],
-          "answer": "Solar-powered homes and helper bots"
-        }
-      ],
-      "speakingPrompt": "Summarize your favorite Level 6 topic in 2 sentences (Example: My favorite topic is Eco-Campus & Green Habits. If we reuse bottles, we will protect the Earth)."
-    },
-    "part6_skills_2": {
-      "maxScore": 20,
-      "teacherIntro": "Listen to Mr. Alex wrapping up Level 6, then write a short reflection on your English journey.",
-      "listeningScript": "From making new friends on campus to designing solar dream homes and helper bots, you have mastered twelve exciting topics in Level 6. Keep practicing your speaking and writing every week, and get ready for brand-new adventures in Level 7!",
-      "listeningQuiz": [
-        {
-          "question": "How many topics have students mastered before the Level 6 review?",
-          "options": [
-            "Twelve topics",
-            "Five topics",
-            "Twenty topics"
-          ],
-          "answer": "Twelve topics"
-        },
-        {
-          "question": "What two skills does Mr. Alex remind students to keep practicing every week?",
-          "options": [
-            "Speaking and writing",
-            "Swimming and painting",
-            "Cooking and singing"
-          ],
-          "answer": "Speaking and writing"
-        },
-        {
-          "question": "Which level comes right after Level 6?",
-          "options": [
-            "Level 7",
-            "Level 3",
-            "Level 1"
-          ],
-          "answer": "Level 7"
-        }
-      ],
-      "writingGuide": {
-        "prompt": "Write 35-55 words about what you learned in Level 6 and your goal for Level 7 (use 'If', 'will', and 'the + adj-est').",
-        "requiredKeywords": [
-          "Level 6",
-          "If",
-          "will",
-          "the"
+        "4": [
+          "u10_island_villa.png",
+          "u10_smart_home.png"
         ],
-        "minWords": 35
-      }
-    },
-    "part7_looking_back": {
-      "maxScore": 10,
-      "projectTitle": "EngGo Level 6 Portfolio & Capstone Card",
-      "projectTask": "Create a summary card highlighting 1 green habit, 1 helper bot feature, and 1 dream home idea you learned in Level 6.",
-      "teacherIntro": "Grand Finale for Level 6! Answer 5 cumulative questions to unlock your Grand Level 6 Graduation Badge.",
-      "finalQuiz": [
-        {
-          "question": "Complete the First Conditional: If Ben ___ empty glass jars, he will cut plastic waste.",
-          "options": [
-            "reuses",
-            "reused",
-            "will reuse"
-          ],
-          "answer": "reuses"
-        },
-        {
-          "question": "Choose the correct superlative: Titan-X is ___ (strong) helper bot at the tech expo.",
-          "options": [
-            "the strongest",
-            "stronger",
-            "strongest"
-          ],
-          "answer": "the strongest"
-        },
-        {
-          "question": "Choose the correct future modal: I'm not sure yet, so we ___ visit the Moon one day.",
-          "options": [
-            "might",
-            "did",
-            "was"
-          ],
-          "answer": "might"
-        },
-        {
-          "question": "Choose the correct article: Everyone should protect ___ Earth.",
-          "options": [
-            "the",
-            "a",
-            "an"
-          ],
-          "answer": "the"
-        },
-        {
-          "question": "Which energy source powers eco-friendly homes using sunlight?",
-          "options": [
-            "Solar energy",
-            "Coal smoke",
-            "Paper fuel"
-          ],
-          "answer": "Solar energy"
+        "5": [
+          "u10_ocean_house.png",
+          "u10_roof_garden.png"
+        ],
+        "6": [
+          "u10_future_city.png",
+          "u10_dream_sketch.png"
+        ],
+        "7": [
+          "u10_eco_villa.png",
+          "u10_home_model.png"
+        ]
+      },
+      "part1_getting_started": {
+        "title": "Part 1: Getting Started",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "What are you drawing in your sketchbook, Khoa?",
+            "image": "u10_dream_sketch.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "It's my future dream home! It will float near a peaceful green island.",
+            "image": "u10_island_villa.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "That looks amazing! Will it have solar panels on the roof?",
+            "image": "u10_solar_house.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Yes! Solar energy will power my hi-tech fridge, smart TV, and automatic dishwasher.",
+            "image": "u10_hi_tech_fridge.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Cool! My dream apartment will be on top of a tall skyscraper with a big roof garden.",
+            "image": "u10_sky_house.png"
+          }
+        ],
+        "comprehension": [
+          {
+            "question": "Where will Khoa's future dream home be located?",
+            "options": [
+              "Inside a deep cave",
+              "Near a peaceful green island",
+              "Under a busy highway"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "What will power the appliances in Khoa's dream home?",
+            "options": [
+              "Solar energy",
+              "Coal power",
+              "Diesel generators"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "title": "Part 2: A Closer Look 1",
+        "vocabulary": [
+          {
+            "word": "smart TV",
+            "ipa": "/smɑːt ˌtiː ˈviː/",
+            "example": "Linh watches English science shows on her voice-controlled smart TV.",
+            "image": "u10_smart_tv.png"
+          },
+          {
+            "word": "dishwasher",
+            "ipa": "/ˈdɪʃwɒʃə/",
+            "example": "A modern dishwasher cleans all our plates and bowls in twenty minutes.",
+            "image": "u10_dishwasher.png"
+          },
+          {
+            "word": "wireless TV",
+            "ipa": "/ˈwaɪələs ˌtiː ˈviː/",
+            "example": "You can hang a thin wireless TV on any wall without messy cables.",
+            "image": "u10_wireless_tv.png"
+          },
+          {
+            "word": "hi-tech fridge",
+            "ipa": "/ˌhaɪ ˈtek frɪdʒ/",
+            "example": "Khoa's hi-tech fridge sends a message when we run out of fresh milk.",
+            "image": "u10_hi_tech_fridge.png"
+          },
+          {
+            "word": "washing machine",
+            "ipa": "/ˈwɒʃɪŋ məˌʃiːn/",
+            "example": "Our smart washing machine saves water while cleaning muddy sports clothes.",
+            "image": "u10_washing_machine.png"
+          },
+          {
+            "word": "electric cooker",
+            "ipa": "/ɪˈlektrɪk ˈkʊkə/",
+            "example": "Ben uses an electric cooker to prepare warm soup safely.",
+            "image": "u10_electric_cooker.png"
+          }
+        ],
+        "pronunciation": {
+          "focus": "Two-syllable word stress",
+          "pairs": [
+            {
+              "word1": "RO-bot",
+              "word2": "KITCH-en",
+              "example": "A helper RO-bot works inside our modern KITCH-en."
+            },
+            {
+              "word1": "SO-lar",
+              "word2": "IS-land",
+              "example": "Khoa built a SO-lar house on a sunny IS-land."
+            }
+          ]
         }
-      ]
+      },
+      "part3_closer_look_2": {
+        "title": "Part 3: A Closer Look 2",
+        "grammarTopic": "Future Simple (will) & Might for Possibility",
+        "rules": [
+          "Use 'will + base verb' to talk about things we are sure about in future homes (e.g., Solar panels will give clean power to Linh's apartment).",
+          "Use 'might + base verb' to talk about future possibilities we are not 100% sure about (e.g., Khoa's house might have a flying car garage)."
+        ],
+        "exercises": [
+          {
+            "question": "In the year 2050, smart appliances ______ help people save lots of housework time.",
+            "options": [
+              "will",
+              "did",
+              "are"
+            ],
+            "answerIndex": 0,
+            "image": "u10_solar_house.png"
+          },
+          {
+            "question": "We aren't sure yet, so our future villa ______ be under the ocean.",
+            "options": [
+              "was",
+              "might",
+              "has"
+            ],
+            "answerIndex": 1,
+            "image": "u10_sky_house.png"
+          },
+          {
+            "question": "Linh ______ use a wireless TV to watch movies on her bedroom wall.",
+            "options": [
+              "will",
+              "willing",
+              "wills"
+            ],
+            "answerIndex": 0,
+            "image": "u10_solar_house.png"
+          }
+        ]
+      },
+      "part4_communication": {
+        "title": "Part 4: Communication",
+        "everydayEnglish": "Expressing surprise and excitement about future ideas",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Look at Khoa's model! His future kitchen has a fridge that orders groceries automatically.",
+            "image": "u10_smart_home.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "No way! That sounds super convenient for busy families.",
+            "image": "u10_smart_home.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "And my dream home will have glass walls that change color when the sun is too bright!",
+            "image": "u10_island_villa.png"
+          }
+        ],
+        "quiz": [
+          {
+            "question": "Which expression shows positive surprise when hearing a cool idea?",
+            "options": [
+              "No way! That sounds super convenient!",
+              "I'm so bored right now.",
+              "Please close the door."
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "title": "Part 5: Skills 1",
+        "reading": {
+          "passageTitle": "Living in an Eco-Smart Ocean Villa",
+          "text": "Imagine waking up to the gentle sound of blue waves outside your bedroom window. In the future, eco-smart ocean villas will float safely on calm water using clean energy from the sun and wind. Inside, a central computer will control room temperature, lights, and water recycling, while a lush roof garden grows fresh vegetables all year round.",
+          "image": "u10_ocean_house.png",
+          "questions": [
+            {
+              "question": "Where will eco-smart ocean villas get their clean energy from?",
+              "options": [
+                "Oil and gas",
+                "The sun and wind",
+                "Wood fires"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "What grows on the roof garden of the ocean villa?",
+              "options": [
+                "Fresh vegetables",
+                "Tall pine trees",
+                "Desert cacti"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        },
+        "speaking": {
+          "prompt": "Describe your dream house in the future, including its location and smart appliances.",
+          "sampleAnswer": "My dream house will be near a quiet forest by the mountains. It will have solar windows, a helper robot in the kitchen, and a wireless TV in the living room.",
+          "image": "u10_roof_garden.png"
+        }
+      },
+      "part6_skills_2": {
+        "title": "Part 6: Skills 2",
+        "listening": {
+          "audioScript": "Hello everyone, I am Khoa. In the year 2045, I think most homes will be smart eco-houses. My dream home will sit on a sunny hill surrounded by fruit trees. Inside, a smart dishwasher and a solar washing machine will save clean water, while a wireless TV screen on the living room wall will connect me with friends around the world.",
+          "image": "u10_future_city.png",
+          "questions": [
+            {
+              "question": "Where will Khoa's dream home sit in the year 2045?",
+              "options": [
+                "Under the ocean",
+                "On a sunny hill surrounded by fruit trees",
+                "In a busy underground tunnel"
+              ],
+              "answerIndex": 1
+            },
+            {
+              "question": "Which appliances will help save clean water in Khoa's dream home?",
+              "options": [
+                "A smart dishwasher and a solar washing machine",
+                "An electric cooker and a smart TV",
+                "A hi-tech fridge and a fan"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        },
+        "writing": {
+          "prompt": "Write a short paragraph (about 35–45 words) describing your future dream house and what appliances it will have.",
+          "minWords": 35,
+          "sampleAnswer": "My future dream house will be a cozy solar villa near the beach. It will have a big roof garden full of flowers and fresh vegetables. Inside, a hi-tech fridge, a smart electric cooker, and a helper robot will make life easy and fun.",
+          "image": "u10_dream_sketch.png"
+        }
+      },
+      "part7_looking_back": {
+        "title": "Part 7: Looking Back & Project",
+        "finalQuiz": [
+          {
+            "question": "Choose the correct appliance: A ______ keeps food fresh and alerts you when milk runs low.",
+            "options": [
+              "washing machine",
+              "hi-tech fridge",
+              "wireless TV"
+            ],
+            "answerIndex": 1,
+            "image": "u10_eco_villa.png"
+          },
+          {
+            "question": "Complete the sentence: In the future, solar panels ______ provide clean electricity for our homes.",
+            "options": [
+              "will",
+              "was",
+              "did"
+            ],
+            "answerIndex": 0,
+            "image": "u10_home_model.png"
+          },
+          {
+            "question": "Choose the right word for future possibility: Linh isn't sure yet, so she ______ build a house by the lake.",
+            "options": [
+              "might",
+              "is",
+              "went"
+            ],
+            "answerIndex": 0,
+            "image": "u10_eco_villa.png"
+          }
+        ],
+        "project": {
+          "projectTitle": "Our Future Eco-Home Model",
+          "projectTask": "Work with Linh and Khoa to sketch a floor plan of a green smart home for 2050, labeling at least four energy-saving appliances and explaining how they work.",
+          "image": "u10_home_model.png"
+        }
+      }
     }
-  }
-]
+
+    ,
+    {
+      "lessonNumber": 13,
+      "title": "Topic 13: Grand Level 6 Review",
+      "background": "bg_u1.png",
+      "partImages": {
+        "2": [
+          "u8_champion.png",
+          "u11_recycle.png",
+          "u12_helper_robot.png",
+          "u10_solar_house.png",
+          "u9_landmark.png",
+          "u1_school_bag.png"
+        ],
+        "3": [
+          "u8_stadium.png",
+          "u11_plant_tree.png"
+        ],
+        "4": [
+          "u12_robot_show.png",
+          "u10_smart_home.png"
+        ],
+        "5": [
+          "u11_green_tip.png",
+          "u10_ocean_house.png"
+        ],
+        "6": [
+          "u8_marathon.png",
+          "u12_design_bot.png"
+        ],
+        "7": [
+          "u8_trophy.png",
+          "u11_earth_care.png"
+        ]
+      },
+      "part1_getting_started": {
+        "title": "Part 1: Getting Started",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Congratulations, class! Today we are celebrating our Grand Level 6 Review.",
+            "image": "u8_trophy.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "We learned so many exciting topics this year, from world cities to sports champions!",
+            "image": "u9_landmark.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "My favorite part was our Eco-Campus campaign where we planted trees and recycled plastic.",
+            "image": "u11_recycle.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "And I loved building smart helper robots and sketching solar dream homes for 2050!",
+            "image": "u12_helper_robot.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Let's test our memory together and earn our Level 6 Champion Badge!",
+            "image": "u8_champion.png"
+          }
+        ],
+        "comprehension": [
+          {
+            "question": "What are Mr. Alex and the students celebrating today?",
+            "options": [
+              "The first day of Level 1",
+              "The Grand Level 6 Review",
+              "A summer beach holiday"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "Which activities did Khoa enjoy during Level 6?",
+            "options": [
+              "Building helper robots and sketching solar dream homes",
+              "Cooking traditional cakes and painting portraits",
+              "Playing chess and collecting stamps"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "title": "Part 2: A Closer Look 1",
+        "vocabulary": [
+          {
+            "word": "champion",
+            "ipa": "/ˈtʃæmpiən/",
+            "example": "Ben trained every morning to become a junior swimming champion.",
+            "image": "u8_champion.png"
+          },
+          {
+            "word": "recycle",
+            "ipa": "/ˌriːˈsaɪkl/",
+            "example": "Maya reminds everyone to recycle paper, cans, and glass bottles.",
+            "image": "u11_recycle.png"
+          },
+          {
+            "word": "helper robot",
+            "ipa": "/ˈhelpə ˈrəʊbɒt/",
+            "example": "Khoa's helper robot can water plants and carry heavy school books.",
+            "image": "u12_helper_robot.png"
+          },
+          {
+            "word": "solar energy",
+            "ipa": "/ˈsəʊlə ˈenədʒi/",
+            "example": "Future eco-houses will use clean solar energy from rooftop panels.",
+            "image": "u10_solar_house.png"
+          },
+          {
+            "word": "landmark",
+            "ipa": "/ˈlændmɑːk/",
+            "example": "Linh sent a postcard showing a famous landmark from her trip.",
+            "image": "u9_landmark.png"
+          },
+          {
+            "word": "reusable",
+            "ipa": "/ˌriːˈjuːzəbl/",
+            "example": "Bringing a reusable bottle helps keep our school campus green.",
+            "image": "u1_school_bag.png"
+          }
+        ],
+        "pronunciation": {
+          "focus": "Level 6 Sound & Stress Recap",
+          "pairs": [
+            {
+              "word1": "chess / match",
+              "word2": "REDUCE / REUSE",
+              "example": "After the football MATCH, we REDUCE waste and REUSE bottles."
+            },
+            {
+              "word1": "RO-bot / SO-lar",
+              "word2": "IS-land / KITCH-en",
+              "example": "A SO-lar RO-bot helps in our IS-land KITCH-en."
+            }
+          ]
+        }
+      },
+
+      "part3_closer_look_2": {
+        "title": "Part 3: A Closer Look 2",
+        "grammarTopic": "Level 6 Grammar Recap (Past Simple, First Conditional, Superlatives & Will/Might)",
+        "rules": [
+          "Use Past Simple for finished actions (e.g., Ben won a medal yesterday) and First Conditional for real future results (e.g., If we plant trees, our school will be greener).",
+          "Use Superlatives with 'the + adj-est' to compare three or more items, and 'will / might' to talk about future homes and technology."
+        ],
+        "exercises": [
+          {
+            "question": "Last Saturday, Linh and Maya ______ ten young trees around the school park.",
+            "options": [
+              "plant",
+              "planted",
+              "planting"
+            ],
+            "answerIndex": 1,
+            "image": "u11_plant_tree.png"
+          },
+          {
+            "question": "Out of all the machines at the tech fair, Khoa's bot is the ______.",
+            "options": [
+              "fastest",
+              "faster",
+              "fast"
+            ],
+            "answerIndex": 0,
+            "image": "u8_stadium.png"
+          },
+          {
+            "question": "If everyone ______ reusable bottles, there will be much less plastic waste.",
+            "options": [
+              "used",
+              "uses",
+              "using"
+            ],
+            "answerIndex": 1,
+            "image": "u11_plant_tree.png"
+          }
+        ]
+      },
+      "part4_communication": {
+        "title": "Part 4: Communication",
+        "everydayEnglish": "Congratulating, agreeing, and sharing future ideas",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Congratulations on finishing all your Level 6 projects with flying colors!",
+            "image": "u12_robot_show.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Thank you, Mr. Alex! Working with Linh, Khoa, and Ben made every lesson so fun.",
+            "image": "u10_smart_home.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "I agree! Next year in Level 7, we will explore even bigger topics together.",
+            "image": "u12_robot_show.png"
+          }
+        ],
+        "quiz": [
+          {
+            "question": "Which phrase is best for celebrating your team's success?",
+            "options": [
+              "Congratulations on doing a great job!",
+              "Never mind about that!",
+              "Don't touch the switch!"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "title": "Part 5: Skills 1",
+        "reading": {
+          "passageTitle": "Our Journey Through Level 6",
+          "text": "Over the past twelve topics, Linh, Khoa, Maya, Ben, and Mr. Alex explored the world around them. They discovered famous landmarks, practiced good sportsmanship, protected nature with green habits, and imagined smart robots and solar homes for the future. Every small step helped them become more confident English speakers and caring global citizens.",
+          "image": "u11_green_tip.png",
+          "questions": [
+            {
+              "question": "What did the characters practice to protect nature in Level 6?",
+              "options": [
+                "Green habits like reducing and recycling",
+                "Driving fast cars every weekend",
+                "Buying single-use plastic bags"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "question": "How did the twelve topics help the students?",
+              "options": [
+                "They forgot how to work in teams",
+                "They became more confident English speakers",
+                "They stopped reading books"
+              ],
+              "answerIndex": 1
+            }
+          ]
+        },
+        "speaking": {
+          "prompt": "Share your favorite topic from Level 6 and explain what you learned from it.",
+          "sampleAnswer": "My favorite topic in Level 6 was Eco-Campus & Green Habits. I learned how to sort rubbish properly and why bringing a reusable bottle helps protect our planet.",
+          "image": "u10_ocean_house.png"
+        }
+      },
+      "part6_skills_2": {
+        "title": "Part 6: Skills 2",
+        "listening": {
+          "audioScript": "Hello everyone, this is Mr. Alex speaking. I am so proud of Linh, Khoa, Maya, and Ben for completing all thirteen topics of Level 6. From running in the park marathon to designing solar houses and helper bots, you worked together with kindness and curiosity. Keep practicing English every day, and get ready for exciting adventures in Level 7!",
+          "image": "u8_marathon.png",
+          "questions": [
+            {
+              "question": "How many topics did the students complete in Level 6?",
+              "options": [
+                "Ten topics",
+                "Twelve topics",
+                "Thirteen topics"
+              ],
+              "answerIndex": 2
+            },
+            {
+              "question": "What does Mr. Alex encourage the students to do next?",
+              "options": [
+                "Keep practicing English every day",
+                "Stop doing group projects",
+                "Throw away their notebooks"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        },
+        "writing": {
+          "prompt": "Write a short paragraph (about 35–45 words) summarizing your favorite memory from Level 6 and your goal for Level 7.",
+          "minWords": 35,
+          "sampleAnswer": "My favorite memory from Level 6 was designing a solar smart home with Khoa and Linh. I also enjoyed learning how to protect nature with Maya and Ben. In Level 7, I will practice speaking English every day and read more English stories.",
+          "image": "u12_design_bot.png"
+        }
+      },
+      "part7_looking_back": {
+        "title": "Part 7: Looking Back & Project",
+        "finalQuiz": [
+          {
+            "question": "Choose the correct word: We should ______ plastic bottles and paper to keep our planet clean.",
+            "options": [
+              "recycle",
+              "waste",
+              "drop"
+            ],
+            "answerIndex": 0,
+            "image": "u11_earth_care.png"
+          },
+          {
+            "question": "Complete the sentence: Yesterday, Ben ______ very fast and won a shiny trophy.",
+            "options": [
+              "run",
+              "ran",
+              "running"
+            ],
+            "answerIndex": 1,
+            "image": "u8_trophy.png"
+          },
+          {
+            "question": "Choose the right future form: In 2050, smart helper robots ______ make housework much easier.",
+            "options": [
+              "will",
+              "did",
+              "were"
+            ],
+            "answerIndex": 0,
+            "image": "u11_earth_care.png"
+          }
+        ],
+        "project": {
+          "projectTitle": "Level 6 Portfolio Showcase",
+          "projectTask": "Join Mr. Alex, Linh, Khoa, Maya, and Ben to present your favorite project from Level 6—whether it is a sports poster, a green campus plan, a helper robot, or a future dream home.",
+          "image": "u8_trophy.png"
+        }
+      }
+    }
+  ]
+}
+
+
+
+
+ 
