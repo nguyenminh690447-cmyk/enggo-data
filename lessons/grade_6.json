@@ -2745,235 +2745,247 @@
           ]
         }
       },
-      {
-        "lessonNumber": 8,
-        "title": "Topic 8: World Cities & Postcards",
-        "background": "bg_u9.png",
-        "partImages": {
-          "2": [
-            "u9_p2_landmarks.png",
-            "u9_p2_pronunciation.png"
-          ],
-          "3": [
-            "u9_p3_possessive.png"
-          ],
-          "4": [
-            "u9_p4_exclamations.png"
-          ],
-          "5": [
-            "u9_p5_stockholm.png",
-            "u9_p5_fika.png"
-          ],
-          "6": [
-            "u9_p6_bangkok.png"
-          ],
-          "7": [
-            "u9_p7_badge_star.png"
-          ]
-        },
-        "part1_getting_started": {
-          "maxScore": 10,
-          "teacherIntro": "Welcome to Topic 8: World Cities & Postcards! Let's listen to Linh and Ben looking at holiday photos.",
-          "dialogue": [
-            {
-              "speaker": "Linh",
-              "english": "What nice travel photos, Ben! Which city did you visit last summer?",
-              "image": "u9_s1_photos.png"
-            },
-            {
-              "speaker": "Ben",
-              "english": "I visited Sydney and London with Maya. Both cities have famous landmarks and clean parks.",
-              "image": "u9_s2_sydney_london.png"
-            },
-            {
-              "speaker": "Linh",
-              "english": "What a sunny harbour! The street food markets look super delicious too.",
-              "image": "u9_s3_harbour.png"
-            }
-          ],
-          "keyWords": [
-            "landmark",
-            "harbour",
-            "sunny",
-            "delicious",
-            "helpful"
-          ],
-          "trueFalseQuestions": [
-            {
-              "question": "Ben visited Sydney and London last summer.",
-              "answer": true
-            },
-            {
-              "question": "Linh thinks the harbour looks dark and stormy.",
-              "answer": false
-            }
-          ]
-        },
-        "part2_closer_look_1": {
-          "maxScore": 15,
-          "teacherIntro": "Let's learn city adjectives and practice the diphthongs /əʊ/ and /aʊ/.",
-          "vocabGroups": [
-            "weather: sunny, rainy, windy, snowy",
-            "food & stalls: tasty, delicious, fresh, street food",
-            "people: friendly, helpful, polite, cheerful",
-            "places: tower, palace, floating market, postcard"
-          ],
-          "pronunciationRule": "Âm đôi /əʊ/ khép môi tròn dần về cuối (postcard, boat, snow). Âm đôi /aʊ/ mở rộng miệng rồi thu tròn (town, crowded, tower).",
-          "matchingQuiz": [
-            {
-              "question": "Local sellers smiled and showed Khoa the bus stop. They were ___.",
-              "options": [
-                "helpful",
-                "sleepy",
-                "angry"
-              ],
-              "answer": "helpful"
-            },
-            {
-              "question": "Maya sent a colourful ___ of the harbour to her grandparents.",
-              "options": [
-                "postcard",
-                "pillow",
-                "compass"
-              ],
-              "answer": "postcard"
-            },
-            {
-              "question": "Fresh noodles at the night stall tasted really ___.",
-              "options": [
-                "delicious",
-                "noisy",
-                "narrow"
-              ],
-              "answer": "delicious"
-            }
-          ],
-          "pronunciationWords": [
-            "postcard",
-            "boat",
-            "town",
-            "tower"
-          ]
-        },
-        "part3_closer_look_2": {
-          "maxScore": 20,
-          "teacherIntro": "Today Mr. Alex guides us through possessive adjectives and possessive pronouns.",
-          "grammarCards": [
-            "1. Tính từ sở hữu (đứng trước danh từ): my, your, his, her, its, our, their (Ví dụ: This is Ben's map).",
-            "2. Đại từ sở hữu (đứng một mình, thay cho tính từ sở hữu + danh từ): mine, yours, his, hers, ours, theirs.",
-            "3. Ví dụ: Linh's city is near the sea, and mine is in the green highlands."
-          ],
-          "verbQuiz": [
-            {
-              "question": "Ben lost his umbrella in London, so Khoa lent him ___.",
-              "options": [
-                "my",
-                "mine",
-                "me"
-              ],
-              "answer": "mine",
-              "hint": "Đứng cuối câu không có danh từ đi sau nên dùng đại từ sở hữu 'mine'."
-            },
-            {
-              "question": "London is famous for ___ red double-decker buses.",
-              "options": [
-                "its",
-                "it's",
-                "theirs"
-              ],
-              "answer": "its",
-              "hint": "Trước danh từ 'red double-decker buses' dùng tính từ sở hữu 'its' (không có dấu nháy)."
-            },
-            {
-              "question": "We visited Ha Noi, and Maya and Ben visited ___ hometown in Hue.",
-              "options": [
-                "theirs",
-                "their",
-                "them"
-              ],
-              "answer": "their",
-              "hint": "Đứng trước danh từ 'hometown' dùng tính từ sở hữu 'their'."
-            }
-          ],
-          "scrambleSentences": [
-            {
-              "words": [
-                "This",
-                "bright",
-                "postcard",
-                "is",
-                "mine"
-              ],
-              "correct": "This bright postcard is mine"
-            },
-            {
-              "words": [
-                "Their",
-                "city",
-                "has",
-                "many",
-                "green",
-                "parks"
-              ],
-              "correct": "Their city has many green parks"
-            }
-          ]
-        },
-      {
+          {
+      "lessonNumber": 8,
+      "title": "Topic 8: World Cities & Postcards",
+      "background": "bg_u9.png",
+      "partImages": {
+        "2": [
+          "u9_p2_landmarks.png",
+          "u9_p2_pronunciation.png"
+        ],
+        "3": [
+          "u9_p3_possessive.png"
+        ],
+        "4": [
+          "u9_p4_exclamations.png"
+        ],
+        "5": [
+          "u9_p5_postcard.png",
+          "u9_p5_stockholm.png"
+        ],
+        "6": [
+          "u9_p6_bangkok.png"
+        ],
+        "7": [
+          "u9_p7_badge_star.png"
+        ]
+      },
+      "part1_getting_started": {
         "maxScore": 10,
-        "projectTitle": "EngGo Eco-Campus Action Poster",
-        "projectTask": "Design a 3Rs classroom poster showing 3 items your team will reduce, reuse, or recycle this month.",
-        "teacherIntro": "Final check for Topic 10! Answer 5 quick questions to earn your Topic 10 Star Badge.",
+        "teacherIntro": "Welcome to Topic 8: World Cities & Postcards! Listen to Linh and Ben looking at travel photos from famous cities.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Look at these bright postcards, Ben! My cousin sent them from London and Sydney.",
+            "image": "u9_s1_postcards.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Awesome! The weather in Sydney looks sunny, while London has cozy rainy streets.",
+            "image": "u9_s2_london_sydney.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "I want to visit Times Square in New York and taste delicious street food there!",
+            "image": "u9_s3_times_square.png"
+          }
+        ],
+        "keyWords": [
+          "postcard",
+          "landmark",
+          "crowded",
+          "sunny",
+          "street food"
+        ],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's cousin sent postcards from London and Sydney.",
+            "answer": true
+          },
+          {
+            "question": "Ben says Sydney has snowy winter streets in the postcard.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Let's learn city landmark vocabulary and the diphthongs /əʊ/ and /aʊ/.",
+        "vocabGroups": [
+          "landmarks: Opera House, Big Ben, Eiffel Tower, Times Square",
+          "city vibes: crowded, peaceful, modern, historic",
+          "weather & food: sunny, rainy, tasty street food, floating market",
+          "travel items: postcard, map, camera, souvenir"
+        ],
+        "pronunciationRule": "Phân biệt nguyên âm đôi /əʊ/ (post, boat, snow) và /aʊ/ (town, crowded, house).",
+        "matchingQuiz": [
+          {
+            "question": "Sydney is famous for its white ___ beside the blue harbour.",
+            "options": ["Opera House", "floating market", "rice field"],
+            "answer": "Opera House"
+          },
+          {
+            "question": "Visitors buy local snacks and noodles from busy stalls selling ___.",
+            "options": ["street food", "postcards", "umbrellas"],
+            "answer": "street food"
+          },
+          {
+            "question": "A quiet park with green trees and no traffic feels very ___.",
+            "options": ["peaceful", "crowded", "noisy"],
+            "answer": "peaceful"
+          }
+        ],
+        "pronunciationWords": [
+          "postcard",
+          "town",
+          "crowded",
+          "boat"
+        ]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Today we practice possessive adjectives (my, your, its, their) and possessive pronouns (mine, yours, ours, theirs).",
+        "grammarCards": [
+          "1. Tính từ sở hữu (đứng trước danh từ): my, your, his, her, its, our, their (Ví dụ: its white roof).",
+          "2. Đại từ sở hữu (đứng một mình thay thế cụm danh từ): mine, yours, his, hers, ours, theirs.",
+          "3. Ví dụ: This postcard is mine. That blue camera is theirs."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Sydney is famous for ___ white Opera House by the harbour.",
+            "options": ["its", "it's", "theirs"],
+            "answer": "its",
+            "hint": "Tính từ sở hữu đứng trước cụm danh từ 'white Opera House' là 'its'."
+          },
+          {
+            "question": "Linh has a travel map, and Ben brought ___ too.",
+            "options": ["his", "him", "he"],
+            "answer": "his",
+            "hint": "Đại từ sở hữu thay cho 'his travel map' là 'his'."
+          },
+          {
+            "question": "We love ___ hometown because the people are warm and friendly.",
+            "options": ["our", "ours", "us"],
+            "answer": "our",
+            "hint": "Tính từ sở hữu đứng trước danh từ 'hometown' là 'our'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["This", "bright", "London", "postcard", "is", "mine"],
+            "correct": "This bright London postcard is mine"
+          },
+          {
+            "words": ["Bangkok", "is", "famous", "for", "its", "street", "food"],
+            "correct": "Bangkok is famous for its street food"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Let's practice expressing excitement with 'What + (a/an) + adj + noun!'",
+        "usefulExpressions": [
+          "What a wonderful city!",
+          "What delicious street food!",
+          "What friendly tour guides!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Which famous city in the world would you like to visit?",
+            "expectedKeywords": ["London", "Sydney", "New York", "Paris", "Tokyo", "Bangkok", "visit", "city"]
+          },
+          {
+            "teacherPrompt": "What is your city or town famous for?",
+            "expectedKeywords": ["famous", "food", "park", "river", "friendly", "market", "beach"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Read Linh's travel postcard from sunny Stockholm in Sweden!",
+        "readingPassage": "Dear Ben, greetings from Stockholm! Today our family took a boat tour across the clean blue islands and visited the Royal Palace. The summer sun shines brightly here, and the old town streets feel safe and peaceful. Everyone rides bicycles everywhere, and we just enjoyed fresh berry pancakes by the waterfront!",
+        "readingQuiz": [
+          {
+            "question": "How did Linh's family tour the islands in Stockholm?",
+            "options": ["By boat", "By subway", "By helicopter"],
+            "answer": "By boat"
+          },
+          {
+            "question": "How do the old town streets in Stockholm feel?",
+            "options": ["Safe and peaceful", "Noisy and dark", "Hot and dusty"],
+            "answer": "Safe and peaceful"
+          },
+          {
+            "question": "What treat did Linh enjoy by the waterfront?",
+            "options": ["Fresh berry pancakes", "Spicy noodles", "Grilled corn"],
+            "answer": "Fresh berry pancakes"
+          }
+        ],
+        "speakingPrompt": "Describe a famous city in 2 sentences (Example: Paris is famous for the Eiffel Tower. What a romantic and historic city!)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Listen to Ben's travel guide about Bangkok, then write a short postcard from a city you love.",
+        "listeningScript": "Bangkok is one of the liveliest cities in Southeast Asia. Visitors love cruising along the Chao Phraya River, exploring colorful floating markets, and tasting sweet mango sticky rice at bustling night stalls.",
+        "listeningQuiz": [
+          {
+            "question": "Which river do visitors cruise along in Bangkok?",
+            "options": ["The Chao Phraya River", "The Thames River", "The Hudson River"],
+            "answer": "The Chao Phraya River"
+          },
+          {
+            "question": "What colorful places can visitors explore on the water?",
+            "options": ["Floating markets", "Ice castles", "Mountain caves"],
+            "answer": "Floating markets"
+          },
+          {
+            "question": "What sweet local dish is sold at Bangkok night stalls?",
+            "options": ["Mango sticky rice", "Apple pie", "Chocolate cake"],
+            "answer": "Mango sticky rice"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 35-55 words as a postcard from a famous city (mention landmarks, weather, and food).",
+          "requiredKeywords": ["city", "weather", "food", "visit"],
+          "minWords": 35
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "projectTitle": "EngGo World City Postcard",
+        "projectTask": "Design a colorful postcard for a world city showing 1 famous landmark, the weather, and 1 local dish.",
+        "teacherIntro": "Final check for Topic 8! Answer 5 quick questions to earn your Topic 8 Star Badge.",
         "finalQuiz": [
           {
-            "question": "Which R means turning empty soda cans into brand-new metal products?",
-            "options": [
-              "Recycle",
-              "Reduce",
-              "Forget"
-            ],
-            "answer": "Recycle"
+            "question": "Which famous landmark stands beside Sydney Harbour?",
+            "options": ["The Opera House", "The Eiffel Tower", "Big Ben"],
+            "answer": "The Opera House"
           },
           {
-            "question": "Choose the correct article: ___ Earth needs clean rivers and green forests.",
-            "options": [
-              "The",
-              "A",
-              "An"
-            ],
-            "answer": "The"
+            "question": "Which word has the diphthong /aʊ/ like in 'house'?",
+            "options": ["town", "boat", "post"],
+            "answer": "town"
           },
           {
-            "question": "Complete the First Conditional: If Ben ___ a cloth bag, he will cut plastic waste.",
-            "options": [
-              "brings",
-              "brought",
-              "will bring"
-            ],
-            "answer": "brings"
+            "question": "Choose the correct possessive pronoun: That blue travel map is ___.",
+            "options": ["mine", "my", "me"],
+            "answer": "mine"
           },
           {
-            "question": "What should you do with a dripping water tap in the washroom?",
-            "options": [
-              "Shut it off tightly",
-              "Leave it running",
-              "Cover it with paper"
-            ],
-            "answer": "Shut it off tightly"
+            "question": "Complete the exclamation: ___ a wonderful landmark!",
+            "options": ["What", "How", "Which"],
+            "answer": "What"
           },
           {
-            "question": "Which habit saves electricity in an empty classroom?",
-            "options": [
-              "Switching off lights and fans",
-              "Opening the fridge door",
-              "Leaving computers on"
-            ],
-            "answer": "Switching off lights and fans"
+            "question": "Which sweet dish is a popular street food in Bangkok?",
+            "options": ["Mango sticky rice", "Berry pancakes", "Fish and chips"],
+            "answer": "Mango sticky rice"
           }
         ]
       }
-    ]
-  },
+    },
+
   {
     "lessonNumber": 10,
     "title": "Topic 10: Eco-Campus & Green Habits",
