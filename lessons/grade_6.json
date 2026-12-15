@@ -2924,7 +2924,7 @@
         "projectTitle": "EngGo Eco-Campus Action Poster",
         "projectTask": "Design a 3Rs classroom poster showing 3 items your team will reduce, reuse, or recycle this month.",
         "teacherIntro": "Final check for Topic 10! Answer 5 quick questions to earn your Topic 10 Star Badge.",
-        "reviewQuiz": [
+        "finalQuiz": [
           {
             "question": "Which R means turning empty soda cans into brand-new metal products?",
             "options": [
@@ -3270,7 +3270,7 @@
       "projectTitle": "EngGo Eco-Campus Action Poster",
       "projectTask": "Design a 3Rs classroom poster showing 3 items your team will reduce, reuse, or recycle this month.",
       "teacherIntro": "Final check for Topic 10! Answer 5 quick questions to earn your Topic 10 Star Badge.",
-      "reviewQuiz": [
+      "finalQuiz": [
         {
           "question": "Which R means turning empty soda cans into brand-new metal products?",
           "options": [
@@ -3613,7 +3613,7 @@
       "projectTitle": "EngGo Future Helper Bot Blueprint",
       "projectTask": "Sketch a helpful robot for your home or school and label 3 special tasks it can perform.",
       "teacherIntro": "Final check for Topic 11! Answer 5 quick questions to earn your Topic 11 Star Badge.",
-      "reviewQuiz": [
+      "finalQuiz": [
         {
           "question": "Which verb means fixing a damaged machine so it works again?",
           "options": [
@@ -3956,7 +3956,7 @@
       "projectTitle": "EngGo Future Dream Home Blueprint",
       "projectTask": "Draw your future dream home and label 3 smart appliances or clean energy features inside it.",
       "teacherIntro": "Final check for Topic 12! Answer 5 quick questions to earn your Topic 12 Star Badge.",
-      "reviewQuiz": [
+      "finalQuiz": [
         {
           "question": "Which smart appliance washes and dries clothes automatically?",
           "options": [
@@ -4302,7 +4302,7 @@
       "projectTitle": "EngGo Level 6 Portfolio & Capstone Card",
       "projectTask": "Create a summary card highlighting 1 green habit, 1 helper bot feature, and 1 dream home idea you learned in Level 6.",
       "teacherIntro": "Grand Finale for Level 6! Answer 5 cumulative questions to unlock your Grand Level 6 Graduation Badge.",
-      "reviewQuiz": [
+      "finalQuiz": [
         {
           "question": "Complete the First Conditional: If Ben ___ empty glass jars, he will cut plastic waste.",
           "options": [
