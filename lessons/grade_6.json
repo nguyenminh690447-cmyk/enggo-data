@@ -16,24 +16,21 @@
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Topic 1: My New Campus & Friends! Let's join Linh, Khoa, and Ben on their first morning at Greenfield Campus.",
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, and Ben on their first morning at Greenfield Campus.",
         "dialogue": [
           {
             "speaker": "Linh",
             "english": "Good morning, Khoa! Look at our new school gate and the green trees!",
-            "vietnamese": "Chào buổi sáng, Khoa! Nhìn cổng trường mới của chúng ta và những hàng cây xanh kìa!",
             "image": "u1_s1_school_gate.png"
           },
           {
             "speaker": "Khoa",
             "english": "Hi Linh! I packed my new uniform, a solar calculator, and a compass.",
-            "vietnamese": "Chào Linh! Mình đã chuẩn bị đồng phục mới, máy tính năng lượng mặt trời và một chiếc compa.",
             "image": "u1_s2_school_things.png"
           },
           {
             "speaker": "Ben",
             "english": "Hey guys! Mr. Alex just told me we are all in Class 6A together!",
-            "vietnamese": "Chào các bạn! Thầy Alex vừa báo với mình rằng tất cả chúng ta đều học chung lớp 6A!",
             "image": "u1_s3_classmates.png"
           }
         ],
@@ -51,7 +48,7 @@
       },
       "part2_closer_look_1": {
         "maxScore": 15,
-        "teacherIntro": "Welcome to Word & Sound Lab! Let's master school action verbs and the sounds /ɑː/ and /ʌ/.",
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's practice school action verbs and the sounds /ɑː/ and /ʌ/.",
         "vocabGroups": [
           "play: badminton, chess, the guitar, basketball",
           "do: morning exercise, science projects, judo, homework",
@@ -82,29 +79,38 @@
         "maxScore": 20,
         "teacherIntro": "Welcome to Grammar Studio! Let's practice the Present Simple and Adverbs of Frequency with Maya and Khoa.",
         "grammarCards": [
-          "Present Simple (Thì hiện tại đơn): (+) S + V(s/es) | (-) S + don't/doesn't + V | (?) Do/Does + S + V?",
-          "Adverbs of Frequency (Trạng từ tần suất): always, usually, often, sometimes, rarely, never. Đứng TRƯỚC động từ thường và SAU động từ 'to be'."
+          "1. Hiện tại đơn (Present Simple): (+) S + V(s/es) | (-) S + don't/doesn't + V | (?) Do/Does + S + V?",
+          "2. Trạng từ tần suất (Adverbs of Frequency): always, usually, often, sometimes, rarely, never. Đứng TRƯỚC động từ thường và SAU động từ 'to be'."
         ],
         "verbQuiz": [
           {
-            "question": "Maya ___ her bicycle to Greenfield Campus every morning.",
+            "question": "Maya ___ (ride) her bicycle to Greenfield Campus every morning.",
             "options": ["ride", "rides", "riding"],
-            "answer": "rides"
+            "answer": "rides",
+            "hint": "Chủ ngữ 'Maya' là ngôi thứ 3 số ít nên động từ thêm 's'."
           },
           {
             "question": "Khoa and Ben ___ late for Mr. Alex's science lessons.",
             "options": ["never are", "are never", "don't never"],
-            "answer": "are never"
+            "answer": "are never",
+            "hint": "Trạng từ tần suất 'never' đứng sau động từ 'to be' (are)."
           },
           {
             "question": "___ Linh usually practice badminton after school?",
             "options": ["Do", "Is", "Does"],
-            "answer": "Does"
+            "answer": "Does",
+            "hint": "Câu hỏi với động từ thường 'practice' và chủ ngữ số ít 'Linh' dùng 'Does'."
           }
         ],
         "scrambleSentences": [
-          "We always review our lessons in the evening.",
-          "The school library opens at seven thirty."
+          {
+            "words": ["We", "always", "review", "our", "lessons"],
+            "correct": "We always review our lessons"
+          },
+          {
+            "words": ["The", "library", "opens", "at", "seven"],
+            "correct": "The library opens at seven"
+          }
         ]
       },
       "part4_communication": {
@@ -161,13 +167,9 @@
           }
         ],
         "writingGuide": {
-          "prompt": "Write a paragraph (at least 35 words) about your school, your favorite subjects, and your friends.",
-          "minWords": 35,
-          "hints": [
-            "What is the name of your school?",
-            "What subjects and clubs do you enjoy?",
-            "What do you and your friends do during break time?"
-          ]
+          "prompt": "Write 35-50 words about your school, your favorite subjects, and your friends.",
+          "requiredKeywords": ["school", "subject", "friends", "like"],
+          "minWords": 35
         }
       },
       "part7_looking_back": {
