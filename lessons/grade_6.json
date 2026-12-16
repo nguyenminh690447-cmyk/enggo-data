@@ -1293,7 +1293,279 @@
       }
     ]
   }
- }   
+ },
+    {
+  "lessonNumber": 6,
+  "title": "Spring Lanterns & Lunar Wishes",
+  "background": "bg_u6.png",
+  "partImages": {
+    "1": ["u6_p1_spring_market.png"],
+    "2": ["u6_p2_festive_items.png"],
+    "3": ["u6_p3_holiday_manners.png"],
+    "4": ["u6_p4_newyear_wishes.png"],
+    "5": ["u6_p5_reunion_dinner.png"],
+    "6": ["u6_p6_spring_festival.png"],
+    "7": ["u6_p7_badge_lantern.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Story & Warm-up! Ben is joining Linh, Khoa, and Maya at the Spring Blossom Market to prepare for Lunar New Year.",
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "english": "Wow, Linh! Every street is glowing with red lanterns and pink peach blossoms.",
+        "image": "u6_p1_spring_market.png"
+      },
+      {
+        "speaker": "Linh",
+        "english": "Yes! Lunar New Year is our biggest family celebration. We decorate our homes and clean everything before New Year's Eve.",
+        "image": "u6_p1_spring_market.png"
+      },
+      {
+        "speaker": "Khoa",
+        "english": "Look over there! My mom is buying some square sticky rice cakes and sweet candied fruits.",
+        "image": "u6_p1_spring_market.png"
+      },
+      {
+        "speaker": "Maya",
+        "english": "And on the first morning, children wear new clothes, visit grandparents, and receive lucky money in red envelopes!",
+        "image": "u6_p1_spring_market.png"
+      }
+    ],
+    "keyWords": ["celebration", "lantern", "peach blossom", "lucky money", "decorate"],
+    "trueFalseQuestions": [
+      {
+        "question": "Families clean and decorate their homes before New Year's Eve.",
+        "answer": true
+      },
+      {
+        "question": "Children receive lucky money in blue envelopes on the first morning.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Learn Lunar New Year traditions, festive items, and the sounds /s/ and /ʃ/.",
+    "vocabGroups": [
+      "decorations: peach blossom, apricot tree, red lantern, couplet, firework",
+      "traditions: family gathering, lucky money, first footer, temple visit, sticky rice cake",
+      "actions: clean the house, wish good health, prepare special food"
+    ],
+    "pronunciationRule": "Âm /s/ phát âm nhẹ, không chu môi (spring, blossom, celebrate). Âm /ʃ/ phát âm mạnh, đẩy hơi qua kẽ răng và hơi chu môi (wish, shopping, special).",
+    "matchingQuiz": [
+      {
+        "question": "Bright colorful lights that explode in the night sky on New Year's Eve are ___.",
+        "options": ["fireworks", "couplets", "apricot trees"],
+        "answer": "fireworks"
+      },
+      {
+        "question": "Which word has the /ʃ/ sound like in 'wish'?",
+        "options": ["spring", "special", "celebrate"],
+        "answer": "special"
+      },
+      {
+        "question": "The very first visitor who enters a house on New Year's Day is called the ___.",
+        "options": ["first footer", "relative", "neighbor"],
+        "answer": "first footer"
+      }
+    ],
+    "pronunciationWords": ["spring", "blossom", "wish", "special"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Learn how to give holiday advice with 'should / shouldn't' and use 'some / any'.",
+    "grammarCards": [
+      "1. Should & Shouldn't: Dùng 'should + V(nguyên mẫu)' để khuyên nên làm (You should help your parents clean the house). Dùng 'shouldn't + V(nguyên mẫu)' để khuyên không nên làm (You shouldn't break glass things on New Year's Day).",
+      "2. Some & Any: Dùng 'some' trong câu khẳng định và lời mời (We have some fresh flowers. Would you like some tea?). Dùng 'any' trong câu phủ định và câu hỏi (Are there any red envelopes left?)."
+    ],
+    "verbQuiz": [
+      {
+        "question": "Children ___ greet their grandparents politely on the first day of the year.",
+        "options": ["should", "shouldn't", "any"],
+        "answer": "should",
+        "hint": "Hành động lịch sự được khuyên nên làm -> dùng 'should'."
+      },
+      {
+        "question": "We don't have ___ yellow apricot blossoms in our garden yet.",
+        "options": ["some", "any", "a"],
+        "answer": "any",
+        "hint": "Câu phủ định ('don't have') đi với danh từ số nhiều -> dùng 'any'."
+      },
+      {
+        "question": "You ___ eat too many sugary candies during the spring holiday.",
+        "options": ["shouldn't", "should", "some"],
+        "answer": "shouldn't",
+        "hint": "Lời khuyên không nên làm để bảo vệ sức khỏe -> dùng 'shouldn't'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["We", "should", "visit", "our", "relatives", "today"],
+        "correct": "We should visit our relatives today"
+      },
+      {
+        "words": ["There", "are", "some", "sweet", "cakes", "here"],
+        "correct": "There are some sweet cakes here"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice saying warm New Year wishes and sharing holiday customs.",
+    "usefulExpressions": [
+      "Wishing you a joyful New Year filled with good health and happiness!",
+      "May all your study goals come true in this bright new spring!",
+      "In my family, we shouldn't sweep the floor on the first day of the year."
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "What do you and your family usually do to prepare for Lunar New Year?",
+        "expectedKeywords": ["clean", "decorate", "buy", "flowers", "cook", "clothes"]
+      },
+      {
+        "teacherPrompt": "Give one piece of advice about what people should or shouldn't do at New Year.",
+        "expectedKeywords": ["should", "shouldn't", "visit", "wish", "smile", "break"]
+      }
+    ]
+  },
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Maya's cultural diary about Spring Customs Around Asia and answer the questions.",
+    "readingPassage": "Lunar New Year brings joy to millions of families across Asia, though each country has unique customs. In Vietnam, families gather for a warm reunion dinner with square sticky rice cakes and pickled onions. In South Korea, people wear colorful traditional hanbok and enjoy warm rice cake soup for good luck. Meanwhile, in Singapore, lively lion dances and glowing lantern parades fill the streets with cheerful drumbeats.",
+    "readingQuiz": [
+      {
+        "question": "What special soup do people in South Korea eat for good luck?",
+        "options": [
+          "Warm rice cake soup",
+          "Sweet mango soup",
+          "Pickled onion soup"
+        ],
+        "answer": "Warm rice cake soup"
+      },
+      {
+        "question": "What fills the streets of Singapore during the celebration?",
+        "options": ["Snow festivals", "Lion dances and lantern parades", "Boat races"],
+        "answer": "Lion dances and lantern parades"
+      }
+    ],
+    "speakingPrompt": "Talk about your favorite Lunar New Year activity. Mention what you eat, who you visit, and one New Year wish you say to your family."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Linh describing her family's New Year traditions and write a festive greeting card.",
+    "listeningScript": "Hi everyone! My favorite time of the year is Lunar New Year. Two days before the holiday, my brother Khoa and I help Dad hang red lanterns on the balcony and place a blooming peach tree in the living room. On New Year's Eve, we stay up late to watch fireworks from our rooftop. We believe everyone should smile and say kind words to bring good luck for the whole year.",
+    "listeningQuiz": [
+      {
+        "question": "Where do Linh and Khoa hang the red lanterns?",
+        "options": [
+          "On the balcony",
+          "Inside the kitchen",
+          "At the school gate"
+        ],
+        "answer": "On the balcony"
+      },
+      {
+        "question": "Why should everyone smile and say kind words at New Year?",
+        "options": ["To win a prize", "To bring good luck for the whole year", "To finish homework faster"],
+        "answer": "To bring good luck for the whole year"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write 35-50 words to a pen pal describing how your family celebrates Lunar New Year and what visitors should do.",
+      "requiredKeywords": ["New Year", "family", "should", "lucky"],
+      "minWords": 35
+    }
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Challenge & Project! Design a Spring Wishes Postcard and pass the final quiz.",
+    "projectTitle": "My Lucky Spring Postcard",
+    "projectTask": "Create a festive greeting card decorated with peach blossoms or lanterns. Write 3 New Year wishes for your teachers, parents, and best friend.",
+    "finalQuiz": [
+      {
+        "question": "You ___ argue or cry on the first morning of the New Year.",
+        "options": ["shouldn't", "should", "some"],
+        "answer": "shouldn't"
+      },
+      {
+        "question": "Would you like ___ roasted watermelon seeds while we chat?",
+        "options": ["some", "any", "should"],
+        "answer": "some"
+      },
+      {
+        "question": "Which word contains the /ʃ/ sound?",
+        "options": ["blossom", "spring", "shopping"],
+        "answer": "shopping"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all key vocabulary from Topic 6! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "celebration",
+        "type": "n",
+        "phonetic": "/ˌselɪˈbreɪʃn/",
+        "example": "Lunar New Year is the happiest family celebration in Vietnam."
+      },
+      {
+        "word": "peach blossom",
+        "type": "n phr",
+        "phonetic": "/piːtʃ ˈblɑːsəm/",
+        "example": "Pink peach blossoms make our living room look bright and warm."
+      },
+      {
+        "word": "apricot tree",
+        "type": "n phr",
+        "phonetic": "/ˈeɪprɪkɑːt triː/",
+        "example": "Families in southern Vietnam love decorating with yellow apricot trees."
+      },
+      {
+        "word": "lucky money",
+        "type": "n phr",
+        "phonetic": "/ˈlʌki ˈmʌni/",
+        "example": "Grandparents give children lucky money inside shiny red envelopes."
+      },
+      {
+        "word": "firework",
+        "type": "n",
+        "phonetic": "/ˈfaɪərwɜːrk/",
+        "example": "We watched colorful fireworks light up the midnight sky."
+      },
+      {
+        "word": "family gathering",
+        "type": "n phr",
+        "phonetic": "/ˈfæməli ˈɡæðərɪŋ/",
+        "example": "Our New Year's Eve dinner is a joyful family gathering."
+      },
+      {
+        "word": "first footer",
+        "type": "n phr",
+        "phonetic": "/fɜːrst ˈfʊtər/",
+        "example": "A cheerful friend will be our family's first footer this year."
+      },
+      {
+        "word": "decorate",
+        "type": "v",
+        "phonetic": "/ˈdekəreɪt/",
+        "example": "Linh and Khoa decorate the front door with red paper lanterns."
+      },
+      {
+        "word": "relative",
+        "type": "n",
+        "phonetic": "/ˈrelətɪv/",
+        "example": "We wear nice clothes to visit our relatives during the holiday."
+      },
+      {
+        "word": "wish",
+        "type": "v / n",
+        "phonetic": "/wɪʃ/",
+        "example": "I wish my grandparents good health and a peaceful year."
+      }
+    ]
+  }
+}
  ]
 }
 
