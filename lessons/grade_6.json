@@ -1021,8 +1021,280 @@
           }
         ]
       }
+    },
+   {
+  "lessonNumber": 5,
+  "title": "Wild Wonders & Eco Trails",
+  "background": "bg_u5.png",
+  "partImages": {
+    "1": ["u5_p1_eco_exhibition.png"],
+    "2": ["u5_p2_travel_gear.png"],
+    "3": ["u5_p3_eco_rules.png"],
+    "4": ["u5_p4_tour_briefing.png"],
+    "5": ["u5_p5_emerald_bay.png"],
+    "6": ["u5_p6_sand_dunes.png"],
+    "7": ["u5_p7_badge_explorer.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Story & Warm-up! Ben, Linh, Khoa, and Maya are visiting the Junior Explorer Club to plan their eco-adventure.",
+    "dialogue": [
+      {
+        "speaker": "Maya",
+        "english": "Look at this giant photo of Emerald Cave! The underground river looks magical.",
+        "image": "u5_p1_eco_exhibition.png"
+      },
+      {
+        "speaker": "Khoa",
+        "english": "Yes! It is one of the most amazing natural wonders in our country.",
+        "image": "u5_p1_eco_exhibition.png"
+      },
+      {
+        "speaker": "Ben",
+        "english": "I want to visit Whispering Bay next month. What should I pack in my backpack?",
+        "image": "u5_p1_eco_exhibition.png"
+      },
+      {
+        "speaker": "Linh",
+        "english": "You must bring strong walking boots, a sunhat, and plenty of water. And remember, we mustn't drop any litter on the trail!",
+        "image": "u5_p1_eco_exhibition.png"
+      }
+    ],
+    "keyWords": ["natural wonder", "cave", "island", "backpack", "litter"],
+    "trueFalseQuestions": [
+      {
+        "question": "Emerald Cave has an underground river inside it.",
+        "answer": true
+      },
+      {
+        "question": "Linh says visitors can leave litter along the forest trail.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Learn natural landscapes, travel essentials, and the sounds /t/ and /d/.",
+    "vocabGroups": [
+      "landscapes: waterfall, limestone cave, coral island, sand dune, mountain peak",
+      "travel gear: compass, sleeping bag, suncream, waterproof coat, torch",
+      "eco actions: protect nature, follow the trail, stay safe"
+    ],
+    "pronunciationRule": "Âm /t/ là âm vô thanh, bật hơi nhẹ ở đầu lưỡi (mountain, desert, tent). Âm /d/ là âm hữu thanh, rung dây thanh quản (island, sand, wonder).",
+    "matchingQuiz": [
+      {
+        "question": "You put ___ on your skin to protect it from strong sunlight at the beach.",
+        "options": ["suncream", "a compass", "a sleeping bag"],
+        "answer": "suncream"
+      },
+      {
+        "question": "Which word starts or ends with the voiced /d/ sound like in 'island'?",
+        "options": ["desert", "sand", "tent"],
+        "answer": "sand"
+      },
+      {
+        "question": "A small light you carry in your hand when exploring a dark cave is a ___.",
+        "options": ["torch", "sunhat", "map"],
+        "answer": "torch"
+      }
+    ],
+    "pronunciationWords": ["mountain", "desert", "island", "sand"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Master Countable/Uncountable Nouns and Modal Verbs 'must' & 'mustn't' for safety rules.",
+    "grammarCards": [
+      "1. Danh từ đếm được & không đếm được: Dùng 'many / a few' với danh từ đếm được số nhiều (many islands, a few caves). Dùng 'much / a little' với danh từ không đếm được (much water, a little suncream).",
+      "2. Must & Mustn't: Dùng 'must + V(nguyên mẫu)' để chỉ điều bắt buộc làm (You must wear a life jacket). Dùng 'mustn't + V(nguyên mẫu)' để chỉ điều cấm đoán (You mustn't touch the coral)."
+    ],
+    "verbQuiz": [
+      {
+        "question": "Visitors ___ swim near the sharp rocks when the waves are high.",
+        "options": ["mustn't", "must", "need"],
+        "answer": "mustn't",
+        "hint": "Hành động nguy hiểm bị cấm đoán -> dùng 'mustn't'."
+      },
+      {
+        "question": "How ___ clean water should we carry for the five-hour hike?",
+        "options": ["many", "much", "a few"],
+        "answer": "much",
+        "hint": "'Water' là danh từ không đếm được -> dùng 'much'."
+      },
+      {
+        "question": "There are only ___ golden sand dunes left near the quiet coast.",
+        "options": ["a little", "a few", "much"],
+        "answer": "a few",
+        "hint": "'Sand dunes' là danh từ đếm được số nhiều -> dùng 'a few'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["We", "must", "protect", "all", "wild", "forests"],
+        "correct": "We must protect all wild forests"
+      },
+      {
+        "words": ["You", "mustn't", "pick", "rare", "flowers", "here"],
+        "correct": "You mustn't pick rare flowers here"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice making travel appointments and giving eco-safety advice.",
+    "usefulExpressions": [
+      "Let's meet at the park gate at 7:30 on Sunday morning.",
+      "Remember to bring a raincoat because the mountain weather changes fast.",
+      "You mustn't feed the wild monkeys along the river trail."
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "Which natural place would you like to visit: a waterfall, a cave, or an island?",
+        "expectedKeywords": ["waterfall", "cave", "island", "mountain", "beach", "visit"]
+      },
+      {
+        "teacherPrompt": "Tell me one thing visitors must or mustn't do to keep nature clean.",
+        "expectedKeywords": ["must", "mustn't", "litter", "clean", "trees", "protect"]
+      }
+    ]
+  },
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Ben's travel blog about Silver Mist Waterfall and answer the questions.",
+    "readingPassage": "Hidden inside Green Valley National Park, Silver Mist Waterfall drops from a high limestone cliff into a crystal-clear lake. Visitors can walk along wooden forest bridges and listen to exotic birds singing in the tall trees. To keep this natural wonder unspoiled, park rangers remind everyone that hikers must stay on the marked paths and mustn't light campfires near the dry bamboo.",
+    "readingQuiz": [
+      {
+        "question": "Where is Silver Mist Waterfall located?",
+        "options": [
+          "Inside Green Valley National Park",
+          "Next to a busy city square",
+          "On a dry desert island"
+        ],
+        "answer": "Inside Green Valley National Park"
+      },
+      {
+        "question": "What is forbidden near the dry bamboo?",
+        "options": ["Walking on wooden bridges", "Lighting campfires", "Listening to birds"],
+        "answer": "Lighting campfires"
+      }
+    ],
+    "speakingPrompt": "Describe a famous natural place in your country. Say what visitors can see there and give two safety or eco-rules using 'must' and 'mustn't'."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Ranger Nam introducing Golden Breeze Sand Dunes and write a short travel guide.",
+    "listeningScript": "Welcome to Golden Breeze Sand Dunes! Early in the morning, the wind shapes the soft yellow sand into giant waves. You can try sand-sliding or take photos by the lotus pond nearby. Because the afternoon sun is very strong, you must wear a wide hat and bring a little extra water. Please remember you mustn't leave plastic bottles behind.",
+    "listeningQuiz": [
+      {
+        "question": "When does the wind shape the sand into giant waves?",
+        "options": [
+          "Early in the morning",
+          "Late at night",
+          "At noon"
+        ],
+        "answer": "Early in the morning"
+      },
+      {
+        "question": "Why must visitors wear a wide hat?",
+        "options": ["Because it rains heavily", "Because the afternoon sun is strong", "Because it is very cold"],
+        "answer": "Because the afternoon sun is strong"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write 35-50 words about a natural wonder you want to explore, mentioning two items to pack and one eco-rule.",
+      "requiredKeywords": ["wonder", "bring", "must", "nature"],
+      "minWords": 35
     }
-  ]
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Challenge & Project! Create an Eco-Explorer Poster and pass the final quiz.",
+    "projectTitle": "Save Our Natural Wonders Poster",
+    "projectTask": "Design a colorful poster about a local beach, cave, or forest. Include 3 travel tips and 3 'Must / Mustn't' rules for tourists.",
+    "finalQuiz": [
+      {
+        "question": "You ___ touch the ancient stalactites inside the limestone cave.",
+        "options": ["mustn't", "must", "can"],
+        "answer": "mustn't"
+      },
+      {
+        "question": "We only have ___ time before the last boat leaves the coral island.",
+        "options": ["a little", "a few", "many"],
+        "answer": "a little"
+      },
+      {
+        "question": "Which word has the voiceless /t/ sound?",
+        "options": ["island", "sand", "desert"],
+        "answer": "desert"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all key vocabulary from Topic 5! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "natural wonder",
+        "type": "n phr",
+        "phonetic": "/ˈnætʃrəl ˈwʌndər/",
+        "example": "Silver Mist Waterfall is a famous natural wonder in our region."
+      },
+      {
+        "word": "waterfall",
+        "type": "n",
+        "phonetic": "/ˈwɔːtərfɔːl/",
+        "example": "Cool water splashes down the high waterfall into the lake."
+      },
+      {
+        "word": "limestone cave",
+        "type": "n phr",
+        "phonetic": "/ˈlaɪmstoʊn keɪv/",
+        "example": "Maya took photos of glittering rocks inside the limestone cave."
+      },
+      {
+        "word": "sand dune",
+        "type": "n phr",
+        "phonetic": "/sænd duːn/",
+        "example": "Children love sliding down the tall yellow sand dunes."
+      },
+      {
+        "word": "coral island",
+        "type": "n phr",
+        "phonetic": "/ˈkɔːrəl ˈaɪlənd/",
+        "example": "You can see colorful fish around the coral island."
+      },
+      {
+        "word": "compass",
+        "type": "n",
+        "phonetic": "/ˈkʌmpəs/",
+        "example": "Khoa uses a pocket compass to find the right direction."
+      },
+      {
+        "word": "suncream",
+        "type": "n",
+        "phonetic": "/ˈsʌnkriːm/",
+        "example": "Don't forget to put on suncream before walking on the beach."
+      },
+      {
+        "word": "sleeping bag",
+        "type": "n phr",
+        "phonetic": "/ˈsliːpɪŋ bæɡ/",
+        "example": "Ben packed a warm sleeping bag for the overnight camp."
+      },
+      {
+        "word": "torch",
+        "type": "n",
+        "phonetic": "/tɔːrtʃ/",
+        "example": "Bring a bright torch when you explore dark forest trails."
+      },
+      {
+        "word": "litter",
+        "type": "n",
+        "phonetic": "/ˈlɪtər/",
+        "example": "Good explorers never leave plastic litter in the mountains."
+      }
+    ]
+  }
+ }   
+ ]
 }
 
 
