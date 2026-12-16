@@ -195,6 +195,274 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 2,
+      "title": "Topic 2: Cozy Living Spaces",
+      "backgroundImage": "bg_u2.png",
+      "partImages": {
+        "1": ["u2_p1_living_room.png"],
+        "2": ["u2_p2_furniture.png"],
+        "3": ["u2_p3_prepositions.png"],
+        "4": ["u2_p4_room_tour.png"],
+        "5": ["u2_p5_treehouse.png"],
+        "6": ["u2_p6_bedroom_sketch.png"],
+        "7": ["u2_p7_badge_home.png"],
+        "8": []
+      },
+      "part1_getting_started": {
+        "teacherIntro": "Welcome to Topic 2! Linh is showing Ben around her family's cozy apartment. Listen and read their chat.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "text": "Come in, Ben! Let me show you our new apartment on the fifth floor."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Wow, your living room is so bright! I love the blue sofa near the window."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Thanks! My mom put a wooden bookshelf behind the armchair."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Is your bedroom next to the kitchen?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "No, it is opposite the bathroom. I have a small balcony with green plants too!"
+          }
+        ],
+        "keyWords": ["apartment", "sofa", "bookshelf", "armchair", "balcony"],
+        "comprehensionQuiz": [
+          {
+            "question": "Which floor is Linh's apartment on?",
+            "options": ["The third floor", "The fifth floor", "The ground floor"],
+            "correctIndex": 1
+          },
+          {
+            "question": "Where is Linh's bedroom?",
+            "options": ["Next to the kitchen", "Behind the sofa", "Opposite the bathroom"],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "teacherIntro": "Let's explore furniture words and practice the final sounds /s/ and /z/!",
+        "vocabGroups": [
+          {
+            "groupName": "Living & Bedroom Items",
+            "items": ["wardrobe", "lamp", "rug", "cushion", "cupboard", "mirror"]
+          }
+        ],
+        "pronunciationRule": "Final -s sounds like /s/ after voiceless sounds (lamps, sinks) and /z/ after voiced sounds (rugs, mirrors, sofas).",
+        "pronunciationWords": ["lamps", "sinks", "rugs", "mirrors", "sofas", "books"],
+        "quiz": [
+          {
+            "question": "Which word has a different final sound?",
+            "options": ["lamps", "sinks", "rugs"],
+            "correctIndex": 2
+          },
+          {
+            "question": "Where do Maya and Linh keep their coats and shirts?",
+            "options": ["In a wardrobe", "Under a rug", "On a sink"],
+            "correctIndex": 0
+          }
+        ]
+      },
+
+      "part3_closer_look_2": {
+        "teacherIntro": "Today in Grammar Studio, we learn possessive 's and prepositions of place like between, under, and in front of.",
+        "grammarRules": [
+          {
+            "title": "Possessive Case ('s)",
+            "explanation": "Add 's after a singular noun or name to show ownership (e.g., Khoa's desk, Maya's room).",
+            "examples": [
+              "This is Linh's favorite reading corner.",
+              "Ben's backpack is under the study table."
+            ]
+          },
+          {
+            "title": "Prepositions of Place",
+            "explanation": "Use in, on, under, behind, in front of, next to, and between to describe where things are.",
+            "examples": [
+              "The round rug is in front of the sofa.",
+              "The lamp is between the bed and the wardrobe."
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "question": "Choose the correct sentence:",
+            "options": [
+              "That is Maya's new desk lamp.",
+              "That is Mayas' new desk lamp.",
+              "That is Maya desk lamp."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "The wooden chair is ___ the desk and the bookshelf.",
+            "options": ["under", "between", "on"],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "part4_communication": {
+        "teacherIntro": "Let's practice giving suggestions and describing your favorite room with Mr. Alex!",
+        "usefulExpressions": [
+          "How about putting a small plant on the balcony?",
+          "Let's hang a colorful map above the desk.",
+          "My favorite spot is the cozy armchair by the window."
+        ],
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "text": "My study corner looks a bit plain. What should I add?"
+          },
+          {
+            "speaker": "Khoa",
+            "text": "How about putting a bright lamp on your desk and a soft cushion on your chair?"
+          },
+          {
+            "speaker": "Maya",
+            "text": "Great idea! Let's also place a mini bookshelf next to the window."
+          }
+        ],
+        "aiPrompt": "Describe your bedroom or favorite room in 3 sentences using prepositions like next to, on, or behind."
+      },
+      "part5_skills_1": {
+        "teacherIntro": "Read Khoa's blog post about his uncle's eco-treehouse, then answer the questions.",
+        "readingTitle": "Uncle Nam's Solar Treehouse",
+        "readingText": "Last weekend, Khoa and Ben visited a wooden treehouse built high in an old mango tree. Inside, there is a compact living area with two fold-out beds, a bamboo table, and solar lamps on the walls. Through the round window, they could see birds nesting in the green branches. Although there is no television, Khoa loved reading comics on the cozy porch while listening to the wind.",
+        "quiz": [
+          {
+            "question": "Where is the treehouse built?",
+            "options": ["Beside a river", "In an old mango tree", "On a rocky hill"],
+            "correctIndex": 1
+          },
+          {
+            "question": "What powers the lamps inside the treehouse?",
+            "options": ["Solar energy", "A gas generator", "Wind turbines"],
+            "correctIndex": 0
+          }
+        ],
+        "speakingPrompts": [
+          "What makes Uncle Nam's treehouse special?",
+          "Would you like to stay in a treehouse for a weekend? Why?"
+        ]
+      },
+      "part6_skills_2": {
+        "teacherIntro": "Listen to Maya describing her dream study room and complete your short writing task.",
+        "listeningScript": "Hi everyone, I am Maya. My dream bedroom has light yellow walls and a big glass window. I want a white desk under the window so I can get natural sunlight while studying. Next to the desk, there is a tall bookshelf for my science books and a soft green rug on the floor.",
+        "listeningQuiz": [
+          {
+            "question": "What color are the walls in Maya's dream bedroom?",
+            "options": ["Light blue", "Light yellow", "Soft green"],
+            "correctIndex": 1
+          },
+          {
+            "question": "Where does Maya want to put her white desk?",
+            "options": ["Under the window", "Behind the door", "Opposite the bookshelf"],
+            "correctIndex": 0
+          }
+        ],
+        "writingPrompt": "Write a short paragraph (about 35-45 words) describing your favorite room at home and where three items are placed.",
+        "minWords": 35,
+        "sampleWriting": "My favorite room at home is my bedroom. There is a comfortable bed next to the window. My wooden study desk is in front of the bed, and a bright lamp is on the desk. I love reading there every evening."
+      },
+      "part7_looking_back": {
+        "teacherIntro": "Great job finishing Topic 2! Complete this quick review quiz and Mr. Alex's design challenge.",
+        "finalQuiz": [
+          {
+            "question": "A soft seat with arms where one person can relax is an ___.",
+            "options": ["armchair", "wardrobe", "cupboard"],
+            "correctIndex": 0
+          },
+          {
+            "question": "Which sentence uses the possessive case correctly?",
+            "options": [
+              "Ben's skateboard is behind the door.",
+              "Bens skateboard is behind the door.",
+              "Ben skateboard's is behind the door."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "The cat is sleeping ___ the warm rug.",
+            "options": ["between", "on", "into"],
+            "correctIndex": 1
+          }
+        ],
+        "projectTitle": "My Dream Eco-Room Sketch",
+        "projectTask": "Draw a floor plan of your ideal bedroom with at least 5 pieces of furniture, label them in English, and present it to your class."
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all key vocabulary from Topic 2! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "apartment",
+            "type": "n",
+            "phonetic": "/əˈpɑːrtmənt/",
+            "example": "Linh lives in a cozy apartment on the fifth floor."
+          },
+          {
+            "word": "armchair",
+            "type": "n",
+            "phonetic": "/ˈɑːrmtʃer/",
+            "example": "Ben likes reading comics in the blue armchair."
+          },
+          {
+            "word": "bookshelf",
+            "type": "n",
+            "phonetic": "/ˈbʊkʃelf/",
+            "example": "There is a tall wooden bookshelf behind the sofa."
+          },
+          {
+            "word": "balcony",
+            "type": "n",
+            "phonetic": "/ˈbælkəni/",
+            "example": "Maya waters green plants on her balcony every morning."
+          },
+          {
+            "word": "wardrobe",
+            "type": "n",
+            "phonetic": "/ˈwɔːrdroʊb/",
+            "example": "Khoa keeps his school uniforms inside a white wardrobe."
+          },
+          {
+            "word": "cushion",
+            "type": "n",
+            "phonetic": "/ˈkʊʃn/",
+            "example": "She put a soft yellow cushion on her study chair."
+          },
+          {
+            "word": "cupboard",
+            "type": "n",
+            "phonetic": "/ˈkʌbərd/",
+            "example": "The bowls and cups are in the kitchen cupboard."
+          },
+          {
+            "word": "between",
+            "type": "prep",
+            "phonetic": "/bɪˈtwiːn/",
+            "example": "The desk lamp is between the bed and the wardrobe."
+          },
+          {
+            "word": "in front of",
+            "type": "prep",
+            "phonetic": "/ɪn frʌnt əv/",
+            "example": "A colorful round rug is in front of the sofa."
+          },
+          {
+            "word": "opposite",
+            "type": "prep",
+            "phonetic": "/ˈɑːpəzɪt/",
+            "example": "Linh's bedroom is opposite the bathroom."
+          }
+        ]
+      }
     }
   ]
 }
