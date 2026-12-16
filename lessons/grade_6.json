@@ -743,8 +743,288 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 4,
+      "title": "Sunny Corners & Neighborhood",
+      "background": "bg_u4.png",
+      "partImages": {
+        "1": ["u4_p1_neighborhood_map.png"],
+        "2": ["u4_p2_places_town.png"],
+        "3": ["u4_p3_comparatives.png"],
+        "4": ["u4_p4_giving_directions.png"],
+        "5": ["u4_p5_riverside_walk.png"],
+        "6": ["u4_p6_my_district.png"],
+        "7": ["u4_p7_badge_compass.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Ben just moved near Linh and Khoa's neighborhood. They are walking together to show him around.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "This neighborhood is so peaceful, Linh! Look at all the trees along the sidewalk.",
+            "image": "u4_p1_neighborhood_map.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Yes! First, let's cross the street at the zebra crossing to reach the community library.",
+            "image": "u4_p1_neighborhood_map.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Right next to the library is a cozy bakery. Their fresh mango tarts are delicious!",
+            "image": "u4_p1_neighborhood_map.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Awesome! Where is the nearest sports center for weekend badminton?",
+            "image": "u4_p1_neighborhood_map.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Go straight ahead for two blocks and turn left at the traffic lights. It is right on the corner!",
+            "image": "u4_p1_neighborhood_map.png"
+          }
+        ],
+        "keyWords": ["neighborhood", "library", "bakery", "crossroads", "peaceful"],
+        "trueFalseQuestions": [
+          {
+            "question": "There is a cozy bakery right next to the community library.",
+            "answer": true
+          },
+          {
+            "question": "To reach the sports center, Ben needs to turn right at the traffic lights.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Learn neighborhood places, descriptive adjectives, and the sounds /ɪ/ and /iː/.",
+        "vocabGroups": [
+          "places: art gallery, post office, railway station, town square, pharmacy",
+          "adjectives: peaceful, crowded, convenient, historic, modern",
+          "directions: go straight, turn left, turn right, take the second turning",
+          "landmarks: zebra crossing, traffic lights, pedestrian bridge"
+        ],
+        "pronunciationRule": "Âm /ɪ/ ngắn, phát âm dứt khoát (historic, busy, village). Âm /iː/ dài, kéo căng khóe miệng (peaceful, street, green).",
+        "matchingQuiz": [
+          {
+            "question": "A quiet place with very little traffic and noise is ___.",
+            "options": ["peaceful", "crowded", "noisy"],
+            "answer": "peaceful"
+          },
+          {
+            "question": "Which word has the long /iː/ sound like in 'street'?",
+            "options": ["historic", "peaceful", "village"],
+            "answer": "peaceful"
+          },
+          {
+            "question": "Where do Maya and Linh go to look at local paintings and sculptures?",
+            "options": ["An art gallery", "A railway station", "A pharmacy"],
+            "answer": "An art gallery"
+          }
+        ],
+        "pronunciationWords": ["peaceful", "street", "historic", "village"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Learn how to compare two places using Comparative Adjectives.",
+        "grammarCards": [
+          "1. Tính từ ngắn (1 âm tiết): Thêm -er + than (Ví dụ: quiet -> quieter than, wide -> wider than, big -> bigger than).",
+          "2. Tính từ dài (2 âm tiết trở lên): Dùng more + tính từ + than (Ví dụ: more peaceful than, more convenient than). Ngoại lệ: good -> better, bad -> worse."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Linh's new street is much ___ than the noisy main road.",
+            "options": ["quieter", "more quiet", "quietest"],
+            "answer": "quieter",
+            "hint": "Tính từ ngắn 'quiet' thêm đuôi '-er' trong câu so sánh hơn."
+          },
+          {
+            "question": "Living near the subway station is ___ than living far outside town.",
+            "options": ["convenienter", "more convenient", "most convenient"],
+            "answer": "more convenient",
+            "hint": "Tính từ dài 'convenient' (3 âm tiết) dùng 'more + adj + than'."
+          },
+          {
+            "question": "The new community park is ___ than the old playground.",
+            "options": ["bigger", "biger", "more big"],
+            "answer": "bigger",
+            "hint": "Tính từ ngắn 1 nguyên âm kẹp giữa 2 phụ âm ('big') gấp đôi phụ âm cuối -> 'bigger'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["This", "park", "is", "greener", "than", "that", "square"],
+            "correct": "This park is greener than that square"
+          },
+          {
+            "words": ["The", "library", "is", "more", "modern", "now"],
+            "correct": "The library is more modern now"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking for and giving directions around your neighborhood.",
+        "usefulExpressions": [
+          "Excuse me, could you tell me the way to the town square?",
+          "Go straight along Oak Street, then take the first turning on your left.",
+          "The post office is right opposite the green pharmacy."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What is your neighborhood like? Is it peaceful or busy?",
+            "expectedKeywords": ["neighborhood", "peaceful", "busy", "quiet", "trees", "nice"]
+          },
+          {
+            "teacherPrompt": "Name two places near your house, such as a park, market, or library.",
+            "expectedKeywords": ["park", "market", "library", "school", "shop", "near"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read Maya's travel guide about Riverside Art Quarter and answer the questions.",
+        "readingPassage": "Riverside Art Quarter is one of the most charming neighborhoods in our city. Every morning, local artists paint colorful murals along the brick lanes while bakers prepare warm bread. Compared to the crowded shopping district downtown, Riverside is quieter and cleaner. Visitors love walking across the wooden footbridge to visit the weekend book market and enjoy fresh fruit smoothies by the water.",
+        "readingQuiz": [
+          {
+            "question": "How is Riverside Art Quarter different from the downtown shopping district?",
+            "options": [
+              "It is quieter and cleaner",
+              "It has taller skyscrapers",
+              "It is more crowded"
+            ],
+            "answer": "It is quieter and cleaner"
+          },
+          {
+            "question": "What can visitors find across the wooden footbridge on weekends?",
+            "options": ["A railway station", "A book market", "A large stadium"],
+            "answer": "A book market"
+          }
+        ],
+        "speakingPrompt": "Describe your favorite place in your neighborhood and explain why you like going there. Use at least one comparative adjective."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Khoa giving directions to his house and write a short description of your neighborhood.",
+        "listeningScript": "Hi Ben! Here is how to find my house on Saturday morning. From the central bus stop, walk straight ahead along Maple Avenue for three minutes. Pass the sunny town square on your right, then turn left at the blue pharmacy. My house has a bright green gate opposite the small flower shop.",
+        "listeningQuiz": [
+          {
+            "question": "Where should Ben turn left to reach Khoa's house?",
+            "options": [
+              "At the central bus stop",
+              "At the blue pharmacy",
+              "Inside the town square"
+            ],
+            "answer": "At the blue pharmacy"
+          },
+          {
+            "question": "What is opposite Khoa's house?",
+            "options": ["A small flower shop", "A noisy market", "A post office"],
+            "answer": "A small flower shop"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 35-50 words describing your neighborhood, mentioning two nearby places and comparing it with another area.",
+          "requiredKeywords": ["neighborhood", "near", "than", "street"],
+          "minWords": 35
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design a Welcome Map for new students and pass the final quiz.",
+        "projectTitle": "Newcomer Neighborhood Guide",
+        "projectTask": "Draw a neat map of the area around your school showing 5 key landmarks (library, park, bakery, bus stop, clinic) and write 3 clear direction sentences.",
+        "finalQuiz": [
+          {
+            "question": "Our new school library is ___ than the old reading room.",
+            "options": ["more modern", "moderner", "most modern"],
+            "answer": "more modern"
+          },
+          {
+            "question": "Go straight ahead and turn left ___ the traffic lights.",
+            "options": ["at", "in", "between"],
+            "answer": "at"
+          },
+          {
+            "question": "Which word contains the short /ɪ/ sound?",
+            "options": ["street", "peaceful", "historic"],
+            "answer": "historic"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all key vocabulary from Topic 4! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "neighborhood",
+            "type": "n",
+            "phonetic": "/ˈneɪbərhʊd/",
+            "example": "Linh and Khoa live in a clean, friendly neighborhood."
+          },
+          {
+            "word": "peaceful",
+            "type": "adj",
+            "phonetic": "/ˈpiːsfl/",
+            "example": "Morning walks along the river are very peaceful."
+          },
+          {
+            "word": "convenient",
+            "type": "adj",
+            "phonetic": "/kənˈviːniənt/",
+            "example": "Living near a bus stop is convenient for students."
+          },
+          {
+            "word": "crowded",
+            "type": "adj",
+            "phonetic": "/ˈkraʊdɪd/",
+            "example": "The night market is more crowded than the morning park."
+          },
+          {
+            "word": "historic",
+            "type": "adj",
+            "phonetic": "/hɪˈstɔːrɪk/",
+            "example": "Maya loves taking photos of historic stone bridges."
+          },
+          {
+            "word": "art gallery",
+            "type": "n",
+            "phonetic": "/ˈɑːrt ɡæləri/",
+            "example": "We saw colorful student paintings at the local art gallery."
+          },
+          {
+            "word": "bakery",
+            "type": "n",
+            "phonetic": "/ˈbeɪkəri/",
+            "example": "Ben bought fresh mango tarts from the corner bakery."
+          },
+          {
+            "word": "pharmacy",
+            "type": "n",
+            "phonetic": "/ˈfɑːrməsi/",
+            "example": "Turn left at the blue pharmacy to find Khoa's house."
+          },
+          {
+            "word": "zebra crossing",
+            "type": "n",
+            "phonetic": "/ˈziːbrə krɔːsɪŋ/",
+            "example": "Always cross the busy street at the zebra crossing."
+          },
+          {
+            "word": "go straight",
+            "type": "v phr",
+            "phonetic": "/ɡoʊ streɪt/",
+            "example": "Go straight ahead for two blocks to reach the library."
+          }
+        ]
+      }
     }
   ]
 }
+
+
 
 
