@@ -473,6 +473,278 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 3,
+      "title": "Classmates & Team Spirit",
+      "background": "bg_u3.png",
+      "partImages": {
+        "1": ["u3_p1_picnic_friends.png"],
+        "2": ["u3_p2_personality.png"],
+        "3": ["u3_p3_present_continuous.png"],
+        "4": ["u3_p4_friend_chat.png"],
+        "5": ["u3_p5_summer_camp.png"],
+        "6": ["u3_p6_best_friend.png"],
+        "7": ["u3_p7_badge_team.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Khoa and Maya are preparing snacks in the school park when Linh and Ben arrive.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Hey Maya, pass me the fruit basket please! Linh and Ben are walking across the bridge.",
+            "image": "u3_p1_picnic_friends.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Here you go! Look, Ben is wearing a bright orange cap and carrying his guitar.",
+            "image": "u3_p1_picnic_friends.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Hi everyone! Sorry we are a bit late. Ben helped an old lady carry her bags near the gate.",
+            "image": "u3_p1_picnic_friends.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Glad to be here! You two look so organized with all these sandwiches and juice boxes.",
+            "image": "u3_p1_picnic_friends.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Thanks! Let's sit under this big oak tree and plan our class talent show.",
+            "image": "u3_p1_picnic_friends.png"
+          }
+        ],
+        "keyWords": ["picnic", "friendly", "helpful", "organized", "guitar"],
+        "trueFalseQuestions": [
+          {
+            "question": "Ben is carrying a guitar and wearing an orange cap.",
+            "answer": true
+          },
+          {
+            "question": "Linh and Ben were late because they missed the school bus.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Learn words describing appearance and personality, plus the sounds /b/ and /p/.",
+        "vocabGroups": [
+          "appearance: curly hair, bright eyes, tall, sporty, neat",
+          "personality: helpful, creative, confident, generous, patient",
+          "teamwork: share ideas, cheer up, cooperate, listen carefully",
+          "activities: play guitar, sketch cartoons, organize games"
+        ],
+        "pronunciationRule": "Âm /b/ là âm hữu thanh, rung dây thanh quản (best, book, big). Âm /p/ là âm vô thanh, bật hơi mạnh từ hai môi (picnic, patient, park).",
+        "matchingQuiz": [
+          {
+            "question": "Ben always helps neighbors carry heavy bags. He is very ___.",
+            "options": ["helpful", "shy", "careless"],
+            "answer": "helpful"
+          },
+          {
+            "question": "Which word starts with the voiceless /p/ sound?",
+            "options": ["picnic", "bridge", "basket"],
+            "answer": "picnic"
+          },
+          {
+            "question": "Maya loves inventing new science models and drawing comics. She is ___.",
+            "options": ["creative", "lazy", "nervous"],
+            "answer": "creative"
+          }
+        ],
+        "pronunciationWords": ["picnic", "patient", "basket", "bridge"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Learn how to use the Present Continuous tense for actions happening right now.",
+        "grammarCards": [
+          "1. Thì Hiện tại tiếp diễn (Present Continuous): S + am / is / are + V-ing. Dùng để diễn tả hành động đang xảy ra ngay lúc nói (now, at the moment, right now).",
+          "2. Câu phủ định & Nghi vấn: Thêm 'not' sau am/is/are (Ben isn't sleeping). Đảo Am/Is/Are lên đầu câu để hỏi (Are Linh and Khoa practicing?)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Look! Khoa ___ a colorful poster for our class club right now.",
+            "options": ["draws", "is drawing", "draw"],
+            "answer": "is drawing",
+            "hint": "Có dấu hiệu 'Look!' và 'right now' nên dùng thì Hiện tại tiếp diễn (is + V-ing)."
+          },
+          {
+            "question": "Linh and Maya ___ sandwiches for the picnic at the moment.",
+            "options": ["are making", "is making", "makes"],
+            "answer": "are making",
+            "hint": "Chủ ngữ số nhiều 'Linh and Maya' đi với 'are + V-ing'."
+          },
+          {
+            "question": "___ Ben playing the guitar under the oak tree now?",
+            "options": ["Do", "Are", "Is"],
+            "answer": "Is",
+            "hint": "Câu hỏi thì Hiện tại tiếp diễn với chủ ngữ số ít 'Ben' bắt đầu bằng 'Is'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Maya", "is", "sketching", "a", "funny", "cartoon"],
+            "correct": "Maya is sketching a funny cartoon"
+          },
+          {
+            "words": ["They", "are", "practicing", "for", "the", "show"],
+            "correct": "They are practicing for the show"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice describing your best friend's look and personality with Mr. Alex.",
+        "usefulExpressions": [
+          "What does your best friend look like? - He is tall with short curly hair.",
+          "What is she like? - She is super friendly and always makes us laugh.",
+          "Right now, we are working together on a science project."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Tell me about one of your good friends at school. What is his or her name?",
+            "expectedKeywords": ["friend", "name", "is", "my", "classmate"]
+          },
+          {
+            "teacherPrompt": "What is your friend like, and what do you usually do together?",
+            "expectedKeywords": ["kind", "funny", "helpful", "play", "study", "friendly"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read Linh's diary entry about EngGo's weekend Friendship Camp and answer the questions.",
+        "readingPassage": "This Saturday, our class joined the Friendship Camp at Green Valley Park. Right now, Mr. Alex is leading a team treasure hunt near the lake. Khoa is reading the map carefully because he is very clever and patient. Maya is cheering everyone on with her bright smile, while Ben is helping carry our water bottles. Everyone is cooperating happily to finish the challenge together!",
+        "readingQuiz": [
+          {
+            "question": "What activity is Mr. Alex leading at Green Valley Park?",
+            "options": ["A cooking contest", "A team treasure hunt", "A swimming race"],
+            "answer": "A team treasure hunt"
+          },
+          {
+            "question": "Why is Khoa reading the map during the game?",
+            "options": ["Because he is clever and patient", "Because he lost his glasses", "Because he wants to rest"],
+            "answer": "Because he is clever and patient"
+          }
+        ],
+        "speakingPrompt": "Describe what your classmates are doing right now or during break time. Use at least three Present Continuous sentences."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Ben introducing his teammate Khoa and write a short paragraph about your best friend.",
+        "listeningScript": "Hi, I am Ben. My best teammate at school is Khoa. He has short black hair and wears round glasses. Khoa is very creative and generous—he always shares his colorful markers with me during art class. Right now, we are building a paper bridge for our science club.",
+        "listeningQuiz": [
+          {
+            "question": "What does Khoa always share with Ben during art class?",
+            "options": ["His lunch box", "His colorful markers", "His guitar"],
+            "answer": "His colorful markers"
+          },
+          {
+            "question": "What are Ben and Khoa building right now?",
+            "options": ["A wooden treehouse", "A paper bridge", "A robot car"],
+            "answer": "A paper bridge"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 35-50 words describing your best friend's appearance, personality, and one thing you are doing together this week.",
+          "requiredKeywords": ["friend", "is", "friendly", "we"],
+          "minWords": 35
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Friendship Yearbook Card and pass the final quiz.",
+        "projectTitle": "Classmate Superstar Card",
+        "projectTask": "Create a colorful profile card for one classmate: draw their portrait, write three words describing their best qualities, and share why they are a great teammate.",
+        "finalQuiz": [
+          {
+            "question": "Maya is very ___; she always gives great ideas for our class projects.",
+            "options": ["creative", "shy", "sleepy"],
+            "answer": "creative"
+          },
+          {
+            "question": "Look! Linh and Ben ___ across the wooden bridge now.",
+            "options": ["walk", "are walking", "walks"],
+            "answer": "are walking"
+          },
+          {
+            "question": "Which word begins with the voiced /b/ sound?",
+            "options": ["picnic", "patient", "basket"],
+            "answer": "basket"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all key vocabulary from Topic 3! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "classmate",
+            "type": "n",
+            "phonetic": "/ˈklæsmeɪt/",
+            "example": "Khoa is my favorite classmate in Level 6."
+          },
+          {
+            "word": "friendly",
+            "type": "adj",
+            "phonetic": "/ˈfrendli/",
+            "example": "Linh is very friendly and welcomes every new student."
+          },
+          {
+            "word": "helpful",
+            "type": "adj",
+            "phonetic": "/ˈhelpfl/",
+            "example": "Ben is helpful when his friends need support."
+          },
+          {
+            "word": "creative",
+            "type": "adj",
+            "phonetic": "/kriˈeɪtɪv/",
+            "example": "Maya has creative ideas for our science posters."
+          },
+          {
+            "word": "generous",
+            "type": "adj",
+            "phonetic": "/ˈdʒenərəs/",
+            "example": "Khoa is generous and shares his markers with everyone."
+          },
+          {
+            "word": "patient",
+            "type": "adj",
+            "phonetic": "/ˈpeɪʃnt/",
+            "example": "Mr. Alex is always patient when explaining grammar."
+          },
+          {
+            "word": "confident",
+            "type": "adj",
+            "phonetic": "/ˈkɑːnfɪdənt/",
+            "example": "Linh feels confident speaking English on stage."
+          },
+          {
+            "word": "curly",
+            "type": "adj",
+            "phonetic": "/ˈkɜːrli/",
+            "example": "Ben has short curly brown hair and a bright smile."
+          },
+          {
+            "word": "cooperate",
+            "type": "v",
+            "phonetic": "/koʊˈɑːpəreɪt/",
+            "example": "Our team must cooperate to win the treasure hunt."
+          },
+          {
+            "word": "picnic",
+            "type": "n",
+            "phonetic": "/ˈpɪknɪk/",
+            "example": "The four friends are having a sunny picnic under an oak tree."
+          }
+        ]
+      }
     }
   ]
 }
+
+
