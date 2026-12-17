@@ -1838,6 +1838,278 @@
       }
     ]
   }
+},
+    {
+  "lessonNumber": 8,
+  "title": "Active Arenas & Sports Spirit",
+  "background": "bg_u8.png",
+  "partImages": {
+    "1": ["u8_p1_sports_club.png"],
+    "2": ["u8_p2_sports_gear.png"],
+    "3": ["u8_p3_past_imperatives.png"],
+    "4": ["u8_p4_coach_tips.png"],
+    "5": ["u8_p5_sports_hero.png"],
+    "6": ["u8_p6_weekend_match.png"],
+    "7": ["u8_p7_badge_champion.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Story & Warm-up! Linh, Maya, Ben, and Khoa meet at the Sunrise Sports Arena after their weekend games.",
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "english": "Hi everyone! You look super energetic today. What did you do yesterday afternoon?",
+        "image": "u8_p1_sports_club.png"
+      },
+      {
+        "speaker": "Linh",
+        "english": "Maya and I played badminton at the community gym. We practiced for two hours and won our doubles match!",
+        "image": "u8_p1_sports_club.png"
+      },
+      {
+        "speaker": "Khoa",
+        "english": "Awesome! Yesterday, I went cycling along the river park with my dad. It was tiring but great fun.",
+        "image": "u8_p1_sports_club.png"
+      },
+      {
+        "speaker": "Maya",
+        "english": "Hey, join our table tennis tournament next Saturday! Remember to bring your rackets and wear sports shoes.",
+        "image": "u8_p1_sports_club.png"
+      }
+    ],
+    "keyWords": ["gym", "badminton", "cycling", "tournament", "racket"],
+    "trueFalseQuestions": [
+      {
+        "question": "Linh and Maya won their doubles badminton match yesterday.",
+        "answer": true
+      },
+      {
+        "question": "Khoa went swimming at the indoor pool with his dad.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Learn sports, equipment, and the sounds /e/ and /æ/.",
+    "vocabGroups": [
+      "sports & games: table tennis, karate, aerobics, volleyball, skateboarding",
+      "equipment: shuttlecock, goggles, scoreboard, helmet, sports shoes",
+      "verbs: score a goal, win a medal, warm up, stretch"
+    ],
+    "pronunciationRule": "Âm /e/ mở miệng vừa phải, phát âm gọn (tennis, medal, exercise). Âm /æ/ mở rộng miệng sang hai bên và hạ thấp hàm dưới (badminton, match, racket).",
+    "matchingQuiz": [
+      {
+        "question": "Swimmers wear ___ over their eyes to see clearly underwater.",
+        "options": ["goggles", "a helmet", "a racket"],
+        "answer": "goggles"
+      },
+      {
+        "question": "Which word has the wide /æ/ sound like in 'badminton'?",
+        "options": ["tennis", "racket", "medal"],
+        "answer": "racket"
+      },
+      {
+        "question": "The small feathered object that players hit over the net in badminton is a ___.",
+        "options": ["shuttlecock", "scoreboard", "skateboard"],
+        "answer": "shuttlecock"
+      }
+    ],
+    "pronunciationWords": ["tennis", "medal", "badminton", "racket"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Master the Past Simple Tense for finished actions and Imperatives for instructions.",
+    "grammarCards": [
+      "1. Thì Quá khứ đơn (Past Simple): Diễn tả hành động đã xảy ra và kết thúc trong quá khứ (yesterday, last week). Động từ có quy tắc thêm '-ed' (played, watched); động từ bất quy tắc biến đổi (go -> went, win -> won). Phủ định: didn't + V(nguyên mẫu).",
+      "2. Câu mệnh lệnh (Imperatives): Dùng động từ nguyên mẫu ở đầu câu để hướng dẫn/ra lệnh (Warm up before running!). Dùng 'Don't + V(nguyên mẫu)' để ngăn cấm (Don't forget your water bottle!)."
+    ],
+    "verbQuiz": [
+      {
+        "question": "Our school football team ___ the final trophy last Sunday afternoon.",
+        "options": ["won", "win", "wins"],
+        "answer": "won",
+        "hint": "Dấu hiệu 'last Sunday' -> dùng quá khứ đơn của 'win' là 'won'."
+      },
+      {
+        "question": "___ your helmet tightly before riding your skateboard in the park!",
+        "options": ["Wear", "Wearing", "Wore"],
+        "answer": "Wear",
+        "hint": "Câu mệnh lệnh hướng dẫn an toàn bắt đầu bằng động từ nguyên mẫu 'Wear'."
+      },
+      {
+        "question": "Ben ___ go to karate class yesterday because he had a slight cold.",
+        "options": ["didn't", "wasn't", "don't"],
+        "answer": "didn't",
+        "hint": "Phủ định của động từ thường ('go') ở thì quá khứ đơn -> dùng 'didn't'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["Khoa", "played", "table", "tennis", "last", "night"],
+        "correct": "Khoa played table tennis last night"
+      },
+      {
+        "words": ["Don't", "run", "near", "the", "wet", "pool"],
+        "correct": "Don't run near the wet pool"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice talking about weekend sports and giving workout instructions.",
+    "usefulExpressions": [
+      "How often do you do exercise or play outdoor sports?",
+      "Yesterday, our team played really well and scored three goals!",
+      "Stretch your arms and legs for five minutes before you start swimming."
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "What sport or game did you play last weekend?",
+        "expectedKeywords": ["played", "went", "football", "badminton", "swimming", "cycling", "running"]
+      },
+      {
+        "teacherPrompt": "Give one safety rule for a sport using an imperative sentence (e.g., 'Wear...' or 'Don't...').",
+        "expectedKeywords": ["wear", "don't", "drink", "warm up", "helmet", "careful"]
+      }
+    ]
+  },
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Khoa's sports magazine article about Young Star Hoang Minh and answer the questions.",
+    "readingPassage": "At just fifteen years old, Hoang Minh became one of Vietnam's brightest junior table tennis champions. He started practicing with a wooden paddle in his backyard when he was seven. Every morning, Minh woke up at 5:30 to run around the park and train his footwork. Last year, he traveled to Bangkok for the Youth Asian Games and won a shiny silver medal thanks to his fast backhand shots.",
+    "readingQuiz": [
+      {
+        "question": "How old was Hoang Minh when he started practicing table tennis?",
+        "options": [
+          "Seven years old",
+          "Fifteen years old",
+          "Ten years old"
+        ],
+        "answer": "Seven years old"
+      },
+      {
+        "question": "What medal did Minh win at the Youth Asian Games last year?",
+        "options": ["A gold medal", "A silver medal", "A bronze medal"],
+        "answer": "A silver medal"
+      }
+    ],
+    "speakingPrompt": "Talk about a sport you like playing or watching. Say when you started it, how often you play, and why it is good for your health."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Coach Lan talking about the Annual School Sports Day and write a short report.",
+    "listeningScript": "Good morning, athletes! Welcome to our Annual School Sports Day. Yesterday, over two hundred students joined exciting races on the green field. Class 6A won first place in the relay race because they passed the baton smoothly. Remember our golden rules today: drink plenty of water between matches, cheer for every team, and don't leave trash on the stadium seats!",
+    "listeningQuiz": [
+      {
+        "question": "Why did Class 6A win first place in the relay race?",
+        "options": [
+          "Because they wore red shirts",
+          "Because they passed the baton smoothly",
+          "Because they practiced at night"
+        ],
+        "answer": "Because they passed the baton smoothly"
+      },
+      {
+        "question": "What should athletes do between matches?",
+        "options": ["Eat heavy snacks", "Drink plenty of water", "Sleep on the grass"],
+        "answer": "Drink plenty of water"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write 35-50 words about a sport or game you played recently, mentioning who you played with and how you felt.",
+      "requiredKeywords": ["played", "sport", "fun", "with"],
+      "minWords": 35
+    }
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Challenge & Project! Design a School Sports Club Flyer and pass the final quiz.",
+    "projectTitle": "Join Our Active Sports Club!",
+    "projectTask": "Design a colorful flyer inviting students to join a new school club (Badminton, Skateboarding, or Karate). Include meeting times and 3 'Do / Don't' safety rules.",
+    "finalQuiz": [
+      {
+        "question": "Maya ___ a fantastic badminton match against her cousin last Saturday.",
+        "options": ["played", "plays", "playing"],
+        "answer": "played"
+      },
+      {
+        "question": "___ too fast on the wet grass after the rain!",
+        "options": ["Don't run", "Not run", "Didn't run"],
+        "answer": "Don't run"
+      },
+      {
+        "question": "Which word has the /e/ sound like in 'tennis'?",
+        "options": ["racket", "match", "medal"],
+        "answer": "medal"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all key vocabulary from Topic 8! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "badminton",
+        "type": "n",
+        "phonetic": "/ˈbædmɪntən/",
+        "example": "Linh and Maya play badminton every weekend at the community gym."
+      },
+      {
+        "word": "table tennis",
+        "type": "n phr",
+        "phonetic": "/ˈteɪbl ˈtenɪs/",
+        "example": "Fast footwork helps you win points in table tennis."
+      },
+      {
+        "word": "karate",
+        "type": "n",
+        "phonetic": "/kəˈrɑːti/",
+        "example": "Ben practices karate twice a week to build strength and focus."
+      },
+      {
+        "word": "aerobics",
+        "type": "n",
+        "phonetic": "/eˈroʊbɪks/",
+        "example": "Doing morning aerobics with upbeat music keeps everyone energetic."
+      },
+      {
+        "word": "shuttlecock",
+        "type": "n",
+        "phonetic": "/ˈʃʌtlkɑːk/",
+        "example": "Ben hit the white shuttlecock high over the badminton net."
+      },
+      {
+        "word": "goggles",
+        "type": "n",
+        "phonetic": "/ˈɡɑːɡlz/",
+        "example": "Always wear swimming goggles to protect your eyes in the pool."
+      },
+      {
+        "word": "helmet",
+        "type": "n",
+        "phonetic": "/ˈhelmɪt/",
+        "example": "Put on your safety helmet before cycling or skateboarding."
+      },
+      {
+        "word": "tournament",
+        "type": "n",
+        "phonetic": "/ˈtɜːrnəmənt/",
+        "example": "Our school is hosting a friendly table tennis tournament next week."
+      },
+      {
+        "word": "medal",
+        "type": "n",
+        "phonetic": "/ˈmedl/",
+        "example": "The young champion smiled proudly with his shiny silver medal."
+      },
+      {
+        "word": "warm up",
+        "type": "v phr",
+        "phonetic": "/wɔːrm ʌp/",
+        "example": "Athletes must warm up for ten minutes before starting a race."
+      }
+    ]
+  }
 }
  ]
 }
