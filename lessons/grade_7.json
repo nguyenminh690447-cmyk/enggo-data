@@ -3,291 +3,197 @@
   "level": "Secondary",
   "lessons": [
     {
-      "unitNumber": 1,
       "lessonNumber": 1,
       "title": "Topic 1: Creative Passions & Weekend Clubs",
-      "vietnameseTitle": "Chủ đề 1: Đam mê sáng tạo & Câu lạc bộ cuối tuần",
       "background": "bg_u1.png",
       "partImages": {
-        "1": ["u1_p1_club_fair.png"],
         "2": ["u1_p2_hobby_icons.png", "u1_p2_pronunciation.png"],
-        "3": ["u1_p3_present_simple.png", "u1_p3_verbs_liking.png"],
+        "3": ["u1_p3_present_simple.png"],
         "4": ["u1_p4_hobby_poll.png"],
         "5": ["u1_p5_mini_terrarium.png", "u1_p5_craft_corner.png"],
         "6": ["u1_p6_weekend_blog.png"],
-        "7": ["u1_p7_badge_creator.png", "u1_p7_badge_star.png"]
+        "7": ["u1_p7_badge_star.png"]
       },
-      "parts": {
-        "part1_getting_started": {
-          "title": "Part 1: Club Fair Discovery",
-          "maxScore": 15,
-          "dialogue": [
-            {
-              "speaker": "Linh",
-              "english": "Hey Ben! Welcome to our school's Saturday Creative Fair. Look at Khoa's booth over there!",
-              "vietnamese": "Chào Ben! Chào mừng cậu đến Hội chợ Sáng tạo thứ Bảy của trường mình. Nhìn gian hàng của Khoa đằng kia kìa!"
-            },
-            {
-              "speaker": "Ben",
-              "english": "Wow, are those tiny glass gardens? Khoa, did you build all of them yourself?",
-              "vietnamese": "Chà, đó là những khu vườn thủy tinh thu nhỏ à? Khoa ơi, cậu tự tay làm hết chúng sao?"
-            },
-            {
-              "speaker": "Khoa",
-              "english": "Yes! Making terrariums is my favorite pastime. It teaches me patience and brings nature onto my study desk.",
-              "vietnamese": "Đúng rồi! Làm tiểu cảnh bình thủy tinh là thú vui yêu thích nhất của tớ. Nó rèn cho tớ sự kiên nhẫn và mang thiên nhiên lên bàn học."
-            },
-            {
-              "speaker": "Maya",
-              "english": "And I enjoy sketching digital comics every Sunday morning. Mr. Alex says we can combine our hobbies for the youth magazine!",
-              "vietnamese": "Còn tớ thích vẽ truyện tranh kỹ thuật số vào mỗi sáng Chủ nhật. Thầy Alex bảo chúng mình có thể kết hợp sở thích cho tạp chí tuổi teen đấy!"
-            }
-          ],
-          "questions": [
-            {
-              "id": "g7_u1_p1_q1",
-              "question": "Where are Linh, Ben, Khoa, and Maya meeting?",
-              "options": [
-                "At the Saturday Creative Fair",
-                "In the school swimming pool",
-                "At a downtown cinema"
-              ],
-              "answer": "At the Saturday Creative Fair",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p1_q2",
-              "question": "What does Khoa enjoy making in his free time?",
-              "options": [
-                "Paper airplanes",
-                "Tiny glass terrariums",
-                "Wooden guitars"
-              ],
-              "answer": "Tiny glass terrariums",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p1_q3",
-              "question": "When does Maya usually sketch digital comics?",
-              "options": [
-                "Every Friday night",
-                "Every Monday after school",
-                "Every Sunday morning"
-              ],
-              "answer": "Every Sunday morning",
-              "points": 5
-            }
-          ]
-        },
-        "part2_a_closer_look_1": {
-          "title": "Part 2: Hobby Vocabulary & Sounds /ə/ - /ɜː/",
-          "maxScore": 15,
-          "vocabulary": [
-            { "word": "terrarium", "phonetic": "/təˈreə.ri.əm/", "meaning": "tiểu cảnh trong bình thủy tinh" },
-            { "word": "digital sketching", "phonetic": "/ˈdɪdʒ.ɪ.təl ˈsketʃ.ɪŋ/", "meaning": "vẽ phác họa kỹ thuật số" },
-            { "word": "origami", "phonetic": "/ˌɒr.ɪˈɡɑː.mi/", "meaning": "nghệ thuật gấp giấy Nhật Bản" },
-            { "word": "pottery", "phonetic": "/ˈpɒt.ər.i/", "meaning": "nghệ thuật làm gốm" },
-            { "word": "birdwatching", "phonetic": "/ˈbɜːdˌwɒtʃ.ɪŋ/", "meaning": "quan sát chim tự nhiên" },
-            { "word": "pastime", "phonetic": "/ˈpɑːs.taɪm/", "meaning": "trò tiêu khiển, thú vui lúc rảnh" }
-          ],
-          "questions": [
-            {
-              "id": "g7_u1_p2_q1",
-              "question": "Ben uses colored paper to fold cranes and stars without glue. His hobby is ______.",
-              "options": ["origami", "pottery", "birdwatching"],
-              "answer": "origami",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p2_q2",
-              "question": "Which word has the underlined sound /ɜː/ as in 'bird'?",
-              "options": ["collect", "surf", "amazing"],
-              "answer": "surf",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p2_q3",
-              "question": "Which word has the unstressed sound /ə/ as in 'away'?",
-              "options": ["learn", "work", "yoga"],
-              "answer": "yoga",
-              "points": 5
-            }
-          ]
-        },
-        "part3_a_closer_look_2": {
-          "title": "Part 3: Present Simple & Verbs of Liking",
-          "maxScore": 15,
-          "grammarNote": "Dùng thì Hiện tại đơn (Present Simple) cho thói quen, lịch trình cố định. Sau các động từ chỉ sự yêu/ghét (love, enjoy, fancy, hate, detest) + V-ing.",
-          "questions": [
-            {
-              "id": "g7_u1_p3_q1",
-              "question": "Our weekend photography club ______ at 8:30 AM every Saturday.",
-              "options": ["start", "starts", "starting"],
-              "answer": "starts",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p3_q2",
-              "question": "Linh really fancies ______ acoustic guitar songs with her younger brother.",
-              "options": ["play", "to playing", "playing"],
-              "answer": "playing",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p3_q3",
-              "question": "Khoa and Ben ______ watching boring TV shows; they prefer outdoor cycling.",
-              "options": ["detest", "detests", "detesting"],
-              "answer": "detest",
-              "points": 5
-            }
-          ]
-        },
-        "part4_communication": {
-          "title": "Part 4: Sharing Likes & Club Poll",
-          "maxScore": 10,
-          "questions": [
-            {
-              "id": "g7_u1_p4_q1",
-              "question": "Maya: 'I think making clay cups is super relaxing.' — Ben: '______ It helps me forget exam stress.'",
-              "options": [
-                "I couldn't agree more!",
-                "You're welcome.",
-                "Never mind."
-              ],
-              "answer": "I couldn't agree more!",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p4_q2",
-              "question": "Which phrase best expresses a strong interest in a hobby?",
-              "options": [
-                "I'm really keen on gardening.",
-                "I rarely water plants.",
-                "Gardening is too tiring for me."
-              ],
-              "answer": "I'm really keen on gardening.",
-              "points": 5
-            }
-          ]
-        },
-             "part5_skills_1_reading": {
-          "title": "Part 5: Reading - Tiny Worlds Inside Glass",
-          "maxScore": 15,
-          "passage": "Every Sunday afternoon, Khoa transforms simple glass jars into peaceful green forests. This creative hobby is called terrarium building. First, he places small white pebbles at the bottom for drainage, followed by dark soil, soft moss, and miniature ferns. Khoa says looking after his mini gardens teaches him responsibility and keeps his mind calm after busy school days. At the weekend craft corner, Linh and Maya often join him to decorate the jars with tiny clay animals. Their handmade terrariums are now popular eco-friendly gifts for teachers and classmates.",
-          "questions": [
-            {
-              "id": "g7_u1_p5_q1",
-              "question": "Why does Khoa put small white pebbles at the bottom of the glass jar?",
-              "options": [
-                "For water drainage",
-                "To feed the miniature ferns",
-                "To make the jar heavier"
-              ],
-              "answer": "For water drainage",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p5_q2",
-              "question": "How does terrarium building help Khoa after school?",
-              "options": [
-                "It helps him run faster in PE class.",
-                "It teaches responsibility and keeps his mind calm.",
-                "It finishes his math homework automatically."
-              ],
-              "answer": "It teaches responsibility and keeps his mind calm.",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p5_q3",
-              "question": "What do Linh and Maya add to decorate the glass jars?",
-              "options": [
-                "Paper airplanes",
-                "Plastic bottles",
-                "Tiny clay animals"
-              ],
-              "answer": "Tiny clay animals",
-              "points": 5
-            }
-          ]
-        },
-        "part6_skills_2_listening_writing": {
-          "title": "Part 6: Listening & Writing - My Weekend Passion",
-          "maxScore": 15,
-          "listeningScript": "Hi everyone, I'm Ben! On Saturday mornings, I never stay in bed late because I belong to the Young Astronomers Club with Mr. Alex. We set up our portable telescope on the school rooftop to observe moon craters and bright planets. Sometimes we record sky maps in our notebooks. Stargazing is thrilling because it makes me curious about science and space exploration.",
-          "questions": [
-            {
-              "id": "g7_u1_p6_q1",
-              "question": "Where does Ben's club set up their portable telescope?",
-              "options": [
-                "In the basement",
-                "On the school rooftop",
-                "Inside the cafeteria"
-              ],
-              "answer": "On the school rooftop",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p6_q2",
-              "question": "Why does Ben find stargazing thrilling?",
-              "options": [
-                "Because it makes him curious about science and space.",
-                "Because he can sleep during the meeting.",
-                "Because he wins money every week."
-              ],
-              "answer": "Because it makes him curious about science and space.",
-              "points": 5
-            }
-          ],
-          "writingPrompt": "Write a short paragraph (at least 50 words) about your favorite weekend hobby, when you started it, who you share it with, and why you enjoy it.",
-          "minWords": 50,
-          "writingPoints": 5
-        },
-        "part7_looking_back": {
-          "title": "Part 7: Looking Back & Creative Club Poster",
-          "maxScore": 15,
-          "projectTitle": "Design a Weekend Club Poster",
-          "projectTask": "Create a colorful poster introducing a new weekend club at your school (name, meeting time, main activities, and benefits for students).",
-          "questions": [
-            {
-              "id": "g7_u1_p7_q1",
-              "question": "Maya ______ making beaded bracelets because it requires too much time.",
-              "options": ["hates", "hate", "hating"],
-              "answer": "hates",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p7_q2",
-              "question": "Do Linh and Khoa ______ board games together on rainy afternoons?",
-              "options": ["plays", "playing", "play"],
-              "answer": "play",
-              "points": 5
-            },
-            {
-              "id": "g7_u1_p7_q3",
-              "question": "Mr. Alex enjoys ______ young students discover creative talents.",
-              "options": ["help", "helping", "helps"],
-              "answer": "helping",
-              "points": 5
-            }
-          ]
-        },
-        "part8_vocabulary": {
-          "title": "Part 8: Topic 1 Vocabulary Vault",
-          "words": [
-            { "word": "terrarium", "phonetic": "/təˈreə.ri.əm/", "meaning": "tiểu cảnh trong bình thủy tinh" },
-            { "word": "digital sketching", "phonetic": "/ˈdɪdʒ.ɪ.təl ˈsketʃ.ɪŋ/", "meaning": "vẽ phác họa kỹ thuật số" },
-            { "word": "origami", "phonetic": "/ˌɒr.ɪˈɡɑː.mi/", "meaning": "nghệ thuật gấp giấy Nhật Bản" },
-            { "word": "pottery", "phonetic": "/ˈpɒt.ər.i/", "meaning": "nghệ thuật làm gốm" },
-            { "word": "birdwatching", "phonetic": "/ˈbɜːdˌwɒtʃ.ɪŋ/", "meaning": "quan sát chim tự nhiên" },
-            { "word": "pastime", "phonetic": "/ˈpɑːs.taɪm/", "meaning": "trò tiêu khiển, thú vui lúc rảnh" },
-            { "word": "stargazing", "phonetic": "/ˈstɑːˌɡeɪ.zɪŋ/", "meaning": "ngắm sao và thiên văn" },
-            { "word": "telescope", "phonetic": "/ˈtel.ɪ.skəʊp/", "meaning": "kính thiên văn" },
-            { "word": "drainage", "phonetic": "/ˈdreɪ.nɪdʒ/", "meaning": "sự thoát nước" },
-            { "word": "miniature", "phonetic": "/ˈmɪn.ə.tʃər/", "meaning": "thu nhỏ, tí hon" },
-            { "word": "patience", "phonetic": "/ˈpeɪ.ʃəns/", "meaning": "sự kiên nhẫn" },
-            { "word": "beaded bracelet", "phonetic": "/ˈbiː.dɪd ˈbreɪs.lət/", "meaning": "vòng tay kết cườm" }
-          ]
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Ben, Khoa, and Maya at the Saturday Creative Club Fair.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Hey Ben! Welcome to our Saturday Creative Fair. Look at Khoa's booth over there!",
+            "image": "u1_s1_club_fair.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Hi guys! Making glass terrariums is my favorite pastime. It teaches me patience and brings nature onto my desk.",
+            "image": "u1_s2_terrarium_booth.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "And I enjoy sketching digital comics every Sunday morning. Mr. Alex says we can share our hobbies in the school magazine!",
+            "image": "u1_s3_digital_art.png"
+          }
+        ],
+        "keyWords": ["terrarium", "pastime", "digital sketching", "patience", "creative"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa enjoys making glass terrariums as his favorite pastime.",
+            "answer": true
+          },
+          {
+            "question": "Maya usually sketches digital comics on Monday nights.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's explore teen hobby phrases and the sounds /ə/ and /ɜː/.",
+        "vocabGroups": [
+          "build: glass terrariums, wooden models, mini robots, cardboard castles",
+          "practice: origami folding, digital sketching, pottery shaping, photography",
+          "join: astronomy club, birdwatching walks, drama workshop, coding team",
+          "collect: vintage postcards, rare stamps, colorful shells, comic books"
+        ],
+        "pronunciationRule": "Âm /ə/ là âm ngắn, nhẹ ở âm tiết không nhấn trọng âm (collect, yoga, amazing). Âm /ɜː/ kéo dài, tròn môi nhẹ (surf, bird, learn).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right verb: '___ glass terrariums and wooden models'",
+            "options": ["build", "join", "collect"],
+            "answer": "build"
+          },
+          {
+            "question": "Choose the right verb: '___ origami folding and pottery shaping'",
+            "options": ["collect", "practice", "join"],
+            "answer": "practice"
+          },
+          {
+            "question": "Choose the right verb: '___ astronomy club and birdwatching walks'",
+            "options": ["build", "collect", "join"],
+            "answer": "join"
+          }
+        ],
+        "pronunciationWords": ["collect", "yoga", "surf", "bird"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's practice Present Simple for schedules and Verbs of Liking + V-ing.",
+        "grammarCards": [
+          "1. Hiện tại đơn (Present Simple): Dùng cho thói quen hoặc lịch sinh hoạt câu lạc bộ cố định (The club starts at 8:30 AM every Saturday).",
+          "2. Động từ chỉ sự yêu/ghét (Verbs of Liking): love, enjoy, fancy, hate, detest + V-ing (Maya fancies sketching digital comics)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Our weekend photography club ___ (start) at 8:30 AM every Saturday.",
+            "options": ["start", "starts", "starting"],
+            "answer": "starts",
+            "hint": "Chủ ngữ 'Our weekend photography club' là số ít nên động từ thêm 's'."
+          },
+          {
+            "question": "Linh really fancies ___ (play) acoustic guitar songs with her younger brother.",
+            "options": ["play", "to playing", "playing"],
+            "answer": "playing",
+            "hint": "Sau động từ 'fancy' ta dùng động từ thêm đuôi '-ing'."
+          },
+          {
+            "question": "Khoa and Ben ___ (detest) watching boring TV shows on sunny weekends.",
+            "options": ["detest", "detests", "detesting"],
+            "answer": "detest",
+            "hint": "Chủ ngữ 'Khoa and Ben' là số nhiều nên động từ giữ nguyên thể."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Maya", "enjoys", "sketching", "digital", "comics"],
+            "correct": "Maya enjoys sketching digital comics"
+          },
+          {
+            "words": ["The", "science", "club", "opens", "early"],
+            "correct": "The science club opens early"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice talking about your favorite hobbies with Mr. Alex.",
+        "usefulExpressions": [
+          "I'm really keen on building mini terrariums!",
+          "My favorite pastime is stargazing on the rooftop.",
+          "I couldn't agree more! Creative hobbies reduce exam stress."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What is your favorite hobby and when do you usually do it?",
+            "expectedKeywords": ["hobby", "like", "enjoy", "weekend", "Sunday", "free time"]
+          },
+          {
+            "teacherPrompt": "Why do you think having a creative hobby is good for students?",
+            "expectedKeywords": ["relax", "fun", "learn", "creative", "friends", "stress"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Discover how Khoa builds tiny green worlds inside glass jars.",
+        "readingPassage": "Every Sunday afternoon, Khoa transforms simple glass jars into peaceful green forests. This creative hobby is called terrarium building. First, he places small white pebbles at the bottom for water drainage, followed by dark soil, soft moss, and miniature ferns. Khoa says looking after his mini gardens teaches him responsibility and keeps his mind calm after busy school days. At the weekend craft corner, Linh and Maya often join him to decorate the jars with tiny clay animals.",
+        "readingQuiz": [
+          {
+            "question": "Why does Khoa put small white pebbles at the bottom of the glass jar?",
+            "options": ["For water drainage", "To feed the ferns", "To make the jar heavy"],
+            "answer": "For water drainage"
+          },
+          {
+            "question": "What do Linh and Maya add to decorate the glass jars?",
+            "options": ["Paper planes", "Tiny clay animals", "Plastic caps"],
+            "answer": "Tiny clay animals"
+          }
+        ],
+        "speakingPrompt": "Tell Mr. Alex about a creative hobby you want to try this year. Mention what tools you need and who you would do it with."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Ben sharing his stargazing club experience and write about your hobby.",
+        "listeningScript": "Hi everyone, I am Ben! On Saturday evenings, I belong to the Young Astronomers Club with Mr. Alex. We set up our portable telescope on the school rooftop to observe moon craters and bright planets. Sometimes we draw sky maps in our notebooks. Stargazing is thrilling because it makes me curious about science and space exploration.",
+        "listeningQuiz": [
+          {
+            "question": "Where does Ben's club set up their portable telescope?",
+            "options": ["In the basement", "On the school rooftop", "Inside the library"],
+            "answer": "On the school rooftop"
+          },
+          {
+            "question": "Why does Ben find stargazing thrilling?",
+            "options": ["It makes him curious about science and space", "He can sleep early", "He wins prizes every day"],
+            "answer": "It makes him curious about science and space"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words about your favorite weekend hobby, when you started it, and why you enjoy it.",
+          "requiredKeywords": ["hobby", "weekend", "enjoy", "because"],
+          "minWords": 50
         }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Complete your Weekend Club Poster and pass the final quiz.",
+        "projectTitle": "Weekend Creative Club Poster",
+        "projectTask": "Design a colorful poster introducing a new weekend club at your school. Include the club name, meeting schedule, main activities, and benefits for students.",
+        "finalQuiz": [
+          {
+            "question": "Maya ___ making beaded bracelets because it takes too much time.",
+            "options": ["hates", "hate", "hating"],
+            "answer": "hates"
+          },
+          {
+            "question": "Do Linh and Khoa ___ board games together on rainy afternoons?",
+            "options": ["plays", "playing", "play"],
+            "answer": "play"
+          },
+          {
+            "question": "Which word has the /ɜː/ sound like in 'bird'?",
+            "options": ["collect", "yoga", "surf"],
+            "answer": "surf"
+          }
+        ]
       }
     }
   ]
