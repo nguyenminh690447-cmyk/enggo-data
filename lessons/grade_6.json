@@ -2654,6 +2654,278 @@
       }
     ]
   }
+},
+    {
+  "lessonNumber": 11,
+  "title": "Eco Heroes & Green Habits",
+  "background": "bg_u11.png",
+  "partImages": {
+    "1": ["u11_p1_eco_swap.png"],
+    "2": ["u11_p2_three_rs.png"],
+    "3": ["u11_p3_first_conditional.png"],
+    "4": ["u11_p4_green_club.png"],
+    "5": ["u11_p5_plastic_art.png"],
+    "6": ["u11_p6_clean_river.png"],
+    "7": ["u11_p7_badge_ecoguard.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Story & Warm-up! Linh, Ben, Maya, and Khoa are organizing a Green Swap Day at their school courtyard.",
+    "dialogue": [
+      {
+        "speaker": "Linh",
+        "english": "Hey Ben! Why are you carrying such a big canvas tote bag today?",
+        "image": "u11_p1_eco_swap.png"
+      },
+      {
+        "speaker": "Ben",
+        "english": "It is a reusable shopping bag! If we use cloth bags instead of plastic ones, we will cut down on lots of rubbish.",
+        "image": "u11_p1_eco_swap.png"
+      },
+      {
+        "speaker": "Maya",
+        "english": "Great idea! Look at our booth—we collected old storybooks and glass jars to reuse and trade with other students.",
+        "image": "u11_p1_eco_swap.png"
+      },
+      {
+        "speaker": "Khoa",
+        "english": "And we placed three color-coded recycling bins near the gate so everyone can sort paper, cans, and plastic bottles!",
+        "image": "u11_p1_eco_swap.png"
+      }
+    ],
+    "keyWords": ["reusable", "recycle", "reduce", "rubbish", "eco-friendly"],
+    "trueFalseQuestions": [
+      {
+        "question": "Ben brought a reusable canvas tote bag instead of a plastic bag.",
+        "answer": true
+      },
+      {
+        "question": "Khoa placed only one giant bin for mixing all types of trash together.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Learn the 3Rs vocabulary, green actions, and sentence rhythm.",
+    "vocabGroups": [
+      "3Rs actions: reduce waste, reuse glass jars, recycle paper, sort rubbish, exchange old items",
+      "eco items: reusable water bottle, cloth tote bag, recycling bin, solar charger, compost",
+      "environment words: pollution, deforestation, wildlife habitat, green energy"
+    ],
+    "pronunciationRule": "Nhịp điệu trong câu (Rhythm): Trong tiếng Anh, ta nhấn mạnh vào các từ mang nội dung chính (danh từ, động từ chính, tính từ) và đọc lướt nhẹ các từ chức năng (mạo từ a/the, giới từ, trợ động từ). Ví dụ: 'If we PLANT more TREES, the AIR will be CLEA-ner.'",
+    "matchingQuiz": [
+      {
+        "question": "To make the amount of rubbish or energy we use smaller is to ___.",
+        "options": ["reduce", "pollute", "throw away"],
+        "answer": "reduce"
+      },
+      {
+        "question": "Turning old glass jam jars into colorful pencil holders is an example of ___.",
+        "options": ["reusing", "wasting", "burning"],
+        "answer": "reusing"
+      },
+      {
+        "question": "Which words carry the main stress in: 'Please TURN OFF the LIGHTS when you LEAVE'?",
+        "options": ["TURN OFF, LIGHTS, LEAVE", "Please, the, when, you", "OFF, the, when"],
+        "answer": "TURN OFF, LIGHTS, LEAVE"
+      }
+    ],
+    "pronunciationWords": ["reduce", "reuse", "recycle", "environment"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Master Articles (a, an, the) and First Conditional Sentences (If + Present Simple, will + V).",
+    "grammarCards": [
+      "1. Mạo từ (Articles): Dùng 'a / an' trước danh từ đếm được số ít nhắc đến lần đầu (a cloth bag, an eco-club). Dùng 'the' khi danh từ đã xác định, được nhắc lại lần hai, hoặc là duy nhất (the Earth, the sun, the recycling bin over there).",
+      "2. Câu điều kiện loại 1 (First Conditional): Diễn tả điều kiện có thật ở hiện tại hoặc tương lai: 'If + S + V(hiện tại đơn), S + will/won't + V(nguyên mẫu)'. Ví dụ: If we recycle paper, we will save many trees."
+    ],
+    "verbQuiz": [
+      {
+        "question": "If students ___ refillable water bottles to school, there will be less plastic waste.",
+        "options": ["bring", "will bring", "brought"],
+        "answer": "bring",
+        "hint": "Mệnh đề 'If' trong câu điều kiện loại 1 chia ở thì hiện tại đơn -> dùng 'bring'."
+      },
+      {
+        "question": "We must protect ___ Earth because it is our only home in space.",
+        "options": ["the", "a", "an"],
+        "answer": "the",
+        "hint": "'Earth' (Trái Đất) là vật thể duy nhất -> dùng mạo từ 'the'."
+      },
+      {
+        "question": "If we leave the tap running while brushing our teeth, we ___ lots of clean water.",
+        "options": ["will waste", "waste", "wasted"],
+        "answer": "will waste",
+        "hint": "Mệnh đề chính chỉ kết quả tương lai -> dùng 'will + V(nguyên mẫu)'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["If", "we", "plant", "trees", "birds", "will", "return"],
+        "correct": "If we plant trees birds will return"
+      },
+      {
+        "words": ["Please", "put", "the", "empty", "cans", "in", "the", "bin"],
+        "correct": "Please put the empty cans in the bin"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice giving green advice and encouraging eco-friendly habits.",
+    "usefulExpressions": [
+      "Don't throw those cardboard boxes away—we can reuse them for our art project!",
+      "If everyone cycles or walks to school once a week, our neighborhood air will be fresher.",
+      "Always unplug your charger when your tablet is full to save electricity."
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "What do you do at home or school to help the environment?",
+        "expectedKeywords": ["recycle", "reuse", "reduce", "plant", "trees", "turn off", "lights", "bag"]
+      },
+      {
+        "teacherPrompt": "Complete this sentence: 'If we keep our rivers and parks clean, ...'",
+        "expectedKeywords": ["will", "fish", "animals", "beautiful", "healthy", "happy", "nature"]
+      }
+    ]
+  },
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Maya's school newsletter about 'Green Makers Club' and answer the questions.",
+    "readingPassage": "At Sunrise Secondary School, members of the 'Green Makers Club' turn everyday rubbish into useful treasures. Every Friday afternoon, students collect empty plastic bottles, old newspapers, and worn-out T-shirts. They paint the bottles to make self-watering flower pots and weave old T-shirts into strong pet toys. If they sell these creative crafts at the school fair, they will use all the money to buy young trees for the local park.",
+    "readingQuiz": [
+      {
+        "question": "What do the club members make from empty plastic bottles?",
+        "options": [
+          "Self-watering flower pots",
+          "Musical instruments",
+          "Paper airplanes"
+        ],
+        "answer": "Self-watering flower pots"
+      },
+      {
+        "question": "How will they use the money from selling their crafts at the school fair?",
+        "options": ["To buy video games", "To buy young trees for the local park", "To throw a pizza party"],
+        "answer": "To buy young trees for the local park"
+      }
+    ],
+    "speakingPrompt": "Share three simple ways students can practice 'Reduce, Reuse, Recycle' every day. Use at least one 'If...' sentence."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Khoa presenting his 'Eco-School Campaign' and write a short green pledge.",
+    "listeningScript": "Hello classmates! I am Khoa, and I want to share three easy steps to make our school greener this month. First, bring a refillable bottle instead of buying single-use plastic drinks. Second, write on both sides of every notebook page to save paper. Third, if you are the last person leaving the classroom, turn off all fans and lights. Small habits make a big difference!",
+    "listeningQuiz": [
+      {
+        "question": "How can students save paper according to Khoa?",
+        "options": [
+          "By writing on both sides of every notebook page",
+          "By buying ten new notebooks",
+          "By throwing away old books"
+        ],
+        "answer": "By writing on both sides of every notebook page"
+      },
+      {
+        "question": "What should the last person leaving the classroom do?",
+        "options": ["Open all windows", "Turn off all fans and lights", "Lock the gate"],
+        "answer": "Turn off all fans and lights"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write 35-50 words about what you will do to protect the environment, using at least two 'If...' conditional sentences.",
+      "requiredKeywords": ["If", "will", "recycle", "clean"],
+      "minWords": 35
+    }
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Challenge & Project! Design an Upcycled Treasure Craft and pass the final quiz.",
+    "projectTitle": "Trash-to-Treasure Upcycling Challenge",
+    "projectTask": "Create a useful item from recycled materials (such as a tin-can organizer or carton bird feeder). Take a photo or sketch it, and write 3 sentences explaining how it helps the planet.",
+    "finalQuiz": [
+      {
+        "question": "If people ___ using single-use plastic straws, sea turtles will be much safer.",
+        "options": ["stop", "will stop", "stopped"],
+        "answer": "stop"
+      },
+      {
+        "question": "Linh found ___ empty glass jar and turned it into a desk lamp.",
+        "options": ["an", "a", "the"],
+        "answer": "an"
+      },
+      {
+        "question": "If we plant a vegetable garden at school, we ___ fresh organic food for lunch.",
+        "options": ["will have", "have", "had"],
+        "answer": "will have"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all key vocabulary from Topic 11! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "reduce",
+        "type": "v",
+        "phonetic": "/rɪˈduːs/",
+        "example": "We can reduce electricity waste by turning off unused lights."
+      },
+      {
+        "word": "reuse",
+        "type": "v",
+        "phonetic": "/ˌriːˈjuːz/",
+        "example": "Maya likes to reuse colorful glass jars to store her art brushes."
+      },
+      {
+        "word": "recycle",
+        "type": "v",
+        "phonetic": "/ˌriːˈsaɪkl/",
+        "example": "Always sort paper, metal cans, and plastic so factories can recycle them."
+      },
+      {
+        "word": "reusable",
+        "type": "adj",
+        "phonetic": "/ˌriːˈjuːzəbl/",
+        "example": "Ben carries a reusable stainless-steel bottle to football practice."
+      },
+      {
+        "word": "recycling bin",
+        "type": "n phr",
+        "phonetic": "/ˌriːˈsaɪklɪŋ bɪn/",
+        "example": "Drop your empty juice cartons into the blue recycling bin."
+      },
+      {
+        "word": "eco-friendly",
+        "type": "adj",
+        "phonetic": "/ˌiːkoʊ ˈfrendli/",
+        "example": "Riding a bicycle to school is an eco-friendly way to travel."
+      },
+      {
+        "word": "rubbish",
+        "type": "n",
+        "phonetic": "/ˈrʌbɪʃ/",
+        "example": "Volunteers picked up plastic rubbish along the sunny riverbank."
+      },
+      {
+        "word": "pollution",
+        "type": "n",
+        "phonetic": "/pəˈluːʃn/",
+        "example": "Planting more city trees helps reduce air and noise pollution."
+      },
+      {
+        "word": "exchange",
+        "type": "v",
+        "phonetic": "/ɪksˈtʃeɪndʒ/",
+        "example": "Students exchange old comic books and toys at the monthly swap fair."
+      },
+      {
+        "word": "environment",
+        "type": "n",
+        "phonetic": "/ɪnˈvaɪrənmənt/",
+        "example": "Small daily green habits protect our natural environment."
+      }
+    ]
+  }
 }
  ]
 }
