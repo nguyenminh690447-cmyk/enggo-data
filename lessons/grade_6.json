@@ -2110,6 +2110,278 @@
       }
     ]
   }
+},
+    {
+  "lessonNumber": 9,
+  "title": "Skyline Hopping & World Cities",
+  "background": "bg_u9.png",
+  "partImages": {
+    "1": ["u9_p1_globe_lounge.png"],
+    "2": ["u9_p2_city_landmarks.png"],
+    "3": ["u9_p3_possessive_what.png"],
+    "4": ["u9_p4_postcard_corner.png"],
+    "5": ["u9_p5_harbor_city.png"],
+    "6": ["u9_p6_holiday_vlog.png"],
+    "7": ["u9_p7_badge_voyager.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Story & Warm-up! Maya, Ben, Linh, and Khoa are looking at travel postcards at the EngGo Culture Lounge.",
+    "dialogue": [
+      {
+        "speaker": "Maya",
+        "english": "Look at these colorful postcards on the wall! Which city photo is yours, Ben?",
+        "image": "u9_p1_globe_lounge.png"
+      },
+      {
+        "speaker": "Ben",
+        "english": "The sunny harbor picture with the white sail-shaped opera house is mine! My uncle sent it from Sydney.",
+        "image": "u9_p1_globe_lounge.png"
+      },
+      {
+        "speaker": "Linh",
+        "english": "What a stunning skyline! My cousin lives in Tokyo, and hers is the photo with the giant red tower.",
+        "image": "u9_p1_globe_lounge.png"
+      },
+      {
+        "speaker": "Khoa",
+        "english": "And look at our hometown Ho Chi Minh City by the river—ours has the brightest night lights and delicious street food!",
+        "image": "u9_p1_globe_lounge.png"
+      }
+    ],
+    "keyWords": ["landmark", "skyline", "postcard", "harbor", "street food"],
+    "trueFalseQuestions": [
+      {
+        "question": "Ben's uncle sent him a postcard of Sydney's harbor.",
+        "answer": true
+      },
+      {
+        "question": "Linh's cousin sent a photo of a snowy mountain village.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Learn city adjectives, global landmarks, and the diphthongs /oʊ/ and /aʊ/.",
+    "vocabGroups": [
+      "landmarks: clock tower, royal palace, floating market, harbor bridge, night market",
+      "city adjectives: sunny, rainy, crowded, exciting, tasty, helpful",
+      "travel nouns: capital city, double-decker bus, river cruise, souvenir"
+    ],
+    "pronunciationRule": "Âm /oʊ/ bắt đầu từ âm /o/ nhẹ rồi khép tròn môi về /ʊ/ (boat, postcard, snow). Âm /aʊ/ mở rộng miệng ở âm /a/ rồi khép tròn môi về /ʊ/ (town, crowded, tower).",
+    "matchingQuiz": [
+      {
+        "question": "Boats full of fresh tropical fruits sell goods on the river at a ___.",
+        "options": ["floating market", "clock tower", "royal palace"],
+        "answer": "floating market"
+      },
+      {
+        "question": "Which word has the /aʊ/ sound like in 'town'?",
+        "options": ["postcard", "crowded", "boat"],
+        "answer": "crowded"
+      },
+      {
+        "question": "A tall red bus with two passenger floors famous in London is a ___.",
+        "options": ["double-decker bus", "river cruise", "harbor bridge"],
+        "answer": "double-decker bus"
+      }
+    ],
+    "pronunciationWords": ["postcard", "boat", "town", "crowded"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Master Possessive Adjectives & Pronouns and Exclamatory Sentences with 'What'.",
+    "grammarCards": [
+      "1. Tính từ sở hữu & Đại từ sở hữu: Tính từ sở hữu đứng trước danh từ (my, your, his, her, our, their + Noun). Đại từ sở hữu đứng một mình thay thế cho 'Tính từ sở hữu + Danh từ' (mine, yours, his, hers, ours, theirs).",
+      "2. Câu cảm thán với What: Dùng để bày tỏ sự ngạc nhiên, khen ngợi: 'What + (a/an) + tính từ + danh từ!' (Ví dụ: What a modern city! / What friendly people!)."
+    ],
+    "verbQuiz": [
+      {
+        "question": "Linh forgot her city map at home, so Khoa lent her ___.",
+        "options": ["his", "him", "he"],
+        "answer": "his",
+        "hint": "Cần một đại từ sở hữu thay cho 'his city map' -> dùng 'his'."
+      },
+      {
+        "question": "___ exciting floating market! There are hundreds of colorful boats.",
+        "options": ["What an", "What a", "What"],
+        "answer": "What an",
+        "hint": "'Floating market' là danh từ đếm được số ít và 'exciting' bắt đầu bằng nguyên âm -> dùng 'What an'."
+      },
+      {
+        "question": "Your school uniform is blue and white, while ___ is green and yellow.",
+        "options": ["ours", "our", "us"],
+        "answer": "ours",
+        "hint": "Đứng một mình thay thế cho 'our school uniform' -> dùng đại từ sở hữu 'ours'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["That", "red", "travel", "backpack", "is", "mine"],
+        "correct": "That red travel backpack is mine"
+      },
+      {
+        "words": ["What", "a", "sunny", "and", "clean", "city"],
+        "correct": "What a sunny and clean city"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing admiration for world cities and describing travel experiences.",
+    "usefulExpressions": [
+      "What a breathtaking view from the top of the observation tower!",
+      "Have you ever visited a famous city in another country?",
+      "The street food in my city is tastier than theirs, and the people are super warm!"
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "Which famous city in Vietnam or the world would you love to visit? Why?",
+        "expectedKeywords": ["London", "Tokyo", "Sydney", "Paris", "Hanoi", "Da Nang", "beautiful", "food"]
+      },
+      {
+        "teacherPrompt": "Write an exclamatory sentence starting with 'What...' to describe your favorite city.",
+        "expectedKeywords": ["what", "a", "an", "city", "amazing", "beautiful", "exciting", "clean"]
+      }
+    ]
+  },
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Ben's travel postcard from Melbourne and answer the questions.",
+    "readingPassage": "Dear Linh and Khoa, greetings from sunny Melbourne! This Australian city is famous for its colorful street art lanes, historic trams, and cozy riverside cafes. Yesterday, my family took a boat ride along the Yarra River and visited the Royal Botanic Gardens. What a peaceful green space right in the city center! Tonight, we are going to the Queen Victoria Night Market to try warm donuts and fresh seafood.",
+    "readingQuiz": [
+      {
+        "question": "How did Ben's family travel along the Yarra River yesterday?",
+        "options": [
+          "By boat",
+          "By double-decker bus",
+          "By bicycle"
+        ],
+        "answer": "By boat"
+      },
+      {
+        "question": "Where is Ben going tonight to try warm donuts and seafood?",
+        "options": ["The Royal Botanic Gardens", "The Queen Victoria Night Market", "The Opera House"],
+        "answer": "The Queen Victoria Night Market"
+      }
+    ],
+    "speakingPrompt": "Describe a famous city you know well. Mention its weather, two famous landmarks or foods, and use one 'What...' exclamation."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Maya's audio diary about Copenhagen and write a travel postcard.",
+    "listeningScript": "Hello from Copenhagen, the capital city of Denmark! Almost everyone here rides bicycles along wide, safe bike lanes. This morning, I walked past rows of brightly painted houses by the Nyhavn canal and tasted sweet cinnamon pastries. The weather is cool and breezy, and the local people are very polite. What a clean and green city to explore!",
+    "listeningQuiz": [
+      {
+        "question": "How do most people travel around Copenhagen?",
+        "options": [
+          "By motorbike",
+          "By bicycle",
+          "By ferry"
+        ],
+        "answer": "By bicycle"
+      },
+      {
+        "question": "What sweet snack did Maya taste near the Nyhavn canal?",
+        "options": ["Mango tarts", "Cinnamon pastries", "Chocolate ice cream"],
+        "answer": "Cinnamon pastries"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write a 35-50 word postcard from a city you visited, mentioning the weather, food, and using a 'What...' exclamation.",
+      "requiredKeywords": ["city", "weather", "food", "What"],
+      "minWords": 35
+    }
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Challenge & Project! Create a World City Postcard and pass the final quiz.",
+    "projectTitle": "My Dream City Travel Card",
+    "projectTask": "Design a double-sided travel postcard for an exciting city. Draw its famous landmark on the front and write 4 sentences describing its weather, food, and attractions on the back.",
+    "finalQuiz": [
+      {
+        "question": "We brought our own cameras, and Maya brought ___.",
+        "options": ["hers", "her", "she"],
+        "answer": "hers"
+      },
+      {
+        "question": "___ delicious tropical fruits at the Mekong floating market!",
+        "options": ["What", "What a", "What an"],
+        "answer": "What"
+      },
+      {
+        "question": "Which word has the /oʊ/ sound like in 'boat'?",
+        "options": ["town", "crowded", "postcard"],
+        "answer": "postcard"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all key vocabulary from Topic 9! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "landmark",
+        "type": "n",
+        "phonetic": "/ˈlændmɑːrk/",
+        "example": "The golden bridge is a famous modern landmark in Da Nang."
+      },
+      {
+        "word": "skyline",
+        "type": "n",
+        "phonetic": "/ˈskaɪlaɪn/",
+        "example": "You can see the sparkling city skyline from the river ferry."
+      },
+      {
+        "word": "floating market",
+        "type": "n phr",
+        "phonetic": "/ˈfloʊtɪŋ ˈmɑːrkɪt/",
+        "example": "Tourists love buying fresh mangoes from wooden boats at the floating market."
+      },
+      {
+        "word": "royal palace",
+        "type": "n phr",
+        "phonetic": "/ˈrɔɪəl ˈpæləs/",
+        "example": "Visitors took photos outside the grand gates of the royal palace."
+      },
+      {
+        "word": "double-decker bus",
+        "type": "n phr",
+        "phonetic": "/ˌdʌbl ˈdekər bʌs/",
+        "example": "Riding on the top floor of a red double-decker bus gives a great city view."
+      },
+      {
+        "word": "street food",
+        "type": "n phr",
+        "phonetic": "/striːt fuːd/",
+        "example": "Ho Chi Minh City is famous for its tasty and affordable street food."
+      },
+      {
+        "word": "postcard",
+        "type": "n",
+        "phonetic": "/ˈpoʊstkɑːrd/",
+        "example": "Ben sent a colorful harbor postcard to his friends back home."
+      },
+      {
+        "word": "souvenir",
+        "type": "n",
+        "phonetic": "/ˌsuːvəˈnɪər/",
+        "example": "Linh bought a tiny wooden tram as a souvenir from her trip."
+      },
+      {
+        "word": "tasty",
+        "type": "adj",
+        "phonetic": "/ˈteɪsti/",
+        "example": "The warm cinnamon pastries by the canal were super tasty."
+      },
+      {
+        "word": "helpful",
+        "type": "adj",
+        "phonetic": "/ˈhelpfl/",
+        "example": "The local people were very helpful when we asked for directions."
+      }
+    ]
+  }
 }
  ]
 }
