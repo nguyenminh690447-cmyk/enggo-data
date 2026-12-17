@@ -2382,6 +2382,278 @@
       }
     ]
   }
+},
+    {
+  "lessonNumber": 10,
+  "title": "Smart Pods & Future Homes",
+  "background": "bg_u10.png",
+  "partImages": {
+    "1": ["u10_p1_tech_expo.png"],
+    "2": ["u10_p2_smart_appliances.png"],
+    "3": ["u10_p3_will_might.png"],
+    "4": ["u10_p4_dream_house.png"],
+    "5": ["u10_p5_ocean_villa.png"],
+    "6": ["u10_p6_eco_dome.png"],
+    "7": ["u10_p7_badge_architect.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Story & Warm-up! Khoa, Ben, Linh, and Maya are visiting the Junior Tech Expo to explore a model of a smart future home.",
+    "dialogue": [
+      {
+        "speaker": "Khoa",
+        "english": "Check out this floating eco-house model! It uses solar panels on the roof to make clean electricity.",
+        "image": "u10_p1_tech_expo.png"
+      },
+      {
+        "speaker": "Maya",
+        "english": "Amazing! In the future, smart robots will cook healthy meals and water our balcony gardens automatically.",
+        "image": "u10_p1_tech_expo.png"
+      },
+      {
+        "speaker": "Ben",
+        "english": "Look at that giant glass wall. It might change colors to keep the living room cool on hot summer days!",
+        "image": "u10_p1_tech_expo.png"
+      },
+      {
+        "speaker": "Linh",
+        "english": "I would love to live in a smart house by the sea where a wireless screen controls all the lights and music.",
+        "image": "u10_p1_tech_expo.png"
+      }
+    ],
+    "keyWords": ["solar energy", "smart robot", "wireless", "appliance", "automatic"],
+    "trueFalseQuestions": [
+      {
+        "question": "The floating eco-house model uses solar panels to generate electricity.",
+        "answer": true
+      },
+      {
+        "question": "Linh wants to live in an underground cave without any lights.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Learn future home appliances, house types, and stress in two-syllable words.",
+    "vocabGroups": [
+      "house types: eco-dome, floating villa, sky apartment, underground house, camper pod",
+      "smart appliances: robot vacuum, smart fridge, voice-controlled lamp, solar cooker, wireless TV",
+      "locations: on the ocean, in the mountains, among the clouds, on the Moon"
+    ],
+    "pronunciationRule": "Trọng âm từ có 2 âm tiết: Đa số danh từ và tính từ có 2 âm tiết nhấn trọng âm ở âm tiết thứ nhất (RO-bot, SO-lar, WI-re-less, MO-dern). Động từ 2 âm tiết thường nhấn ở âm tiết thứ hai (con-TROL, sur-ROUND).",
+    "matchingQuiz": [
+      {
+        "question": "A clever machine that scans barcodes on milk and orders fresh groceries online is a ___.",
+        "options": ["smart fridge", "robot vacuum", "solar cooker"],
+        "answer": "smart fridge"
+      },
+      {
+        "question": "Which two-syllable word has stress on the FIRST syllable?",
+        "options": ["control", "robot", "surround"],
+        "answer": "robot"
+      },
+      {
+        "question": "A flat round device that moves across the floor by itself to clean up dust is a ___.",
+        "options": ["robot vacuum", "wireless TV", "camper pod"],
+        "answer": "robot vacuum"
+      }
+    ],
+    "pronunciationWords": ["robot", "solar", "wireless", "control"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Master 'Will' for future predictions and 'Might' for future possibilities.",
+    "grammarCards": [
+      "1. Thì Tương lai đơn (Will): Dùng 'will + V(nguyên mẫu)' để dự đoán điều chắc chắn hoặc tin tưởng sẽ xảy ra trong tương lai (Robots will clean our rooms). Phủ định: 'won't + V(nguyên mẫu)' (We won't use polluting coal).",
+      "2. Động từ khuyết thiếu Might: Dùng 'might + V(nguyên mẫu)' để diễn tả khả năng có thể xảy ra trong tương lai nhưng không chắc chắn 100% (Cars might fly in 2050). Phủ định: 'might not + V(nguyên mẫu)'."
+    ],
+    "verbQuiz": [
+      {
+        "question": "In the year 2050, smart homes ___ use 100% clean solar and wind energy.",
+        "options": ["will", "did", "are"],
+        "answer": "will",
+        "hint": "Dự đoán tương lai với 'In the year 2050' -> dùng 'will + V(nguyên mẫu)'."
+      },
+      {
+        "question": "I am not completely sure, so our future house ___ have a landing pad for flying drones.",
+        "options": ["might", "won't", "did"],
+        "answer": "might",
+        "hint": "Cụm từ 'not completely sure' (không chắc chắn hoàn toàn) -> dùng 'might'."
+      },
+      {
+        "question": "People ___ need keys anymore because doors will open with face recognition.",
+        "options": ["won't", "will", "might"],
+        "answer": "won't",
+        "hint": "Cửa mở bằng nhận diện khuôn mặt nên mọi người sẽ không cần chìa khóa nữa -> dùng 'won't'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["Smart", "robots", "will", "help", "us", "at", "home"],
+        "correct": "Smart robots will help us at home"
+      },
+      {
+        "words": ["We", "might", "live", "in", "floating", "ocean", "houses"],
+        "correct": "We might live in floating ocean houses"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice sharing predictions about your dream future home.",
+    "usefulExpressions": [
+      "What type of house do you think you will live in twenty years from now?",
+      "My future apartment might be surrounded by tall trees and vertical gardens.",
+      "A smart home assistant will remind me when to water the plants and feed my pet!"
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "Where will your dream future house be located: by the sea, in the mountains, or in space?",
+        "expectedKeywords": ["sea", "ocean", "mountains", "space", "city", "trees", "will", "might"]
+      },
+      {
+        "teacherPrompt": "Name one smart appliance your future house will have and what it will do.",
+        "expectedKeywords": ["robot", "fridge", "TV", "lamp", "will", "clean", "cook", "help"]
+      }
+    ]
+  },
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Khoa's design concept for 'Coral Reef Eco-Villa' and answer the questions.",
+    "readingPassage": "Imagine waking up inside 'Coral Reef Eco-Villa', a transparent glass home floating gently on blue ocean waves. Transparent solar windows will collect sunlight all day to power every wireless appliance inside. A friendly helper robot will prepare fresh breakfast smoothies, while an underwater viewing floor will let you watch colorful sea turtles swim right beneath your feet. On stormy days, the villa might dive safely under the water like a submarine!",
+    "readingQuiz": [
+      {
+        "question": "How will 'Coral Reef Eco-Villa' get power for its wireless appliances?",
+        "options": [
+          "From transparent solar windows",
+          "From burning wood",
+          "From giant batteries on land"
+        ],
+        "answer": "From transparent solar windows"
+      },
+      {
+        "question": "What might the villa do on stormy days?",
+        "options": ["Fly into the clouds", "Dive safely under the water", "Turn into a train"],
+        "answer": "Dive safely under the water"
+      }
+    ],
+    "speakingPrompt": "Describe your dream house of the future. Say where it will be, what it will look like, and two things smart appliances will or might do for you."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Linh describing her future 'Sky Treehouse' and write a short paragraph.",
+    "listeningScript": "My dream future home will be a cozy wooden sky treehouse built high among giant green forest trees. There won't be any noisy cars nearby, only singing birds and fresh mountain air. Inside, a voice-controlled smart mirror will check the weather and help me pick warm clothes. On weekends, my friends might visit me using eco-friendly electric air-bikes!",
+    "listeningQuiz": [
+      {
+        "question": "Where will Linh's dream future home be built?",
+        "options": [
+          "Under the deep ocean",
+          "High among giant green forest trees",
+          "In the middle of a desert"
+        ],
+        "answer": "High among giant green forest trees"
+      },
+      {
+        "question": "How might Linh's friends visit her on weekends?",
+        "options": ["By subway train", "Using electric air-bikes", "By sailing boat"],
+        "answer": "Using electric air-bikes"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write 35-50 words about your dream future house, using 'will' and 'might' to describe its location and smart devices.",
+      "requiredKeywords": ["house", "will", "might", "smart"],
+      "minWords": 35
+    }
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Challenge & Project! Design a Blueprint for Your Future Smart Home and pass the final quiz.",
+    "projectTitle": "Future Eco-Home Architect",
+    "projectTask": "Draw a creative cross-section blueprint of your future house with 4 smart rooms or eco-features, and label each one with a sentence using 'will' or 'might'.",
+    "finalQuiz": [
+      {
+        "question": "In the future, wireless sensors ___ turn off the lights automatically when you leave a room.",
+        "options": ["will", "were", "did"],
+        "answer": "will"
+      },
+      {
+        "question": "Look at those dark clouds—it ___ rain later, so let's close the smart roof.",
+        "options": ["might", "won't", "is"],
+        "answer": "might"
+      },
+      {
+        "question": "Which two-syllable word has stress on the FIRST syllable?",
+        "options": ["control", "solar", "surround"],
+        "answer": "solar"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all key vocabulary from Topic 10! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "appliance",
+        "type": "n",
+        "phonetic": "/əˈplaɪəns/",
+        "example": "Every kitchen appliance in our future home will save electricity."
+      },
+      {
+        "word": "solar energy",
+        "type": "n phr",
+        "phonetic": "/ˈsoʊlər ˈenərdʒi/",
+        "example": "Roof panels turn bright sunlight into clean solar energy."
+      },
+      {
+        "word": "wireless",
+        "type": "adj",
+        "phonetic": "/ˈwaɪərləs/",
+        "example": "Ben watches educational shows on a thin wireless wall screen."
+      },
+      {
+        "word": "automatic",
+        "type": "adj",
+        "phonetic": "/ˌɔːtəˈmætɪk/",
+        "example": "An automatic watering system keeps our balcony flowers fresh."
+      },
+      {
+        "word": "robot vacuum",
+        "type": "n phr",
+        "phonetic": "/ˈroʊbɑːt ˈvækjuːm/",
+        "example": "Our round robot vacuum cleans the living room floor every morning."
+      },
+      {
+        "word": "smart fridge",
+        "type": "n phr",
+        "phonetic": "/smɑːrt frɪdʒ/",
+        "example": "A smart fridge sends a message when we run out of fresh milk."
+      },
+      {
+        "word": "eco-dome",
+        "type": "n",
+        "phonetic": "/ˈiːkoʊ doʊm/",
+        "example": "Maya designed a round glass eco-dome surrounded by mountain gardens."
+      },
+      {
+        "word": "floating villa",
+        "type": "n phr",
+        "phonetic": "/ˈfloʊtɪŋ ˈvɪlə/",
+        "example": "Living in a floating villa lets you watch fish swim below the floor."
+      },
+      {
+        "word": "voice-controlled",
+        "type": "adj",
+        "phonetic": "/vɔɪs kənˈtroʊld/",
+        "example": "You can dim the voice-controlled lamp simply by saying 'Goodnight'."
+      },
+      {
+        "word": "surround",
+        "type": "v",
+        "phonetic": "/səˈraʊnd/",
+        "example": "Tall green trees will surround Linh's peaceful forest treehouse."
+      }
+    ]
+  }
 }
  ]
 }
