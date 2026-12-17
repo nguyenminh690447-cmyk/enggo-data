@@ -2926,6 +2926,279 @@
       }
     ]
   }
+},
+    {
+  "lessonNumber": 12,
+  "title": "Robo Labs & Clever Helpers",
+  "background": "bg_u12.png",
+  "partImages": {
+    "1": ["u12_p1_robo_fair.png"],
+    "2": ["u12_p2_robot_tasks.png"],
+    "3": ["u12_p3_superlatives.png"],
+    "4": ["u12_p4_ai_assistant.png"],
+    "5": ["u12_p5_rescue_bot.png"],
+    "6": ["u12_p6_future_school.png"],
+    "7": ["u12_p7_badge_master.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to our final Level 6 adventure! Khoa, Linh, Ben, and Maya are visiting the International Robotics Fair to test amazing helper bots.",
+    "dialogue": [
+      {
+        "speaker": "Khoa",
+        "english": "Whoa, look at that silver teaching robot! It can explain math puzzles in five languages.",
+        "image": "u12_p1_robo_fair.png"
+      },
+      {
+        "speaker": "Linh",
+        "english": "And look at the tiny yellow home bot beside it. It is the smallest robot in the hall, yet it can fold laundry neatly!",
+        "image": "u12_p1_robo_fair.png"
+      },
+      {
+        "speaker": "Ben",
+        "english": "Over near the garden booth, that green bot is the strongest machine here—it can lift heavy watering tanks easily.",
+        "image": "u12_p1_robo_fair.png"
+      },
+      {
+        "speaker": "Maya",
+        "english": "Doctor bots are the most helpful for hospitals because they deliver medicine quickly and safely!",
+        "image": "u12_p1_robo_fair.png"
+      }
+    ],
+    "keyWords": ["robot", "clever", "heavy", "helpful", "language"],
+    "trueFalseQuestions": [
+      {
+        "question": "The silver teaching robot can explain math puzzles in five languages.",
+        "answer": true
+      },
+      {
+        "question": "The tiny yellow home bot is the heaviest machine in the robotics hall.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Learn robot abilities, action verbs, and falling intonation in statements.",
+    "vocabGroups": [
+      "robot types: home robot, doctor robot, worker robot, space robot, teaching robot",
+      "robot actions: guard the house, repair broken machines, lift heavy loads, recognize voices, water plants",
+      "descriptive adjectives: smart, fast, strong, quiet, useful, safe"
+    ],
+    "pronunciationRule": "Ngữ điệu xuống giọng ở cuối câu trần thuật (Falling intonation in statements): Khi đưa ra lời kể hoặc nhận xét về robot, giọng đọc hạ thấp dần ở từ mang trọng âm cuối câu. Ví dụ: 'My new home robot can clean the FLOOR ↘.'",
+    "matchingQuiz": [
+      {
+        "question": "A robot designed to help surgeons and look after sick patients in hospitals is a ___.",
+        "options": ["doctor robot", "space robot", "worker robot"],
+        "answer": "doctor robot"
+      },
+      {
+        "question": "To fix a broken bicycle or computer part so it works again is to ___ it.",
+        "options": ["repair", "guard", "fold"],
+        "answer": "repair"
+      },
+      {
+        "question": "How does our voice pitch move at the end of a normal statement like 'Robots are very useful'?",
+        "options": ["It goes down (falling)", "It goes high up (rising)", "It stops in the middle"],
+        "answer": "It goes down (falling)"
+      }
+    ],
+    "pronunciationWords": ["repair", "guard", "smart", "strong"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Master Superlative Adjectives (the + short adj + -est) to compare three or more robots.",
+    "grammarCards": [
+      "1. So sánh nhất với tính từ ngắn (1 âm tiết): Dùng 'the + tính từ + -est' (Ví dụ: fast -> the fastest, tall -> the tallest). Nếu tận cùng là 'e' chỉ thêm '-st' (safe -> the safest).",
+      "2. Quy tắc gấp đôi phụ âm & đổi 'y': Tính từ 1 nguyên âm kẹp giữa 2 phụ âm gấp đôi phụ âm cuối (big -> the biggest, hot -> the hottest). Tính từ 2 âm tiết tận cùng là '-y' đổi thành '-iest' (heavy -> the heaviest, noisy -> the noisiest). Ngoại lệ: good -> the best, bad -> the worst."
+    ],
+    "verbQuiz": [
+      {
+        "question": "Among all five robots in the race, Robo-Bolt is ___ runner.",
+        "options": ["the fastest", "faster than", "fastest"],
+        "answer": "the fastest",
+        "hint": "So sánh nhất giữa 5 robot -> cần có mạo từ 'the' + tính từ thêm '-est' ('the fastest')."
+      },
+      {
+        "question": "The giant yellow cargo bot can carry 500 kilograms—it is ___ robot in the factory.",
+        "options": ["the heaviest", "the heavyest", "heavier"],
+        "answer": "the heaviest",
+        "hint": "Tính từ 'heavy' tận cùng là '-y' -> đổi 'y' thành 'i' rồi thêm '-est' ('the heaviest')."
+      },
+      {
+        "question": "Which robot has ___ battery life for exploring deep ocean caves?",
+        "options": ["the best", "the goodest", "better"],
+        "answer": "the best",
+        "hint": "Dạng so sánh nhất bất quy tắc của 'good' là 'the best'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["Astro", "is", "the", "smartest", "robot", "in", "class"],
+        "correct": "Astro is the smartest robot in class"
+      },
+      {
+        "words": ["This", "mini", "bot", "is", "the", "quietest", "helper"],
+        "correct": "This mini bot is the quietest helper"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing agreement, disagreement, and describing what robots can do.",
+    "usefulExpressions": [
+      "I agree with you! Teaching robots can help students practice speaking English anytime.",
+      "I don't think robots will ever replace real teachers because human kindness is irreplaceable.",
+      "In my opinion, rescue robots are the bravest helpers during storms and earthquakes."
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "What kind of robot would you like to have at home, and what can it do?",
+        "expectedKeywords": ["home", "robot", "clean", "cook", "study", "help", "play", "can"]
+      },
+      {
+        "teacherPrompt": "Do you agree that robots will do all housework in the future? Why or why not?",
+        "expectedKeywords": ["agree", "disagree", "think", "because", "housework", "time", "people"]
+      }
+    ]
+  },
+
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Ben's tech magazine feature about 'Atlas-7: The Forest Guardian Bot' and answer the questions.",
+    "readingPassage": "Meet Atlas-7, one of the cleverest environmental robots built by young engineers this year. Designed like a sturdy six-wheeled rover, Atlas-7 travels across steep mountain forests where human rangers cannot easily walk. Equipped with thermal cameras and seed-planting arms, it is the fastest tree-planter in the team, dropping over one thousand native seeds every hour. It also detects early forest smoke and alerts firefighters immediately.",
+    "readingQuiz": [
+      {
+        "question": "How many native seeds can Atlas-7 plant every hour?",
+        "options": [
+          "Over one thousand seeds",
+          "One hundred seeds",
+          "Fifty seeds"
+        ],
+        "answer": "Over one thousand seeds"
+      },
+      {
+        "question": "How does Atlas-7 help prevent forest fires?",
+        "options": ["It sprays ocean water", "It detects early smoke and alerts firefighters", "It cuts down all dry trees"],
+        "answer": "It detects early smoke and alerts firefighters"
+      }
+    ],
+    "speakingPrompt": "Imagine you invented a super robot. Tell us its name, what it looks like, three useful things it can do, and why it is the best helper."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Maya describing her ideal 'Study Buddy Robot' and write a short paragraph.",
+    "listeningScript": "If I could design my own robot, I would build 'Lumi', a cute round study buddy for students. Lumi won't be the tallest robot, but it will be the friendliest! It can organize my school timetable, check my English spelling, and play calm piano music while I read. However, Lumi won't do my homework for me because learning by myself makes my brain stronger!",
+    "listeningQuiz": [
+      {
+        "question": "What can Lumi do while Maya is reading?",
+        "options": [
+          "Play calm piano music",
+          "Cook dinner in the kitchen",
+          "Wash the family car"
+        ],
+        "answer": "Play calm piano music"
+      },
+      {
+        "question": "Why won't Lumi do Maya's homework for her?",
+        "options": ["Because Lumi has no arms", "Because learning by herself makes her brain stronger", "Because homework is forbidden"],
+        "answer": "Because learning by herself makes her brain stronger"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write 35-50 words describing a robot you want to create, mentioning what it can do and using at least one superlative adjective (e.g., 'the smartest', 'the fastest').",
+      "requiredKeywords": ["robot", "can", "the", "help"],
+      "minWords": 35
+    }
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to the Grand Finale of Level 6! Design your Dream Helper Robot Blueprint and earn your Level 6 Graduation Badge.",
+    "projectTitle": "My Ultimate Helper Robot",
+    "projectTask": "Draw and label your own original robot invention (Home, Doctor, Eco, or Space Bot). Write 4 sentences describing its special skills and why it is the best robot for the future.",
+    "finalQuiz": [
+      {
+        "question": "Among all the machines at the science fair, Nano-Bot is ___.",
+        "options": ["the smallest", "smaller than", "the most small"],
+        "answer": "the smallest"
+      },
+      {
+        "question": "Modern doctor robots ___ understand patients' voices and check temperatures accurately.",
+        "options": ["can", "was", "did"],
+        "answer": "can"
+      },
+      {
+        "question": "Which superlative adjective is spelled correctly?",
+        "options": ["the biggest", "the bigest", "the most big"],
+        "answer": "the biggest"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all key vocabulary from Topic 12—and celebrate completing Level 6! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "home robot",
+        "type": "n phr",
+        "phonetic": "/hoʊm ˈroʊbɑːt/",
+        "example": "A helpful home robot can vacuum floors, wash dishes, and fold clothes."
+      },
+      {
+        "word": "doctor robot",
+        "type": "n phr",
+        "phonetic": "/ˈdɑːktər ˈroʊbɑːt/",
+        "example": "A doctor robot helps nurses deliver medicine to hospital rooms."
+      },
+      {
+        "word": "worker robot",
+        "type": "n phr",
+        "phonetic": "/ˈwɜːrkər ˈroʊbɑːt/",
+        "example": "Strong worker robots assemble cars and lift heavy boxes in factories."
+      },
+      {
+        "word": "space robot",
+        "type": "n phr",
+        "phonetic": "/speɪs ˈroʊbɑːt/",
+        "example": "Scientists send space robots to explore rocks on distant planets."
+      },
+      {
+        "word": "repair",
+        "type": "v",
+        "phonetic": "/rɪˈper/",
+        "example": "Clever engineering bots can repair damaged underwater cables."
+      },
+      {
+        "word": "guard",
+        "type": "v",
+        "phonetic": "/ɡɑːrd/",
+        "example": "Smart security robots guard museums and alert staff at night."
+      },
+      {
+        "word": "lift",
+        "type": "v",
+        "phonetic": "/lɪft/",
+        "example": "The green cargo robot is strong enough to lift heavy water tanks."
+      },
+      {
+        "word": "recognize",
+        "type": "v",
+        "phonetic": "/ˈrekəɡnaɪz/",
+        "example": "Our teaching robot can recognize every student's voice and face."
+      },
+      {
+        "word": "clever",
+        "type": "adj",
+        "phonetic": "/ˈklevər/",
+        "example": "Atlas-7 is a clever forest robot that plants thousands of trees."
+      },
+      {
+        "word": "useful",
+        "type": "adj",
+        "phonetic": "/ˈjuːsfl/",
+        "example": "Robots are useful partners that make daily life safer and easier."
+      }
+    ]
+  }
 }
  ]
 }
