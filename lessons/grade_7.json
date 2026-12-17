@@ -1,4 +1,4 @@
-{
+  {
   "level": 7,
   "lessonNumber": 1,
   "title": "Creative Passions & Weekend Clubs",
@@ -134,7 +134,7 @@
       }
     ]
   },
-  "part5_skills_1": {
+        "part5_skills_1": {
     "maxScore": 15,
     "teacherIntro": "Welcome to Read & Speak! Read Khoa's feature article about 'Miniature Balcony Gardening' and answer the questions.",
     "readingPassage": "Gardening is no longer just a hobby for people with big backyards. Nowadays, many teenagers enjoy growing miniature gardens right on their apartment balconies! Every morning before school, Linh spends fifteen minutes watering her tiny succulents, mint leaves, and cherry tomatoes. Although caring for plants requires daily attention and patience, watching green leaves sprout helps her relax after busy study hours. Plus, her family gets fresh organic herbs for dinner every week!",
@@ -283,5 +283,8 @@
     ]
   }
 }
-]
-}
+
+
+
+
+
