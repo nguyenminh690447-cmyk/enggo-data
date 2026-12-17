@@ -7,7 +7,6 @@
       "title": "My New Campus & Friends",
       "background": "bg_u1.png",
       "partImages": {
-         "2": ["u1_p2_hobby_kits.png"],
         "2": ["u1_p2_activities.png", "u1_p2_pronunciation.png"],
         "3": ["u1_p3_routine.png"],
         "4": ["u1_p4_introduce.png"],
