@@ -1565,6 +1565,279 @@
       }
     ]
   }
+},
+    {
+  "lessonNumber": 7,
+  "title": "Screen Time & Favorite Shows",
+  "background": "bg_u7.png",
+  "partImages": {
+    "1": ["u7_p1_livingroom_tv.png"],
+    "2": ["u7_p2_tv_programs.png"],
+    "3": ["u7_p3_wh_conjunctions.png"],
+    "4": ["u7_p4_studio_interview.png"],
+    "5": ["u7_p5_wildlife_channel.png"],
+    "6": ["u7_p6_weekend_schedule.png"],
+    "7": ["u7_p7_badge_director.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Semester 2! Ben and Khoa are relaxing in the living room, choosing what to watch on their smart TV.",
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "english": "Hey Khoa, what is on TV tonight? Let's check the evening schedule.",
+        "image": "u7_p1_livingroom_tv.png"
+      },
+      {
+        "speaker": "Khoa",
+        "english": "At 7:30, there is a fun science game show called 'Brain Spark'. The host is super funny!",
+        "image": "u7_p1_livingroom_tv.png"
+      },
+      {
+        "speaker": "Ben",
+        "english": "Cool! I love quiz shows, but I also want to watch the new cartoon about space robots.",
+        "image": "u7_p1_livingroom_tv.png"
+      },
+      {
+        "speaker": "Khoa",
+        "english": "That animated series airs on Channel 4 at 8:00, so we can easily watch both!",
+        "image": "u7_p1_livingroom_tv.png"
+      }
+    ],
+    "keyWords": ["game show", "cartoon", "channel", "host", "schedule"],
+    "trueFalseQuestions": [
+      {
+        "question": "'Brain Spark' is a science game show starting at 7:30.",
+        "answer": true
+      },
+      {
+        "question": "Ben and Khoa have to miss the space robot cartoon because it is on too late.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Learn TV genres, media words, and the sounds /θ/ and /ð/.",
+    "vocabGroups": [
+      "TV genres: animated film, talent show, wildlife documentary, weather forecast, comedy",
+      "media people & items: viewer, newsreader, remote control, TV guide, live broadcast",
+      "adjectives: entertaining, educational, clever, boring"
+    ],
+    "pronunciationRule": "Âm /θ/ là âm vô thanh, đặt đầu lưỡi giữa hai hàm răng và thổi hơi nhẹ (theatre, earth, both). Âm /ð/ là âm hữu thanh, đặt lưỡi tương tự nhưng làm rung dây thanh quản (this, weather, brother).",
+    "matchingQuiz": [
+      {
+        "question": "A TV program that gives real facts about wild animals and nature is a ___.",
+        "options": ["wildlife documentary", "talent show", "comedy"],
+        "answer": "wildlife documentary"
+      },
+      {
+        "question": "Which word has the voiced /ð/ sound like in 'weather'?",
+        "options": ["theatre", "brother", "earth"],
+        "answer": "brother"
+      },
+      {
+        "question": "You press buttons on a ___ to change channels from your sofa.",
+        "options": ["remote control", "newsreader", "viewer"],
+        "answer": "remote control"
+      }
+    ],
+    "pronunciationWords": ["theatre", "both", "weather", "brother"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Practice asking Wh-questions and connecting ideas with 'and, but, so'.",
+    "grammarCards": [
+      "1. Từ để hỏi (Wh-questions): Dùng 'What' (cái gì), 'Where' (ở đâu), 'When' (khi nào), 'Who' (ai), 'Why' (tại sao), 'How often' (bao lâu một lần) để hỏi thông tin về chương trình TV.",
+      "2. Liên từ (Conjunctions): Dùng 'and' để nối ý bổ sung (I like music and sports), 'but' để nối hai ý trái ngược (The film is long, but it is exciting), và 'so' để chỉ kết quả (It rained, so we stayed home to watch TV)."
+    ],
+    "verbQuiz": [
+      {
+        "question": "___ do you usually watch cartoons with your little sister? — Every Saturday morning.",
+        "options": ["When", "Where", "Who"],
+        "answer": "When",
+        "hint": "Câu trả lời chỉ thời gian ('Every Saturday morning') -> dùng 'When'."
+      },
+      {
+        "question": "Maya loves cooking shows, ___ she never misses 'Junior Master Chef' on Sunday.",
+        "options": ["so", "but", "or"],
+        "answer": "so",
+        "hint": "Vế sau là kết quả của vế trước -> dùng 'so'."
+      },
+      {
+        "question": "The wildlife documentary was late at night, ___ Ben stayed awake to finish it.",
+        "options": ["but", "so", "and"],
+        "answer": "but",
+        "hint": "Hai vế mang nghĩa tương phản (chiếu muộn >< vẫn thức xem hết) -> dùng 'but'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["How", "often", "do", "you", "watch", "television"],
+        "correct": "How often do you watch television"
+      },
+      {
+        "words": ["The", "comedy", "is", "short", "but", "funny"],
+        "correct": "The comedy is short but funny"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking about favorite TV shows and giving opinions.",
+    "usefulExpressions": [
+      "What is your favorite TV program, and what channel is it on?",
+      "I prefer educational quiz shows because they help me learn new facts.",
+      "How many hours a day do you spend watching screens?"
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "What kind of TV shows or videos do you enjoy watching most?",
+        "expectedKeywords": ["cartoon", "music", "sports", "game show", "comedy", "documentary"]
+      },
+      {
+        "teacherPrompt": "Why do you like that show? Use 'because', 'and', or 'but' in your answer.",
+        "expectedKeywords": ["because", "funny", "interesting", "educational", "and", "but"]
+      }
+    ]
+  },
+
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Linh's TV guide review of 'Planet Ocean' and answer the questions.",
+    "readingPassage": "This week's top pick for young viewers is 'Planet Ocean', an exciting nature series on Discovery Kids Channel. Filmed with underwater cameras, the show follows brave marine scientists as they explore deep coral reefs and meet glowing sea creatures. Each episode lasts thirty minutes and is both entertaining and educational, so the whole family can enjoy it together after dinner.",
+    "readingQuiz": [
+      {
+        "question": "Who do the underwater cameras follow in 'Planet Ocean'?",
+        "options": [
+          "Brave marine scientists",
+          "Famous pop singers",
+          "Cartoon space robots"
+        ],
+        "answer": "Brave marine scientists"
+      },
+      {
+        "question": "How long does each episode of 'Planet Ocean' last?",
+        "options": ["Fifteen minutes", "Thirty minutes", "Two hours"],
+        "answer": "Thirty minutes"
+      }
+    ],
+    "speakingPrompt": "Introduce your favorite TV program or YouTube kids' channel. Say its name, what it is about, when it is on, and why you like it."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Maya talking about her family's weekend TV habits and write a short paragraph.",
+    "listeningScript": "In my family, we have a simple rule: no screens during weekday dinners! However, Friday night is our movie night. My dad loves action comedies, but my mom prefers music talent shows. Usually, we pick an animated adventure film so everyone feels happy. We only watch for two hours because we want to get enough sleep.",
+    "listeningQuiz": [
+      {
+        "question": "When is Maya's family movie night?",
+        "options": [
+          "Monday morning",
+          "Friday night",
+          "Sunday afternoon"
+        ],
+        "answer": "Friday night"
+      },
+      {
+        "question": "Why do they only watch TV for two hours?",
+        "options": ["Because the TV is broken", "Because they want to get enough sleep", "Because there are no good shows"],
+        "answer": "Because they want to get enough sleep"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write 35-50 words about your TV watching habits, mentioning your favorite show and using 'and', 'but', or 'so'.",
+      "requiredKeywords": ["watch", "show", "because", "so"],
+      "minWords": 35
+    }
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Challenge & Project! Design a Kids' TV Channel Schedule and pass the final quiz.",
+    "projectTitle": "My Dream Kids' Channel",
+    "projectTask": "Create a weekend evening schedule (from 6:00 PM to 9:00 PM) for your own TV channel with 4 creative shows and write 1 sentence describing each show.",
+    "finalQuiz": [
+      {
+        "question": "___ is the host of 'Brain Spark'? — A clever young scientist.",
+        "options": ["Who", "Where", "When"],
+        "answer": "Who"
+      },
+      {
+        "question": "I wanted to watch the live football match, ___ I finished my homework early.",
+        "options": ["so", "but", "or"],
+        "answer": "so"
+      },
+      {
+        "question": "Which word has the voiceless /θ/ sound?",
+        "options": ["weather", "brother", "theatre"],
+        "answer": "theatre"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all key vocabulary from Topic 7! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "game show",
+        "type": "n phr",
+        "phonetic": "/ˈɡeɪm ʃoʊ/",
+        "example": "Khoa loves answering fast questions on his favorite science game show."
+      },
+      {
+        "word": "cartoon",
+        "type": "n",
+        "phonetic": "/kɑːrˈtuːn/",
+        "example": "My little sister laughs out loud whenever she watches a funny cartoon."
+      },
+      {
+        "word": "documentary",
+        "type": "n",
+        "phonetic": "/ˌdɑːkjuˈmentri/",
+        "example": "We learned how dolphins communicate from a wildlife documentary."
+      },
+      {
+        "word": "talent show",
+        "type": "n phr",
+        "phonetic": "/ˈtælənt ʃoʊ/",
+        "example": "Young singers and dancers perform on the weekend talent show."
+      },
+      {
+        "word": "weather forecast",
+        "type": "n phr",
+        "phonetic": "/ˈweðər ˈfɔːrkæst/",
+        "example": "Dad checks the weather forecast every morning before driving to work."
+      },
+      {
+        "word": "channel",
+        "type": "n",
+        "phonetic": "/ˈtʃænl/",
+        "example": "Switch to Channel 4 if you want to see the space robot series."
+      },
+      {
+        "word": "remote control",
+        "type": "n phr",
+        "phonetic": "/rɪˈmoʊt kənˈtroʊl/",
+        "example": "Please pass me the remote control to turn up the volume."
+      },
+      {
+        "word": "viewer",
+        "type": "n",
+        "phonetic": "/ˈvjuːər/",
+        "example": "Millions of young viewers tuned in to watch the final match."
+      },
+      {
+        "word": "educational",
+        "type": "adj",
+        "phonetic": "/ˌedʒuˈkeɪʃənl/",
+        "example": "Nature programs are both fun and educational for students."
+      },
+      {
+        "word": "entertaining",
+        "type": "adj",
+        "phonetic": "/ˌentərˈteɪnɪŋ/",
+        "example": "The clever host made the quiz show super entertaining."
+      }
+    ]
+  }
 }
  ]
 }
