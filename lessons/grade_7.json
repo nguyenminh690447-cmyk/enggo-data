@@ -1,866 +1,288 @@
 {
-  "grade": 7,
-  "level": "Secondary",
-  "lessons": [
-    {
-      "lessonNumber": 1,
-      "title": "Hobbies",
-      "background": "bg_g7_unit1.png",
-      "partImages": {
-        "2": ["g7_u1_p2_riding.png", "g7_u1_p2_collecting.png"],
-        "3": ["g7_u1_p3_grammar.png"],
-        "4": ["g7_u1_p4_chat.png"],
-        "5": ["g7_u1_p5_gardening_benefit.png"],
-        "6": ["g7_u1_p6_writing.png"],
-        "7": ["g7_u1_p7_review.png"]
+  "level": 7,
+  "lessonNumber": 1,
+  "title": "Creative Passions & Weekend Clubs",
+  "background": "bg_l7_u1.png",
+  "partImages": {
+    "1": ["l7_u1_p1_makerspace.png"],
+    "2": ["l7_u1_p2_hobby_kits.png"],
+    "3": ["l7_u1_p3_present_gerund.png"],
+    "4": ["l7_u1_p4_club_fair.png"],
+    "5": ["l7_u1_p5_bonsai_garden.png"],
+    "6": ["l7_u1_p6_pottery_studio.png"],
+    "7": ["l7_u1_p7_badge_creator.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Level 7! Ben, Linh, Khoa, and Maya are exploring the new Weekend Hobby Clubs at the EngGo Makerspace.",
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "english": "Hey Linh! Your miniature wooden ship looks incredible. How long does it take to build one?",
+        "image": "l7_u1_p1_makerspace.png"
       },
-      "part1_getting_started": {
-        "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 1: Hobbies! Let's listen to Trang and Ann talking about building dollhouses.",
-        "dialogue": [
-          {
-            "speaker": "Trang",
-            "english": "Your house is so nice, Ann! What is this model?",
-            "image": "g7_u1_p1_dollhouse.png"
-          },
-          {
-            "speaker": "Ann",
-            "english": "It is my dollhouse. Building dollhouses is my favourite hobby.",
-            "image": "g7_u1_p1_dollhouse.png"
-          },
-          {
-            "speaker": "Trang",
-            "english": "Is it hard? I prefer gardening outdoors with my family.",
-            "image": "g7_u1_p1_gardening.png"
-          }
-        ],
-        "keyWords": ["dollhouse", "cardboard", "glue", "gardening", "hobby"],
-        "trueFalseQuestions": [
-          {
-            "question": "Ann's favourite hobby is building dollhouses.",
-            "answer": true
-          },
-          {
-            "question": "Trang hates gardening outdoors.",
-            "answer": false
-          }
-        ]
+      {
+        "speaker": "Linh",
+        "english": "Thanks, Ben! Making models takes a lot of patience—usually about three weeks. I really enjoy working with small tools after school.",
+        "image": "l7_u1_p1_makerspace.png"
       },
-      "part2_closer_look_1": {
-        "maxScore": 15,
-        "teacherIntro": "Let's learn hobby phrases and practice two sounds: /ə/ as in 'amazing' and /ɜː/ as in 'learn'.",
-        "vocabGroups": [
-          "build: dollhouses, models, sandcastles",
-          "go: jogging, swimming, camping",
-          "collect: teddy bears, coins, stamps",
-          "do: gardening, yoga, judo"
-        ],
-        "pronunciationRule": "Âm /ə/ ngắn, nhẹ (amazing, yoga, collect). Âm /ɜː/ dài, cong lưỡi (learn, surf, work).",
-        "matchingQuiz": [
-          {
-            "question": "Choose the right verb: '___ dollhouses and models'",
-            "options": ["build", "go", "collect"],
-            "answer": "build"
-          },
-          {
-            "question": "Choose the right verb: '___ teddy bears and coins'",
-            "options": ["do", "collect", "go"],
-            "answer": "collect"
-          },
-          {
-            "question": "Choose the right verb: '___ gardening and yoga'",
-            "options": ["build", "go", "do"],
-            "answer": "do"
-          }
-        ],
-        "pronunciationWords": ["amazing", "yoga", "learn", "surf"]
+      {
+        "speaker": "Khoa",
+        "english": "My favorite hobby is totally different. Every Saturday morning, I go jogging and take wildlife photos in the botanical garden.",
+        "image": "l7_u1_p1_makerspace.png"
       },
-      "part3_closer_look_2": {
-        "maxScore": 20,
-        "teacherIntro": "Today we review the Present Simple tense and Verbs of Liking.",
-        "grammarCards": [
-          "1. Hiện tại đơn (Present Simple): Dùng cho thói quen, sở thích và sự thật hiển nhiên (Ví dụ: The sun rises in the east).",
-          "2. Động từ chỉ sự yêu ghét: like, love, enjoy, hate + V-ing (Ví dụ: I enjoy gardening).",
-          "3. Ngôi He/She/It thêm s/es vào động từ ở câu khẳng định (Ví dụ: She builds dollhouses)."
-        ],
-        "verbQuiz": [
-          {
-            "question": "My father ___ (do) gardening every afternoon.",
-            "options": ["do", "does", "doing"],
-            "answer": "does",
-            "hint": "Chủ ngữ 'My father' là ngôi thứ 3 số ít nên dùng 'does'."
-          },
-          {
-            "question": "Do you enjoy ___ (make) models with friends?",
-            "options": ["make", "makes", "making"],
-            "answer": "making",
-            "hint": "Sau động từ 'enjoy' ta dùng V-ing."
-          },
-          {
-            "question": "The art class ___ (start) at 8 a.m. every Saturday.",
-            "options": ["start", "starts", "starting"],
-            "answer": "starts",
-            "hint": "Lịch trình cố định dùng Hiện tại đơn; 'The art class' là số ít."
-          }
-        ],
-        "scrambleSentences": [
-          {
-            "words": ["She", "enjoys", "building", "dollhouses"],
-            "correct": "She enjoys building dollhouses"
-          },
-          {
-            "words": ["We", "do", "gardening", "every", "morning"],
-            "correct": "We do gardening every morning"
-          }
-        ]
-      },
-      "part4_communication": {
-        "maxScore": 10,
-        "teacherIntro": "Let's talk about what you like and dislike doing in your free time!",
-        "usefulExpressions": [
-          "I like gardening in my free time.",
-          "I love making models.",
-          "I hate getting up early."
-        ],
-        "aiChatQuestions": [
-          {
-            "teacherPrompt": "What hobby do you like doing in your free time?",
-            "expectedKeywords": ["like", "love", "enjoy", "hobby", "gardening", "reading"]
-          },
-          {
-            "teacherPrompt": "Who do you usually share your hobby with?",
-            "expectedKeywords": ["family", "friend", "friends", "brother", "sister", "parents"]
-          }
-        ]
-      },
-      "part5_skills_1": {
-        "maxScore": 15,
-        "teacherIntro": "Read about the benefits of gardening for children and families.",
-        "readingPassage": "Gardening is a wonderful outdoor hobby. When you do gardening, you spend time in the fresh air and sunlight. Planting trees and watering flowers teach children to be patient and responsible. Growing vegetables also gives your family healthy food.",
-        "readingQuiz": [
-          {
-            "question": "Where do people do gardening?",
-            "options": ["Outdoors in fresh air", "In a dark room", "At the cinema"],
-            "answer": "Outdoors in fresh air"
-          },
-          {
-            "question": "What does gardening teach children?",
-            "options": ["To be lazy", "To be patient and responsible", "To be noisy"],
-            "answer": "To be patient and responsible"
-          },
-          {
-            "question": "What does growing vegetables give your family?",
-            "options": ["Fast food", "Healthy food", "Old toys"],
-            "answer": "Healthy food"
-          }
-        ],
-        "speakingPrompt": "Say 2 sentences about why gardening is a good hobby."
-      },
-      "part6_skills_2": {
-        "maxScore": 20,
-        "teacherIntro": "Listen to Trang talking about her hobby, then write a paragraph about yours.",
-        "listeningScript": "Hello, I am Trang. My hobby is building dollhouses. I started three years ago with cardboard and glue. It takes me two weeks to finish one dollhouse.",
-        "listeningQuiz": [
-          {
-            "question": "When did Trang start her hobby?",
-            "options": ["One year ago", "Two years ago", "Three years ago"],
-            "answer": "Three years ago"
-          },
-          {
-            "question": "What does she use to make dollhouses?",
-            "options": ["Cardboard and glue", "Glass and stone", "Water and sand"],
-            "answer": "Cardboard and glue"
-          },
-          {
-            "question": "How long does one dollhouse take?",
-            "options": ["Two days", "Two weeks", "Two months"],
-            "answer": "Two weeks"
-          }
-        ],
-        "writingGuide": {
-          "prompt": "Write 35-50 words about your favourite hobby, when you started it, and why you like it.",
-          "requiredKeywords": ["hobby", "started", "like", "time"],
-          "minWords": 35
-        }
-      },
-      "part7_looking_back": {
-        "maxScore": 10,
-        "teacherIntro": "Final test! Complete 5 quick questions to earn your Unit 1 Badge!",
-        "finalQuiz": [
-          {
-            "question": "You need cardboard and ___ to build a dollhouse.",
-            "options": ["glue", "water", "soup"],
-            "answer": "glue"
-          },
-          {
-            "question": "Which word has the /ɜː/ sound?",
-            "options": ["yoga", "learn", "collect"],
-            "answer": "learn"
-          },
-          {
-            "question": "Nam enjoys ___ teddy bears.",
-            "options": ["collect", "collects", "collecting"],
-            "answer": "collecting"
-          },
-          {
-            "question": "Watering flowers is part of ___.",
-            "options": ["gardening", "skating", "cycling"],
-            "answer": "gardening"
-          },
-          {
-            "question": "The train ___ at 7 a.m. every day.",
-            "options": ["leave", "leaves", "leaving"],
-            "answer": "leaves"
-          }
-        ],
-        "projectTitle": "My Favourite Hobby Badge",
-        "projectTask": "Describe your favourite hobby in 3 sentences to unlock the Unit 1 Golden Star!"
+      {
+        "speaker": "Maya",
+        "english": "Cool! I love collecting vintage postcards from pen pals, and I also adore baking oat cookies for our club meetings.",
+        "image": "l7_u1_p1_makerspace.png"
       }
-    },
-    {
-      "lessonNumber": 2,
-      "title": "Healthy Living",
-      "background": "bg_g7_unit2.png",
-      "partImages": {
-        "2": ["g7_u2_p2_chapped_lips.png", "g7_u2_p2_healthy_food.png"],
-        "3": ["g7_u2_p3_grammar.png"],
-        "4": ["g7_u2_p4_advice.png"],
-        "5": ["g7_u2_p5_acne_care.png"],
-        "6": ["g7_u2_p6_writing.png"],
-        "7": ["g7_u2_p7_review.png"]
+    ],
+    "keyWords": ["patience", "model making", "collect", "creativity", "belong to"],
+    "trueFalseQuestions": [
+      {
+        "question": "Building a miniature wooden ship usually takes Linh about three weeks.",
+        "answer": true
       },
-      "part1_getting_started": {
-        "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 2: Healthy Living! Let's listen to Mi and Mark talking about outdoor activities.",
-        "dialogue": [
-          {
-            "speaker": "Mi",
-            "english": "Look at that photo, Mark! Are you boating at the park?",
-            "image": "g7_u2_p1_boating.png"
-          },
-          {
-            "speaker": "Mark",
-            "english": "Yes, I went boating with my family last Sunday morning.",
-            "image": "g7_u2_p1_boating.png"
-          },
-          {
-            "speaker": "Mi",
-            "english": "It was sunny! Good thing you brought suncream to avoid sunburn.",
-            "image": "g7_u2_p1_suncream.png"
-          }
-        ],
-        "keyWords": ["boating", "suncream", "sunburn", "healthy", "active"],
-        "trueFalseQuestions": [
-          {
-            "question": "Mark went boating with his family last Sunday.",
-            "answer": true
-          },
-          {
-            "question": "Suncream causes sunburn on sunny days.",
-            "answer": false
-          }
-        ]
-      },
-      "part2_closer_look_1": {
-        "maxScore": 15,
-        "teacherIntro": "Let's learn health phrases and practice two sounds: /f/ as in 'fit' and /v/ as in 'vitamin'.",
-        "vocabGroups": [
-          "avoid: dim light, sunburn, fast food",
-          "use: lip balm, eyedrops, suncream",
-          "eat: coloured vegetables, tofu, fresh fruit",
-          "prevent: chapped lips, red spots, acne"
-        ],
-        "pronunciationRule": "Âm /f/ vô thanh, không rung cổ họng (fit, food, leaf). Âm /v/ hữu thanh, rung cổ họng (vitamin, active, vegetable).",
-        "matchingQuiz": [
-          {
-            "question": "Choose the right verb: '___ dim light and fast food'",
-            "options": ["avoid", "eat", "use"],
-            "answer": "avoid"
-          },
-          {
-            "question": "Choose the right verb: '___ lip balm and eyedrops'",
-            "options": ["eat", "use", "avoid"],
-            "answer": "use"
-          },
-          {
-            "question": "Choose the right verb: '___ coloured vegetables and tofu'",
-            "options": ["use", "avoid", "eat"],
-            "answer": "eat"
-          }
-        ],
-        "pronunciationWords": ["fit", "food", "vitamin", "active"]
-      },
-      "part3_closer_look_2": {
-        "maxScore": 20,
-        "teacherIntro": "Today we learn Simple Sentences in English.",
-        "grammarCards": [
-          "1. Câu đơn (Simple Sentence): Chỉ có 1 mệnh đề độc lập (1 cụm chủ ngữ - vị ngữ).",
-          "2. Mẫu 1 (S + V): Vegetarians eat vegetables. / She exercises daily.",
-          "3. Mẫu 2 (S + V + O): Good habits keep your body strong."
-        ],
-        "verbQuiz": [
-          {
-            "question": "Japanese people ___ (eat) a lot of fish and tofu.",
-            "options": ["eat", "eats", "eating"],
-            "answer": "eat",
-            "hint": "Chủ ngữ 'Japanese people' là số nhiều nên giữ nguyên 'eat'."
-          },
-          {
-            "question": "She ___ (drink) two liters of water every day.",
-            "options": ["drink", "drinks", "drinking"],
-            "answer": "drinks",
-            "hint": "Chủ ngữ 'She' là ngôi thứ 3 số ít nên thêm 's'."
-          },
-          {
-            "question": "Reading in dim light ___ (hurt) your eyes.",
-            "options": ["hurt", "hurts", "hurting"],
-            "answer": "hurts",
-            "hint": "Cụm danh động từ 'Reading in dim light' được tính là chủ ngữ số ít."
-          }
-        ],
-        "scrambleSentences": [
-          {
-            "words": ["We", "eat", "coloured", "vegetables", "daily"],
-            "correct": "We eat coloured vegetables daily"
-          },
-          {
-            "words": ["She", "uses", "suncream", "every", "morning"],
-            "correct": "She uses suncream every morning"
-          }
-        ]
-      },
-      "part4_communication": {
-        "maxScore": 10,
-        "teacherIntro": "Let's give helpful tips for common health problems!",
-        "usefulExpressions": [
-          "You should use lip balm for chapped lips.",
-          "You shouldn't read in dim light.",
-          "Remember to drink enough water."
-        ],
-        "aiChatQuestions": [
-          {
-            "teacherPrompt": "I have chapped lips in winter. What should I do?",
-            "expectedKeywords": ["lip", "balm", "water", "should", "drink"]
-          },
-          {
-            "teacherPrompt": "How can students stay fit and active?",
-            "expectedKeywords": ["exercise", "sport", "vegetables", "sleep", "healthy", "water"]
-          }
-        ]
-      },
-      "part5_skills_1": {
-        "maxScore": 15,
-        "teacherIntro": "Read simple tips to care for your skin and prevent acne.",
-        "readingPassage": "Acne causes small red spots on the face and back. About 80 percent of young people get acne. Wash your face twice a day with gentle soap, eat more coloured vegetables, and do not touch or pop red spots.",
-        "readingQuiz": [
-          {
-            "question": "How many young people get acne?",
-            "options": ["About 20 percent", "About 50 percent", "About 80 percent"],
-            "answer": "About 80 percent"
-          },
-          {
-            "question": "How often should you wash your face?",
-            "options": ["Twice a day", "Once a week", "Ten times a day"],
-            "answer": "Twice a day"
-          },
-          {
-            "question": "What should you avoid doing to red spots?",
-            "options": ["Eating vegetables", "Touching or popping them", "Drinking water"],
-            "answer": "Touching or popping them"
-          }
-        ],
-        "speakingPrompt": "Say 2 sentences giving advice to keep your skin clean and healthy."
-      },
-      "part6_skills_2": {
-        "maxScore": 20,
-        "teacherIntro": "Listen to healthy daily habits, then write a short paragraph giving advice.",
-        "listeningScript": "Eat fresh fruit and coloured vegetables instead of fast food. Do outdoor exercise like cycling or boating for thirty minutes daily. Sleep at least eight hours every night.",
-        "listeningQuiz": [
-          {
-            "question": "How long should you exercise outdoors daily?",
-            "options": ["10 minutes", "30 minutes", "3 hours"],
-            "answer": "30 minutes"
-          },
-          {
-            "question": "How many hours should you sleep each night?",
-            "options": ["At least 5 hours", "At least 6 hours", "At least 8 hours"],
-            "answer": "At least 8 hours"
-          },
-          {
-            "question": "What should you eat instead of fast food?",
-            "options": ["Fresh fruit and vegetables", "Soft drinks", "Candy"],
-            "answer": "Fresh fruit and vegetables"
-          }
-        ],
-        "writingGuide": {
-          "prompt": "Write 35-50 words giving advice on how to avoid bad habits and stay healthy.",
-          "requiredKeywords": ["healthy", "vegetables", "water", "sleep"],
-          "minWords": 35
-        }
-      },
-      "part7_looking_back": {
-        "maxScore": 10,
-        "teacherIntro": "Final test! Complete 5 quick questions to earn your Unit 2 Badge!",
-        "finalQuiz": [
-          {
-            "question": "Use ___ in winter to prevent chapped lips.",
-            "options": ["lip balm", "fast food", "soft drinks"],
-            "answer": "lip balm"
-          },
-          {
-            "question": "Which word has the /v/ sound?",
-            "options": ["fit", "vitamin", "leaf"],
-            "answer": "vitamin"
-          },
-          {
-            "question": "Reading in ___ light harms your eyes.",
-            "options": ["dim", "fresh", "sweet"],
-            "answer": "dim"
-          },
-          {
-            "question": "Carrots and tomatoes are ___ vegetables.",
-            "options": ["chapped", "coloured", "noisy"],
-            "answer": "coloured"
-          },
-          {
-            "question": "Wear ___ to avoid sunburn at the beach.",
-            "options": ["suncream", "chalk", "glue"],
-            "answer": "suncream"
-          }
-        ],
-        "projectTitle": "Healthy Living Habits Badge",
-        "projectTask": "Share 3 healthy habits you do every day to unlock the Unit 2 Golden Star!"
+      {
+        "question": "Khoa prefers staying indoors to play video games every Saturday morning.",
+        "answer": false
       }
-    },
-        {
-      "lessonNumber": 3,
-      "title": "Community Service",
-      "background": "bg_g7_unit3.png",
-      "partImages": {
-        "2": ["g7_u3_p2_donate.png", "g7_u3_p2_plant_trees.png"],
-        "3": ["g7_u3_p3_grammar.png"],
-        "4": ["g7_u3_p4_chat.png"],
-        "5": ["g7_u3_p5_tutor.png"],
-        "6": ["g7_u3_p6_writing.png"],
-        "7": ["g7_u3_p7_review.png"]
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Word & Sound Lab! Master hobby collocations, creative skills, and the sounds /ə/ and /ɜː/.",
+    "vocabGroups": [
+      "creative hobbies: building dollhouses, making pottery, arranging flowers, sketching comics, coding games",
+      "outdoor & collecting: coin collecting, bird-watching, rollerblading, gardening, camping",
+      "hobby benefits: develop patience, reduce stress, boost creativity, share common interests"
+    ],
+    "pronunciationRule": "Âm /ə/ (schwa) là âm ngắn, nhẹ, thả lỏng cơ miệng, thường nằm ở âm tiết không nhấn trọng âm (collect, amazing, pottery). Âm /ɜː/ là âm dài, căng lưỡi nhẹ ở giữa khoang miệng, thường nằm ở âm tiết có trọng âm (bird, surf, learn, early).",
+    "matchingQuiz": [
+      {
+        "question": "The art of shaping wet clay into bowls and vases before baking them in a kiln is ___.",
+        "options": ["making pottery", "arranging flowers", "building dollhouses"],
+        "answer": "making pottery"
       },
-      "part1_getting_started": {
-        "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 3: Community Service! Let's listen to Minh and Tom talking about volunteer activities.",
-        "dialogue": [
-          {
-            "speaker": "Minh",
-            "english": "What did you do last weekend, Tom?",
-            "image": "g7_u3_p1_cleanup.png"
-          },
-          {
-            "speaker": "Tom",
-            "english": "I picked up litter in the park with my school volunteer club.",
-            "image": "g7_u3_p1_cleanup.png"
-          },
-          {
-            "speaker": "Minh",
-            "english": "That sounds great! We also donated old textbooks to village children.",
-            "image": "g7_u3_p1_books.png"
-          }
-        ],
-        "keyWords": ["volunteer", "litter", "donate", "textbooks", "community"],
-        "trueFalseQuestions": [
-          {
-            "question": "Tom picked up litter in the park last weekend.",
-            "answer": true
-          },
-          {
-            "question": "Minh threw away old textbooks instead of donating them.",
-            "answer": false
-          }
-        ]
+      {
+        "question": "Which word contains the long /ɜː/ sound like in 'bird'?",
+        "options": ["collect", "early", "amazing"],
+        "answer": "early"
       },
-      "part2_closer_look_1": {
-        "maxScore": 15,
-        "teacherIntro": "Let's learn community service phrases and practice ending sounds: /t/, /d/, and /ɪd/.",
-        "vocabGroups": [
-          "pick up: litter, plastic bottles, fallen leaves",
-          "donate: old clothes, food, textbooks",
-          "help: elderly people, homeless children, neighbours",
-          "plant: trees, flowers, vegetables"
-        ],
-        "pronunciationRule": "Đuôi -ed đọc /ɪd/ sau t, d (wanted, needed); đọc /t/ sau âm vô thanh (picked, helped); đọc /d/ sau các âm còn lại (cleaned, played).",
-        "matchingQuiz": [
-          {
-            "question": "Choose the right verb: '___ litter and plastic bottles'",
-            "options": ["pick up", "donate", "plant"],
-            "answer": "pick up"
-          },
-          {
-            "question": "Choose the right verb: '___ old clothes and textbooks'",
-            "options": ["plant", "donate", "pick up"],
-            "answer": "donate"
-          },
-          {
-            "question": "Choose the right verb: '___ elderly people and neighbours'",
-            "options": ["donate", "help", "plant"],
-            "answer": "help"
-          }
-        ],
-        "pronunciationWords": ["wanted", "picked", "helped", "cleaned"]
-      },
-      "part3_closer_look_2": {
-        "maxScore": 20,
-        "teacherIntro": "Today we review the Past Simple tense for completed actions in the past.",
-        "grammarCards": [
-          "1. Quá khứ đơn (Past Simple): Diễn tả hành động đã xảy ra và kết thúc trong quá khứ (yesterday, last week, ago).",
-          "2. Động từ có quy tắc thêm -ed (planted, helped); động từ bất quy tắc học thuộc (go -> went, give -> gave).",
-          "3. Phủ định dùng didn't + V nguyên mẫu; câu hỏi dùng Did + S + V nguyên mẫu."
-        ],
-        "verbQuiz": [
-          {
-            "question": "Our club ___ (plant) thirty trees in the schoolyard last Sunday.",
-            "options": ["plant", "plants", "planted"],
-            "answer": "planted",
-            "hint": "Có 'last Sunday' nên chia Quá khứ đơn: thêm -ed thành 'planted'."
-          },
-          {
-            "question": "She ___ (give) warm coats to poor children yesterday.",
-            "options": ["give", "gave", "giving"],
-            "answer": "gave",
-            "hint": "Quá khứ bất quy tắc của 'give' là 'gave'."
-          },
-          {
-            "question": "___ you join the clean-up activity two days ago?",
-            "options": ["Do", "Does", "Did"],
-            "answer": "Did",
-            "hint": "Câu hỏi ở Quá khứ đơn với 'two days ago' dùng trợ động từ 'Did'."
-          }
-        ],
-        "scrambleSentences": [
-          {
-            "words": ["We", "cleaned", "the", "park", "yesterday"],
-            "correct": "We cleaned the park yesterday"
-          },
-          {
-            "words": ["They", "donated", "books", "last", "week"],
-            "correct": "They donated books last week"
-          }
-        ]
-      },
-      "part4_communication": {
-        "maxScore": 10,
-        "teacherIntro": "Let's practice giving compliments for good community work!",
-        "usefulExpressions": [
-          "Sounds like great work!",
-          "Wonderful! You helped so many people.",
-          "I am proud of our volunteer team."
-        ],
-        "aiChatQuestions": [
-          {
-            "teacherPrompt": "What volunteer activity did you do recently?",
-            "expectedKeywords": ["cleaned", "helped", "donated", "planted", "park", "books"]
-          },
-          {
-            "teacherPrompt": "How did you feel after helping your community?",
-            "expectedKeywords": ["happy", "proud", "good", "useful", "glad"]
-          }
-        ]
-      },
-      "part5_skills_1": {
-        "maxScore": 15,
-        "teacherIntro": "Read about Green Summer students tutoring young children.",
-        "readingPassage": "Every summer, many students join the Green Summer programme. They visit rural areas and tutor primary school children in Maths and English. They also paint old classrooms and build small libraries. Both the volunteers and the children feel joyful and connected.",
-        "readingQuiz": [
-          {
-            "question": "Which subjects do the students tutor?",
-            "options": ["Maths and English", "Music and Art", "History and Dance"],
-            "answer": "Maths and English"
-          },
-          {
-            "question": "What do they build for the children?",
-            "options": ["Big cinemas", "Small libraries", "Shopping malls"],
-            "answer": "Small libraries"
-          },
-          {
-            "question": "How do the volunteers and children feel?",
-            "options": ["Joyful and connected", "Tired and angry", "Bored and quiet"],
-            "answer": "Joyful and connected"
-          }
-        ],
-        "speakingPrompt": "Say 2 sentences about one way students can help their neighbourhood."
-      },
-      "part6_skills_2": {
-        "maxScore": 20,
-        "teacherIntro": "Listen to Linda sharing her volunteer day, then write an email about your activity.",
-        "listeningScript": "Hi, I am Linda. Last Saturday, my class visited a nursing home near our school. We sang songs, read newspapers, and cooked warm soup for the elderly people.",
-        "listeningQuiz": [
-          {
-            "question": "Where did Linda's class go last Saturday?",
-            "options": ["A nursing home", "A water park", "A bookstore"],
-            "answer": "A nursing home"
-          },
-          {
-            "question": "What did they read for the elderly people?",
-            "options": ["Comics", "Newspapers", "Maps"],
-            "answer": "Newspapers"
-          },
-          {
-            "question": "What food did they cook?",
-            "options": ["Warm soup", "Ice cream", "French fries"],
-            "answer": "Warm soup"
-          }
-        ],
-        "writingGuide": {
-          "prompt": "Write 35-50 words about a community activity you joined last month and why it was useful.",
-          "requiredKeywords": ["volunteer", "helped", "last", "happy"],
-          "minWords": 35
-        }
-      },
-      "part7_looking_back": {
-        "maxScore": 10,
-        "teacherIntro": "Final test! Complete 5 quick questions to earn your Unit 3 Badge!",
-        "finalQuiz": [
-          {
-            "question": "We ___ litter along the street every Sunday.",
-            "options": ["pick up", "bake", "draw"],
-            "answer": "pick up"
-          },
-          {
-            "question": "Which word has the /ɪd/ ending sound?",
-            "options": ["helped", "needed", "cleaned"],
-            "answer": "needed"
-          },
-          {
-            "question": "Last week, Nam ___ his old bike to a poor boy.",
-            "options": ["give", "gives", "gave"],
-            "answer": "gave"
-          },
-          {
-            "question": "Students ___ primary kids in English after school.",
-            "options": ["tutor", "water", "cook"],
-            "answer": "tutor"
-          },
-          {
-            "question": "They ___ at home yesterday; they went to the park.",
-            "options": ["don't stay", "didn't stay", "doesn't stay"],
-            "answer": "didn't stay"
-          }
-        ],
-        "projectTitle": "Green Community Helper Badge",
-        "projectTask": "Share 3 volunteer actions your class can do this month to unlock the Unit 3 Golden Star!"
+      {
+        "question": "Hobbies like model building help students ___ because they require careful, slow work.",
+        "options": ["develop patience", "waste electricity", "cause stress"],
+        "answer": "develop patience"
       }
-    },
-        {
-      "lessonNumber": 4,
-      "title": "Music and Arts",
-      "background": "bg_g7_unit4.png",
-      "partImages": {
-        "2": ["g7_u4_p2_instruments.png", "g7_u4_p2_gallery.png"],
-        "3": ["g7_u4_p3_grammar.png"],
-        "4": ["g7_u4_p4_chat.png"],
-        "5": ["g7_u4_p5_water_puppet.png"],
-        "6": ["g7_u4_p6_writing.png"],
-        "7": ["g7_u4_p7_review.png"]
+    ],
+    "pronunciationWords": ["collect", "amazing", "bird", "early"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Grammar Studio! Review the Present Simple Tense for habits and Verbs of Liking/Disliking + V-ing.",
+    "grammarCards": [
+      "1. Thì Hiện tại đơn (Present Simple): Diễn tả thói quen, sở thích lặp đi lặp lại (every weekend, usually, often) và sự thật hiển nhiên (The sun rises in the east). Chủ ngữ số ít (He/She/It) thêm '-s/-es' vào động từ.",
+      "2. Động từ chỉ sự yêu/ghét + V-ing: Sau các động từ 'love, like, enjoy, adore, fancy' (yêu thích) và 'hate, dislike, detest' (ghét), ta dùng động từ đuôi '-ing' (Ví dụ: Maya enjoys sketching comics. / Khoa hates waking up late)."
+    ],
+    "verbQuiz": [
+      {
+        "question": "Our school photography club ___ every Sunday morning at 8:00 AM near the lake.",
+        "options": ["meets", "meet", "meeting"],
+        "answer": "meets",
+        "hint": "Chủ ngữ 'Our school photography club' là danh từ số ít, chỉ lịch trình cố định -> chia hiện tại đơn 'meets'."
       },
-      "part1_getting_started": {
-        "maxScore": 10,
-        "teacherIntro": "Welcome to Unit 4: Music and Arts! Let's listen to Trang and Nick talking about music and painting.",
-        "dialogue": [
-          {
-            "speaker": "Nick",
-            "english": "Are you listening to classical music, Trang?",
-            "image": "g7_u4_p1_music.png"
-          },
-          {
-            "speaker": "Trang",
-            "english": "Yes! I love playing the piano, and I also go to an art gallery on Sundays.",
-            "image": "g7_u4_p1_music.png"
-          },
-          {
-            "speaker": "Nick",
-            "english": "Cool! Let's take photos and paint landscapes together this weekend.",
-            "image": "g7_u4_p1_painting.png"
-          }
-        ],
-        "keyWords": ["classical", "piano", "gallery", "paint", "landscape"],
-        "trueFalseQuestions": [
-          {
-            "question": "Trang loves playing the piano.",
-            "answer": true
-          },
-          {
-            "question": "Nick wants to stay indoors and sleep all weekend.",
-            "answer": false
-          }
-        ]
+      {
+        "question": "Ben really fancies ___ acoustic guitar songs with his friends around a campfire.",
+        "options": ["playing", "play", "played"],
+        "answer": "playing",
+        "hint": "Sau động từ chỉ sự yêu thích 'fancy' -> dùng V-ing ('playing')."
       },
-      "part2_closer_look_1": {
-        "maxScore": 15,
-        "teacherIntro": "Let's learn art and music words and practice two sounds: /ʃ/ as in 'show' and /ʒ/ as in 'pleasure'.",
-        "vocabGroups": [
-          "play: the piano, the guitar, the violin",
-          "perform: a song, a play, a puppet show",
-          "visit: an art gallery, a museum, a concert hall",
-          "paint: a portrait, a landscape, a mural"
-        ],
-        "pronunciationRule": "Âm /ʃ/ vô thanh, đẩy hơi nhẹ (show, brush, musician). Âm /ʒ/ hữu thanh, rung cổ họng (pleasure, television, usually).",
-        "matchingQuiz": [
-          {
-            "question": "Choose the right verb: '___ the piano and the violin'",
-            "options": ["play", "paint", "visit"],
-            "answer": "play"
-          },
-          {
-            "question": "Choose the right verb: '___ an art gallery and a museum'",
-            "options": ["perform", "visit", "play"],
-            "answer": "visit"
-          },
-          {
-            "question": "Choose the right verb: '___ a portrait and a landscape'",
-            "options": ["visit", "play", "paint"],
-            "answer": "paint"
-          }
-        ],
-        "pronunciationWords": ["show", "musician", "pleasure", "usually"]
-      },
-      "part3_closer_look_2": {
-        "maxScore": 20,
-        "teacherIntro": "Today we learn comparisons with like, different from, and (not) as ... as.",
-        "grammarCards": [
-          "1. So sánh giống nhau: S1 + be + like + N (Ví dụ: Her voice is like a bird's song) hoặc as + adj + as.",
-          "2. So sánh không bằng: S1 + be not + as + adj + as + S2 (Ví dụ: Pop music is not as old as folk music).",
-          "3. So sánh khác biệt: different from + N (Ví dụ: Water puppetry is different from stage drama)."
-        ],
-        "verbQuiz": [
-          {
-            "question": "This painting is not as bright ___ the one in the museum.",
-            "options": ["as", "from", "like"],
-            "answer": "as",
-            "hint": "Cấu trúc so sánh không bằng luôn dùng cặp 'not as ... as'."
-          },
-          {
-            "question": "Traditional folk music is very different ___ rock music.",
-            "options": ["as", "from", "to"],
-            "answer": "from",
-            "hint": "Tính từ 'different' đi với giới từ 'from'."
-          },
-          {
-            "question": "Your new guitar looks ___ my brother's guitar.",
-            "options": ["like", "as", "from"],
-            "answer": "like",
-            "hint": "Sau động từ 'look' khi so sánh hai danh từ ta dùng 'like'."
-          }
-        ],
-        "scrambleSentences": [
-          {
-            "words": ["Jazz", "is", "different", "from", "rock"],
-            "correct": "Jazz is different from rock"
-          },
-          {
-            "words": ["Art", "is", "as", "fun", "as", "music"],
-            "correct": "Art is as fun as music"
-          }
-        ]
-      },
-      "part4_communication": {
-        "maxScore": 10,
-        "teacherIntro": "Let's practice expressing preferences for music and art!",
-        "usefulExpressions": [
-          "I prefer folk music to rock music.",
-          "Painting is as relaxing as listening to music.",
-          "I would like to visit the art museum."
-        ],
-        "aiChatQuestions": [
-          {
-            "teacherPrompt": "Which do you prefer, music or painting?",
-            "expectedKeywords": ["prefer", "music", "painting", "like", "art", "song"]
-          },
-          {
-            "teacherPrompt": "What musical instrument would you like to learn?",
-            "expectedKeywords": ["piano", "guitar", "violin", "drum", "flute", "learn"]
-          }
-        ]
-      },
-      "part5_skills_1": {
-        "maxScore": 15,
-        "teacherIntro": "Read about traditional Vietnamese water puppetry.",
-        "readingPassage": "Water puppetry is a unique traditional art form that began in northern Viet Nam in the 11th century. Artists stand behind a screen and control wooden puppets in a pool of water. Live folk musicians play drums, bamboo flutes, and bells during the show.",
-        "readingQuiz": [
-          {
-            "question": "When did Vietnamese water puppetry begin?",
-            "options": ["In the 11th century", "Last year", "In the 21st century"],
-            "answer": "In the 11th century"
-          },
-          {
-            "question": "Where do the wooden puppets perform?",
-            "options": ["In a pool of water", "On a roof", "Inside a car"],
-            "answer": "In a pool of water"
-          },
-          {
-            "question": "What instruments do the musicians play?",
-            "options": ["Drums, flutes, and bells", "Electric guitars only", "No instruments"],
-            "answer": "Drums, flutes, and bells"
-          }
-        ],
-        "speakingPrompt": "Say 2 sentences describing a traditional art show in your country."
-      },
-      "part6_skills_2": {
-        "maxScore": 20,
-        "teacherIntro": "Listen to an invitation to a street painting festival, then write an invitation note.",
-        "listeningScript": "Come to our Street Painting Festival this Sunday morning at City Square. It starts at nine o'clock. Free brushes and paper are ready for all young artists.",
-        "listeningQuiz": [
-          {
-            "question": "Where is the Street Painting Festival?",
-            "options": ["At City Square", "At the airport", "At a hospital"],
-            "answer": "At City Square"
-          },
-          {
-            "question": "What time does the festival start?",
-            "options": ["Seven o'clock", "Nine o'clock", "Eleven o'clock"],
-            "answer": "Nine o'clock"
-          },
-          {
-            "question": "What items are free for young artists?",
-            "options": ["Brushes and paper", "Pianos and drums", "Cameras and hats"],
-            "answer": "Brushes and paper"
-          }
-        ],
-        "writingGuide": {
-          "prompt": "Write 35-50 words inviting a friend to a music show or art exhibition this weekend.",
-          "requiredKeywords": ["music", "art", "Sunday", "time"],
-          "minWords": 35
-        }
-      },
-      "part7_looking_back": {
-        "maxScore": 10,
-        "teacherIntro": "Final test! Complete 5 quick questions to earn your Unit 4 Badge!",
-        "finalQuiz": [
-          {
-            "question": "A person who plays music well is a ___.",
-            "options": ["musician", "farmer", "dentist"],
-            "answer": "musician"
-          },
-          {
-            "question": "Which word has the /ʒ/ sound?",
-            "options": ["show", "brush", "pleasure"],
-            "answer": "pleasure"
-          },
-          {
-            "question": "Folk music is different ___ pop music.",
-            "options": ["from", "as", "at"],
-            "answer": "from"
-          },
-          {
-            "question": "Water puppet artists control ___ puppets.",
-            "options": ["wooden", "paper", "ice"],
-            "answer": "wooden"
-          },
-          {
-            "question": "This concert is as exciting ___ last year's show.",
-            "options": ["like", "from", "as"],
-            "answer": "as"
-          }
-        ],
-        "projectTitle": "Young Artist & Musician Badge",
-        "projectTask": "Name your favourite song or painting and explain why in 3 sentences to unlock the Unit 4 Golden Star!"
+      {
+        "question": "Linh detests ___ in long lines, so she always buys her art supplies online.",
+        "options": ["waiting", "wait", "to waited"],
+        "answer": "waiting",
+        "hint": "Sau động từ 'detest' (rất ghét) -> dùng V-ing ('waiting')."
       }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["Maya", "adores", "arranging", "fresh", "garden", "flowers"],
+        "correct": "Maya adores arranging fresh garden flowers"
+      },
+      {
+        "words": ["What", "time", "does", "the", "pottery", "class", "start"],
+        "correct": "What time does the pottery class start"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking about hobbies and sharing what you love or dislike doing.",
+    "usefulExpressions": [
+      "What do you fancy doing in your free time after finishing homework?",
+      "I am crazy about coding mini mobile games because it challenges my brain!",
+      "Personally, I dislike indoor board games; I prefer cycling outdoors with friends."
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "What is your favorite hobby, and how often do you practice it?",
+        "expectedKeywords": ["love", "like", "enjoy", "every", "week", "day", "reading", "playing", "drawing", "sports"]
+      },
+      {
+        "teacherPrompt": "Tell me one activity you dislike doing on weekends and explain why.",
+        "expectedKeywords": ["hate", "dislike", "don't like", "because", "boring", "tiring", "cleaning", "waking"]
+      }
+    ]
+  },
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read Khoa's feature article about 'Miniature Balcony Gardening' and answer the questions.",
+    "readingPassage": "Gardening is no longer just a hobby for people with big backyards. Nowadays, many teenagers enjoy growing miniature gardens right on their apartment balconies! Every morning before school, Linh spends fifteen minutes watering her tiny succulents, mint leaves, and cherry tomatoes. Although caring for plants requires daily attention and patience, watching green leaves sprout helps her relax after busy study hours. Plus, her family gets fresh organic herbs for dinner every week!",
+    "readingQuiz": [
+      {
+        "question": "Where do many teenagers grow miniature gardens nowadays?",
+        "options": [
+          "On their apartment balconies",
+          "Inside dark basements",
+          "On school rooftops only"
+        ],
+        "answer": "On their apartment balconies"
+      },
+      {
+        "question": "How does gardening help Linh after busy study hours?",
+        "options": ["It helps her relax", "It makes her feel sleepy", "It helps her run faster"],
+        "answer": "It helps her relax"
+      }
+    ],
+    "speakingPrompt": "Talk about a hobby you share with a friend or family member. Mention when you started it, what equipment you need, and why you enjoy it."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Maya's interview with Teen Potter Minh Anh and write a paragraph about your hobby.",
+    "listeningScript": "Hi everyone! Today on EngGo Youth Radio, I am chatting with Minh Anh, a seventh grader who loves making ceramic pottery. She started this unusual hobby two years ago when her aunt took her to a traditional craft village. Every Saturday afternoon, Minh Anh shapes soft clay on a spinning wheel and paints colorful ocean patterns onto mugs. She says pottery teaches her to stay calm and creative.",
+    "listeningQuiz": [
+      {
+        "question": "When did Minh Anh start making ceramic pottery?",
+        "options": [
+          "Two years ago",
+          "Last week",
+          "Five months ago"
+        ],
+        "answer": "Two years ago"
+      },
+      {
+        "question": "What does Minh Anh paint onto her ceramic mugs?",
+        "options": ["Cartoon robots", "Colorful ocean patterns", "Mountain maps"],
+        "answer": "Colorful ocean patterns"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write a 50-70 word paragraph about your favorite hobby, mentioning when you do it, who you do it with, and its benefits.",
+      "requiredKeywords": ["hobby", "enjoy", "because", "week"],
+      "minWords": 50
     }
-  ]
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Challenge & Project! Design a Weekend Hobby Club Poster and pass the Level 7 Topic 1 Quiz.",
+    "projectTitle": "Launch Your Own School Club!",
+    "projectTask": "Create an eye-catching club recruitment poster (e.g., Eco-Gardening, Digital Art, or Acoustic Music). Include the club motto, meeting schedule, and 3 reasons why students will love joining.",
+    "finalQuiz": [
+      {
+        "question": "My brother and I ___ coin collecting because every coin tells a historical story.",
+        "options": ["adore", "adores", "adoring"],
+        "answer": "adore"
+      },
+      {
+        "question": "Does Maya enjoy ___ comics in her sketchbook during break time?",
+        "options": ["sketching", "sketch", "sketches"],
+        "answer": "sketching"
+      },
+      {
+        "question": "Which word has the schwa /ə/ sound in its first syllable?",
+        "options": ["collect", "early", "surf"],
+        "answer": "collect"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review all 12 key vocabulary items from Level 7 Topic 1! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "patience",
+        "type": "n",
+        "phonetic": "/ˈpeɪʃns/",
+        "example": "Building detailed wooden models requires time and patience."
+      },
+      {
+        "word": "creativity",
+        "type": "n",
+        "phonetic": "/ˌkriːeɪˈtɪvəti/",
+        "example": "Painting and pottery boost your imagination and creativity."
+      },
+      {
+        "word": "model making",
+        "type": "n phr",
+        "phonetic": "/ˈmɑːdl ˈmeɪkɪŋ/",
+        "example": "Linh spends her Sunday afternoons practicing miniature model making."
+      },
+      {
+        "word": "making pottery",
+        "type": "n phr",
+        "phonetic": "/ˈmeɪkɪŋ ˈpɑːtəri/",
+        "example": "Making pottery from soft clay is relaxing and artistic."
+      },
+      {
+        "word": "arranging flowers",
+        "type": "n phr",
+        "phonetic": "/əˈreɪndʒɪŋ ˈflaʊərz/",
+        "example": "Maya enjoys arranging flowers in glass vases for the living room."
+      },
+      {
+        "word": "gardening",
+        "type": "n",
+        "phonetic": "/ˈɡɑːrdnɪŋ/",
+        "example": "Balcony gardening gives our family fresh herbs and cherry tomatoes."
+      },
+      {
+        "word": "collect",
+        "type": "v",
+        "phonetic": "/kəˈlekt/",
+        "example": "Ben likes to collect rare stamps and postcards from pen pals."
+      },
+      {
+        "word": "belong to",
+        "type": "v phr",
+        "phonetic": "/bɪˈlɔːŋ tuː/",
+        "example": "All four friends belong to the weekend Makerspace Club."
+      },
+      {
+        "word": "adore",
+        "type": "v",
+        "phonetic": "/əˈdɔːr/",
+        "example": "We adore baking warm oat cookies for our Saturday club meetings."
+      },
+      {
+        "word": "detest",
+        "type": "v",
+        "phonetic": "/dɪˈtest/",
+        "example": "Khoa detests waking up late on sunny weekend mornings."
+      },
+      {
+        "word": "unusual",
+        "type": "adj",
+        "phonetic": "/ʌnˈjuːʒuəl/",
+        "example": "Making ceramic mugs is an unusual and creative hobby for teens."
+      },
+      {
+        "word": "benefit",
+        "type": "n",
+        "phonetic": "/ˈbenɪfɪt/",
+        "example": "Reducing screen stress is a great benefit of outdoor hobbies."
+      }
+    ]
+  }
+}
+
+ ]
 }
