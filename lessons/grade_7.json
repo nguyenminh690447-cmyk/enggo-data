@@ -21,24 +21,25 @@
           {
             "speaker": "Ben",
             "english": "Hey Linh! Your miniature wooden ship looks incredible. How long does it take to build one?",
-            "image": "u1_p1_makerspace.png"
+            "image": "u1_s1_wooden_ship.png"
           },
           {
             "speaker": "Linh",
             "english": "Thanks, Ben! Making models takes a lot of patience—usually about three weeks. I really enjoy working with small tools after school.",
-            "image": "u1_p1_makerspace.png"
+            "image": "u1_s2_model_tools.png"
           },
           {
             "speaker": "Khoa",
             "english": "My favorite hobby is totally different. Every Saturday morning, I go jogging and take wildlife photos in the botanical garden.",
-            "image": "u1_p1_makerspace.png"
+            "image": "u1_s3_garden_photo.png"
           },
           {
             "speaker": "Maya",
             "english": "Cool! I love collecting vintage postcards from pen pals, and I also adore baking oat cookies for our club meetings.",
-            "image": "u1_p1_makerspace.png"
+            "image": "u1_s4_postcards_cookies.png"
           }
         ],
+
 
         "keyWords": ["patience", "model making", "collect", "creativity", "belong to"],
         "trueFalseQuestions": [
