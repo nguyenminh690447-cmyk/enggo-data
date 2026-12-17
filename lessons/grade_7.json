@@ -5,15 +5,15 @@
     {
       "lessonNumber": 1,
       "title": "Creative Passions & Weekend Clubs",
-      "background": "bg_l7_u1.png",
+      "background": "bg_u1.png",
       "partImages": {
-        "1": ["l7_u1_p1_makerspace.png"],
-        "2": ["l7_u1_p2_hobby_kits.png"],
-        "3": ["l7_u1_p3_present_gerund.png"],
-        "4": ["l7_u1_p4_club_fair.png"],
-        "5": ["l7_u1_p5_bonsai_garden.png"],
-        "6": ["l7_u1_p6_pottery_studio.png"],
-        "7": ["l7_u1_p7_badge_creator.png"]
+        "1": ["u1_p1_makerspace.png"],
+        "2": ["u1_p2_hobby_kits.png"],
+        "3": ["u1_p3_present_gerund.png"],
+        "4": ["u1_p4_club_fair.png"],
+        "5": ["u1_p5_bonsai_garden.png"],
+        "6": ["u1_p6_pottery_studio.png"],
+        "7": ["u1_p7_badge_creator.png"]
       },
       "part1_getting_started": {
         "maxScore": 10,
@@ -22,24 +22,25 @@
           {
             "speaker": "Ben",
             "english": "Hey Linh! Your miniature wooden ship looks incredible. How long does it take to build one?",
-            "image": "l7_u1_p1_makerspace.png"
+            "image": "u1_p1_makerspace.png"
           },
           {
             "speaker": "Linh",
             "english": "Thanks, Ben! Making models takes a lot of patience—usually about three weeks. I really enjoy working with small tools after school.",
-            "image": "l7_u1_p1_makerspace.png"
+            "image": "u1_p1_makerspace.png"
           },
           {
             "speaker": "Khoa",
             "english": "My favorite hobby is totally different. Every Saturday morning, I go jogging and take wildlife photos in the botanical garden.",
-            "image": "l7_u1_p1_makerspace.png"
+            "image": "u1_p1_makerspace.png"
           },
           {
             "speaker": "Maya",
             "english": "Cool! I love collecting vintage postcards from pen pals, and I also adore baking oat cookies for our club meetings.",
-            "image": "l7_u1_p1_makerspace.png"
+            "image": "u1_p1_makerspace.png"
           }
         ],
+
         "keyWords": ["patience", "model making", "collect", "creativity", "belong to"],
         "trueFalseQuestions": [
           {
