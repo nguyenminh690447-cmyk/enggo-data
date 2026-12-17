@@ -1,287 +1,290 @@
 {
-  "level": 7,
-  "lessonNumber": 1,
-  "title": "Creative Passions & Weekend Clubs",
-  "background": "bg_l7_u1.png",
-  "partImages": {
-    "1": ["l7_u1_p1_makerspace.png"],
-    "2": ["l7_u1_p2_hobby_kits.png"],
-    "3": ["l7_u1_p3_present_gerund.png"],
-    "4": ["l7_u1_p4_club_fair.png"],
-    "5": ["l7_u1_p5_bonsai_garden.png"],
-    "6": ["l7_u1_p6_pottery_studio.png"],
-    "7": ["l7_u1_p7_badge_creator.png"]
-  },
-  "part1_getting_started": {
-    "maxScore": 10,
-    "teacherIntro": "Welcome to Level 7! Ben, Linh, Khoa, and Maya are exploring the new Weekend Hobby Clubs at the EngGo Makerspace.",
-    "dialogue": [
-      {
-        "speaker": "Ben",
-        "english": "Hey Linh! Your miniature wooden ship looks incredible. How long does it take to build one?",
-        "image": "l7_u1_p1_makerspace.png"
+  "grade": 7,
+  "level": "Secondary",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Creative Passions & Weekend Clubs",
+      "background": "bg_l7_u1.png",
+      "partImages": {
+        "1": ["l7_u1_p1_makerspace.png"],
+        "2": ["l7_u1_p2_hobby_kits.png"],
+        "3": ["l7_u1_p3_present_gerund.png"],
+        "4": ["l7_u1_p4_club_fair.png"],
+        "5": ["l7_u1_p5_bonsai_garden.png"],
+        "6": ["l7_u1_p6_pottery_studio.png"],
+        "7": ["l7_u1_p7_badge_creator.png"]
       },
-      {
-        "speaker": "Linh",
-        "english": "Thanks, Ben! Making models takes a lot of patience—usually about three weeks. I really enjoy working with small tools after school.",
-        "image": "l7_u1_p1_makerspace.png"
-      },
-      {
-        "speaker": "Khoa",
-        "english": "My favorite hobby is totally different. Every Saturday morning, I go jogging and take wildlife photos in the botanical garden.",
-        "image": "l7_u1_p1_makerspace.png"
-      },
-      {
-        "speaker": "Maya",
-        "english": "Cool! I love collecting vintage postcards from pen pals, and I also adore baking oat cookies for our club meetings.",
-        "image": "l7_u1_p1_makerspace.png"
-      }
-    ],
-    "keyWords": ["patience", "model making", "collect", "creativity", "belong to"],
-    "trueFalseQuestions": [
-      {
-        "question": "Building a miniature wooden ship usually takes Linh about three weeks.",
-        "answer": true
-      },
-      {
-        "question": "Khoa prefers staying indoors to play video games every Saturday morning.",
-        "answer": false
-      }
-    ]
-  },
-  "part2_closer_look_1": {
-    "maxScore": 15,
-    "teacherIntro": "Welcome to Word & Sound Lab! Master hobby collocations, creative skills, and the sounds /ə/ and /ɜː/.",
-    "vocabGroups": [
-      "creative hobbies: building dollhouses, making pottery, arranging flowers, sketching comics, coding games",
-      "outdoor & collecting: coin collecting, bird-watching, rollerblading, gardening, camping",
-      "hobby benefits: develop patience, reduce stress, boost creativity, share common interests"
-    ],
-    "pronunciationRule": "Âm /ə/ (schwa) là âm ngắn, nhẹ, thả lỏng cơ miệng, thường nằm ở âm tiết không nhấn trọng âm (collect, amazing, pottery). Âm /ɜː/ là âm dài, căng lưỡi nhẹ ở giữa khoang miệng, thường nằm ở âm tiết có trọng âm (bird, surf, learn, early).",
-    "matchingQuiz": [
-      {
-        "question": "The art of shaping wet clay into bowls and vases before baking them in a kiln is ___.",
-        "options": ["making pottery", "arranging flowers", "building dollhouses"],
-        "answer": "making pottery"
-      },
-      {
-        "question": "Which word contains the long /ɜː/ sound like in 'bird'?",
-        "options": ["collect", "early", "amazing"],
-        "answer": "early"
-      },
-      {
-        "question": "Hobbies like model building help students ___ because they require careful, slow work.",
-        "options": ["develop patience", "waste electricity", "cause stress"],
-        "answer": "develop patience"
-      }
-    ],
-    "pronunciationWords": ["collect", "amazing", "bird", "early"]
-  },
-  "part3_closer_look_2": {
-    "maxScore": 20,
-    "teacherIntro": "Welcome to Grammar Studio! Review the Present Simple Tense for habits and Verbs of Liking/Disliking + V-ing.",
-    "grammarCards": [
-      "1. Thì Hiện tại đơn (Present Simple): Diễn tả thói quen, sở thích lặp đi lặp lại (every weekend, usually, often) và sự thật hiển nhiên (The sun rises in the east). Chủ ngữ số ít (He/She/It) thêm '-s/-es' vào động từ.",
-      "2. Động từ chỉ sự yêu/ghét + V-ing: Sau các động từ 'love, like, enjoy, adore, fancy' (yêu thích) và 'hate, dislike, detest' (ghét), ta dùng động từ đuôi '-ing' (Ví dụ: Maya enjoys sketching comics. / Khoa hates waking up late)."
-    ],
-    "verbQuiz": [
-      {
-        "question": "Our school photography club ___ every Sunday morning at 8:00 AM near the lake.",
-        "options": ["meets", "meet", "meeting"],
-        "answer": "meets",
-        "hint": "Chủ ngữ 'Our school photography club' là danh từ số ít, chỉ lịch trình cố định -> chia hiện tại đơn 'meets'."
-      },
-      {
-        "question": "Ben really fancies ___ acoustic guitar songs with his friends around a campfire.",
-        "options": ["playing", "play", "played"],
-        "answer": "playing",
-        "hint": "Sau động từ chỉ sự yêu thích 'fancy' -> dùng V-ing ('playing')."
-      },
-      {
-        "question": "Linh detests ___ in long lines, so she always buys her art supplies online.",
-        "options": ["waiting", "wait", "to waited"],
-        "answer": "waiting",
-        "hint": "Sau động từ 'detest' (rất ghét) -> dùng V-ing ('waiting')."
-      }
-    ],
-    "scrambleSentences": [
-      {
-        "words": ["Maya", "adores", "arranging", "fresh", "garden", "flowers"],
-        "correct": "Maya adores arranging fresh garden flowers"
-      },
-      {
-        "words": ["What", "time", "does", "the", "pottery", "class", "start"],
-        "correct": "What time does the pottery class start"
-      }
-    ]
-  },
-  "part4_communication": {
-    "maxScore": 10,
-    "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking about hobbies and sharing what you love or dislike doing.",
-    "usefulExpressions": [
-      "What do you fancy doing in your free time after finishing homework?",
-      "I am crazy about coding mini mobile games because it challenges my brain!",
-      "Personally, I dislike indoor board games; I prefer cycling outdoors with friends."
-    ],
-    "aiChatQuestions": [
-      {
-        "teacherPrompt": "What is your favorite hobby, and how often do you practice it?",
-        "expectedKeywords": ["love", "like", "enjoy", "every", "week", "day", "reading", "playing", "drawing", "sports"]
-      },
-      {
-        "teacherPrompt": "Tell me one activity you dislike doing on weekends and explain why.",
-        "expectedKeywords": ["hate", "dislike", "don't like", "because", "boring", "tiring", "cleaning", "waking"]
-      }
-    ]
-  },
-    "part5_skills_1": {
-    "maxScore": 15,
-    "teacherIntro": "Welcome to Read & Speak! Read Khoa's feature article about 'Miniature Balcony Gardening' and answer the questions.",
-    "readingPassage": "Gardening is no longer just a hobby for people with big backyards. Nowadays, many teenagers enjoy growing miniature gardens right on their apartment balconies! Every morning before school, Linh spends fifteen minutes watering her tiny succulents, mint leaves, and cherry tomatoes. Although caring for plants requires daily attention and patience, watching green leaves sprout helps her relax after busy study hours. Plus, her family gets fresh organic herbs for dinner every week!",
-    "readingQuiz": [
-      {
-        "question": "Where do many teenagers grow miniature gardens nowadays?",
-        "options": [
-          "On their apartment balconies",
-          "Inside dark basements",
-          "On school rooftops only"
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 7! Ben, Linh, Khoa, and Maya are exploring the new Weekend Hobby Clubs at the EngGo Makerspace.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "Hey Linh! Your miniature wooden ship looks incredible. How long does it take to build one?",
+            "image": "l7_u1_p1_makerspace.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Thanks, Ben! Making models takes a lot of patience—usually about three weeks. I really enjoy working with small tools after school.",
+            "image": "l7_u1_p1_makerspace.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "My favorite hobby is totally different. Every Saturday morning, I go jogging and take wildlife photos in the botanical garden.",
+            "image": "l7_u1_p1_makerspace.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Cool! I love collecting vintage postcards from pen pals, and I also adore baking oat cookies for our club meetings.",
+            "image": "l7_u1_p1_makerspace.png"
+          }
         ],
-        "answer": "On their apartment balconies"
+        "keyWords": ["patience", "model making", "collect", "creativity", "belong to"],
+        "trueFalseQuestions": [
+          {
+            "question": "Building a miniature wooden ship usually takes Linh about three weeks.",
+            "answer": true
+          },
+          {
+            "question": "Khoa prefers staying indoors to play video games every Saturday morning.",
+            "answer": false
+          }
+        ]
       },
-      {
-        "question": "How does gardening help Linh after busy study hours?",
-        "options": ["It helps her relax", "It makes her feel sleepy", "It helps her run faster"],
-        "answer": "It helps her relax"
-      }
-    ],
-    "speakingPrompt": "Talk about a hobby you share with a friend or family member. Mention when you started it, what equipment you need, and why you enjoy it."
-  },
-  "part6_skills_2": {
-    "maxScore": 20,
-    "teacherIntro": "Welcome to Listen & Write! Listen to Maya's interview with Teen Potter Minh Anh and write a paragraph about your hobby.",
-    "listeningScript": "Hi everyone! Today on EngGo Youth Radio, I am chatting with Minh Anh, a seventh grader who loves making ceramic pottery. She started this unusual hobby two years ago when her aunt took her to a traditional craft village. Every Saturday afternoon, Minh Anh shapes soft clay on a spinning wheel and paints colorful ocean patterns onto mugs. She says pottery teaches her to stay calm and creative.",
-    "listeningQuiz": [
-      {
-        "question": "When did Minh Anh start making ceramic pottery?",
-        "options": [
-          "Two years ago",
-          "Last week",
-          "Five months ago"
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Master hobby collocations, creative skills, and the sounds /ə/ and /ɜː/.",
+        "vocabGroups": [
+          "creative hobbies: building dollhouses, making pottery, arranging flowers, sketching comics, coding games",
+          "outdoor & collecting: coin collecting, bird-watching, rollerblading, gardening, camping",
+          "hobby benefits: develop patience, reduce stress, boost creativity, share common interests"
         ],
-        "answer": "Two years ago"
+        "pronunciationRule": "Âm /ə/ (schwa) là âm ngắn, nhẹ, thả lỏng cơ miệng, thường nằm ở âm tiết không nhấn trọng âm (collect, amazing, pottery). Âm /ɜː/ là âm dài, căng lưỡi nhẹ ở giữa khoang miệng, thường nằm ở âm tiết có trọng âm (bird, surf, learn, early).",
+        "matchingQuiz": [
+          {
+            "question": "The art of shaping wet clay into bowls and vases before baking them in a kiln is ___.",
+            "options": ["making pottery", "arranging flowers", "building dollhouses"],
+            "answer": "making pottery"
+          },
+          {
+            "question": "Which word contains the long /ɜː/ sound like in 'bird'?",
+            "options": ["collect", "early", "amazing"],
+            "answer": "early"
+          },
+          {
+            "question": "Hobbies like model building help students ___ because they require careful, slow work.",
+            "options": ["develop patience", "waste electricity", "cause stress"],
+            "answer": "develop patience"
+          }
+        ],
+        "pronunciationWords": ["collect", "amazing", "bird", "early"]
       },
-      {
-        "question": "What does Minh Anh paint onto her ceramic mugs?",
-        "options": ["Cartoon robots", "Colorful ocean patterns", "Mountain maps"],
-        "answer": "Colorful ocean patterns"
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Review the Present Simple Tense for habits and Verbs of Liking/Disliking + V-ing.",
+        "grammarCards": [
+          "1. Thì Hiện tại đơn (Present Simple): Diễn tả thói quen, sở thích lặp đi lặp lại (every weekend, usually, often) và sự thật hiển nhiên (The sun rises in the east). Chủ ngữ số ít (He/She/It) thêm '-s/-es' vào động từ.",
+          "2. Động từ chỉ sự yêu/ghét + V-ing: Sau các động từ 'love, like, enjoy, adore, fancy' (yêu thích) và 'hate, dislike, detest' (ghét), ta dùng động từ đuôi '-ing' (Ví dụ: Maya enjoys sketching comics. / Khoa hates waking up late)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Our school photography club ___ every Sunday morning at 8:00 AM near the lake.",
+            "options": ["meets", "meet", "meeting"],
+            "answer": "meets",
+            "hint": "Chủ ngữ 'Our school photography club' là danh từ số ít, chỉ lịch trình cố định -> chia hiện tại đơn 'meets'."
+          },
+          {
+            "question": "Ben really fancies ___ acoustic guitar songs with his friends around a campfire.",
+            "options": ["playing", "play", "played"],
+            "answer": "playing",
+            "hint": "Sau động từ chỉ sự yêu thích 'fancy' -> dùng V-ing ('playing')."
+          },
+          {
+            "question": "Linh detests ___ in long lines, so she always buys her art supplies online.",
+            "options": ["waiting", "wait", "to waited"],
+            "answer": "waiting",
+            "hint": "Sau động từ 'detest' (rất ghét) -> dùng V-ing ('waiting')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Maya", "adores", "arranging", "fresh", "garden", "flowers"],
+            "correct": "Maya adores arranging fresh garden flowers"
+          },
+          {
+            "words": ["What", "time", "does", "the", "pottery", "class", "start"],
+            "correct": "What time does the pottery class start"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking about hobbies and sharing what you love or dislike doing.",
+        "usefulExpressions": [
+          "What do you fancy doing in your free time after finishing homework?",
+          "I am crazy about coding mini mobile games because it challenges my brain!",
+          "Personally, I dislike indoor board games; I prefer cycling outdoors with friends."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "What is your favorite hobby, and how often do you practice it?",
+            "expectedKeywords": ["love", "like", "enjoy", "every", "week", "day", "reading", "playing", "drawing", "sports"]
+          },
+          {
+            "teacherPrompt": "Tell me one activity you dislike doing on weekends and explain why.",
+            "expectedKeywords": ["hate", "dislike", "don't like", "because", "boring", "tiring", "cleaning", "waking"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read Khoa's feature article about 'Miniature Balcony Gardening' and answer the questions.",
+        "readingPassage": "Gardening is no longer just a hobby for people with big backyards. Nowadays, many teenagers enjoy growing miniature gardens right on their apartment balconies! Every morning before school, Linh spends fifteen minutes watering her tiny succulents, mint leaves, and cherry tomatoes. Although caring for plants requires daily attention and patience, watching green leaves sprout helps her relax after busy study hours. Plus, her family gets fresh organic herbs for dinner every week!",
+        "readingQuiz": [
+          {
+            "question": "Where do many teenagers grow miniature gardens nowadays?",
+            "options": [
+              "On their apartment balconies",
+              "Inside dark basements",
+              "On school rooftops only"
+            ],
+            "answer": "On their apartment balconies"
+          },
+          {
+            "question": "How does gardening help Linh after busy study hours?",
+            "options": ["It helps her relax", "It makes her feel sleepy", "It helps her run faster"],
+            "answer": "It helps her relax"
+          }
+        ],
+        "speakingPrompt": "Talk about a hobby you share with a friend or family member. Mention when you started it, what equipment you need, and why you enjoy it."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's interview with Teen Potter Minh Anh and write a paragraph about your hobby.",
+        "listeningScript": "Hi everyone! Today on EngGo Youth Radio, I am chatting with Minh Anh, a seventh grader who loves making ceramic pottery. She started this unusual hobby two years ago when her aunt took her to a traditional craft village. Every Saturday afternoon, Minh Anh shapes soft clay on a spinning wheel and paints colorful ocean patterns onto mugs. She says pottery teaches her to stay calm and creative.",
+        "listeningQuiz": [
+          {
+            "question": "When did Minh Anh start making ceramic pottery?",
+            "options": [
+              "Two years ago",
+              "Last week",
+              "Five months ago"
+            ],
+            "answer": "Two years ago"
+          },
+          {
+            "question": "What does Minh Anh paint onto her ceramic mugs?",
+            "options": ["Cartoon robots", "Colorful ocean patterns", "Mountain maps"],
+            "answer": "Colorful ocean patterns"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a 50-70 word paragraph about your favorite hobby, mentioning when you do it, who you do it with, and its benefits.",
+          "requiredKeywords": ["hobby", "enjoy", "because", "week"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design a Weekend Hobby Club Poster and pass the Level 7 Topic 1 Quiz.",
+        "projectTitle": "Launch Your Own School Club!",
+        "projectTask": "Create an eye-catching club recruitment poster (e.g., Eco-Gardening, Digital Art, or Acoustic Music). Include the club motto, meeting schedule, and 3 reasons why students will love joining.",
+        "finalQuiz": [
+          {
+            "question": "My brother and I ___ coin collecting because every coin tells a historical story.",
+            "options": ["adore", "adores", "adoring"],
+            "answer": "adore"
+          },
+          {
+            "question": "Does Maya enjoy ___ comics in her sketchbook during break time?",
+            "options": ["sketching", "sketch", "sketches"],
+            "answer": "sketching"
+          },
+          {
+            "question": "Which word has the schwa /ə/ sound in its first syllable?",
+            "options": ["collect", "early", "surf"],
+            "answer": "collect"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key vocabulary items from Level 7 Topic 1! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "patience",
+            "type": "n",
+            "phonetic": "/ˈpeɪʃns/",
+            "example": "Building detailed wooden models requires time and patience."
+          },
+          {
+            "word": "creativity",
+            "type": "n",
+            "phonetic": "/ˌkriːeɪˈtɪvəti/",
+            "example": "Painting and pottery boost your imagination and creativity."
+          },
+          {
+            "word": "model making",
+            "type": "n phr",
+            "phonetic": "/ˈmɑːdl ˈmeɪkɪŋ/",
+            "example": "Linh spends her Sunday afternoons practicing miniature model making."
+          },
+          {
+            "word": "making pottery",
+            "type": "n phr",
+            "phonetic": "/ˈmeɪkɪŋ ˈpɑːtəri/",
+            "example": "Making pottery from soft clay is relaxing and artistic."
+          },
+          {
+            "word": "arranging flowers",
+            "type": "n phr",
+            "phonetic": "/əˈreɪndʒɪŋ ˈflaʊərz/",
+            "example": "Maya enjoys arranging flowers in glass vases for the living room."
+          },
+          {
+            "word": "gardening",
+            "type": "n",
+            "phonetic": "/ˈɡɑːrdnɪŋ/",
+            "example": "Balcony gardening gives our family fresh herbs and cherry tomatoes."
+          },
+          {
+            "word": "collect",
+            "type": "v",
+            "phonetic": "/kəˈlekt/",
+            "example": "Ben likes to collect rare stamps and postcards from pen pals."
+          },
+          {
+            "word": "belong to",
+            "type": "v phr",
+            "phonetic": "/bɪˈlɔːŋ tuː/",
+            "example": "All four friends belong to the weekend Makerspace Club."
+          },
+          {
+            "word": "adore",
+            "type": "v",
+            "phonetic": "/əˈdɔːr/",
+            "example": "We adore baking warm oat cookies for our Saturday club meetings."
+          },
+          {
+            "word": "detest",
+            "type": "v",
+            "phonetic": "/dɪˈtest/",
+            "example": "Khoa detests waking up late on sunny weekend mornings."
+          },
+          {
+            "word": "unusual",
+            "type": "adj",
+            "phonetic": "/ʌnˈjuːʒuəl/",
+            "example": "Making ceramic mugs is an unusual and creative hobby for teens."
+          },
+          {
+            "word": "benefit",
+            "type": "n",
+            "phonetic": "/ˈbenɪfɪt/",
+            "example": "Reducing screen stress is a great benefit of outdoor hobbies."
+          }
+        ]
       }
-    ],
-    "writingGuide": {
-      "prompt": "Write a 50-70 word paragraph about your favorite hobby, mentioning when you do it, who you do it with, and its benefits.",
-      "requiredKeywords": ["hobby", "enjoy", "because", "week"],
-      "minWords": 50
     }
-  },
-  "part7_looking_back": {
-    "maxScore": 10,
-    "teacherIntro": "Welcome to Challenge & Project! Design a Weekend Hobby Club Poster and pass the Level 7 Topic 1 Quiz.",
-    "projectTitle": "Launch Your Own School Club!",
-    "projectTask": "Create an eye-catching club recruitment poster (e.g., Eco-Gardening, Digital Art, or Acoustic Music). Include the club motto, meeting schedule, and 3 reasons why students will love joining.",
-    "finalQuiz": [
-      {
-        "question": "My brother and I ___ coin collecting because every coin tells a historical story.",
-        "options": ["adore", "adores", "adoring"],
-        "answer": "adore"
-      },
-      {
-        "question": "Does Maya enjoy ___ comics in her sketchbook during break time?",
-        "options": ["sketching", "sketch", "sketches"],
-        "answer": "sketching"
-      },
-      {
-        "question": "Which word has the schwa /ə/ sound in its first syllable?",
-        "options": ["collect", "early", "surf"],
-        "answer": "collect"
-      }
-    ]
-  },
-  "part8_vocabulary": {
-    "teacherIntro": "Let's review all 12 key vocabulary items from Level 7 Topic 1! Tap the speaker to listen and repeat.",
-    "words": [
-      {
-        "word": "patience",
-        "type": "n",
-        "phonetic": "/ˈpeɪʃns/",
-        "example": "Building detailed wooden models requires time and patience."
-      },
-      {
-        "word": "creativity",
-        "type": "n",
-        "phonetic": "/ˌkriːeɪˈtɪvəti/",
-        "example": "Painting and pottery boost your imagination and creativity."
-      },
-      {
-        "word": "model making",
-        "type": "n phr",
-        "phonetic": "/ˈmɑːdl ˈmeɪkɪŋ/",
-        "example": "Linh spends her Sunday afternoons practicing miniature model making."
-      },
-      {
-        "word": "making pottery",
-        "type": "n phr",
-        "phonetic": "/ˈmeɪkɪŋ ˈpɑːtəri/",
-        "example": "Making pottery from soft clay is relaxing and artistic."
-      },
-      {
-        "word": "arranging flowers",
-        "type": "n phr",
-        "phonetic": "/əˈreɪndʒɪŋ ˈflaʊərz/",
-        "example": "Maya enjoys arranging flowers in glass vases for the living room."
-      },
-      {
-        "word": "gardening",
-        "type": "n",
-        "phonetic": "/ˈɡɑːrdnɪŋ/",
-        "example": "Balcony gardening gives our family fresh herbs and cherry tomatoes."
-      },
-      {
-        "word": "collect",
-        "type": "v",
-        "phonetic": "/kəˈlekt/",
-        "example": "Ben likes to collect rare stamps and postcards from pen pals."
-      },
-      {
-        "word": "belong to",
-        "type": "v phr",
-        "phonetic": "/bɪˈlɔːŋ tuː/",
-        "example": "All four friends belong to the weekend Makerspace Club."
-      },
-      {
-        "word": "adore",
-        "type": "v",
-        "phonetic": "/əˈdɔːr/",
-        "example": "We adore baking warm oat cookies for our Saturday club meetings."
-      },
-      {
-        "word": "detest",
-        "type": "v",
-        "phonetic": "/dɪˈtest/",
-        "example": "Khoa detests waking up late on sunny weekend mornings."
-      },
-      {
-        "word": "unusual",
-        "type": "adj",
-        "phonetic": "/ʌnˈjuːʒuəl/",
-        "example": "Making ceramic mugs is an unusual and creative hobby for teens."
-      },
-      {
-        "word": "benefit",
-        "type": "n",
-        "phonetic": "/ˈbenɪfɪt/",
-        "example": "Reducing screen stress is a great benefit of outdoor hobbies."
-      }
-    ]
-  }
+  ]
 }
-
-
