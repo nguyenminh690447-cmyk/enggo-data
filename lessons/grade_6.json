@@ -3199,6 +3199,280 @@
       }
     ]
   }
+},
+    {
+  "lessonNumber": 13,
+  "title": "Level 6 Grand Quest & Graduation",
+  "background": "bg_u13.png",
+  "partImages": {
+    "1": ["u13_p1_grand_arena.png"],
+    "2": ["u13_p2_vocab_galaxy.png"],
+    "3": ["u13_p3_grammar_vault.png"],
+    "4": ["u13_p4_live_podcast.png"],
+    "5": ["u13_p5_time_capsule.png"],
+    "6": ["u13_p6_graduation_stage.png"],
+    "7": ["u13_p7_badge_level6_crown.png"]
+  },
+  "part1_getting_started": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to the Level 6 Grand Finale! Ben, Linh, Khoa, and Maya have gathered at the EngGo Sky Dome to celebrate their year-long learning adventure.",
+    "dialogue": [
+      {
+        "speaker": "Linh",
+        "english": "Can you believe we finished twelve exciting adventures together? From exploring our peaceful neighborhood to designing smart future homes!",
+        "image": "u13_p1_grand_arena.png"
+      },
+      {
+        "speaker": "Ben",
+        "english": "My favorite memory was visiting Emerald Cave and learning how we must protect natural wonders and recycle rubbish.",
+        "image": "u13_p1_grand_arena.png"
+      },
+      {
+        "speaker": "Khoa",
+        "english": "I loved our sports tournament and watching the cleverest helper robots at the science fair!",
+        "image": "u13_p1_grand_arena.png"
+      },
+      {
+        "speaker": "Maya",
+        "english": "Now it is time for the Level 6 Champion Quiz! Let's team up, review everything we learned, and win our graduation crowns!",
+        "image": "u13_p1_grand_arena.png"
+      }
+    ],
+    "keyWords": ["adventure", "achievement", "memory", "champion", "graduation"],
+    "trueFalseQuestions": [
+      {
+        "question": "Ben, Linh, Khoa, and Maya have completed twelve learning adventures in Level 6.",
+        "answer": true
+      },
+      {
+        "question": "Ben says visitors shouldn't care about recycling or protecting natural wonders.",
+        "answer": false
+      }
+    ]
+  },
+  "part2_closer_look_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to All-Star Word & Sound Lab! Review key vocabulary across all Level 6 themes and master tricky sound pairs.",
+    "vocabGroups": [
+      "places & travel: limestone cave, floating market, art gallery, double-decker bus",
+      "culture & media: peach blossom, lucky money, wildlife documentary, talent show",
+      "future & eco-tech: solar energy, robot vacuum, reusable bottle, shuttlecock"
+    ],
+    "pronunciationRule": "Tổng ôn phát âm Level 6: Phân biệt rõ nguyên âm ngắn/dài (/ɪ/ historic vs /iː/ peaceful), cặp phụ âm răng (/θ/ theatre vs /ð/ weather), âm bật hơi (/s/ spring vs /ʃ/ special), và ngữ điệu xuống giọng ở cuối câu trần thuật.",
+    "matchingQuiz": [
+      {
+        "question": "A green appliance that uses sunlight to make clean electricity for a future home is a ___.",
+        "options": ["solar panel", "shuttlecock", "remote control"],
+        "answer": "solar panel"
+      },
+      {
+        "question": "Which word has the /ʃ/ sound like in 'wish'?",
+        "options": ["special", "spring", "skyline"],
+        "answer": "special"
+      },
+      {
+        "question": "Turning empty plastic bottles into self-watering flower pots is an example of ___.",
+        "options": ["reusing", "polluting", "wasting"],
+        "answer": "reusing"
+      }
+    ],
+    "pronunciationWords": ["peaceful", "weather", "special", "environment"]
+  },
+  "part3_closer_look_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Master Grammar Vault! Unlock all Level 6 grammar powers: Comparatives, Superlatives, Tenses, Modals, and Conditionals.",
+    "grammarCards": [
+      "1. So sánh & Mạo từ: So sánh hơn (quieter than / more modern than), So sánh nhất tính từ ngắn (the fastest / the heaviest), Mạo từ xác định 'the' cho vật thể duy nhất (the Earth).",
+      "2. Các thì & Câu điều kiện: Quá khứ đơn (played / went) cho việc đã xong; Tương lai đơn (will / might) cho dự đoán; Câu điều kiện loại 1 (If + V hiện tại đơn, will + V) cho kết quả tương lai.",
+      "3. Động từ khuyết thiếu & Đại từ: Quy tắc bắt buộc/cấm đoán (must / mustn't), Lời khuyên (should / shouldn't), Đại từ sở hữu (mine, yours, his, hers, ours, theirs)."
+    ],
+    "verbQuiz": [
+      {
+        "question": "If we ___ more trees in our neighborhood, the air will be much cleaner.",
+        "options": ["plant", "will plant", "planted"],
+        "answer": "plant",
+        "hint": "Câu điều kiện loại 1: Mệnh đề 'If' chia ở thì hiện tại đơn ('plant')."
+      },
+      {
+        "question": "Yesterday, our school team ___ the badminton tournament and won gold medals!",
+        "options": ["played", "will play", "plays"],
+        "answer": "played",
+        "hint": "Dấu hiệu 'Yesterday' -> dùng thì quá khứ đơn ('played')."
+      },
+      {
+        "question": "Among all the helper bots at the expo, Astro-9 is ___ robot.",
+        "options": ["the smartest", "smarter than", "the most smart"],
+        "answer": "the smartest",
+        "hint": "So sánh nhất với tính từ ngắn 'smart' -> 'the smartest'."
+      }
+    ],
+    "scrambleSentences": [
+      {
+        "words": ["We", "must", "protect", "the", "Earth", "together"],
+        "correct": "We must protect the Earth together"
+      },
+      {
+        "words": ["What", "an", "exciting", "year", "of", "learning"],
+        "correct": "What an exciting year of learning"
+      }
+    ]
+  },
+  "part4_communication": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to Final Talk & AI Host! Join our live year-end podcast to share your favorite English topics and future goals.",
+    "usefulExpressions": [
+      "What a wonderful journey! My favorite topic this year was exploring world cities.",
+      "I think smart robots and solar energy will make our future world cleaner and safer.",
+      "Next year in Level 7, I will practice speaking English every single day!"
+    ],
+    "aiChatQuestions": [
+      {
+        "teacherPrompt": "Which topic in Level 6 did you enjoy the most (Neighborhood, Wonders, Festivals, TV, Sports, Cities, Future Homes, Green World, or Robots)? Why?",
+        "expectedKeywords": ["favorite", "liked", "because", "cities", "robots", "sports", "wonders", "future", "green"]
+      },
+      {
+        "teacherPrompt": "Make one promise for a greener, better future using 'I will...' or 'If we...'",
+        "expectedKeywords": ["will", "if", "recycle", "plant", "study", "help", "clean", "Earth"]
+      }
+    ]
+  },
+
+  "part5_skills_1": {
+    "maxScore": 15,
+    "teacherIntro": "Welcome to Read & Speak! Read the EngGo Time Capsule Letter written by Ben, Linh, Khoa, and Maya and answer the questions.",
+    "readingPassage": "Dear Future Explorers, today we are sealing our Level 6 Time Capsule inside the school garden! Over the past year, we learned how to give directions in friendly neighborhoods, celebrate joyful Lunar New Year traditions, and cheer for young sports champions. We also discovered why we mustn't pollute rivers and how smart solar homes and clever robots will help humanity. What an unforgettable adventure! Remember: if you stay curious and keep practicing, you will achieve the greatest dreams.",
+    "readingQuiz": [
+      {
+        "question": "Where did the four friends seal their Level 6 Time Capsule?",
+        "options": [
+          "Inside the school garden",
+          "At the railway station",
+          "On a coral island"
+        ],
+        "answer": "Inside the school garden"
+      },
+      {
+        "question": "According to the letter, how will future explorers achieve their greatest dreams?",
+        "options": ["By watching TV all day", "If they stay curious and keep practicing", "By buying expensive robots"],
+        "answer": "If they stay curious and keep practicing"
+      }
+    ],
+    "speakingPrompt": "Give a 1-minute Level 6 Graduation Speech! Talk about three things you can now do in English and your plan for Level 7."
+  },
+  "part6_skills_2": {
+    "maxScore": 20,
+    "teacherIntro": "Welcome to Listen & Write! Listen to Teacher EngGo's graduation message and write your Level 6 Reflection Note.",
+    "listeningScript": "Congratulations, Level 6 Champions! You traveled from quiet local streets to bustling world cities, explored mysterious limestone caves, and even designed eco-friendly robots. You mastered past actions, future predictions, and helpful green advice. Take a deep breath, be proud of your hard work, and get ready—Level 7 is waiting with brand-new stories and challenges!",
+    "listeningQuiz": [
+      {
+        "question": "Which natural place did students explore during their Level 6 journey?",
+        "options": [
+          "Mysterious limestone caves",
+          "Frozen polar glaciers",
+          "Active volcanoes"
+        ],
+        "answer": "Mysterious limestone caves"
+      },
+      {
+        "question": "What is waiting for students after finishing Level 6?",
+        "options": ["A ten-year holiday", "Level 7 with brand-new stories and challenges", "The same Level 6 lessons again"],
+        "answer": "Level 7 with brand-new stories and challenges"
+      }
+    ],
+    "writingGuide": {
+      "prompt": "Write 40-60 words reflecting on your Level 6 English journey, mentioning two favorite topics and one goal for Level 7.",
+      "requiredKeywords": ["learned", "favorite", "will", "English"],
+      "minWords": 40
+    }
+  },
+  "part7_looking_back": {
+    "maxScore": 10,
+    "teacherIntro": "Welcome to the Ultimate Level 6 Boss Challenge! Pass this all-in-one final exam to unlock your Level 6 Golden Crown.",
+    "projectTitle": "My Level 6 Memory Scrapbook",
+    "projectTask": "Create a 4-panel illustrated comic or scrapbook page showing your 4 favorite moments from Level 6 (e.g., Green Habits, Future Home, Favorite Sport, Dream City) with 1 English caption under each panel.",
+    "finalQuiz": [
+      {
+        "question": "You ___ drop plastic litter inside national parks and caves.",
+        "options": ["mustn't", "should", "will"],
+        "answer": "mustn't"
+      },
+      {
+        "question": "That solar backpack belongs to Khoa, and this blue one is ___.",
+        "options": ["mine", "my", "me"],
+        "answer": "mine"
+      },
+      {
+        "question": "If everyone ___ reusable bags, our oceans will be much cleaner.",
+        "options": ["uses", "will use", "used"],
+        "answer": "uses"
+      }
+    ]
+  },
+  "part8_vocabulary": {
+    "teacherIntro": "Let's review 10 Golden Power Words from across Level 6! Tap the speaker to listen and repeat.",
+    "words": [
+      {
+        "word": "neighborhood",
+        "type": "n",
+        "phonetic": "/ˈneɪbərhʊd/",
+        "example": "Our journey began in a peaceful, tree-lined neighborhood."
+      },
+      {
+        "word": "natural wonder",
+        "type": "n phr",
+        "phonetic": "/ˈnætʃrəl ˈwʌndər/",
+        "example": "Every country has amazing natural wonders we must protect."
+      },
+      {
+        "word": "celebration",
+        "type": "n",
+        "phonetic": "/ˌselɪˈbreɪʃn/",
+        "example": "Lunar New Year is a warm celebration of family and spring wishes."
+      },
+      {
+        "word": "documentary",
+        "type": "n",
+        "phonetic": "/ˌdɑːkjuˈmentri/",
+        "example": "Watching a wildlife documentary teaches us about ocean animals."
+      },
+      {
+        "word": "tournament",
+        "type": "n",
+        "phonetic": "/ˈtɜːrnəmənt/",
+        "example": "Playing in a friendly badminton tournament builds teamwork."
+      },
+      {
+        "word": "landmark",
+        "type": "n",
+        "phonetic": "/ˈlændmɑːrk/",
+        "example": "Famous world cities are known for their historic and modern landmarks."
+      },
+      {
+        "word": "solar energy",
+        "type": "n phr",
+        "phonetic": "/ˈsoʊlər ˈenərdʒi/",
+        "example": "Future smart houses will run cleanly on solar energy."
+      },
+      {
+        "word": "recycle",
+        "type": "v",
+        "phonetic": "/ˌriːˈsaɪkl/",
+        "example": "If we sort and recycle paper and cans, we save energy and trees."
+      },
+      {
+        "word": "clever",
+        "type": "adj",
+        "phonetic": "/ˈklevər/",
+        "example": "Clever helper robots can plant trees and assist doctors."
+      },
+      {
+        "word": "achievement",
+        "type": "n",
+        "phonetic": "/əˈtʃiːvmənt/",
+        "example": "Completing Level 6 is a wonderful achievement to celebrate!"
+      }
+    ]
+  }
 }
  ]
 }
