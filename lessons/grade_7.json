@@ -1968,6 +1968,293 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 8,
+      "title": "Topic 8: Screen Stories & Cinema Magic",
+      "background": "bg_u8.png",
+      "partImages": {
+        "2": ["u8_genres.png", "u8_pronunciation.png"],
+        "3": ["u8_connectors.png"],
+        "4": ["u8_movie_night.png"],
+        "5": ["u8_animation_lab.png"],
+        "6": ["u8_film_review.png"],
+        "7": ["u8_film_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Maya, Ben, Linh, and Khoa as they choose a weekend movie and discuss their favorite film genres.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Hey everyone! How about watching a movie at the Starlight Youth Cinema this Saturday afternoon?",
+            "image": "u8_cinema.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "I'm in! Let's pick 'Skyward Inventors'—it's a gripping sci-fi animation with brilliant visual effects and a touching soundtrack.",
+            "image": "u8_scifi_poster.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Sounds thrilling! Although I usually prefer nature documentaries, Khoa and I love clever stories about young scientists.",
+            "image": "u8_tickets.png"
+          }
+        ],
+        "keyWords": ["animation", "documentary", "soundtrack", "gripping", "visual effects"],
+        "trueFalseQuestions": [
+          {
+            "question": "'Skyward Inventors' is a sci-fi animation with visual effects and a touching soundtrack.",
+            "answer": true
+          },
+          {
+            "question": "Linh refuses to watch any movie about young scientists.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn film genres, movie review adjectives, and practice the diphthongs /ɪə/ and /eə/.",
+        "vocabGroups": [
+          "film genres: sci-fi animation, nature documentary, mystery thriller, family comedy",
+          "review adjectives: gripping plot, moving ending, hilarious scene, predictable twist",
+          "production crew: film director, scriptwriter, stunt performer, sound designer",
+          "cinema elements: special effects, opening trailer, main character, background score"
+        ],
+        "pronunciationRule": "Nguyên âm đôi /ɪə/ bắt đầu bằng âm /ɪ/ ngắn rồi lướt nhẹ về /ə/ (clear, theater, appear). Nguyên âm đôi /eə/ bắt đầu bằng âm /e/ mở rồi lướt về /ə/ (share, scare, prepare).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right category: 'sci-fi animation, nature documentary, family comedy'",
+            "options": ["film genres", "production crew", "cinema elements"],
+            "answer": "film genres"
+          },
+          {
+            "question": "Choose the right category: 'film director, scriptwriter, sound designer'",
+            "options": ["review adjectives", "production crew", "film genres"],
+            "answer": "production crew"
+          },
+          {
+            "question": "Choose the right category: 'gripping plot, moving ending, hilarious scene'",
+            "options": ["review adjectives", "cinema elements", "production crew"],
+            "answer": "review adjectives"
+          }
+        ],
+        "pronunciationWords": ["clear", "theater", "share", "prepare"]
+      },
+          "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Connectors of Contrast ('Although / Though' and 'However').",
+        "grammarCards": [
+          "1. Although / Though + Mệnh đề (Mặc dù...): Nối hai vế tương phản trong cùng một câu. Nếu đứng đầu câu thì có dấu phẩy giữa hai mệnh đề (Although the ticket was cheap, the animation looked amazing).",
+          "2. However (Tuy nhiên): Đứng đầu câu thứ hai (sau dấu chấm hoặc dấu chấm phẩy) và luôn có dấu phẩy ngay phía sau (The plot was simple. However, the acting was deeply moving)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ the documentary lasted two hours, nobody in Khoa's class felt sleepy.",
+            "options": ["Although", "However", "Because"],
+            "answer": "Although",
+            "hint": "Dùng 'Although + mệnh đề' ở đầu câu để diễn tả sự tương phản."
+          },
+          {
+            "question": "The sci-fi movie had dazzling visual effects. ___, its storyline was quite predictable.",
+            "options": ["However", "Although", "Though"],
+            "answer": "However",
+            "hint": "'However' đứng đầu câu mới (sau dấu chấm) và có dấu phẩy ngay phía sau."
+          },
+          {
+            "question": "Ben enjoyed the comedy ___ some jokes were a bit silly.",
+            "options": ["though", "however", "despite"],
+            "answer": "though",
+            "hint": "Dùng 'though + mệnh đề' ở giữa câu để nối hai ý trái ngược."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Although", "it", "rained", "we", "visited", "the", "cinema"],
+            "correct": "Although it rained we visited the cinema"
+          },
+          {
+            "words": ["The", "film", "was", "short", "However", "everyone", "clapped"],
+            "correct": "The film was short However everyone clapped"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice suggesting movies and sharing honest film opinions with Mr. Alex.",
+        "usefulExpressions": [
+          "How about watching an animated adventure this Friday evening?",
+          "Although the trailer looked serious, the movie was actually hilarious!",
+          "I highly recommend this documentary for anyone who loves ocean wildlife."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What is your favorite type of movie, and what makes it exciting to watch?",
+            "expectedKeywords": ["comedy", "animation", "action", "sci-fi", "documentary", "funny", "exciting", "story"]
+          },
+          {
+            "teacherPrompt": "Have you watched a great film or animated show recently? Tell me one thing you liked about it!",
+            "expectedKeywords": ["music", "characters", "ending", "funny", "animation", "hero", "lesson", "cool"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how a team of young animators created the award-winning short film 'Clockwork Firefly'.",
+        "readingPassage": "Last year, 'Clockwork Firefly' became a surprise hit at the Youth Lantern Film Festival. Directed by twenty-four-year-old artist Minh Tran, the fifteen-minute animated story follows a curious village girl who builds a glowing mechanical firefly to guide lost hikers through foggy mountain trails. Although the studio had a modest budget and only six animators, they blended hand-painted watercolor backgrounds with smooth digital lighting. Critics praised the film for its heartwarming message about curiosity and environmental care. During a school screening, Linh, Khoa, Maya, and Ben agreed that simple, sincere storytelling often shines brighter than big-budget action movies.",
+        "readingQuiz": [
+          {
+            "question": "What does the village girl build in the animated film 'Clockwork Firefly'?",
+            "options": [
+              "A glowing mechanical firefly to guide lost hikers",
+              "A giant rocket ship to visit Mars",
+              "A submarine to explore deep caves"
+            ],
+            "answer": "A glowing mechanical firefly to guide lost hikers"
+          },
+          {
+            "question": "How did the small studio create the visual style of the film?",
+            "options": [
+              "By blending hand-painted watercolor backgrounds with digital lighting",
+              "By filming live actors inside a real castle",
+              "By using only black-and-white shadow puppets"
+            ],
+            "answer": "By blending hand-painted watercolor backgrounds with digital lighting"
+          }
+        ],
+        "speakingPrompt": "Recommend your favorite movie or animated film to a classmate, explaining its plot, characters, and why it is worth watching."
+      },
+          "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Khoa's podcast review of 'Ocean Guardians' and write a short movie review.",
+        "listeningScript": "Welcome back to Teen Screen Spotlight! Today, Khoa reviews 'Ocean Guardians', a breathtaking marine documentary filmed across coral reefs in Southeast Asia. The film follows young marine biologists rescuing sea turtles and planting new coral gardens. Although the underwater camera crew faced strong ocean currents for months, every frame looks crystal clear and colorful. The gentle piano soundtrack fits the ocean scenes perfectly. Khoa rates this inspiring documentary five out of five stars!",
+        "listeningQuiz": [
+          {
+            "question": "What do the young marine biologists do in 'Ocean Guardians'?",
+            "options": [
+              "Rescue sea turtles and plant new coral gardens",
+              "Search for sunken pirate treasure chests",
+              "Build underwater hotels for tourists"
+            ],
+            "answer": "Rescue sea turtles and plant new coral gardens"
+          },
+          {
+            "question": "What rating does Khoa give 'Ocean Guardians'?",
+            "options": [
+              "Five out of five stars",
+              "Two out of five stars",
+              "Three out of five stars"
+            ],
+            "answer": "Five out of five stars"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words reviewing a movie or animated film you enjoyed, mentioning its genre, main story, and your overall opinion.",
+          "requiredKeywords": ["movie", "story", "although", "recommend"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Original Movie Pitch Poster and complete the final quiz.",
+        "projectTitle": "Our Original Short Film Poster",
+        "projectTask": "Create an illustrated movie poster for an original teen film idea, including the film title, genre badge, main character sketch, and a two-sentence synopsis.",
+        "finalQuiz": [
+          {
+            "question": "___ the comedy had no famous actors, the audience laughed from start to finish.",
+            "options": ["Although", "However", "So"],
+            "answer": "Although"
+          },
+          {
+            "question": "Which word has the /eə/ diphthong sound like in 'share'?",
+            "options": ["prepare", "clear", "theater"],
+            "answer": "prepare"
+          },
+          {
+            "question": "The visual effects were dazzling. ___, the background music felt too loud.",
+            "options": ["However", "Though", "Although"],
+            "answer": "However"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 8! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "animation",
+            "type": "n",
+            "phonetic": "/ˌænɪˈmeɪʃn/",
+            "example": "Ben loves watching creative sci-fi animation on weekends."
+          },
+          {
+            "word": "documentary",
+            "type": "n",
+            "phonetic": "/ˌdɑːkjuˈmentri/",
+            "example": "Linh watched a fascinating documentary about coral reefs."
+          },
+          {
+            "word": "soundtrack",
+            "type": "n",
+            "phonetic": "/ˈsaʊndtræk/",
+            "example": "The gentle piano soundtrack made the ending very touching."
+          },
+          {
+            "word": "gripping",
+            "type": "adj",
+            "phonetic": "/ˈɡrɪpɪŋ/",
+            "example": "The mystery film had such a gripping plot that nobody moved."
+          },
+          {
+            "word": "hilarious",
+            "type": "adj",
+            "phonetic": "/hɪˈleriəs/",
+            "example": "Maya laughed out loud at the hilarious robot scene."
+          },
+          {
+            "word": "predictable",
+            "type": "adj",
+            "phonetic": "/prɪˈdɪktəbl/",
+            "example": "Although the ending was predictable, the acting was wonderful."
+          },
+          {
+            "word": "director",
+            "type": "n",
+            "phonetic": "/dəˈrektər/",
+            "example": "The young film director won first prize at the youth festival."
+          },
+          {
+            "word": "visual effects",
+            "type": "n",
+            "phonetic": "/ˌvɪʒuəl ɪˈfekts/",
+            "example": "Modern space movies use realistic digital visual effects."
+          },
+          {
+            "word": "trailer",
+            "type": "n",
+            "phonetic": "/ˈtreɪlər/",
+            "example": "Khoa showed us the exciting trailer for the new adventure film."
+          },
+          {
+            "word": "moving",
+            "type": "adj",
+            "phonetic": "/ˈmuːvɪŋ/",
+            "example": "The story about friendship and courage was deeply moving."
+          },
+          {
+            "word": "screening",
+            "type": "n",
+            "phonetic": "/ˈskriːnɪŋ/",
+            "example": "Our class attended a special afternoon screening at the hall."
+          },
+          {
+            "word": "character",
+            "type": "n",
+            "phonetic": "/ˈkærəktər/",
+            "example": "The main character builds a glowing mechanical firefly."
+          }
+        ]
+      }
     }
   ]
 }
