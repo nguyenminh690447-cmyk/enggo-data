@@ -475,6 +475,83 @@
             "answer": "vibes"
           }
         ]
+      },
+                  "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 2! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "hydration",
+            "type": "n",
+            "phonetic": "/haɪˈdreɪʃn/",
+            "example": "Khoa drinks a tall glass of water every morning for proper hydration."
+          },
+          {
+            "word": "screen time",
+            "type": "n",
+            "phonetic": "/ˈskriːn taɪm/",
+            "example": "Linh reduces her evening screen time to sleep more deeply."
+          },
+          {
+            "word": "posture",
+            "type": "n",
+            "phonetic": "/ˈpɑːstʃər/",
+            "example": "Sitting straight at your desk improves your posture."
+          },
+          {
+            "word": "energy boost",
+            "type": "n",
+            "phonetic": "/ˈenərdʒi buːst/",
+            "example": "A fresh banana smoothie gives Ben a quick afternoon energy boost."
+          },
+          {
+            "word": "balanced diet",
+            "type": "n",
+            "phonetic": "/ˌbælənst ˈdaɪət/",
+            "example": "Maya eats fruit, whole grains, and fish for a balanced diet."
+          },
+          {
+            "word": "sleep schedule",
+            "type": "n",
+            "phonetic": "/ˈsliːp ˌskedʒuːl/",
+            "example": "Following a regular sleep schedule keeps students alert in class."
+          },
+          {
+            "word": "stretching",
+            "type": "n",
+            "phonetic": "/ˈstretʃɪŋ/",
+            "example": "Five minutes of shoulder stretching prevents stiffness while studying."
+          },
+          {
+            "word": "junk food",
+            "type": "n",
+            "phonetic": "/ˈdʒʌŋk fuːd/",
+            "example": "Students shouldn't eat too much salty junk food before exams."
+          },
+          {
+            "word": "sunscreen",
+            "type": "n",
+            "phonetic": "/ˈsʌnskriːn/",
+            "example": "Linh always applies sunscreen before playing outdoor tennis."
+          },
+          {
+            "word": "mindful",
+            "type": "adj",
+            "phonetic": "/ˈmaɪndfl/",
+            "example": "Deep breathing helps Maya stay calm and mindful during test week."
+          },
+          {
+            "word": "burnout",
+            "type": "n",
+            "phonetic": "/ˈbɜːrnaʊt/",
+            "example": "Taking short breaks between study sessions prevents burnout."
+          },
+          {
+            "word": "immune system",
+            "type": "n",
+            "phonetic": "/ɪˈmjuːn ˌsɪstəm/",
+            "example": "Daily exercise and fresh vitamins strengthen your immune system."
+          }
+        ]
       }
     },
         {
