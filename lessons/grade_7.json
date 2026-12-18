@@ -3404,6 +3404,289 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Topic 13: Grand Level 7 Review",
+      "background": "bg_u13.png",
+      "partImages": {
+        "2": ["u13_vocab_web.png", "u13_pronunciation.png"],
+        "3": ["u13_grammar_bridge.png"],
+        "4": ["u13_stage_chat.png"],
+        "5": ["u13_showcase_hall.png"],
+        "6": ["u13_finale_radio.png"],
+        "7": ["u13_diploma_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, Ben, and Mr. Alex at the Level 7 Champions Showcase as they celebrate a year of smart learning.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Can you believe we completed all twelve Level 7 topics—from healthy habits and community care to clean energy and world wonders?",
+            "image": "u13_celebration.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "What a journey! Last month our class built solar garden models, and right now we are preparing our Grand Showcase booths.",
+            "image": "u13_booths.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "And next year in Level 8, we will explore even bigger science and global communication adventures together!",
+            "image": "u13_trophy.png"
+          }
+        ],
+        "keyWords": ["milestone", "showcase", "achievement", "confidence", "graduation"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh, Khoa, Maya, and Ben are preparing booths for the Level 7 Grand Showcase.",
+            "answer": true
+          },
+          {
+            "question": "Ben thinks the group will stop learning English after finishing Level 7.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's review core Level 7 vocabulary across all themes and master key pronunciation & stress patterns.",
+        "vocabGroups": [
+          "health & community: proper hydration, balanced diet, donate textbooks, tutor peers",
+          "arts & cuisine: acoustic melody, water puppetry, savory broth, simmer herbs",
+          "campus & streets: historic courtyard, science laboratory, zebra crossing, protective helmet",
+          "energy & future: renewable turbine, solar panel, driverless sky-pod, scenic archipelago"
+        ],
+        "pronunciationRule": "Tổng ôn Ngữ âm & Trọng âm Level 7: Phân biệt đuôi -ed (/t/, /d/, /ɪd/ như planted, helped, cleaned), trọng âm từ 2–3 âm tiết (lantern, attend, energy, pollution) và ngữ điệu câu hỏi (lên giọng ở Yes/No questions ↗, xuống giọng ở Wh-questions ↘).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right theme: 'renewable turbine, solar panel, driverless sky-pod'",
+            "options": ["energy & future", "arts & cuisine", "health & community"],
+            "answer": "energy & future"
+          },
+          {
+            "question": "Choose the right theme: 'acoustic melody, water puppetry, savory broth'",
+            "options": ["campus & streets", "arts & cuisine", "energy & future"],
+            "answer": "arts & cuisine"
+          },
+          {
+            "question": "Choose the right theme: 'historic courtyard, zebra crossing, protective helmet'",
+            "options": ["campus & streets", "health & community", "arts & cuisine"],
+            "answer": "campus & streets"
+          }
+        ],
+        "pronunciationWords": ["planted", "energy", "attend", "archipelago"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's test all major Level 7 grammar points: Tenses, Comparisons, Modals, Connectors, and Articles.",
+        "grammarCards": [
+          "1. Tổng hợp Thì (Past Simple, Present Continuous & Future Simple): Quá khứ đơn (We planted trees yesterday); Hiện tại tiếp diễn (Linh is presenting right now); Tương lai đơn (Solar pods will connect cities in 2045).",
+          "2. So sánh, Liên từ & Mạo từ: So sánh ngang bằng/khác biệt (as lively as, different from); Liên từ tương phản (Although + mệnh đề / However, + mệnh đề); Mạo từ địa lý (the Pacific Ocean, Ø Canada)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ the rain poured outside, our school cultural fair was a huge success.",
+            "options": ["Although", "However", "Because"],
+            "answer": "Although",
+            "hint": "Dùng 'Although + mệnh đề' đầu câu để nối hai vế tương phản (Topic 8)."
+          },
+          {
+            "question": "Right now, Maya and Ben ___ (prepare) solar lanterns for the evening parade.",
+            "options": ["are preparing", "prepared", "will prepare"],
+            "answer": "are preparing",
+            "hint": "'Right now' chỉ hành động đang diễn ra ở hiện tại nên dùng 'are + V-ing' (Topic 10)."
+          },
+          {
+            "question": "In 2040, clean magnetic hover-trains ___ (replace) noisy diesel buses across the region.",
+            "options": ["will replace", "replaced", "replaces"],
+            "answer": "will replace",
+            "hint": "'In 2040' là dự đoán tương lai nên dùng 'will + động từ nguyên thể' (Topic 11)."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Folk", "music", "is", "as", "inspiring", "as", "pop"],
+            "correct": "Folk music is as inspiring as pop"
+          },
+          {
+            "words": ["The", "Pacific", "Ocean", "lies", "east", "of", "Asia"],
+            "correct": "The Pacific Ocean lies east of Asia"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Reflect on your favorite Level 7 topics and share your English goals with Mr. Alex.",
+        "usefulExpressions": [
+          "My favorite Level 7 project was designing our green energy eco-village!",
+          "Although grammar seemed tricky at first, practicing every day made it fun!",
+          "Congratulations on mastering Level 7—you are ready for Level 8!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello Champion! Which topic in Level 7 did you enjoy the most—healthy habits, arts, food, energy, future transport, or world wonders?",
+            "expectedKeywords": ["healthy", "arts", "music", "food", "energy", "solar", "transport", "world", "festival"]
+          },
+          {
+            "teacherPrompt": "What is one smart habit or green action you will continue practicing after completing Level 7?",
+            "expectedKeywords": ["water", "sleep", "save", "recycle", "helmet", "books", "plant", "clean", "study"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the EngGo Youth Ambassadors combined everything they learned in Level 7 for their Spring Expo.",
+        "readingPassage": "At the end of the school year, Sunrise Heritage Academy hosted the Grand Youth Horizons Expo in its historic courtyard. Working together, Linh, Khoa, Maya, and Ben created an interactive showcase linking all their favorite Level 7 discoveries. At the Healthy & Green Corner, visitors tasted homemade fruit smoothies while testing a miniature solar-powered sky-rail model. Nearby, acoustic musicians played bamboo flutes beside photo boards of New Zealand's misty fjords and Canada's turquoise glacier lakes. Although preparing twelve themed stations took three weeks of teamwork, the loud applause from parents, teachers, and younger students proved that curiosity and kindness turn classroom lessons into real-world impact.",
+        "readingQuiz": [
+          {
+            "question": "What did visitors do at the Healthy & Green Corner during the Grand Youth Horizons Expo?",
+            "options": [
+              "Tasted homemade fruit smoothies and tested a solar sky-rail model",
+              "Watched black-and-white silent movies all afternoon",
+              "Built brick walls around the school library"
+            ],
+            "answer": "Tasted homemade fruit smoothies and tested a solar sky-rail model"
+          },
+          {
+            "question": "How long did it take the four friends to prepare the twelve themed stations?",
+            "options": [
+              "Three weeks of teamwork",
+              "Two hours before breakfast",
+              "Six months of summer vacation"
+            ],
+            "answer": "Three weeks of teamwork"
+          }
+        ],
+        "speakingPrompt": "Summarize three memorable lessons or projects you learned in Level 7 and explain how you will use English in daily life."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's Level 7 Graduation Speech and write a reflection paragraph on your learning journey.",
+        "listeningScript": "Welcome students, parents, and friends to our Level 7 Graduation Finale! Over the past twelve topics, you have explored balanced living, community service, traditional music, culinary crafts, safe streets, renewable energy, and cultures across the English-speaking world. Remember that learning a language is just like planting a garden: every new word you water today grows into confidence tomorrow. Keep asking thoughtful questions, keep helping your neighbors, and step proudly into Level 8!",
+        "listeningQuiz": [
+          {
+            "question": "What does Mr. Alex compare learning a language to in his speech?",
+            "options": [
+              "Planting a garden where every word grows into confidence",
+              "Racing a sports car down a steep mountain",
+              "Solving a puzzle inside a locked room"
+            ],
+            "answer": "Planting a garden where every word grows into confidence"
+          },
+          {
+            "question": "Which level are students stepping into after completing this finale?",
+            "options": ["Level 8", "Level 5", "Level 10"],
+            "answer": "Level 8"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words reflecting on your favorite Level 7 topic, what new English skills you gained, and your goal for Level 8.",
+          "requiredKeywords": ["learned", "English", "favorite", "future"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Level 7 Portfolio Badge & Capsule and pass the Graduation Challenge.",
+        "projectTitle": "My Level 7 Achievement Portfolio",
+        "projectTask": "Design a personalized Level 7 graduation poster featuring your top three favorite topics, five favorite English words, and one promise to help your community or planet.",
+        "finalQuiz": [
+          {
+            "question": "___ is it from your home to Sunrise Heritage Academy? — About two kilometers.",
+            "options": ["How far", "How much", "How many"],
+            "answer": "How far"
+          },
+          {
+            "question": "Cyclists ___ wear a protective helmet whenever they ride on city roads.",
+            "options": ["must", "mustn't", "shouldn't"],
+            "answer": "must"
+          },
+          {
+            "question": "We don't have ___ fossil fuels left in our eco-village because everything runs on solar power.",
+            "options": ["any", "some", "many"],
+            "answer": "any"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 milestone words from Topic 13! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "milestone",
+            "type": "n",
+            "phonetic": "/ˈmaɪlstoʊn/",
+            "example": "Completing Level 7 is an exciting milestone in your English journey."
+          },
+          {
+            "word": "showcase",
+            "type": "n",
+            "phonetic": "/ˈʃoʊkeɪs/",
+            "example": "Students displayed their solar and art projects at the annual showcase."
+          },
+          {
+            "word": "achievement",
+            "type": "n",
+            "phonetic": "/əˈtʃiːvmənt/",
+            "example": "Mr. Alex congratulated the class on their wonderful achievement."
+          },
+          {
+            "word": "confidence",
+            "type": "n",
+            "phonetic": "/ˈkɑːnfɪdəns/",
+            "example": "Practicing dialogues every week builds real speaking confidence."
+          },
+          {
+            "word": "graduation",
+            "type": "n",
+            "phonetic": "/ˌɡrædʒuˈeɪʃn/",
+            "example": "Everyone smiled for a group photo at the Level 7 graduation ceremony."
+          },
+          {
+            "word": "interactive",
+            "type": "adj",
+            "phonetic": "/ˌɪntərˈæktɪv/",
+            "example": "Linh and Khoa built an interactive clean-energy booth for visitors."
+          },
+          {
+            "word": "curiosity",
+            "type": "n",
+            "phonetic": "/ˌkjʊriˈɑːsəti/",
+            "example": "Curiosity inspires students to explore new cultures and science ideas."
+          },
+          {
+            "word": "teamwork",
+            "type": "n",
+            "phonetic": "/ˈtiːmwɜːrk/",
+            "example": "Great teamwork helped the four friends finish their expo display on time."
+          },
+          {
+            "word": "reflection",
+            "type": "n",
+            "phonetic": "/rɪˈflekʃn/",
+            "example": "Maya wrote a thoughtful reflection on her favorite lessons this year."
+          },
+          {
+            "word": "portfolio",
+            "type": "n",
+            "phonetic": "/pɔːrtˈfoʊlioʊ/",
+            "example": "Each student designed a colorful portfolio of their best projects."
+          },
+          {
+            "word": "impact",
+            "type": "n",
+            "phonetic": "/ˈɪmpækt/",
+            "example": "Small green habits can make a positive impact on our neighborhood."
+          },
+          {
+            "word": "adventure",
+            "type": "n",
+            "phonetic": "/ədˈventʃər/",
+            "example": "The EngGo team is ready for their next learning adventure in Level 8!"
+          }
+        ]
+      }
     }
   ]
 }
