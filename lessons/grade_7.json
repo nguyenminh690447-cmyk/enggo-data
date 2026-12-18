@@ -196,228 +196,204 @@
         ]
       }
     },
-        {
+       {
       "lessonNumber": 2,
-      "title": "Smart Habits & Healthy Vibes",
-      "vietnameseTitle": "Thói quen thông minh & Năng lượng sống khỏe",
-      "backgroundImage": "bg_u2.png",
+      "title": "Topic 2: Smart Habits & Healthy Vibes",
+      "background": "bg_u2.png",
       "partImages": {
-        "2": ["u2_sleep.png", "u2_water.png", "u2_screen.png"],
-        "3": ["u2_posture.png"],
-        "4": ["u2_smoothie.png", "u2_stretch.png"],
-        "5": ["u2_routine.png"],
-        "6": ["u2_podcast.png"],
-        "7": ["u2_poster.png"]
+        "2": ["u2_p2_healthy_icons.png", "u2_p2_pronunciation.png"],
+        "3": ["u2_p3_simple_sentences.png"],
+        "4": ["u2_p4_wellness_tips.png"],
+        "5": ["u2_p5_teen_reset.png", "u2_p5_smoothie_bowl.png"],
+        "6": ["u2_p6_wellness_podcast.png"],
+        "7": ["u2_p7_habit_tracker.png"]
       },
-      "vocabulary": [
-        { "word": "hydration", "meaning": "sự cung cấp đủ nước", "phonetic": "/haɪˈdreɪʃn/" },
-        { "word": "screen time", "meaning": "thời gian dùng thiết bị điện tử", "phonetic": "/ˈskriːn taɪm/" },
-        { "word": "posture", "meaning": "tư thế ngồi/đứng", "phonetic": "/ˈpɒstʃə(r)/" },
-        { "word": "energy boost", "meaning": "sự tăng cường năng lượng", "phonetic": "/ˈenədʒi buːst/" },
-        { "word": "balanced diet", "meaning": "chế độ ăn cân bằng", "phonetic": "/ˌbælənst ˈdaɪət/" },
-        { "word": "sleep schedule", "meaning": "lịch trình ngủ nghỉ", "phonetic": "/ˈsliːp ˌʃedjuːl/" },
-        { "word": "stretching", "meaning": "bài tập giãn cơ", "phonetic": "/ˈstretʃɪŋ/" },
-        { "word": "junk food", "meaning": "đồ ăn vặt thiếu dinh dưỡng", "phonetic": "/ˈdʒʌŋk fuːd/" },
-        { "word": "sunscreen", "meaning": "kem chống nắng", "phonetic": "/ˈsʌnskriːn/" },
-        { "word": "mindful", "meaning": "tỉnh thức, tập trung trọn vẹn", "phonetic": "/ˈmaɪndfl/" },
-        { "word": "burnout", "meaning": "sự kiệt sức", "phonetic": "/ˈbɜːnaʊt/" },
-        { "word": "immune system", "meaning": "hệ miễn dịch", "phonetic": "/ɪˈmjuːn ˌsɪstəm/" }
-      ],
       "part1_getting_started": {
-        "title": "Getting Started: Morning Energy Check",
         "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Maya, Khoa, Ben, and Linh during their morning energy check at school.",
         "dialogue": [
-          { "speaker": "Maya", "text": "Hey Khoa, you look super fresh today! Did you change your morning routine?" },
-          { "speaker": "Khoa", "text": "Thanks, Maya! I started following a strict sleep schedule and drinking a tall glass of water right after waking up for proper hydration." },
-          { "speaker": "Ben", "text": "That sounds awesome. I usually feel tired in first period because I stay up too late scrolling on my phone." },
-          { "speaker": "Linh", "text": "Too much screen time at night really ruins deep sleep. Ben, why don't we try a seven-day healthy habit challenge together?" }
-        ],
-        "questions": [
           {
-            "id": "l7_t2_p1_q1",
-            "question": "What does Khoa do right after waking up?",
-            "options": ["Checks his phone", "Drinks a tall glass of water", "Eats junk food"],
-            "answer": "Drinks a tall glass of water"
+            "speaker": "Maya",
+            "english": "Hey Khoa, you look super fresh today! Did you change your morning routine?",
+            "image": "u2_s1_morning_check.png"
           },
           {
-            "id": "l7_t2_p1_q2",
-            "question": "Why does Ben often feel tired during the first period?",
-            "options": ["He walks too far to school", "He stays up late using his phone", "He skips lunch every day"],
-            "answer": "He stays up late using his phone"
+            "speaker": "Khoa",
+            "english": "Thanks, Maya! I follow a regular sleep schedule and drink a tall glass of water right after waking up for proper hydration.",
+            "image": "u2_s2_hydration_habit.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Too much screen time at night ruins deep sleep. Let's start a seven-day smart habit challenge together!",
+            "image": "u2_s3_habit_challenge.png"
+          }
+        ],
+        "keyWords": ["hydration", "screen time", "posture", "balanced diet", "sleep schedule"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa drinks a tall glass of water right after waking up for proper hydration.",
+            "answer": true
+          },
+          {
+            "question": "Linh thinks heavy screen time at night improves deep sleep.",
+            "answer": false
           }
         ]
       },
       "part2_closer_look_1": {
-        "title": "A Closer Look 1: Healthy Lifestyle Vocabulary",
         "maxScore": 15,
-        "exercises": [
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn healthy lifestyle phrases and practice the sounds /f/ and /v/.",
+        "vocabGroups": [
+          "build: a balanced diet, a strict sleep schedule, good posture, daily hydration",
+          "avoid: sugary junk food, late-night screen time, study burnout, skipping breakfast",
+          "practice: morning stretching, mindful breathing, outdoor cycling, eye rest breaks",
+          "protect: your immune system, skin with sunscreen, eyesight, spine health"
+        ],
+        "pronunciationRule": "Âm /f/ là âm vô thanh, răng trên chạm nhẹ môi dưới và đẩy hơi nhẹ (fresh, fruit, fit). Âm /v/ là âm hữu thanh, vị trí môi răng tương tự nhưng rung dây thanh quản (vibes, vitamins, active).",
+        "matchingQuiz": [
           {
-            "id": "l7_t2_p2_q1",
-            "type": "multiple_choice",
-            "question": "Sitting straight at your desk helps protect your back and improves your ______.",
-            "options": ["posture", "junk food", "sunscreen"],
-            "answer": "posture"
+            "question": "Choose the right verb: '___ a balanced diet and a regular sleep schedule'",
+            "options": ["build", "avoid", "protect"],
+            "answer": "build"
           },
           {
-            "id": "l7_t2_p2_q2",
-            "type": "multiple_choice",
-            "question": "Taking a five-minute break for ______ between study sessions prevents stiff shoulders.",
-            "options": ["burnout", "stretching", "screen time"],
-            "answer": "stretching"
+            "question": "Choose the right verb: '___ sugary junk food and late-night screen time'",
+            "options": ["practice", "avoid", "build"],
+            "answer": "avoid"
           },
           {
-            "id": "l7_t2_p2_q3",
-            "type": "multiple_choice",
-            "question": "Eating fresh fruit, whole grains, and vegetables strengthens your ______.",
-            "options": ["immune system", "sleep schedule", "screen time"],
-            "answer": "immune system"
+            "question": "Choose the right verb: '___ your immune system and skin with sunscreen'",
+            "options": ["avoid", "practice", "protect"],
+            "answer": "protect"
           }
-        ]
+        ],
+        "pronunciationWords": ["fresh", "fruit", "vibes", "active"]
       },
-      "part3_closer_look_2": {
-        "title": "A Closer Look 2: Simple Sentences & Modals of Advice",
-        "maxScore": 15,
-        "grammarNote": "Use 'should / shouldn't' for healthy advice and identify Subject + Verb + Object in simple sentences.",
-        "exercises": [
+          "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Simple Sentences and Modals of Advice (should / shouldn't).",
+        "grammarCards": [
+          "1. Câu đơn (Simple Sentences): Chỉ gồm một mệnh đề độc lập có Chủ ngữ + Động từ chính (Ben drinks green smoothies every morning).",
+          "2. Lời khuyên sức khỏe (Should / Shouldn't + V-inf): Dùng để khuyên nên hoặc không nên làm gì (You should rest your eyes every twenty minutes)."
+        ],
+        "verbQuiz": [
           {
-            "id": "l7_t2_p3_q1",
-            "type": "multiple_choice",
-            "question": "Linh ______ apply sunscreen before playing outdoor tennis at noon.",
-            "options": ["should", "shouldn't", "hasn't"],
-            "answer": "should"
+            "question": "Linh ___ (apply) sunscreen before playing outdoor tennis at noon.",
+            "options": ["should apply", "shouldn't apply", "applying"],
+            "answer": "should apply",
+            "hint": "Dùng 'should + động từ nguyên thể' để đưa ra lời khuyên tốt cho sức khỏe."
           },
           {
-            "id": "l7_t2_p3_q2",
-            "type": "multiple_choice",
-            "question": "Students ______ eat too much sugary junk food before exams.",
-            "options": ["should", "shouldn't", "must"],
-            "answer": "shouldn't"
+            "question": "Students ___ (eat) too much salty junk food right before exams.",
+            "options": ["should eat", "shouldn't eat", "eating"],
+            "answer": "shouldn't eat",
+            "hint": "Dùng 'shouldn't + động từ nguyên thể' để khuyên không nên làm việc có hại."
           },
           {
-            "id": "l7_t2_p3_q3",
-            "type": "multiple_choice",
-            "question": "Which of the following is a simple sentence?",
-            "options": [
-              "Ben drinks green smoothies every morning.",
-              "Maya sleeps early, so she feels energetic.",
-              "Although Khoa was busy, he exercised."
-            ],
-            "answer": "Ben drinks green smoothies every morning."
+            "question": "Every afternoon, Maya ___ (stretch) her shoulders for ten minutes.",
+            "options": ["stretch", "stretches", "stretching"],
+            "answer": "stretches",
+            "hint": "Câu đơn ở thì hiện tại đơn với chủ ngữ số ít 'Maya' nên động từ thêm 'es'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Ben", "drinks", "green", "smoothies", "daily"],
+            "correct": "Ben drinks green smoothies daily"
+          },
+          {
+            "words": ["You", "should", "keep", "good", "posture"],
+            "correct": "You should keep good posture"
           }
         ]
       },
       "part4_communication": {
-        "title": "Communication: Giving Smart Health Tips",
         "maxScore": 10,
-        "exercises": [
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice giving smart health tips with Mr. Alex.",
+        "usefulExpressions": [
+          "You should follow the 20-20-20 rule to rest your eyes!",
+          "How about swapping soda for a fresh fruit smoothie?",
+          "Keeping a steady sleep schedule really boosts morning energy."
+        ],
+        "aiChatQuestions": [
           {
-            "id": "l7_t2_p4_q1",
-            "type": "multiple_choice",
-            "question": "Linh: 'My eyes feel dry after doing homework on my laptop.' — Maya: '______'",
-            "options": [
-              "You should follow the 20-20-20 rule and rest your eyes.",
-              "You should turn the screen brightness up to maximum.",
-              "You shouldn't blink while reading."
-            ],
-            "answer": "You should follow the 20-20-20 rule and rest your eyes."
+            "teacherPrompt": "Hello! What healthy habit do you practice every day to stay energetic at school?",
+            "expectedKeywords": ["water", "sleep", "fruit", "exercise", "stretch", "breakfast", "healthy"]
           },
           {
-            "id": "l7_t2_p4_q2",
-            "type": "multiple_choice",
-            "question": "Ben: 'I need a quick afternoon energy boost without soda.' — Khoa: '______'",
-            "options": [
-              "How about blending a banana and yogurt smoothie?",
-              "Let's drink three cups of strong coffee at 5 PM.",
-              "You should skip dinner tonight."
-            ],
-            "answer": "How about blending a banana and yogurt smoothie?"
+            "teacherPrompt": "What advice would you give a friend who spends too much screen time at night?",
+            "expectedKeywords": ["should", "sleep", "phone", "book", "rest", "eyes", "early"]
           }
         ]
       },
-      "part5_skills_1": {
-        "title": "Skills 1: Reading & Speaking — The 7-Day Teen Reset",
-        "maxScore": 20,
-        "readingPassage": "Many teenagers today face afternoon burnout because of irregular sleep schedules and heavy screen time. Last month, Linh, Khoa, Maya, and Ben tested a simple '7-Day Teen Reset' plan at their secondary school. Instead of making extreme diet rules, they focused on three small daily habits. First, each student carried a reusable bottle to maintain steady hydration throughout classes. Second, they replaced late-night phone scrolling with ten minutes of light stretching and reading a printed book. Finally, they swapped fried canteen snacks for nuts, fresh fruit, and homemade smoothies. By day seven, all four friends noticed sharper focus in class, better posture during study hours, and a natural energy boost without relying on sugary drinks.",
-        "questions": [
+           "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how Linh, Khoa, Maya, and Ben completed their 7-Day Teen Reset.",
+        "readingPassage": "Many teenagers today face afternoon burnout because of irregular sleep schedules and heavy screen time. Last month, Linh, Khoa, Maya, and Ben tested a simple 7-Day Teen Reset plan at their secondary school. First, each student carried a reusable bottle to maintain steady hydration throughout classes. Second, they replaced late-night phone scrolling with ten minutes of light stretching and reading a printed book. Finally, they swapped fried canteen snacks for nuts, fresh fruit, and homemade smoothies. By day seven, all four friends noticed sharper focus and a natural energy boost.",
+        "readingQuiz": [
           {
-            "id": "l7_t2_p5_q1",
-            "question": "What caused afternoon burnout for many teenagers according to the passage?",
-            "options": [
-              "Irregular sleep schedules and heavy screen time",
-              "Carrying reusable water bottles",
-              "Reading too many printed books"
-            ],
-            "answer": "Irregular sleep schedules and heavy screen time"
-          },
-          {
-            "id": "l7_t2_p5_q2",
             "question": "How did the four friends replace late-night phone scrolling?",
             "options": [
-              "By eating fried canteen snacks",
               "With ten minutes of light stretching and reading",
-              "By drinking sugary energy drinks"
+              "By drinking sugary energy drinks",
+              "By eating fried canteen snacks"
             ],
             "answer": "With ten minutes of light stretching and reading"
           },
           {
-            "id": "l7_t2_p5_q3",
-            "question": "What result did they notice after seven days?",
+            "question": "What benefit did they notice by day seven of the reset plan?",
             "options": [
               "Sharper focus and a natural energy boost",
-              "More stress during exams",
-              "Less interest in healthy food"
+              "More sleepiness during morning classes",
+              "Less interest in outdoor sports"
             ],
             "answer": "Sharper focus and a natural energy boost"
           }
-        ]
+        ],
+        "speakingPrompt": "Tell Mr. Alex about one unhealthy habit you want to change and three smart steps you will take this week."
       },
       "part6_skills_2": {
-        "title": "Skills 2: Listening & Writing — Teen Wellness Podcast",
         "maxScore": 20,
-        "listeningTranscript": "Welcome back to Youth Wellness Radio! Today, guest speaker Maya shares how she keeps a balanced diet and calm mind during exam week. Maya explains that skipping breakfast slows down your brain, so she always eats oatmeal with berries before school. After classes, she spends thirty minutes cycling in the park to refresh her immune system and stay mindful. Her top advice for students is simple: treat your body like a smartphone—recharge it with quality sleep every night instead of waiting until the battery hits one percent!",
-        "questions": [
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's wellness podcast tips and write a short health advice paragraph.",
+        "listeningScript": "Welcome back to Youth Wellness Radio! Today, Maya shares how she keeps a balanced diet and calm mind during exam week. Maya explains that skipping breakfast slows down your brain, so she always eats oatmeal with fresh berries before school. After classes, she spends thirty minutes cycling in the park to refresh her immune system. Her top advice is simple: recharge your body with quality sleep every night just like charging your phone!",
+        "listeningQuiz": [
           {
-            "id": "l7_t2_p6_q1",
-            "question": "What does Maya eat for breakfast during exam week?",
-            "options": ["Oatmeal with berries", "Fried noodles", "Chocolate cake"],
-            "answer": "Oatmeal with berries"
+            "question": "What does Maya always eat for breakfast before school?",
+            "options": ["Oatmeal with fresh berries", "Fried noodles", "Sweet pastries"],
+            "answer": "Oatmeal with fresh berries"
           },
           {
-            "id": "l7_t2_p6_q2",
             "question": "How long does Maya spend cycling in the park after classes?",
-            "options": ["Fifteen minutes", "Thirty minutes", "Two hours"],
+            "options": ["Fifteen minutes", "Thirty minutes", "One hour"],
             "answer": "Thirty minutes"
           }
         ],
-        "writingPrompt": "Write a short paragraph (at least 50 words) giving advice to a friend on how to build smart daily habits and stay energetic at school.",
-        "minWords": 50,
-        "sampleAnswer": "To stay energetic and focused at school, you should build a few smart daily habits. First, try to follow a regular sleep schedule and stop using your phone thirty minutes before bed. Second, drink plenty of water and eat a balanced breakfast with fruit and protein. Finally, take short stretching breaks while studying so your body never feels stiff or tired."
+        "writingGuide": {
+          "prompt": "Write 50-70 words giving advice to a friend on how to build smart daily habits and stay energetic at school.",
+          "requiredKeywords": ["should", "sleep", "water", "healthy"],
+          "minWords": 50
+        }
       },
       "part7_looking_back": {
-        "title": "Looking Back & Project: Smart Habit Tracker",
         "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your 5-Day Healthy Vibes Tracker and complete the final quiz.",
         "projectTitle": "My 5-Day Healthy Vibes Tracker",
-        "projectTask": "Design a colorful 5-day habit tracker poster listing four smart habits (hydration, sleep, posture, and screen-free time) and present your progress to your group.",
-        "questions": [
+        "projectTask": "Create a colorful 5-day habit tracker poster listing four daily goals (hydration, early sleep, good posture, and screen-free reading) and share your progress with your group.",
+        "finalQuiz": [
           {
-            "id": "l7_t2_p7_q1",
-            "question": "Which habit helps prevent burnout during exam week?",
-            "options": [
-              "Keeping a consistent sleep schedule",
-              "Studying until 3 AM every night",
-              "Skipping water all afternoon"
-            ],
-            "answer": "Keeping a consistent sleep schedule"
+            "question": "Sitting straight at your desk helps protect your back and improves your ___.",
+            "options": ["posture", "junk food", "burnout"],
+            "answer": "posture"
           },
           {
-            "id": "l7_t2_p7_q2",
-            "question": "Which food choice is best for a balanced diet?",
-            "options": [
-              "Fresh vegetables, whole grains, and nuts",
-              "Soda and deep-fried chips",
-              "Candy bars for breakfast"
-            ],
-            "answer": "Fresh vegetables, whole grains, and nuts"
+            "question": "You ___ use your phone in bed right before going to sleep.",
+            "options": ["shouldn't", "should", "must"],
+            "answer": "shouldn't"
+          },
+          {
+            "question": "Which word has the /v/ sound like in 'active'?",
+            "options": ["fresh", "fruit", "vibes"],
+            "answer": "vibes"
           }
         ]
       }
