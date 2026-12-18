@@ -1398,6 +1398,289 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 6,
+      "title": "Topic 6: Campus Life & Historic Academies",
+      "background": "bg_u6.png",
+      "partImages": {
+        "2": ["u6_facilities.png", "u6_pronunciation.png"],
+        "3": ["u6_prepositions.png"],
+        "4": ["u6_campus_tour.png"],
+        "5": ["u6_heritage_hall.png"],
+        "6": ["u6_exchange_day.png"],
+        "7": ["u6_brochure.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben as they prepare a welcome tour for exchange students visiting their historic academy.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Hey everyone! Next Monday, exchange students are visiting Sunrise Heritage Academy. Let's plan our campus tour!",
+            "image": "u6_courtyard.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Great idea! We should start at the Red Brick Bell Tower in the center of the main courtyard, then walk to the science lab.",
+            "image": "u6_bell_tower.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Don't forget the Digital Library on the second floor! Students gather there at 9:30 AM for robotics and reading clubs.",
+            "image": "u6_library.png"
+          }
+        ],
+        "keyWords": ["academy", "courtyard", "laboratory", "campus", "heritage"],
+        "trueFalseQuestions": [
+          {
+            "question": "Exchange students are visiting Sunrise Heritage Academy next Monday.",
+            "answer": true
+          },
+          {
+            "question": "The Digital Library is located underground beneath the sports field.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn school facility vocabulary and practice the sounds /tʃ/ and /dʒ/.",
+        "vocabGroups": [
+          "historic landmarks: red brick bell tower, stone archway, founders' hall, botanical courtyard",
+          "modern facilities: science laboratory, digital library, maker studio, indoor gymnasium",
+          "campus activities: entrance exam, student council, robotics club, guided tour",
+          "school people: headmaster, exchange student, lab assistant, alumni mentor"
+        ],
+        "pronunciationRule": "Âm /tʃ/ là âm vô thanh, đầu lưỡi chạm lợi trên rồi bật hơi mạnh (teacher, lecture, archway). Âm /dʒ/ là âm hữu thanh, khẩu hình tương tự /tʃ/ nhưng rung dây thanh quản (gymnasium, project, heritage).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right category: 'science laboratory, digital library, maker studio'",
+            "options": ["modern facilities", "historic landmarks", "school people"],
+            "answer": "modern facilities"
+          },
+          {
+            "question": "Choose the right category: 'red brick bell tower, stone archway, founders' hall'",
+            "options": ["campus activities", "historic landmarks", "modern facilities"],
+            "answer": "historic landmarks"
+          },
+          {
+            "question": "Choose the right category: 'headmaster, exchange student, lab assistant'",
+            "options": ["school people", "campus activities", "historic landmarks"],
+            "answer": "school people"
+          }
+        ],
+        "pronunciationWords": ["teacher", "archway", "gymnasium", "heritage"]
+      },
+          "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Prepositions of Time and Place ('in', 'on', 'at') on campus.",
+        "grammarCards": [
+          "1. Giới từ chỉ thời gian (in / on / at): 'at + giờ cụ thể' (at 8:00 AM, at noon); 'on + ngày/thứ' (on Monday morning, on September 5th); 'in + tháng/năm/buổi' (in autumn, in 1925, in the morning).",
+          "2. Giới từ chỉ nơi chốn (in / on / at): 'at + địa điểm cụ thể' (at the school gate); 'in + không gian bao quanh/phòng/thành phố' (in the laboratory, in the courtyard); 'on + bề mặt/tầng lầu' (on the second floor, on the noticeboard)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Our morning assembly begins ___ 7:30 AM ___ the main courtyard.",
+            "options": ["at / in", "on / at", "in / on"],
+            "answer": "at / in",
+            "hint": "Dùng 'at' trước giờ cụ thể (7:30 AM) và 'in' cho không gian sân trường (in the courtyard)."
+          },
+          {
+            "question": "The new robotics studio is located ___ the third floor of the science building.",
+            "options": ["on", "at", "in"],
+            "answer": "on",
+            "hint": "Dùng 'on' trước số tầng lầu (on the third floor)."
+          },
+          {
+            "question": "Sunrise Heritage Academy was founded ___ autumn ___ 1928.",
+            "options": ["in / in", "on / at", "at / on"],
+            "answer": "in / in",
+            "hint": "Dùng 'in' trước mùa (in autumn) và năm (in 1928)."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["We", "meet", "at", "the", "gate", "on", "Monday"],
+            "correct": "We meet at the gate on Monday"
+          },
+          {
+            "words": ["The", "digital", "library", "is", "on", "floor", "two"],
+            "correct": "The digital library is on floor two"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking for campus directions and sharing school pride with Mr. Alex.",
+        "usefulExpressions": [
+          "Excuse me, could you tell me where the science laboratory is?",
+          "Walk past the bell tower, and you'll see the library on your left.",
+          "Our academy blends century-old architecture with modern green classrooms!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What is your favorite place on your school campus, and what do you usually do there?",
+            "expectedKeywords": ["library", "yard", "classroom", "lab", "field", "read", "study", "play"]
+          },
+          {
+            "teacherPrompt": "If a new student visited your school today, which room or spot would you show them first?",
+            "expectedKeywords": ["library", "garden", "gate", "gym", "canteen", "classroom", "hall", "lab"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read about the history and green spirit of Sunrise Heritage Academy.",
+        "readingPassage": "Founded in 1928, Sunrise Heritage Academy is one of the oldest secondary schools in the river valley. Visitors first notice its iconic stone archway and red brick bell tower surrounded by century-old banyan trees. Inside the historic west wing, wooden display cases preserve vintage microscopes, handwritten student journals, and brass trophies from past decades. Meanwhile, the newly built east wing features solar-powered science laboratories, a maker studio, and a rooftop herb garden cared for by seventh graders. Every autumn, Linh, Khoa, Maya, and Ben serve as student ambassadors to guide newcomers through both the historic and modern corners of their beloved campus.",
+        "readingQuiz": [
+          {
+            "question": "What do wooden display cases inside the historic west wing preserve?",
+            "options": [
+              "Vintage microscopes, handwritten journals, and brass trophies",
+              "Modern 3D printers and electric scooters",
+              "Sports uniforms and musical instruments"
+            ],
+            "answer": "Vintage microscopes, handwritten journals, and brass trophies"
+          },
+          {
+            "question": "What is on the rooftop of the newly built east wing?",
+            "options": [
+              "A rooftop herb garden cared for by seventh graders",
+              "An outdoor swimming pool",
+              "A helicopter landing pad"
+            ],
+            "answer": "A rooftop herb garden cared for by seventh graders"
+          }
+        ],
+        "speakingPrompt": "Describe your school's most memorable landmark or classroom and explain why students love spending time there."
+      },
+          "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Ben's audio guide for Campus Open Day and write a short paragraph introducing your school.",
+        "listeningScript": "Welcome to Sunrise Heritage Academy Open Day! Our guided campus tour starts at eight-thirty in the morning at the Stone Archway. First, you will visit the Founders' Hall to see photos of our school's ninety-eight-year journey. At nine-fifteen, we move to the Maker Studio on the second floor, where students demonstrate solar robots. Finally, at ten o'clock, everyone gathers in the Botanical Courtyard for herbal tea and live acoustic music!",
+        "listeningQuiz": [
+          {
+            "question": "Where does the guided campus tour start at 8:30 AM?",
+            "options": ["At the Stone Archway", "In the Maker Studio", "At the school canteen"],
+            "answer": "At the Stone Archway"
+          },
+          {
+            "question": "What happens in the Botanical Courtyard at ten o'clock?",
+            "options": [
+              "Herbal tea and live acoustic music",
+              "A written math exam",
+              "A basketball championship"
+            ],
+            "answer": "Herbal tea and live acoustic music"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words describing your school campus, including its location, favorite facilities, and what makes it special to students.",
+          "requiredKeywords": ["school", "library", "students", "favorite"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your School Welcome Brochure and complete the final quiz.",
+        "projectTitle": "Campus Welcome & Heritage Brochure",
+        "projectTask": "Create a three-fold welcome brochure for new students featuring a campus map, three must-visit facilities, and key rules for keeping the school green and friendly.",
+        "finalQuiz": [
+          {
+            "question": "Our robotics club meets ___ Friday afternoons ___ the maker studio.",
+            "options": ["on / in", "in / on", "at / on"],
+            "answer": "on / in"
+          },
+          {
+            "question": "Which word has the /dʒ/ sound like in 'project'?",
+            "options": ["gymnasium", "teacher", "archway"],
+            "answer": "gymnasium"
+          },
+          {
+            "question": "Students can borrow e-books and tablets ___ the digital library on the second floor.",
+            "options": ["in", "on", "at"],
+            "answer": "in"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 6! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "academy",
+            "type": "n",
+            "phonetic": "/əˈkædəmi/",
+            "example": "Sunrise Heritage Academy is famous for its green campus."
+          },
+          {
+            "word": "courtyard",
+            "type": "n",
+            "phonetic": "/ˈkɔːrtjɑːrd/",
+            "example": "Students gather in the sunny courtyard during morning break."
+          },
+          {
+            "word": "laboratory",
+            "type": "n",
+            "phonetic": "/ˈlæbrətɔːri/",
+            "example": "Khoa conducts chemistry experiments in the science laboratory."
+          },
+          {
+            "word": "campus",
+            "type": "n",
+            "phonetic": "/ˈkæmpəs/",
+            "example": "There are many shady banyan trees across our school campus."
+          },
+          {
+            "word": "heritage",
+            "type": "n",
+            "phonetic": "/ˈherɪtɪdʒ/",
+            "example": "The bell tower is an important cultural heritage landmark."
+          },
+          {
+            "word": "archway",
+            "type": "n",
+            "phonetic": "/ˈɑːrtʃweɪ/",
+            "example": "Visitors walk through a historic stone archway at the entrance."
+          },
+          {
+            "word": "gymnasium",
+            "type": "n",
+            "phonetic": "/dʒɪmˈneɪziəm/",
+            "example": "Ben plays indoor badminton in the school gymnasium."
+          },
+          {
+            "word": "ambassador",
+            "type": "n",
+            "phonetic": "/æmˈbæsədər/",
+            "example": "Linh was chosen as a student ambassador for Open Day."
+          },
+          {
+            "word": "facility",
+            "type": "n",
+            "phonetic": "/fəˈsɪləti/",
+            "example": "The digital library is Maya's favorite modern facility."
+          },
+          {
+            "word": "founder",
+            "type": "n",
+            "phonetic": "/ˈfaʊndər/",
+            "example": "Old portraits of the school founders hang in the main hall."
+          },
+          {
+            "word": "microscope",
+            "type": "n",
+            "phonetic": "/ˈmaɪkrəskoʊp/",
+            "example": "We observed leaf cells using a vintage brass microscope."
+          },
+          {
+            "word": "landmark",
+            "type": "n",
+            "phonetic": "/ˈlændmɑːrk/",
+            "example": "The red brick clock tower is the central landmark of our town."
+          }
+        ]
+      }
     }
   ]
 }
