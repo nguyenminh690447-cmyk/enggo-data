@@ -1681,6 +1681,293 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 7,
+      "title": "Topic 7: Smart Mobility & Safe Streets",
+      "background": "bg_u7.png",
+      "partImages": {
+        "2": ["u7_traffic_signs.png", "u7_pronunciation.png"],
+        "3": ["u7_distance_modals.png"],
+        "4": ["u7_safe_commute.png"],
+        "5": ["u7_bike_lane.png"],
+        "6": ["u7_safety_radio.png"],
+        "7": ["u7_safety_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben as they plan a safe cycling route to the youth science museum.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "Hey Khoa, how far is it from our school gate to the Green Science Museum?",
+            "image": "u7_map_route.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "It's about three kilometers. We can take the new shaded cycle lane along Riverview Boulevard!",
+            "image": "u7_cycle_lane.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Awesome! Remember to fasten your helmet straps, wear reflective vests, and obey every zebra crossing signal.",
+            "image": "u7_helmets.png"
+          }
+        ],
+        "keyWords": ["cycle lane", "helmet", "pedestrian", "traffic sign", "crosswalk"],
+        "trueFalseQuestions": [
+          {
+            "question": "The Green Science Museum is about three kilometers from their school gate.",
+            "answer": true
+          },
+          {
+            "question": "Linh tells everyone to ride without helmets on the highway.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn street safety vocabulary, road signs, and practice the diphthongs /aɪ/ and /eɪ/.",
+        "vocabGroups": [
+          "road infrastructure: cycle lane, zebra crossing, footbridge, traffic light",
+          "safety gear: protective helmet, seat belt, reflective vest, bicycle bell",
+          "traffic rules: speed limit, no entry, yield ahead, school zone",
+          "smart transit: electric shuttle, metro station, shared bike, bus stop"
+        ],
+        "pronunciationRule": "Nguyên âm đôi /aɪ/ bắt đầu bằng âm /a/ mở rồi lướt nhẹ lên /ɪ/ (bike, sign, ride). Nguyên âm đôi /eɪ/ bắt đầu bằng âm /e/ rồi lướt lên /ɪ/ (lane, safe, station).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right category: 'protective helmet, seat belt, reflective vest'",
+            "options": ["safety gear", "road infrastructure", "smart transit"],
+            "answer": "safety gear"
+          },
+          {
+            "question": "Choose the right category: 'cycle lane, zebra crossing, footbridge'",
+            "options": ["traffic rules", "road infrastructure", "safety gear"],
+            "answer": "road infrastructure"
+          },
+          {
+            "question": "Choose the right category: 'electric shuttle, metro station, shared bike'",
+            "options": ["smart transit", "traffic rules", "road infrastructure"],
+            "answer": "smart transit"
+          }
+        ],
+        "pronunciationWords": ["bike", "sign", "lane", "station"]
+      },
+          "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master 'It' for Distance and Modal Verbs of Obligation ('must', 'mustn't', 'should', 'shouldn't').",
+        "grammarCards": [
+          "1. Cấu trúc hỏi & chỉ khoảng cách với 'It': Dùng 'How far is it from A to B?' để hỏi và 'It is (about) + khoảng cách + from A to B' để trả lời (It is about two kilometers from my house to school).",
+          "2. Động từ khuyết thiếu chỉ quy tắc giao thông: 'must / mustn't + V-inf' diễn tả quy định bắt buộc hoặc cấm đoán (Drivers must stop at a red light; You mustn't cross when the signal is red)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ is it from Maya's apartment to the nearest metro station? — About 800 meters.",
+            "options": ["How far", "How long", "How much"],
+            "answer": "How far",
+            "hint": "Dùng 'How far' để hỏi về khoảng cách giữa hai địa điểm."
+          },
+          {
+            "question": "Cyclists ___ wear a fastened helmet whenever they ride on public roads.",
+            "options": ["must", "mustn't", "shouldn't"],
+            "answer": "must",
+            "hint": "Dùng 'must + động từ nguyên thể' cho quy tắc an toàn bắt buộc."
+          },
+          {
+            "question": "Pedestrians ___ run across the street when the green walking light is flashing.",
+            "options": ["mustn't", "must", "should"],
+            "answer": "mustn't",
+            "hint": "Dùng 'mustn't' để chỉ hành động nguy hiểm bị cấm."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["It", "is", "three", "kilometers", "to", "the", "park"],
+            "correct": "It is three kilometers to the park"
+          },
+          {
+            "words": ["Drivers", "must", "obey", "the", "speed", "limit"],
+            "correct": "Drivers must obey the speed limit"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking about travel distances and giving smart safety reminders with Mr. Alex.",
+        "usefulExpressions": [
+          "How far is it from your house to the sports complex?",
+          "You should use the pedestrian footbridge during rush hour.",
+          "Taking the electric school bus reduces traffic jams and air pollution!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! How do you usually travel to school, and how far is it from your home?",
+            "expectedKeywords": ["bike", "walk", "bus", "car", "kilometer", "meters", "minutes", "far"]
+          },
+          {
+            "teacherPrompt": "What is one important traffic safety rule every student must follow on the road?",
+            "expectedKeywords": ["helmet", "light", "crosswalk", "look", "stop", "belt", "must", "safe"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how Willow Creek Town redesigned its school streets for safer student commutes.",
+        "readingPassage": "Two years ago, traffic around Willow Creek Secondary School was crowded and noisy every morning. To protect students, the town council launched the Safe Green Streets project. First, workers painted bright emerald cycle lanes separated from cars by planters filled with native shrubs. Second, they installed solar-powered crosswalk beacons that flash warm amber lights whenever pedestrians press the button. Finally, students organized a 'Walking School Bus' where older teens like Linh and Khoa lead younger pupils along safe footpaths. Today, morning car congestion has dropped by forty percent, and riding a bike to class feels calm and enjoyable.",
+        "readingQuiz": [
+          {
+            "question": "What separates the new emerald cycle lanes from car traffic in Willow Creek?",
+            "options": [
+              "Planters filled with native shrubs",
+              "Tall concrete walls",
+              "Metal railway tracks"
+            ],
+            "answer": "Planters filled with native shrubs"
+          },
+          {
+            "question": "What do older teens like Linh and Khoa do in the 'Walking School Bus' program?",
+            "options": [
+              "They lead younger pupils along safe footpaths",
+              "They drive electric buses for teachers",
+              "They repair broken traffic lights"
+            ],
+            "answer": "They lead younger pupils along safe footpaths"
+          }
+        ],
+        "speakingPrompt": "Suggest two practical ways to make the streets around your school safer and greener for students."
+      },
+          "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's traffic safety report on Campus Pulse Radio and write a short safety guide.",
+        "listeningScript": "Welcome to Campus Pulse Radio! Today, Maya shares three golden rules for cycling safely in busy neighborhoods. Rule one: always check your brakes, tires, and front white light before leaving home, especially on cloudy days. Rule two: ride in a single line on the right side of the road and use clear hand signals before turning. Rule three: never wear headphones while cycling so you can hear bicycle bells, horns, and approaching vehicles!",
+        "listeningQuiz": [
+          {
+            "question": "What should cyclists check before leaving home according to rule one?",
+            "options": [
+              "Brakes, tires, and front white light",
+              "Social media messages and playlists",
+              "Textbooks and lunch boxes"
+            ],
+            "answer": "Brakes, tires, and front white light"
+          },
+          {
+            "question": "Why must cyclists avoid wearing headphones on the road?",
+            "options": [
+              "To hear bicycle bells, horns, and approaching vehicles",
+              "To keep their ears warm in winter",
+              "To save smartphone battery life"
+            ],
+            "answer": "To hear bicycle bells, horns, and approaching vehicles"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words giving street safety advice to younger students who walk or cycle to school every day.",
+          "requiredKeywords": ["must", "helmet", "cross", "safe"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your School Zone Safety Map and complete the final quiz.",
+        "projectTitle": "Smart & Safe School Zone Map",
+        "projectTask": "Design an illustrated street safety poster highlighting safe crosswalks, cycle lanes, and four essential road signs for students commuting to school.",
+        "finalQuiz": [
+          {
+            "question": "___ is it from the bus stop to the library entrance? — Only two hundred meters.",
+            "options": ["How far", "How many", "How often"],
+            "answer": "How far"
+          },
+          {
+            "question": "Which word has the /eɪ/ diphthong sound like in 'safe'?",
+            "options": ["lane", "bike", "sign"],
+            "answer": "lane"
+          },
+          {
+            "question": "All passengers ___ fasten their seat belts before the electric shuttle departs.",
+            "options": ["must", "mustn't", "can't"],
+            "answer": "must"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 7! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "cycle lane",
+            "type": "n",
+            "phonetic": "/ˈsaɪkl leɪn/",
+            "example": "Khoa rides his bicycle safely along the green cycle lane."
+          },
+          {
+            "word": "helmet",
+            "type": "n",
+            "phonetic": "/ˈhelmɪt/",
+            "example": "You must wear a protective helmet whenever you ride a bike."
+          },
+          {
+            "word": "pedestrian",
+            "type": "n",
+            "phonetic": "/pəˈdestriən/",
+            "example": "Cars must slow down near a pedestrian zebra crossing."
+          },
+          {
+            "word": "crosswalk",
+            "type": "n",
+            "phonetic": "/ˈkrɔːswɔːk/",
+            "example": "Always look both ways before stepping onto the crosswalk."
+          },
+          {
+            "word": "footbridge",
+            "type": "n",
+            "phonetic": "/ˈfʊtbrɪdʒ/",
+            "example": "Students use the pedestrian footbridge to cross the busy avenue."
+          },
+          {
+            "word": "seat belt",
+            "type": "n",
+            "phonetic": "/ˈsiːt belt/",
+            "example": "Everyone in the car must fasten their seat belt before moving."
+          },
+          {
+            "word": "speed limit",
+            "type": "n",
+            "phonetic": "/ˈspiːd ˌlɪmɪt/",
+            "example": "Drivers must obey the low speed limit inside a school zone."
+          },
+          {
+            "word": "congestion",
+            "type": "n",
+            "phonetic": "/kənˈdʒestʃən/",
+            "example": "Taking the metro helps reduce morning traffic congestion."
+          },
+          {
+            "word": "reflective",
+            "type": "adj",
+            "phonetic": "/rɪˈflektɪv/",
+            "example": "Linh wears a bright reflective vest when cycling at dusk."
+          },
+          {
+            "word": "commute",
+            "type": "v",
+            "phonetic": "/kəˈmjuːt/",
+            "example": "Many students commute to school by electric shuttle bus."
+          },
+          {
+            "word": "beacon",
+            "type": "n",
+            "phonetic": "/ˈbiːkən/",
+            "example": "The solar crosswalk beacon flashes amber lights for safety."
+          },
+          {
+            "word": "yield",
+            "type": "v",
+            "phonetic": "/jiːld/",
+            "example": "Cyclists and drivers must yield to people on the zebra crossing."
+          }
+        ]
+      }
     }
   ]
 }
