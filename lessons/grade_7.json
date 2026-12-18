@@ -2543,6 +2543,293 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 10,
+      "title": "Topic 10: Clean Energy & Future Power",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": ["u10_energy_sources.png", "u10_pronunciation.png"],
+        "3": ["u10_present_continuous.png"],
+        "4": ["u10_eco_house.png"],
+        "5": ["u10_wind_farm.png"],
+        "6": ["u10_green_radio.png"],
+        "7": ["u10_energy_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Khoa, Linh, Maya, and Ben at the Youth Green Tech Expo as they explore renewable energy models.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Look at this miniature eco-village model! Tiny rooftop solar panels are powering all the street lamps right now.",
+            "image": "u10_solar_model.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "That's brilliant! Unlike coal or natural gas, solar and wind power are renewable and never run out.",
+            "image": "u10_wind_turbines.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "And engineers are building offshore wind farms and hydro stations to reduce carbon emissions in our province!",
+            "image": "u10_hydro_power.png"
+          }
+        ],
+        "keyWords": ["renewable", "solar panel", "wind turbine", "hydro power", "carbon footprint"],
+        "trueFalseQuestions": [
+          {
+            "question": "Tiny rooftop solar panels are powering the street lamps in the eco-village model.",
+            "answer": true
+          },
+          {
+            "question": "Linh says coal and natural gas are clean energy sources that never run out.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn renewable vs. non-renewable energy vocabulary and practice three-syllable word stress.",
+        "vocabGroups": [
+          "renewable sources: solar energy, wind power, hydroelectricity, geothermal heat",
+          "non-renewable fuels: fossil fuels, crude oil, natural gas, coal mining",
+          "clean technology: photovoltaic panel, wind turbine, smart grid, battery storage",
+          "eco actions: conserve electricity, unplug chargers, install LED bulbs, reduce emissions"
+        ],
+        "pronunciationRule": "Trọng âm từ có 3 âm tiết: Nhiều danh từ và tính từ 3 âm tiết nhấn trọng âm ở âm tiết thứ nhất (energy, syllable, natural, dangerous); một số từ kết thúc bằng -tion/-ic nhấn trọng âm ở âm tiết thứ hai (pollution, electric, recycle).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right category: 'solar energy, wind power, hydroelectricity'",
+            "options": ["renewable sources", "non-renewable fuels", "eco actions"],
+            "answer": "renewable sources"
+          },
+          {
+            "question": "Choose the right category: 'fossil fuels, crude oil, natural gas'",
+            "options": ["clean technology", "non-renewable fuels", "renewable sources"],
+            "answer": "non-renewable fuels"
+          },
+          {
+            "question": "Choose the right category: 'conserve electricity, unplug chargers, install LED bulbs'",
+            "options": ["eco actions", "clean technology", "non-renewable fuels"],
+            "answer": "eco actions"
+          }
+        ],
+        "pronunciationWords": ["energy", "natural", "pollution", "electric"]
+      },
+           "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master the Present Continuous Tense for actions happening now and ongoing green projects.",
+        "grammarCards": [
+          "1. Thì Hiện tại tiếp diễn (am / is / are + V-ing): Diễn tả hành động đang diễn ra ngay lúc nói (Scientists are testing a new solar battery right now).",
+          "2. Xu hướng & Dự án đang triển khai quanh hiện tại: Dùng với now, right now, at the moment, today, this year (Many schools are installing rooftop solar panels this year)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Right now, Maya and Ben ___ (build) a mini wind turbine for the science fair.",
+            "options": ["are building", "build", "built"],
+            "answer": "are building",
+            "hint": "'Right now' là dấu hiệu thì hiện tại tiếp diễn; chủ ngữ số nhiều đi với 'are + V-ing'."
+          },
+          {
+            "question": "Look! The solar-powered fountain ___ (pump) fresh water into the school pond.",
+            "options": ["is pumping", "pumps", "are pumping"],
+            "answer": "is pumping",
+            "hint": "Sau 'Look!' dùng thì hiện tại tiếp diễn; chủ ngữ số ít 'The solar-powered fountain' đi với 'is + V-ing'."
+          },
+          {
+            "question": "Our neighborhood ___ (not / use) noisy diesel generators anymore; we switched to solar storage.",
+            "options": ["isn't using", "doesn't use", "aren't using"],
+            "answer": "isn't using",
+            "hint": "Chủ ngữ số ít 'Our neighborhood' ở dạng phủ định hiện tại tiếp diễn dùng 'isn't + V-ing'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Engineers", "are", "building", "a", "new", "wind", "farm"],
+            "correct": "Engineers are building a new wind farm"
+          },
+          {
+            "words": ["Linh", "is", "turning", "off", "unused", "classroom", "lights"],
+            "correct": "Linh is turning off unused classroom lights"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice discussing energy-saving habits and clean power ideas with Mr. Alex.",
+        "usefulExpressions": [
+          "What are you doing at home to save electricity every day?",
+          "Switching to LED bulbs and natural sunlight lowers our power bill!",
+          "Offshore wind turbines generate clean electricity without smoke."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What simple habits do you practice at home or school to save electricity?",
+            "expectedKeywords": ["turn off", "lights", "fan", "unplug", "solar", "sunlight", "save", "window"]
+          },
+          {
+            "teacherPrompt": "Which renewable energy source do you think works best for your town—solar, wind, or hydro power? Why?",
+            "expectedKeywords": ["solar", "wind", "hydro", "sun", "river", "clean", "green", "weather"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how Breeze Bay Island switched completely from diesel fuel to clean solar and wind energy.",
+        "readingPassage": "Five years ago, Breeze Bay Island relied entirely on expensive diesel fuel shipped from the mainland to generate electricity. Smoke from the old power plant polluted the coastal air, and blackouts often occurred during summer storms. Today, the island is shining as a model of clean energy! Local engineers installed three hundred sleek wind turbines along the northern cliffs and covered school and market roofs with high-efficiency solar panels. Smart underground batteries store extra daytime power for cloudy nights. During a virtual field trip, Linh, Khoa, Maya, and Ben learned that Breeze Bay's carbon emissions have dropped by eighty percent while local families enjoy lower electricity bills.",
+        "readingQuiz": [
+          {
+            "question": "How did Breeze Bay Island generate electricity five years ago?",
+            "options": [
+              "By using expensive diesel fuel shipped from the mainland",
+              "By burning dry wood from mountain forests",
+              "By using giant underwater tidal wheels"
+            ],
+            "answer": "By using expensive diesel fuel shipped from the mainland"
+          },
+          {
+            "question": "How does the island store extra daytime power for cloudy nights?",
+            "options": [
+              "With smart underground batteries",
+              "Inside giant glass water tanks",
+              "By sending power back to cargo ships"
+            ],
+            "answer": "With smart underground batteries"
+          }
+        ],
+        "speakingPrompt": "Explain the main advantages of renewable energy over fossil fuels and suggest two ways your school can save energy."
+      },
+          "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Khoa's energy-saving tips on Eco Youth Radio and write a short green action plan.",
+        "listeningScript": "Welcome to Eco Youth Radio! Today, Khoa shares four easy ways students are cutting energy waste at home this month. First, set air conditioners to twenty-six degrees Celsius and use ceiling fans to circulate cool air. Second, unplug phone chargers and gaming consoles when they are not in use, because idle devices still draw standby power. Third, open curtains during the morning instead of turning on electric lamps. Finally, dry laundry outdoors in the warm breeze rather than running an electric dryer!",
+        "listeningQuiz": [
+          {
+            "question": "What temperature does Khoa recommend setting air conditioners to?",
+            "options": [
+              "Twenty-six degrees Celsius",
+              "Sixteen degrees Celsius",
+              "Thirty-two degrees Celsius"
+            ],
+            "answer": "Twenty-six degrees Celsius"
+          },
+          {
+            "question": "Why should students unplug phone chargers when not in use?",
+            "options": [
+              "Because idle devices still draw standby power",
+              "Because chargers melt in morning sunlight",
+              "Because unplugged chargers charge faster"
+            ],
+            "answer": "Because idle devices still draw standby power"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words explaining how students can save energy at home and at school to protect the environment.",
+          "requiredKeywords": ["energy", "solar", "lights", "save"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Green Energy Awareness Poster and complete the final quiz.",
+        "projectTitle": "Clean Energy & Eco-School Poster",
+        "projectTask": "Create an illustrated green energy poster comparing renewable and non-renewable energy, and list four daily power-saving actions for students and families.",
+        "finalQuiz": [
+          {
+            "question": "Look! Technicians ___ new solar panels on our school library roof right now.",
+            "options": ["are installing", "install", "installed"],
+            "answer": "are installing"
+          },
+          {
+            "question": "Which three-syllable word has stress on the FIRST syllable?",
+            "options": ["energy", "pollution", "electric"],
+            "answer": "energy"
+          },
+          {
+            "question": "Wind and sunlight are ___ energy sources because nature replaces them continuously.",
+            "options": ["renewable", "non-renewable", "exhaustible"],
+            "answer": "renewable"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 10! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "renewable",
+            "type": "adj",
+            "phonetic": "/rɪˈnuːəbl/",
+            "example": "Solar and wind power are clean renewable energy sources."
+          },
+          {
+            "word": "solar panel",
+            "type": "n",
+            "phonetic": "/ˈsoʊlər ˌpænl/",
+            "example": "Each rooftop solar panel turns bright sunlight into electricity."
+          },
+          {
+            "word": "wind turbine",
+            "type": "n",
+            "phonetic": "/ˈwɪnd ˌtɜːrbaɪn/",
+            "example": "A tall white wind turbine spins smoothly in the coastal breeze."
+          },
+          {
+            "word": "hydroelectricity",
+            "type": "n",
+            "phonetic": "/ˌhaɪdroʊɪˌlekˈtrɪsəti/",
+            "example": "Mountain dams use flowing river water to produce hydroelectricity."
+          },
+          {
+            "word": "fossil fuel",
+            "type": "n",
+            "phonetic": "/ˈfɑːsl ˌfjuːəl/",
+            "example": "Burning fossil fuels releases smoke and warms our planet."
+          },
+          {
+            "word": "generate",
+            "type": "v",
+            "phonetic": "/ˈdʒenəreɪt/",
+            "example": "Offshore wind farms generate enough power for thousands of homes."
+          },
+          {
+            "word": "conserve",
+            "type": "v",
+            "phonetic": "/kənˈsɜːrv/",
+            "example": "Turning off unused fans helps conserve electricity at school."
+          },
+          {
+            "word": "emission",
+            "type": "n",
+            "phonetic": "/ɪˈmɪʃn/",
+            "example": "Electric buses help cut carbon emissions in busy cities."
+          },
+          {
+            "word": "unplug",
+            "type": "v",
+            "phonetic": "/ˌʌnˈplʌɡ/",
+            "example": "Remember to unplug your laptop charger when the battery is full."
+          },
+          {
+            "word": "battery storage",
+            "type": "n",
+            "phonetic": "/ˈbætəri ˌstɔːrɪdʒ/",
+            "example": "Modern battery storage keeps solar power ready during cloudy nights."
+          },
+          {
+            "word": "abundant",
+            "type": "adj",
+            "phonetic": "/əˈbʌndənt/",
+            "example": "Tropical countries enjoy abundant sunshine all year round."
+          },
+          {
+            "word": "eco-friendly",
+            "type": "adj",
+            "phonetic": "/ˌiːkoʊ ˈfrendli/",
+            "example": "Installing LED bulbs is an easy and eco-friendly home upgrade."
+          }
+        ]
+      }
     }
   ]
 }
