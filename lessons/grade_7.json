@@ -2255,6 +2255,294 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Topic 9: Global Festivals & Cultural Joy",
+      "background": "bg_u9.png",
+      "partImages": {
+        "2": ["u9_celebrations.png", "u9_pronunciation.png"],
+        "3": ["u9_yes_no_questions.png"],
+        "4": ["u9_cultural_booth.png"],
+        "5": ["u9_lantern_river.png"],
+        "6": ["u9_harvest_radio.png"],
+        "7": ["u9_festival_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben as they prepare booths for the International Cultural Festival at school.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Hey everyone! Are you ready for Friday's Global Cultural Fair in the school courtyard?",
+            "image": "u9_fair_prep.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Yes! My group is displaying hand-painted silk lanterns and dragon dance masks from our Mid-Autumn Harvest celebration.",
+            "image": "u9_lanterns.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Awesome! Ben and I made colorful paper flower garlands and sweet mooncakes to welcome every visitor!",
+            "image": "u9_mooncakes.png"
+          }
+        ],
+        "keyWords": ["festival", "lantern", "celebration", "parade", "tradition"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa's group is displaying hand-painted silk lanterns and dragon dance masks.",
+            "answer": true
+          },
+          {
+            "question": "Maya and Ben are selling winter coats and snowboards at the cultural fair.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn festival traditions, celebratory activities, and practice two-syllable word stress.",
+        "vocabGroups": [
+          "festival types: harvest festival, lantern parade, spring carnival, folk music fair",
+          "cultural symbols: silk lantern, lion dance, floral garland, festive costume",
+          "celebratory actions: decorate streets, exchange greetings, perform dances, share feasts",
+          "festive atmosphere: joyful spirit, dazzling fireworks, lively drums, cultural pride"
+        ],
+        "pronunciationRule": "Trọng âm từ có 2 âm tiết: Đa số danh từ và tính từ có 2 âm tiết nhấn trọng âm ở âm tiết thứ nhất (lantern, costume, festive); nhiều động từ 2 âm tiết nhấn trọng âm ở âm tiết thứ hai (parade, attend, enjoy).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right category: 'silk lantern, lion dance, floral garland'",
+            "options": ["cultural symbols", "festival types", "celebratory actions"],
+            "answer": "cultural symbols"
+          },
+          {
+            "question": "Choose the right category: 'decorate streets, exchange greetings, perform dances'",
+            "options": ["festive atmosphere", "celebratory actions", "cultural symbols"],
+            "answer": "celebratory actions"
+          },
+          {
+            "question": "Choose the right category: 'harvest festival, lantern parade, spring carnival'",
+            "options": ["festival types", "festive atmosphere", "celebratory actions"],
+            "answer": "festival types"
+          }
+        ],
+        "pronunciationWords": ["lantern", "costume", "attend", "enjoy"]
+      },
+
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Yes/No Questions with auxiliary and modal verbs ('Do / Does / Did / Are / Will / Can').",
+        "grammarCards": [
+          "1. Câu hỏi Yes/No với trợ động từ (Do / Does / Did): Đặt trợ động từ lên đầu câu trước chủ ngữ + động từ nguyên thể (Do people light lanterns during the festival? — Yes, they do).",
+          "2. Câu hỏi Yes/No với 'to be' và động từ khuyết thiếu (Is / Are / Will / Can): Đảo 'be' hoặc động từ khuyết thiếu lên trước chủ ngữ (Are Maya and Ben performing a folk dance? — Yes, they are)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ families in your town gather to watch the river lantern parade every autumn?",
+            "options": ["Do", "Are", "Does"],
+            "answer": "Do",
+            "hint": "Chủ ngữ số nhiều 'families' đi với động từ thường 'gather' ở thì hiện tại đơn nên dùng trợ động từ 'Do'."
+          },
+          {
+            "question": "___ Khoa's team win the best cultural booth prize at last year's school fair?",
+            "options": ["Did", "Was", "Do"],
+            "answer": "Did",
+            "hint": "'Last year' là dấu hiệu quá khứ đơn và động từ chính 'win' ở dạng nguyên thể nên dùng 'Did'."
+          },
+          {
+            "question": "___ Linh and Maya wearing traditional festive costumes for Friday's opening ceremony?",
+            "options": ["Are", "Do", "Did"],
+            "answer": "Are",
+            "hint": "Động từ chính ở dạng V-ing ('wearing') với chủ ngữ số nhiều nên dùng 'Are'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Do", "they", "celebrate", "the", "harvest", "every", "year"],
+            "correct": "Do they celebrate the harvest every year"
+          },
+          {
+            "words": ["Will", "Ben", "join", "the", "lantern", "parade", "tonight"],
+            "correct": "Will Ben join the lantern parade tonight"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing excitement and asking about cultural celebrations with Mr. Alex.",
+        "usefulExpressions": [
+          "How exciting! The glowing star lanterns look truly magical!",
+          "Do people prepare special sweet rice cakes for this celebration?",
+          "Cultural festivals bring neighbors and generations closer together!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What is your favorite festival of the year, and how does your family celebrate it?",
+            "expectedKeywords": ["Tet", "Mid-Autumn", "lantern", "food", "family", "visit", "gifts", "celebrate"]
+          },
+          {
+            "teacherPrompt": "If you could attend any cultural festival around the world, what activity would you like to try?",
+            "expectedKeywords": ["dance", "music", "parade", "food", "lantern", "costume", "fireworks", "art"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read about the Golden Lotus River Festival celebrated every autumn in Riverbend Town.",
+        "readingPassage": "Every October under the full harvest moon, Riverbend Town hosts the Golden Lotus River Festival to give thanks for abundant crops and peaceful weather. Days before the celebration, families weave bamboo frames and cover them with bright yellow and pink silk paper to craft lotus lanterns. At dusk, hundreds of residents gather along the stone riverbanks to light candles inside the lanterns and float them gently downstream. Meanwhile, young drummers and lion dancers perform lively routines on the wooden bridge while elders serve warm ginger tea and sesame rice cakes. For Linh, Khoa, Maya, and Ben, watching thousands of golden reflections shimmer across the water is the most unforgettable moment of the season.",
+        "readingQuiz": [
+          {
+            "question": "What materials do families in Riverbend Town use to craft lotus lanterns?",
+            "options": [
+              "Bamboo frames and bright silk paper",
+              "Plastic bottles and aluminum foil",
+              "Cardboard boxes and silver paint"
+            ],
+            "answer": "Bamboo frames and bright silk paper"
+          },
+          {
+            "question": "What do elders serve while young drummers and lion dancers perform on the bridge?",
+            "options": [
+              "Warm ginger tea and sesame rice cakes",
+              "Iced lemonade and potato chips",
+              "Hot chocolate and apple pies"
+            ],
+            "answer": "Warm ginger tea and sesame rice cakes"
+          }
+        ],
+        "speakingPrompt": "Describe a lively festival or community celebration in your country, mentioning its decorations, special foods, and main activities."
+      },
+          "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's report on the Sunburst Kite & Harvest Fair and write a short festival postcard.",
+        "listeningScript": "Welcome to Global Youth Culture Radio! Today, Maya reports live from the Sunburst Kite and Harvest Fair on Green Hill Meadow. Since early morning, families have flown giant hand-painted kites shaped like butterflies, dragons, and phoenixes across the breezy blue sky. Near the main tent, local bakers share fresh corn bread and honey-glazed fruit skewers, while folk musicians play bamboo flutes and wooden xylophones. Visitors of all ages are smiling, dancing, and celebrating nature's harvest together!",
+        "listeningQuiz": [
+          {
+            "question": "What shapes are the giant hand-painted kites at the Sunburst Fair?",
+            "options": [
+              "Butterflies, dragons, and phoenixes",
+              "Airplanes, rockets, and satellites",
+              "Cars, trains, and bicycles"
+            ],
+            "answer": "Butterflies, dragons, and phoenixes"
+          },
+          {
+            "question": "What instruments do folk musicians play near the main tent?",
+            "options": [
+              "Bamboo flutes and wooden xylophones",
+              "Electric guitars and synthesizers",
+              "Trumpets and grand pianos"
+            ],
+            "answer": "Bamboo flutes and wooden xylophones"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words describing a memorable festival you attended, including when it happened, what decorations you saw, and what you enjoyed most.",
+          "requiredKeywords": ["festival", "lanterns", "music", "happy"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Original Cultural Festival Poster and complete the final quiz.",
+        "projectTitle": "Our Cultural Festival Celebration Poster",
+        "projectTask": "Design a vibrant festival poster introducing a traditional or creative community festival, featuring its main symbol, festive foods, and three joyful activities for visitors.",
+        "finalQuiz": [
+          {
+            "question": "___ people in Riverbend Town float lotus lanterns down the river every October?",
+            "options": ["Do", "Are", "Does"],
+            "answer": "Do"
+          },
+          {
+            "question": "Which two-syllable word has stress on the SECOND syllable?",
+            "options": ["attend", "lantern", "costume"],
+            "answer": "attend"
+          },
+          {
+            "question": "___ Ben and Khoa preparing the dragon dance masks for tomorrow's parade?",
+            "options": ["Are", "Do", "Did"],
+            "answer": "Are"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 9! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "festival",
+            "type": "n",
+            "phonetic": "/ˈfestɪvl/",
+            "example": "The Autumn Lantern Festival brings the whole town together."
+          },
+          {
+            "word": "lantern",
+            "type": "n",
+            "phonetic": "/ˈlæntərn/",
+            "example": "Linh hung a glowing star-shaped silk lantern on the balcony."
+          },
+          {
+            "word": "celebration",
+            "type": "n",
+            "phonetic": "/ˌselɪˈbreɪʃn/",
+            "example": "The harvest celebration features lively drum music and folk dances."
+          },
+          {
+            "word": "parade",
+            "type": "n",
+            "phonetic": "/pəˈreɪd/",
+            "example": "Hundreds of students joined the colorful evening lantern parade."
+          },
+          {
+            "word": "tradition",
+            "type": "n",
+            "phonetic": "/trəˈdɪʃn/",
+            "example": "Sharing sweet mooncakes is a beloved family tradition."
+          },
+          {
+            "word": "costume",
+            "type": "n",
+            "phonetic": "/ˈkɑːstuːm/",
+            "example": "Maya wore a bright embroidered costume for the cultural show."
+          },
+          {
+            "word": "harvest",
+            "type": "n",
+            "phonetic": "/ˈhɑːrvɪst/",
+            "example": "Villagers celebrate a rich autumn harvest with music and feasts."
+          },
+          {
+            "word": "decorate",
+            "type": "v",
+            "phonetic": "/ˈdekəreɪt/",
+            "example": "Khoa and Ben decorate the school gate with floral garlands."
+          },
+          {
+            "word": "garland",
+            "type": "n",
+            "phonetic": "/ˈɡɑːrlənd/",
+            "example": "Colorful paper flower garlands hung across the courtyard."
+          },
+          {
+            "word": "festive",
+            "type": "adj",
+            "phonetic": "/ˈfestɪv/",
+            "example": "Drum beats and twinkling lights created a joyful festive mood."
+          },
+          {
+            "word": "attend",
+            "type": "v",
+            "phonetic": "/əˈtend/",
+            "example": "Over five hundred visitors will attend Friday's cultural fair."
+          },
+          {
+            "word": "cultural",
+            "type": "adj",
+            "phonetic": "/ˈkʌltʃərəl/",
+            "example": "Our booth showcases unique cultural crafts from around the world."
+          }
+        ]
+      }
     }
   ]
 }
