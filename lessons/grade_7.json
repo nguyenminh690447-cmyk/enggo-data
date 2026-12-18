@@ -806,6 +806,212 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Topic 5: Tasty Flavors & Culinary Craft",
+      "background": "bg_u5.png",
+      "partImages": {
+        "2": ["u5_ingredients.png", "u5_cooking_verbs.png"],
+        "3": ["u5_quantities.png"],
+        "4": ["u5_street_food.png"],
+        "5": ["u5_noodle_soup.png"],
+        "6": ["u5_cooking_show.png"],
+        "7": ["u5_menu_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben in the school cooking club as they prepare fresh spring rolls and herbal tea.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Welcome to our Saturday cooking club! Today, we are making fresh garden spring rolls with peanut dipping sauce.",
+            "image": "u5_kitchen.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Awesome! I already washed some crisp lettuce, mint leaves, and sliced a few ripe cucumbers.",
+            "image": "u5_veggies.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "And Maya brewed a pitcher of fragrant lemongrass ginger tea! How much roasted peanut sauce do we need for twelve rolls?",
+            "image": "u5_tea_sauce.png"
+          }
+        ],
+        "keyWords": ["ingredients", "spring rolls", "fragrant", "recipe", "tablespoon"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa washed crisp lettuce, mint leaves, and sliced ripe cucumbers for the spring rolls.",
+            "answer": true
+          },
+          {
+            "question": "Maya baked a chocolate cake instead of brewing lemongrass ginger tea.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn culinary ingredients, cooking actions, and practice the short /ɒ/ and long /ɔː/ sounds.",
+        "vocabGroups": [
+          "flavor & taste: savory broth, crispy crust, sour lime, fragrant herbs",
+          "cooking actions: simmer gently, chop finely, whisk eggs, steam vegetables",
+          "pantry staples: rice noodles, sesame oil, sea salt, roasted peanuts",
+          "kitchen tools: wooden chopping board, ceramic bowl, bamboo steamer, measuring spoon"
+        ],
+        "pronunciationRule": "Âm /ɒ/ là âm ngắn, mở miệng tròn vừa và phát âm dứt khoát (pot, chop, olive). Âm /ɔː/ là âm dài, tròn môi hơn và kéo dài hơi (sauce, pork, pour).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right cooking action: '___ fresh herbs and garlic on a wooden board'",
+            "options": ["chop finely", "whisk eggs", "steam vegetables"],
+            "answer": "chop finely"
+          },
+          {
+            "question": "Choose the right flavor phrase: 'a rich and ___ noodle soup made with star anise'",
+            "options": ["savory broth", "crispy crust", "sour lime"],
+            "answer": "savory broth"
+          },
+          {
+            "question": "Choose the right kitchen tool: 'a traditional ___ used for cooking dumplings'",
+            "options": ["bamboo steamer", "ceramic bowl", "measuring spoon"],
+            "answer": "bamboo steamer"
+          }
+        ],
+        "pronunciationWords": ["pot", "chop", "sauce", "pour"]
+      },
+           "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Countable & Uncountable Nouns with 'some', 'any', 'how much', and 'how many'.",
+        "grammarCards": [
+          "1. Danh từ đếm được & Không đếm được: Danh từ đếm được có dạng số nhiều (two eggs, three carrots). Danh từ không đếm được chỉ chất lỏng, gia vị, ngũ cốc (water, salt, rice, broth).",
+          "2. Hỏi số lượng & Định lượng: Dùng 'How many + N đếm được số nhiều' và 'How much + N không đếm được'. Dùng 'some' trong câu khẳng định/lời mời; dùng 'any' trong câu phủ định và câu hỏi."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ tablespoons of sesame oil should Maya add to the dipping sauce?",
+            "options": ["How many", "How much", "Any"],
+            "answer": "How many",
+            "hint": "'Tablespoons' là danh từ đếm được số nhiều nên dùng 'How many'."
+          },
+          {
+            "question": "We have ___ fresh mint leaves in the basket, so we don't need to buy more.",
+            "options": ["some", "any", "much"],
+            "answer": "some",
+            "hint": "Dùng 'some' trong câu khẳng định với danh từ đếm được số nhiều."
+          },
+          {
+            "question": "Is there ___ ginger tea left in the glass pitcher for Ben?",
+            "options": ["any", "many", "a few"],
+            "answer": "any",
+            "hint": "Dùng 'any' trong câu nghi vấn với danh từ không đếm được ('ginger tea')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["How", "much", "broth", "do", "we", "need"],
+            "correct": "How much broth do we need"
+          },
+          {
+            "words": ["There", "are", "some", "fresh", "herbs", "here"],
+            "correct": "There are some fresh herbs here"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking about local dishes and sharing favorite recipes with Mr. Alex.",
+        "usefulExpressions": [
+          "What are the main ingredients in this traditional noodle soup?",
+          "Would you like some extra lime juice and crispy shallots?",
+          "My favorite comfort food is homemade steamed rice rolls!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What is your favorite local dish, and what ingredients do you need to cook it?",
+            "expectedKeywords": ["rice", "noodles", "chicken", "vegetables", "egg", "soup", "garlic", "salt"]
+          },
+          {
+            "teacherPrompt": "Have you ever cooked a simple meal or snack at home? Tell me one step you did!",
+            "expectedKeywords": ["wash", "chop", "boil", "fry", "mix", "cook", "egg", "noodles", "tea"]
+          }
+        ]
+      },
+           "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read about the secret behind Golden Lantern Herb Noodle Soup.",
+        "readingPassage": "In many coastal towns, Golden Lantern Herb Noodle Soup is a beloved morning dish known for its clear, fragrant broth and colorful toppings. Unlike heavy cream soups, cooks simmer roasted ginger, charred onions, star anise, and vegetable roots for three hours to create a naturally sweet flavor. Each ceramic bowl is filled with silky rice noodles, sliced mushrooms, tofu cubes, and steamed greens. Before serving, diners add a squeeze of fresh lime, a pinch of black pepper, and crisp local herbs. Last month, Linh and Khoa interviewed a third-generation soup chef who shared that patience and fresh market ingredients are the true secrets of great culinary craft.",
+        "readingQuiz": [
+          {
+            "question": "How long do cooks simmer the spices and vegetable roots to make the broth?",
+            "options": [
+              "For three hours",
+              "For fifteen minutes",
+              "For thirty seconds"
+            ],
+            "answer": "For three hours"
+          },
+          {
+            "question": "According to the soup chef, what are the true secrets of great culinary craft?",
+            "options": [
+              "Patience and fresh market ingredients",
+              "Expensive imported canned sauces",
+              "Cooking everything in a microwave"
+            ],
+            "answer": "Patience and fresh market ingredients"
+          }
+        ],
+        "speakingPrompt": "Introduce a popular dish from your hometown to a foreign visitor, mentioning its main ingredients and how it tastes."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's step-by-step recipe on Teen Kitchen Radio and write a simple recipe card.",
+        "listeningScript": "Welcome to Teen Kitchen Radio! Today, Maya teaches us how to make Crispy Sesame Banana Pancakes in fifteen minutes. First, mash two ripe bananas in a mixing bowl until smooth. Next, whisk in one egg, four tablespoons of oat flour, and a splash of fresh milk. Heat a non-stick pan with a teaspoon of coconut oil, pour small circles of batter, and cook for two minutes on each side until golden brown. Top with toasted sesame seeds and honey for a healthy afternoon treat!",
+        "listeningQuiz": [
+          {
+            "question": "How many tablespoons of oat flour does Maya add to the pancake batter?",
+            "options": ["Four tablespoons", "Ten tablespoons", "One tablespoon"],
+            "answer": "Four tablespoons"
+          },
+          {
+            "question": "What does Maya sprinkle on top of the golden pancakes before serving?",
+            "options": [
+              "Toasted sesame seeds and honey",
+              "Salty soy sauce and chili",
+              "Grated cheese and black pepper"
+            ],
+            "answer": "Toasted sesame seeds and honey"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words describing how to make your favorite simple snack or drink, listing the ingredients and basic steps.",
+          "requiredKeywords": ["first", "next", "mix", "enjoy"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your School Food Fair Menu Poster and complete the final quiz.",
+        "projectTitle": "EngGo Cultural Food Fair Menu",
+        "projectTask": "Create an illustrated food fair menu card presenting one signature dish and one herbal drink from your region, including key ingredients, flavor notes, and preparation steps.",
+        "finalQuiz": [
+          {
+            "question": "___ honey should we pour over the warm banana pancakes?",
+            "options": ["How much", "How many", "A few"],
+            "answer": "How much"
+          },
+          {
+            "question": "Which word has the long /ɔː/ sound like in 'pour'?",
+            "options": ["sauce", "pot", "chop"],
+            "answer": "sauce"
+          },
+          {
+            "question": "We don't have ___ star anise left in the spice jar for the noodle broth.",
+            "options": ["any", "some", "many"],
+            "answer": "any"
+          }
+        ]
+      }
     }
   ]
 }
