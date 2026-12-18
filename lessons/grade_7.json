@@ -3117,6 +3117,293 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 12,
+      "title": "Topic 12: World Wonders & English Horizons",
+      "background": "bg_u12.png",
+      "partImages": {
+        "2": ["u12_landmarks.png", "u12_pronunciation.png"],
+        "3": ["u12_articles.png"],
+        "4": ["u12_globe_chat.png"],
+        "5": ["u12_fjords_kiwi.png"],
+        "6": ["u12_world_radio.png"],
+        "7": ["u12_travel_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben at the Global Youth Pen-Pal Expo as they explore English-speaking countries.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Look at this interactive globe! English is an official language in over fifty countries, from Canada to New Zealand.",
+            "image": "u12_globe_booth.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Awesome! My online pen-pal lives near the Rocky Mountains in western Canada, where turquoise lakes reflect snowy peaks.",
+            "image": "u12_mountains.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "And Linh and I just video-chatted with students in Wellington! They showed us green rolling hills and unique native kiwi birds.",
+            "image": "u12_penpals.png"
+          }
+        ],
+        "keyWords": ["native", "official", "landscape", "archipelago", "pen-pal"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa's online pen-pal lives near the Rocky Mountains in western Canada.",
+            "answer": true
+          },
+          {
+            "question": "English is only spoken in one country according to Maya.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn world geography vocabulary, cultural icons, and practice rising and falling intonation in questions.",
+        "vocabGroups": [
+          "natural wonders: turquoise glacier lake, dramatic coastal fjord, coral archipelago, volcanic hot spring",
+          "cultural icons: maple leaf emblem, highland tartan kilt, Maori wood carving, harbor opera roof",
+          "global communication: native speaker, official language, local accent, international exchange",
+          "travel experiences: scenic railway, wildlife sanctuary, heritage coastline, bilingual signpost"
+        ],
+        "pronunciationRule": "Ngữ điệu trong câu hỏi (Intonation): Câu hỏi Yes/No thường lên giọng ở cuối câu (Are you visiting Canada? ↗); câu hỏi có từ để hỏi Wh-questions thường xuống giọng ở cuối câu (Where is Wellington located? ↘).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right category: 'turquoise glacier lake, dramatic coastal fjord, coral archipelago'",
+            "options": ["natural wonders", "cultural icons", "global communication"],
+            "answer": "natural wonders"
+          },
+          {
+            "question": "Choose the right category: 'maple leaf emblem, highland tartan kilt, Maori wood carving'",
+            "options": ["travel experiences", "cultural icons", "natural wonders"],
+            "answer": "cultural icons"
+          },
+          {
+            "question": "Choose the right category: 'native speaker, official language, local accent'",
+            "options": ["global communication", "travel experiences", "cultural icons"],
+            "answer": "global communication"
+          }
+        ],
+        "pronunciationWords": ["archipelago", "glacier", "sanctuary", "bilingual"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Articles ('a', 'an', 'the', and zero article) with geographical names and landmarks.",
+        "grammarCards": [
+          "1. Mạo từ không xác định (a / an): Dùng trước danh từ đếm được số ít nhắc đến lần đầu (New Zealand is an island nation; Canada has a famous maple leaf flag).",
+          "2. Mạo từ xác định (the) & Không mạo từ (Ø): Dùng 'the' trước tên đại dương, sông, dãy núi, quần đảo và tên nước có từ 'United/Republic/Kingdom' (the Pacific Ocean, the Rocky Mountains, the United Kingdom). Không dùng mạo từ trước tên hầu hết các quốc gia, thành phố, châu lục (Canada, London, Asia)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Linh's pen-pal lives in ___ Wellington, which is ___ capital city of New Zealand.",
+            "options": ["Ø / the", "the / a", "a / the"],
+            "answer": "Ø / the",
+            "hint": "Không dùng mạo từ trước tên thành phố (Wellington) và dùng 'the' trước danh từ duy nhất ('the capital city')."
+          },
+          {
+            "question": "___ Pacific Ocean separates Asia from North America and Australia.",
+            "options": ["The", "A", "An"],
+            "answer": "The",
+            "hint": "Luôn dùng mạo từ 'The' trước tên các đại dương (The Pacific Ocean)."
+          },
+          {
+            "question": "Ben saw ___ amazing photo of ___ ancient stone castle in Scotland.",
+            "options": ["an / an", "a / a", "an / a"],
+            "answer": "an / an",
+            "hint": "Cả 'amazing' và 'ancient' đều bắt đầu bằng nguyên âm nên dùng 'an'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["The", "Rocky", "Mountains", "are", "in", "western", "Canada"],
+            "correct": "The Rocky Mountains are in western Canada"
+          },
+          {
+            "words": ["Singapore", "is", "an", "island", "city", "in", "Asia"],
+            "correct": "Singapore is an island city in Asia"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing amazement about world landmarks and cultural facts with Mr. Alex.",
+        "usefulExpressions": [
+          "How breathtaking! The turquoise lakes in the Rockies look like glass!",
+          "Did you know that Singapore has four official languages including English?",
+          "Learning English opens doors to friendships across every continent!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! Which English-speaking country would you love to visit one day, and why?",
+            "expectedKeywords": ["Canada", "Australia", "UK", "England", "New Zealand", "Singapore", "nature", "culture"]
+          },
+          {
+            "teacherPrompt": "How does speaking English help students connect with friends around the world?",
+            "expectedKeywords": ["friends", "travel", "share", "culture", "learn", "understand", "pen-pal", "global"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read about the misty fjords, emerald valleys, and wildlife sanctuaries of Aotearoa New Zealand.",
+        "readingPassage": "Located in the southwestern Pacific Ocean, New Zealand—known in the Maori language as Aotearoa, or 'Land of the Long White Cloud'—is famous for its dramatic landscapes and friendly communities. Its two main islands feature snow-capped volcanoes, glowing underground caves, and deep coastal fjords carved by ancient glaciers. Because the islands separated from other continents millions of years ago, unique flightless birds like the nocturnal kiwi and colorful takahe evolved there. Today, local schools partner with eco-rangers to protect native forests, and students like Maya's pen-pals in Wellington enjoy kayaking, stargazing, and sharing cultural stories in both English and Maori.",
+        "readingQuiz": [
+          {
+            "question": "What does the Maori name 'Aotearoa' mean in English?",
+            "options": [
+              "Land of the Long White Cloud",
+              "Island of Golden Rivers",
+              "Valley of Dancing Penguins"
+            ],
+            "answer": "Land of the Long White Cloud"
+          },
+          {
+            "question": "Why did unique flightless birds like the kiwi evolve in New Zealand?",
+            "options": [
+              "Because the islands separated from other continents millions of years ago",
+              "Because visitors brought them from northern deserts",
+              "Because the islands have no tall trees or mountains"
+            ],
+            "answer": "Because the islands separated from other continents millions of years ago"
+          }
+        ],
+        "speakingPrompt": "Introduce one English-speaking country you admire, highlighting a famous natural wonder and an interesting cultural tradition."
+      },
+          "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Linh's travel podcast about Banff & Jasper National Parks and write a short travel postcard.",
+        "listeningScript": "Welcome to Global Horizons Radio! Today, Linh shares highlights from her virtual exchange tour of the Canadian Rockies. Stretching across western Canada, this mountain range boasts dramatic granite peaks, pine forests, and crystal-clear turquoise lakes fed by ancient glaciers. Visitors can ride a scenic glass-domed train through winding valleys and spot bighorn sheep, elk, and bald eagles in protected wildlife zones. Linh's pen-pal in Calgary reminds travelers to stay on marked trails and carry reusable bottles to keep the alpine wilderness spotless!",
+        "listeningQuiz": [
+          {
+            "question": "What feeds the crystal-clear turquoise lakes in the Canadian Rockies?",
+            "options": [
+              "Ancient glaciers",
+              "Underground hot springs",
+              "Tropical rainstorms"
+            ],
+            "answer": "Ancient glaciers"
+          },
+          {
+            "question": "What advice does Linh's pen-pal in Calgary give to travelers?",
+            "options": [
+              "Stay on marked trails and carry reusable bottles",
+              "Feed wild eagles near the train station",
+              "Pick mountain wildflowers as souvenirs"
+            ],
+            "answer": "Stay on marked trails and carry reusable bottles"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words describing an English-speaking country or world landmark you want to explore, mentioning what you will see and do there.",
+          "requiredKeywords": ["visit", "the", "country", "explore"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your World Wonder & English Country Fact Sheet and complete the final quiz.",
+        "projectTitle": "World Wonder & English Horizons Fact Sheet",
+        "projectTask": "Create an illustrated travel fact sheet for an English-speaking destination, featuring its flag emblem, one natural wonder, two cultural facts, and essential eco-travel tips.",
+        "finalQuiz": [
+          {
+            "question": "___ United Kingdom includes England, Scotland, Wales, and Northern Ireland.",
+            "options": ["The", "A", "An"],
+            "answer": "The"
+          },
+          {
+            "question": "A group of many small islands scattered across an ocean is called an ___.",
+            "options": ["archipelago", "glacier", "sanctuary"],
+            "answer": "archipelago"
+          },
+          {
+            "question": "In a Yes/No question like 'Are you visiting Ottawa?', your voice should ___ at the end.",
+            "options": ["rise", "fall", "whisper"],
+            "answer": "rise"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 12! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "native",
+            "type": "adj",
+            "phonetic": "/ˈneɪtɪv/",
+            "example": "The nocturnal kiwi is a unique native bird of New Zealand."
+          },
+          {
+            "word": "official",
+            "type": "adj",
+            "phonetic": "/əˈfɪʃl/",
+            "example": "English is an official language in Canada and Singapore."
+          },
+          {
+            "word": "landscape",
+            "type": "n",
+            "phonetic": "/ˈlændskeɪp/",
+            "example": "Snowy peaks and emerald valleys create a stunning landscape."
+          },
+          {
+            "word": "archipelago",
+            "type": "n",
+            "phonetic": "/ˌɑːrkɪˈpeləɡoʊ/",
+            "example": "A tropical archipelago consists of hundreds of sunny islands."
+          },
+          {
+            "word": "pen-pal",
+            "type": "n",
+            "phonetic": "/ˈpen pæl/",
+            "example": "Khoa practices English every week with his Canadian pen-pal."
+          },
+          {
+            "word": "glacier",
+            "type": "n",
+            "phonetic": "/ˈɡleɪʃər/",
+            "example": "Melting mountain glaciers feed the bright turquoise lakes below."
+          },
+          {
+            "word": "fjord",
+            "type": "n",
+            "phonetic": "/fjɔːrd/",
+            "example": "Boats glide calmly through deep coastal fjords framed by cliffs."
+          },
+          {
+            "word": "sanctuary",
+            "type": "n",
+            "phonetic": "/ˈsæŋktʃueri/",
+            "example": "Rangers protect rare forest birds inside the wildlife sanctuary."
+          },
+          {
+            "word": "accent",
+            "type": "n",
+            "phonetic": "/ˈæksent/",
+            "example": "People in London, Sydney, and Toronto speak with different accents."
+          },
+          {
+            "word": "bilingual",
+            "type": "adj",
+            "phonetic": "/baɪˈlɪŋɡwəl/",
+            "example": "Many street signs in Ottawa are bilingual in English and French."
+          },
+          {
+            "word": "scenic",
+            "type": "adj",
+            "phonetic": "/ˈsiːnɪk/",
+            "example": "Maya took a scenic train ride through the winding mountain pass."
+          },
+          {
+            "word": "horizon",
+            "type": "n",
+            "phonetic": "/həˈraɪzn/",
+            "example": "Learning new languages broadens every student's global horizon."
+          }
+        ]
+      }
     }
   ]
 }
