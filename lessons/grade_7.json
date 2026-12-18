@@ -600,6 +600,212 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 4,
+      "title": "Topic 4: Creative Arts & Local Sounds",
+      "background": "bg_u4.png",
+      "partImages": {
+        "2": ["u4_instruments.png", "u4_pottery.png"],
+        "3": ["u4_comparison.png"],
+        "4": ["u4_puppetry.png"],
+        "5": ["u4_workshop.png"],
+        "6": ["u4_concert.png"],
+        "7": ["u4_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Maya, Ben, Linh, and Khoa as they explore traditional instruments and art galleries.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Hey Ben, look at this acoustic guitar and bamboo flute on display at the youth arts center!",
+            "image": "u4_gallery.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Whoa, the bamboo flute sounds so peaceful! Traditional folk music is just as inspiring as modern pop songs.",
+            "image": "u4_flute.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Agreed! Khoa and I are joining a weekend watercolor painting and clay sculpture workshop upstairs. Come with us!",
+            "image": "u4_painting.png"
+          }
+        ],
+        "keyWords": ["acoustic", "bamboo flute", "watercolor", "sculpture", "gallery"],
+        "trueFalseQuestions": [
+          {
+            "question": "Ben thinks traditional folk music is just as inspiring as modern pop songs.",
+            "answer": true
+          },
+          {
+            "question": "Linh and Khoa are joining a digital coding workshop upstairs.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn art and music vocabulary and practice the sounds /ʃ/ and /ʒ/.",
+        "vocabGroups": [
+          "music: acoustic guitar, bamboo flute, folk melody, live concert",
+          "visual arts: watercolor painting, clay sculpture, portrait sketch, street mural",
+          "stage & heritage: water puppetry, shadow theater, traditional opera, drum rhythm",
+          "creative spaces: art gallery, craft studio, community stage, music festival"
+        ],
+        "pronunciationRule": "Âm /ʃ/ là âm vô thanh, tròn môi và đẩy hơi mạnh qua khe răng (brush, exhibition, musician). Âm /ʒ/ là âm hữu thanh, khẩu hình giống /ʃ/ nhưng rung dây thanh quản (treasure, television, pleasure).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right category: 'watercolor painting, clay sculpture, portrait sketch'",
+            "options": ["visual arts", "stage & heritage", "music"],
+            "answer": "visual arts"
+          },
+          {
+            "question": "Choose the right category: 'acoustic guitar, bamboo flute, folk melody'",
+            "options": ["creative spaces", "music", "visual arts"],
+            "answer": "music"
+          },
+          {
+            "question": "Choose the right category: 'water puppetry, shadow theater, drum rhythm'",
+            "options": ["stage & heritage", "music", "creative spaces"],
+            "answer": "stage & heritage"
+          }
+        ],
+        "pronunciationWords": ["brush", "musician", "treasure", "pleasure"]
+      },
+          "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Comparisons with 'like', 'different from', and '(not) as ... as'.",
+        "grammarCards": [
+          "1. So sánh ngang bằng (as + adj/adv + as): Dùng khi hai sự vật giống nhau về mức độ (This folk melody is as lively as a pop song). Phủ định dùng 'not as ... as'.",
+          "2. Giống nhau & Khác nhau (like / different from): 'like + danh từ' chỉ sự tương đồng (She paints like a pro); 'different from + danh từ' chỉ sự khác biệt (Water puppetry is different from regular stage drama)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Khoa's watercolor landscape is ___ vibrant ___ a professional postcard.",
+            "options": ["as / as", "different / from", "like / as"],
+            "answer": "as / as",
+            "hint": "Dùng cấu trúc 'as + tính từ + as' để so sánh ngang bằng."
+          },
+          {
+            "question": "Playing the traditional bamboo flute is quite ___ playing the electric guitar.",
+            "options": ["different from", "as same", "like as"],
+            "answer": "different from",
+            "hint": "Dùng 'different from' để nêu sự khác biệt giữa hai nhạc cụ."
+          },
+          {
+            "question": "In the school talent show, Maya sang ___ a real studio vocalist!",
+            "options": ["like", "different", "as"],
+            "answer": "like",
+            "hint": "Dùng 'like + cụm danh từ' (a real studio vocalist) để ví von sự giống nhau."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Folk", "music", "is", "as", "inspiring", "as", "pop"],
+            "correct": "Folk music is as inspiring as pop"
+          },
+          {
+            "words": ["Water", "puppetry", "is", "different", "from", "cinema"],
+            "correct": "Water puppetry is different from cinema"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing preferences and inviting friends to art events with Mr. Alex.",
+        "usefulExpressions": [
+          "I prefer acoustic folk music to loud electronic beats.",
+          "Would you like to visit the weekend pottery exhibition with me?",
+          "Traditional water puppetry is such a unique cultural treasure!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What kind of music or art activity do you enjoy most in your free time?",
+            "expectedKeywords": ["music", "paint", "draw", "guitar", "sing", "song", "art", "flute"]
+          },
+          {
+            "teacherPrompt": "How is traditional folk music different from modern pop music in your opinion?",
+            "expectedKeywords": ["instruments", "calm", "peaceful", "fast", "culture", "different", "traditional", "modern"]
+          }
+        ]
+      },
+          "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how Linh, Khoa, Maya, and Ben discovered traditional water puppetry and folk crafts.",
+        "readingPassage": "Last Saturday afternoon, Linh, Khoa, Maya, and Ben visited the Riverside Heritage House to watch a traditional water puppet show. Unlike indoor theater stages, the puppets danced gracefully across a shimmering pool of water while live musicians played bamboo flutes, wooden drums, and two-string fiddles beside the stage. After the performance, the four friends joined a hands-on clay workshop where a local artisan taught them how to shape tiny buffalo figurines. Ben remarked that sculpting wet clay was not as easy as sketching on paper, yet everyone felt proud taking home their handmade souvenirs.",
+        "readingQuiz": [
+          {
+            "question": "Where did the puppets perform during the show at Riverside Heritage House?",
+            "options": [
+              "Across a shimmering pool of water",
+              "On a high wooden balcony",
+              "Inside a dark movie theater"
+            ],
+            "answer": "Across a shimmering pool of water"
+          },
+          {
+            "question": "What did Ben say about sculpting wet clay after the workshop?",
+            "options": [
+              "It was not as easy as sketching on paper",
+              "It was faster than taking a photo",
+              "It was boring compared to watching TV"
+            ],
+            "answer": "It was not as easy as sketching on paper"
+          }
+        ],
+        "speakingPrompt": "Describe a traditional art form or musical performance you admire and compare it with a modern entertainment style."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Khoa's review of the Autumn Youth Arts Festival and write an invitation message.",
+        "listeningScript": "Welcome to Campus Arts Beat! Last weekend, our school hosted the Autumn Youth Arts Festival in the main courtyard. Over thirty student painters displayed colorful murals celebrating nature, while the acoustic band performed folk melodies mixed with modern rhythms. The highlight of the evening was a shadow puppet story created by seventh graders. Even though the stage setup was simpler than a city theater, the warm applause from parents and students made it an unforgettable night!",
+        "listeningQuiz": [
+          {
+            "question": "What did the over thirty student painters display in the main courtyard?",
+            "options": ["Colorful murals celebrating nature", "Black-and-white family photos", "Plastic robot models"],
+            "answer": "Colorful murals celebrating nature"
+          },
+          {
+            "question": "What was the highlight of the festival evening?",
+            "options": [
+              "A shadow puppet story created by seventh graders",
+              "A solo piano competition",
+              "A fashion show by teachers"
+            ],
+            "answer": "A shadow puppet story created by seventh graders"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words inviting a friend to a weekend art exhibition or acoustic music show, mentioning what you will see and why it will be fun.",
+          "requiredKeywords": ["invite", "music", "art", "weekend"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Youth Arts Showcase Poster and complete the final quiz.",
+        "projectTitle": "Youth Arts & Local Sounds Poster",
+        "projectTask": "Design a vibrant event poster promoting a school cultural showcase featuring one traditional instrument, one visual art workshop, and a live student performance.",
+        "finalQuiz": [
+          {
+            "question": "This acoustic folk song is ___ relaxing ___ listening to ocean waves.",
+            "options": ["as / as", "different / from", "like / from"],
+            "answer": "as / as"
+          },
+          {
+            "question": "Which word has the /ʒ/ sound like in 'pleasure'?",
+            "options": ["treasure", "brush", "musician"],
+            "answer": "treasure"
+          },
+          {
+            "question": "Modern digital drawing is quite ___ traditional watercolor painting on paper.",
+            "options": ["different from", "as like", "same as"],
+            "answer": "different from"
+          }
+        ]
+      }
     }
   ]
 }
