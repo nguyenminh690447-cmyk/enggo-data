@@ -5,7 +5,7 @@
     {
       "lessonNumber": 1,
       "title": "Topic 1: Red Desk Friends",
-      "background": "bg_unit6.png",
+      "background": "bg_unit1.png",
       "sentences": [
         {
           "id": "g1_l1_s1",
@@ -58,7 +58,7 @@
     {
       "lessonNumber": 2,
       "title": "Topic 2: Sunny Recess Fun",
-      "background": "bg_unit1.png",
+      "background": "bg_unit6.png",
       "sentences": [
         {
           "id": "g1_l2_s1",
