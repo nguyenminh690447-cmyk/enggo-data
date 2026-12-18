@@ -2830,6 +2830,293 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Topic 11: Tomorrow's Transport & Smart Travel",
+      "background": "bg_u11.png",
+      "partImages": {
+        "2": ["u11_future_vehicles.png", "u11_pronunciation.png"],
+        "3": ["u11_future_simple.png"],
+        "4": ["u11_smart_station.png"],
+        "5": ["u11_sky_rail.png"],
+        "6": ["u11_travel_podcast.png"],
+        "7": ["u11_vehicle_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Ben, Maya, Linh, and Khoa as they test-ride futuristic transport concepts at the Future Mobility Pavilion.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "Whoa, look at this sleek magnetic hover-train model! It floats above the track with zero friction and zero exhaust smoke.",
+            "image": "u11_maglev_model.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "And over here is a solar-powered sky-pod! In twenty years, students will travel across busy cities in quiet, driverless shuttles.",
+            "image": "u11_sky_pod.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "I love that idea! Khoa and I are designing a bamboo-frame electric hydrofoil boat for clean river commuting.",
+            "image": "u11_hydrofoil.png"
+          }
+        ],
+        "keyWords": ["driverless", "hover-train", "hyperloop", "eco-friendly", "autopilot"],
+        "trueFalseQuestions": [
+          {
+            "question": "The magnetic hover-train model floats above the track with zero exhaust smoke.",
+            "answer": true
+          },
+          {
+            "question": "Linh and Khoa are designing a noisy diesel submarine for mountain roads.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn futuristic vehicle vocabulary, transport verbs, and practice sentence stress in statements.",
+        "vocabGroups": [
+          "future vehicles: magnetic hover-train, solar sky-pod, driverless shuttle, electric hydrofoil",
+          "transport features: autopilot navigation, zero-emission engine, magnetic track, aerodynamic wing",
+          "travel actions: board smoothly, recharge rapidly, commute effortlessly, navigate safely",
+          "smart infrastructure: elevated sky-rail, wireless charging lane, floating port, hyperloop tube"
+        ],
+        "pronunciationRule": "Trọng âm câu (Sentence Stress): Trong câu nói tiếng Anh tự nhiên, ta nhấn mạnh vào các từ mang nội dung chính như danh từ, động từ chính, tính từ, trạng từ (WILL, FLY, SOLAR, PODS) và đọc lướt các từ chức năng như giới từ, mạo từ, trợ động từ (in, the, a, to).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right category: 'magnetic hover-train, solar sky-pod, driverless shuttle'",
+            "options": ["future vehicles", "travel actions", "smart infrastructure"],
+            "answer": "future vehicles"
+          },
+          {
+            "question": "Choose the right category: 'elevated sky-rail, wireless charging lane, hyperloop tube'",
+            "options": ["transport features", "smart infrastructure", "future vehicles"],
+            "answer": "smart infrastructure"
+          },
+          {
+            "question": "Choose the right category: 'autopilot navigation, zero-emission engine, aerodynamic wing'",
+            "options": ["transport features", "travel actions", "smart infrastructure"],
+            "answer": "transport features"
+          }
+        ],
+        "pronunciationWords": ["driverless", "autopilot", "commute", "hyperloop"]
+      },
+           "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master the Future Simple Tense ('will / won't') and Possessive Pronouns ('mine', 'yours', 'ours', 'theirs').",
+        "grammarCards": [
+          "1. Thì Tương lai đơn (will / won't + V-inf): Dùng để dự đoán về phương tiện và công nghệ tương lai (People will use driverless electric pods; Flying cars won't pollute the air).",
+          "2. Đại từ sở hữu (mine, yours, his, hers, ours, theirs): Dùng thay thế cho 'Tính từ sở hữu + Danh từ' để tránh lặp từ (My e-bike is blue, and hers [= her e-bike] is silver)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "In 2045, high-speed hyperloop trains ___ (connect) major cities in under thirty minutes.",
+            "options": ["will connect", "connects", "connected"],
+            "answer": "will connect",
+            "hint": "'In 2045' chỉ dự đoán tương lai nên dùng 'will + động từ nguyên thể'."
+          },
+          {
+            "question": "Future solar shuttles ___ (not / burn) petrol because they run on clean sunlight.",
+            "options": ["won't burn", "don't burn", "aren't burning"],
+            "answer": "won't burn",
+            "hint": "Dạng phủ định của thì tương lai đơn là 'won't + động từ nguyên thể'."
+          },
+          {
+            "question": "Khoa parked his folding scooter near the gate, and Maya parked ___ next to the library.",
+            "options": ["hers", "her", "she"],
+            "answer": "hers",
+            "hint": "Cần đại từ sở hữu 'hers' (= her folding scooter) đứng độc lập mà không có danh từ theo sau."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["People", "will", "travel", "in", "solar", "sky", "pods"],
+            "correct": "People will travel in solar sky pods"
+          },
+          {
+            "words": ["This", "green", "hover", "bike", "is", "mine"],
+            "correct": "This green hover bike is mine"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice making exciting predictions about future travel with Mr. Alex.",
+        "usefulExpressions": [
+          "I think driverless electric shuttles will make school commutes much safer!",
+          "Won't flying sky-pods need strict air traffic rules? — Yes, definitely!",
+          "Our eco-scooter design uses solar wings, while theirs runs on hydrogen."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! How do you think students will travel to school twenty years from now?",
+            "expectedKeywords": ["flying", "solar", "electric", "train", "driverless", "will", "fast", "clean"]
+          },
+          {
+            "teacherPrompt": "If you could invent one dream vehicle for your family, what special feature would it have?",
+            "expectedKeywords": ["fly", "solar", "swim", "fast", "safe", "quiet", "autopilot", "green"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how CloudBridge City is testing an elevated solar sky-rail for students and commuters.",
+        "readingPassage": "In CloudBridge City, engineers have just unveiled the SunGlide Sky-Rail, an elevated transport network suspended six meters above busy avenues. Instead of heavy steel trains, lightweight six-seat pods glide smoothly along magnetic tracks powered by rooftop solar strips and wind turbines. Passengers simply tap a smart student card on their phone, choose their destination, and relax while an AI autopilot system controls speed and spacing. Because the sky-rail sits above ground traffic, it never gets stuck in rush-hour jams and leaves street level open for shaded parks and cycle paths. Linh, Khoa, Maya, and Ben believe every growing city will adopt similar elevated green transit within the next decade.",
+        "readingQuiz": [
+          {
+            "question": "What powers the lightweight six-seat pods on the SunGlide Sky-Rail?",
+            "options": [
+              "Rooftop solar strips and wind turbines",
+              "Underground coal generators",
+              "High-pressure diesel engines"
+            ],
+            "answer": "Rooftop solar strips and wind turbines"
+          },
+          {
+            "question": "Why does the SunGlide Sky-Rail never get stuck in rush-hour traffic jams?",
+            "options": [
+              "Because it runs on an elevated track six meters above ground traffic",
+              "Because it travels through deep ocean tunnels",
+              "Because only bicycles are allowed in the city"
+            ],
+            "answer": "Because it runs on an elevated track six meters above ground traffic"
+          }
+        ],
+        "speakingPrompt": "Describe a futuristic vehicle you would love to ride and explain how it will help protect the environment."
+      },
+          "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Ben's interview with a young transport inventor and write a short paragraph about future travel.",
+        "listeningScript": "Welcome to Future Wheels Podcast! Today, Ben interviews twenty-two-year-old inventor Lan Pham, creator of the AquaLeaf River Taxi. Lan explains that coastal and riverside towns often suffer from crowded bridges, so her team designed a quiet electric catamaran with retractable hydrofoil wings. Once the boat reaches twenty kilometers per hour, it lifts smoothly above the water waves, cutting energy use in half! Lan predicts that by 2035, fleets of solar river taxis will carry thousands of students to school every morning.",
+        "listeningQuiz": [
+          {
+            "question": "What happens when the AquaLeaf River Taxi reaches twenty kilometers per hour?",
+            "options": [
+              "It lifts smoothly above the water waves on hydrofoil wings",
+              "It turns into a wheeled bus on the highway",
+              "It stops to recharge its solar batteries"
+            ],
+            "answer": "It lifts smoothly above the water waves on hydrofoil wings"
+          },
+          {
+            "question": "What does Lan predict will happen by 2035?",
+            "options": [
+              "Solar river taxis will carry thousands of students to school every morning",
+              "All bridges will be closed to pedestrians",
+              "Everyone will travel by hot-air balloon"
+            ],
+            "answer": "Solar river taxis will carry thousands of students to school every morning"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words describing what transport in your city will look like in 2045, using 'will' or 'won't' to share your predictions.",
+          "requiredKeywords": ["will", "travel", "clean", "future"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Dream Future Vehicle Blueprint and complete the final quiz.",
+        "projectTitle": "My Eco-Future Vehicle Blueprint",
+        "projectTask": "Create an illustrated concept poster for an eco-friendly vehicle of the future, labeling its clean power source, safety features, and passenger capacity.",
+        "finalQuiz": [
+          {
+            "question": "In the future, driverless electric pods ___ passengers safely to their destinations.",
+            "options": ["will carry", "carries", "carried"],
+            "answer": "will carry"
+          },
+          {
+            "question": "Ben's concept car has four wheels, whereas ___ has retractable wings!",
+            "options": ["ours", "our", "we"],
+            "answer": "ours"
+          },
+          {
+            "question": "Which vehicle floats above a magnetic track without touching the rails?",
+            "options": ["hover-train", "diesel truck", "steam locomotive"],
+            "answer": "hover-train"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 11! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "driverless",
+            "type": "adj",
+            "phonetic": "/ˈdraɪvərləs/",
+            "example": "A driverless electric shuttle uses smart sensors to navigate safely."
+          },
+          {
+            "word": "hover-train",
+            "type": "n",
+            "phonetic": "/ˈhʌvər treɪn/",
+            "example": "The magnetic hover-train glides silently above the guideway."
+          },
+          {
+            "word": "autopilot",
+            "type": "n",
+            "phonetic": "/ˈɔːtoʊpaɪlət/",
+            "example": "Modern sky-pods rely on AI autopilot to keep safe distances."
+          },
+          {
+            "word": "hydrofoil",
+            "type": "n",
+            "phonetic": "/ˈhaɪdrəfɔɪl/",
+            "example": "Linh designed an electric hydrofoil boat that skims over river waves."
+          },
+          {
+            "word": "hyperloop",
+            "type": "n",
+            "phonetic": "/ˈhaɪpərluːp/",
+            "example": "A vacuum hyperloop tube could connect two cities in twenty minutes."
+          },
+          {
+            "word": "elevated",
+            "type": "adj",
+            "phonetic": "/ˈelɪveɪtɪd/",
+            "example": "The elevated sky-rail runs six meters above busy city streets."
+          },
+          {
+            "word": "aerodynamic",
+            "type": "adj",
+            "phonetic": "/ˌeroʊdaɪˈnæmɪk/",
+            "example": "Its sleek aerodynamic body reduces wind resistance and saves power."
+          },
+          {
+            "word": "retractable",
+            "type": "adj",
+            "phonetic": "/rɪˈtræktəbl/",
+            "example": "The river taxi has retractable wings that fold neatly at the dock."
+          },
+          {
+            "word": "friction",
+            "type": "n",
+            "phonetic": "/ˈfrɪkʃn/",
+            "example": "Magnetic levitation eliminates track friction for smoother rides."
+          },
+          {
+            "word": "passenger",
+            "type": "n",
+            "phonetic": "/ˈpæsɪndʒər/",
+            "example": "Each solar pod comfortably seats six passengers with luggage."
+          },
+          {
+            "word": "navigate",
+            "type": "v",
+            "phonetic": "/ˈnævɪɡeɪt/",
+            "example": "Smart maps help autonomous vehicles navigate through foggy weather."
+          },
+          {
+            "word": "futuristic",
+            "type": "adj",
+            "phonetic": "/ˌfjuːtʃəˈrɪstɪk/",
+            "example": "Khoa sketched a futuristic flying bicycle for the innovation contest."
+          }
+        ]
+      }
     }
   ]
 }
