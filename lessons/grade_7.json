@@ -196,6 +196,7 @@
         ]
       }
     },
+    
           {
       "lessonNumber": 2,
       "title": "Topic 2: Smart Habits & Healthy Vibes",
@@ -399,6 +400,84 @@
         ]
       }
     },
+          "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 1! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "hobby",
+            "type": "n",
+            "phonetic": "/ˈhɑːbi/",
+            "example": "Photography is Khoa's favorite weekend hobby."
+          },
+          {
+            "word": "creative",
+            "type": "adj",
+            "phonetic": "/kriˈeɪtɪv/",
+            "example": "Linh always shares creative ideas in the art club."
+          },
+          {
+            "word": "collect",
+            "type": "v",
+            "phonetic": "/kəˈlekt/",
+            "example": "Ben loves to collect vintage postcards from different cities."
+          },
+          {
+            "word": "origami",
+            "type": "n",
+            "phonetic": "/ˌɔːrɪˈɡɑːmi/",
+            "example": "Maya learned how to fold paper cranes in origami class."
+          },
+          {
+            "word": "gardening",
+            "type": "n",
+            "phonetic": "/ˈɡɑːrdnɪŋ/",
+            "example": "Doing gardening on Sunday mornings helps Khoa feel relaxed."
+          },
+          {
+            "word": "pottery",
+            "type": "n",
+            "phonetic": "/ˈpɑːtəri/",
+            "example": "Linh made a small ceramic mug at the pottery workshop."
+          },
+          {
+            "word": "cycling",
+            "type": "n",
+            "phonetic": "/ˈsaɪklɪŋ/",
+            "example": "Ben and Khoa go cycling around the lake every Saturday."
+          },
+          {
+            "word": "patience",
+            "type": "n",
+            "phonetic": "/ˈpeɪʃns/",
+            "example": "Building wooden ship models requires a lot of patience."
+          },
+          {
+            "word": "sketch",
+            "type": "v",
+            "phonetic": "/sketʃ/",
+            "example": "Maya likes to sketch trees and birds in her notebook."
+          },
+          {
+            "word": "join",
+            "type": "v",
+            "phonetic": "/dʒɔɪn/",
+            "example": "Why don't you join our school music club this semester?"
+          },
+          {
+            "word": "unusual",
+            "type": "adj",
+            "phonetic": "/ʌnˈjuːʒuəl/",
+            "example": "Collecting bottle caps is an unusual but fun pastime."
+          },
+          {
+            "word": "relaxing",
+            "type": "adj",
+            "phonetic": "/rɪˈlæksɪŋ/",
+            "example": "Listening to acoustic guitar music feels very relaxing."
+          }
+        ]
+      },
+
         {
       "lessonNumber": 3,
       "title": "Topic 3: Youth Spark & Community Care",
