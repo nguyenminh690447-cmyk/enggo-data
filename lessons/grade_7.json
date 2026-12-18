@@ -398,6 +398,208 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 3,
+      "title": "Topic 3: Youth Spark & Community Care",
+      "background": "bg_u3.png",
+      "partImages": {
+        "2": ["u3_tutor.png", "u3_donation.png"],
+        "3": ["u3_garden.png"],
+        "4": ["u3_elderly.png"],
+        "5": ["u3_cleanup.png"],
+        "6": ["u3_podcast.png"],
+        "7": ["u3_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben as they plan weekend volunteer projects for their neighborhood.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Hey everyone! Our youth club is launching a weekend community care campaign. Who wants to join?",
+            "image": "u3_club.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Count me in! Last Saturday, I helped clean up the riverside park and plant young trees with local residents.",
+            "image": "u3_park.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "That's inspiring! Ben and I collected warm clothes and picture books to donate to children in remote villages.",
+            "image": "u3_books.png"
+          }
+        ],
+        "keyWords": ["volunteer", "donate", "community", "tutor", "clean up"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa helped clean up the riverside park and plant young trees last Saturday.",
+            "answer": true
+          },
+          {
+            "question": "Maya and Ben collected video games for children in remote villages.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's learn community service verbs and practice the past simple -ed endings (/t/, /d/, /ɪd/).",
+        "vocabGroups": [
+          "donate: used textbooks, winter jackets, canned food, pocket money",
+          "help: elderly neighbors, homeless animals, primary pupils, street cleaners",
+          "clean up: local playgrounds, neighborhood alleys, community libraries, riverside parks",
+          "tutor: younger students, basic English, math homework, digital skills"
+        ],
+        "pronunciationRule": "Đuôi -ed có 3 cách phát âm: /ɪd/ sau âm /t/, /d/ (donated, planted); /t/ sau âm vô thanh /k/, /p/, /s/, /ʃ/ (helped, washed); và /d/ sau các âm hữu thanh còn lại (cleaned, shared).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right verb: '___ used textbooks and winter jackets to charity'",
+            "options": ["donate", "clean up", "tutor"],
+            "answer": "donate"
+          },
+          {
+            "question": "Choose the right verb: '___ younger students with their basic English homework'",
+            "options": ["clean up", "tutor", "donate"],
+            "answer": "tutor"
+          },
+          {
+            "question": "Choose the right verb: '___ local playgrounds and community libraries'",
+            "options": ["tutor", "donate", "clean up"],
+            "answer": "clean up"
+          }
+        ],
+        "pronunciationWords": ["donated", "planted", "helped", "cleaned"]
+      },
+          "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master the Past Simple Tense to talk about completed volunteer actions.",
+        "grammarCards": [
+          "1. Thì Quá khứ đơn (Past Simple): Diễn tả hành động đã xảy ra và kết thúc trong quá khứ (We planted twenty saplings yesterday).",
+          "2. Dấu hiệu nhận biết: Thường đi kèm với yesterday, last weekend, two days ago, in 2025. Động từ có quy tắc thêm -ed, động từ bất quy tắc dùng cột 2 (give -> gave, teach -> taught)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Last Sunday, Ben ___ (teach) basic computer skills to senior citizens at the community hall.",
+            "options": ["taught", "teaches", "teaching"],
+            "answer": "taught",
+            "hint": "'Last Sunday' là dấu hiệu thì quá khứ đơn; dạng quá khứ bất quy tắc của 'teach' là 'taught'."
+          },
+          {
+            "question": "Maya and Linh ___ (collect) over fifty bags of plastic waste along the canal yesterday.",
+            "options": ["collect", "collected", "collecting"],
+            "answer": "collected",
+            "hint": "'Yesterday' là dấu hiệu thì quá khứ đơn; thêm '-ed' vào sau động từ 'collect'."
+          },
+          {
+            "question": "We ___ (not / buy) new decorations; we recycled old cardboard boxes instead.",
+            "options": ["didn't buy", "don't buy", "not bought"],
+            "answer": "didn't buy",
+            "hint": "Câu phủ định ở thì quá khứ đơn dùng 'didn't + động từ nguyên thể'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Khoa", "planted", "young", "trees", "yesterday"],
+            "correct": "Khoa planted young trees yesterday"
+          },
+          {
+            "words": ["They", "donated", "warm", "clothes", "last", "week"],
+            "correct": "They donated warm clothes last week"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice sharing positive feedback and planning kindness actions with Mr. Alex.",
+        "usefulExpressions": [
+          "Sounds like a meaningful weekend project!",
+          "How can our class support your donation drive?",
+          "Small acts of kindness make a big difference in our town."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What kind of community activity did you or your friends join recently?",
+            "expectedKeywords": ["clean", "plant", "donate", "help", "park", "books", "volunteer", "trees"]
+          },
+          {
+            "teacherPrompt": "If you could organize one volunteer project for your school this month, what would it be?",
+            "expectedKeywords": ["books", "clothes", "clean", "tutor", "elderly", "animals", "garden", "recycle"]
+          }
+        ]
+      },
+           "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the EngGo Youth Club turned an empty lot into a blooming community garden.",
+        "readingPassage": "Last spring, Linh, Khoa, Maya, and Ben noticed an empty lot full of litter behind their neighborhood library. Instead of ignoring it, they invited twenty classmates and local parents to join a weekend transformation project. On Saturday morning, the team cleared away broken bricks, sorted recyclable bottles, and built wooden flower beds from donated pallets. By Sunday afternoon, they planted herbs, sunflowers, and leafy vegetables for senior neighbors to harvest freely. Today, the Green Corner Garden serves as a peaceful outdoor reading spot where students tutor younger kids every weekend.",
+        "readingQuiz": [
+          {
+            "question": "What did the team build from donated pallets on Saturday morning?",
+            "options": [
+              "Wooden flower beds",
+              "A new library roof",
+              "Plastic benches"
+            ],
+            "answer": "Wooden flower beds"
+          },
+          {
+            "question": "How is the Green Corner Garden used today?",
+            "options": [
+              "As a peaceful reading spot where students tutor younger kids",
+              "As a parking lot for school buses",
+              "As a storage area for old books"
+            ],
+            "answer": "As a peaceful reading spot where students tutor younger kids"
+          }
+        ],
+        "speakingPrompt": "Describe a place in your neighborhood that needs improvement and explain two volunteer steps your group can take."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Ben's interview on Youth Spark Radio and write a short report about a volunteer activity.",
+        "listeningScript": "Welcome to Youth Spark Radio! Today, Ben shares his experience volunteering at the Sunshine Animal Shelter last month. Every Sunday morning, Ben and his sister arrived at eight o'clock to feed rescued puppies, wash blankets, and walk older dogs in the yard. Ben also took cute photos of the pets and posted adoption stories on the shelter's noticeboard. Thanks to those posters, six rescued dogs found loving homes within three weeks!",
+        "listeningQuiz": [
+          {
+            "question": "When did Ben and his sister volunteer at the Sunshine Animal Shelter?",
+            "options": ["Every Sunday morning", "Every Friday night", "Every Wednesday afternoon"],
+            "answer": "Every Sunday morning"
+          },
+          {
+            "question": "How many rescued dogs found loving homes within three weeks?",
+            "options": ["Six dogs", "Two dogs", "Ten dogs"],
+            "answer": "Six dogs"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 50-70 words about a community or volunteer activity you joined (or want to join), explaining what you did and why it was meaningful.",
+          "requiredKeywords": ["volunteer", "helped", "community", "happy"],
+          "minWords": 50
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your Neighborhood Kindness Map and complete the final quiz.",
+        "projectTitle": "Our Neighborhood Kindness Map",
+        "projectTask": "Create a colorful poster mapping three places in your town that need youth volunteers (such as a park, library, or senior home) and list one concrete action for each spot.",
+        "finalQuiz": [
+          {
+            "question": "Many students ___ old storybooks to the rural school library last month.",
+            "options": ["donated", "cleaned", "tutored"],
+            "answer": "donated"
+          },
+          {
+            "question": "Which word has the /ɪd/ ending sound in the past simple?",
+            "options": ["planted", "helped", "cleaned"],
+            "answer": "planted"
+          },
+          {
+            "question": "Yesterday, Khoa and Maya ___ litter along the riverbank for two hours.",
+            "options": ["collected", "collect", "collecting"],
+            "answer": "collected"
+          }
+        ]
+      }
     }
   ]
 }
