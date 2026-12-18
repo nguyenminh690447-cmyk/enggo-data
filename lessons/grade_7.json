@@ -754,7 +754,84 @@
             "answer": "collected"
           }
         ]
-      }
+      },
+             "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 3! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "volunteer",
+            "type": "v",
+            "phonetic": "/ˌvɑːlənˈtɪr/",
+            "example": "Linh and Khoa volunteer at the neighborhood library every Saturday."
+          },
+          {
+            "word": "donate",
+            "type": "v",
+            "phonetic": "/ˈdoʊneɪt/",
+            "example": "Maya decided to donate her old storybooks to rural students."
+          },
+          {
+            "word": "community",
+            "type": "n",
+            "phonetic": "/kəˈmjuːnəti/",
+            "example": "Our youth club built a green garden for the local community."
+          },
+          {
+            "word": "tutor",
+            "type": "v",
+            "phonetic": "/ˈtuːtər/",
+            "example": "Ben helps tutor younger children in basic English after school."
+          },
+          {
+            "word": "clean up",
+            "type": "phr v",
+            "phonetic": "/kliːn ʌp/",
+            "example": "Twenty classmates joined hands to clean up the riverside park."
+          },
+          {
+            "word": "charity",
+            "type": "n",
+            "phonetic": "/ˈtʃærəti/",
+            "example": "The school bake sale raised money for a children's charity."
+          },
+          {
+            "word": "elderly",
+            "type": "adj",
+            "phonetic": "/ˈeldərli/",
+            "example": "Khoa often helps elderly neighbors carry heavy grocery bags."
+          },
+          {
+            "word": "shelter",
+            "type": "n",
+            "phonetic": "/ˈʃeltər/",
+            "example": "Ben feeds rescued puppies at the local animal shelter."
+          },
+          {
+            "word": "recycle",
+            "type": "v",
+            "phonetic": "/ˌriːˈsaɪkl/",
+            "example": "Students collect and recycle plastic bottles to protect nature."
+          },
+          {
+            "word": "kindness",
+            "type": "n",
+            "phonetic": "/ˈkaɪndnəs/",
+            "example": "Small acts of kindness make our school a happier place."
+          },
+          {
+            "word": "plant",
+            "type": "v",
+            "phonetic": "/plænt/",
+            "example": "They plan to plant thirty young trees along the street."
+          },
+          {
+            "word": "meaningful",
+            "type": "adj",
+            "phonetic": "/ˈmiːnɪŋfl/",
+            "example": "Helping others during summer break is a meaningful experience."
+          }
+        ]
+      }   
     },
         {
       "lessonNumber": 4,
@@ -958,6 +1035,83 @@
             "question": "Modern digital drawing is quite ___ traditional watercolor painting on paper.",
             "options": ["different from", "as like", "same as"],
             "answer": "different from"
+          }
+        ]
+      },
+                "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 4! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "acoustic",
+            "type": "adj",
+            "phonetic": "/əˈkuːstɪk/",
+            "example": "Ben enjoys playing folk melodies on his wooden acoustic guitar."
+          },
+          {
+            "word": "bamboo flute",
+            "type": "n",
+            "phonetic": "/ˌbæmˈbuː fluːt/",
+            "example": "The traditional bamboo flute produces a clear and peaceful sound."
+          },
+          {
+            "word": "watercolor",
+            "type": "n",
+            "phonetic": "/ˈwɔːtərkʌlər/",
+            "example": "Khoa painted a bright river landscape using watercolor paints."
+          },
+          {
+            "word": "sculpture",
+            "type": "n",
+            "phonetic": "/ˈskʌlptʃər/",
+            "example": "Linh shaped a small buffalo sculpture during the clay workshop."
+          },
+          {
+            "word": "gallery",
+            "type": "n",
+            "phonetic": "/ˈɡæləri/",
+            "example": "Our class visited the youth art gallery last Saturday morning."
+          },
+          {
+            "word": "mural",
+            "type": "n",
+            "phonetic": "/ˈmjʊrəl/",
+            "example": "Students painted a colorful nature mural on the school wall."
+          },
+          {
+            "word": "puppetry",
+            "type": "n",
+            "phonetic": "/ˈpʌpɪtri/",
+            "example": "Traditional water puppetry is a unique cultural treasure."
+          },
+          {
+            "word": "melody",
+            "type": "n",
+            "phonetic": "/ˈmelədi/",
+            "example": "Maya hummed a cheerful folk melody while sketching."
+          },
+          {
+            "word": "artisan",
+            "type": "n",
+            "phonetic": "/ˈɑːrtɪzən/",
+            "example": "A local artisan taught us how to carve wooden puppets."
+          },
+          {
+            "word": "exhibition",
+            "type": "n",
+            "phonetic": "/ˌeksɪˈbɪʃn/",
+            "example": "Over thirty student paintings are on display at the exhibition."
+          },
+          {
+            "word": "rhythm",
+            "type": "n",
+            "phonetic": "/ˈrɪðəm/",
+            "example": "Everyone clapped along to the lively drum rhythm."
+          },
+          {
+            "word": "vibrant",
+            "type": "adj",
+            "phonetic": "/ˈvaɪbrənt/",
+            "example": "Linh used vibrant yellow and blue colors for her festival poster."
           }
         ]
       }
@@ -1164,6 +1318,83 @@
             "question": "We don't have ___ star anise left in the spice jar for the noodle broth.",
             "options": ["any", "some", "many"],
             "answer": "any"
+          }
+        ]
+      },
+                "part8_vocabulary": {
+        "teacherIntro": "Let's review all 12 key words from Topic 5! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "ingredient",
+            "type": "n",
+            "phonetic": "/ɪnˈɡriːdiənt/",
+            "example": "Fresh mint leaves are a key ingredient in garden spring rolls."
+          },
+          {
+            "word": "fragrant",
+            "type": "adj",
+            "phonetic": "/ˈfreɪɡrənt/",
+            "example": "Maya brewed a pitcher of fragrant lemongrass ginger tea."
+          },
+          {
+            "word": "recipe",
+            "type": "n",
+            "phonetic": "/ˈresəpi/",
+            "example": "Khoa followed his grandmother's recipe to make peanut dipping sauce."
+          },
+          {
+            "word": "tablespoon",
+            "type": "n",
+            "phonetic": "/ˈteɪblspuːn/",
+            "example": "Add one tablespoon of sesame oil to the mixing bowl."
+          },
+          {
+            "word": "savory",
+            "type": "adj",
+            "phonetic": "/ˈseɪvəri/",
+            "example": "The herb noodle soup has a clear and savory vegetable broth."
+          },
+          {
+            "word": "simmer",
+            "type": "v",
+            "phonetic": "/ˈsɪmər/",
+            "example": "Cooks simmer roasted ginger and star anise for three hours."
+          },
+          {
+            "word": "chop",
+            "type": "v",
+            "phonetic": "/tʃɑːp/",
+            "example": "Ben helped chop fresh herbs on a wooden cutting board."
+          },
+          {
+            "word": "whisk",
+            "type": "v",
+            "phonetic": "/wɪsk/",
+            "example": "Linh used a fork to whisk the egg and oat flour together."
+          },
+          {
+            "word": "steam",
+            "type": "v",
+            "phonetic": "/stiːm/",
+            "example": "We can steam green vegetables in a traditional bamboo basket."
+          },
+          {
+            "word": "crispy",
+            "type": "adj",
+            "phonetic": "/ˈkrɪspi/",
+            "example": "Maya topped the noodle bowl with crispy golden shallots."
+          },
+          {
+            "word": "broth",
+            "type": "n",
+            "phonetic": "/brɔːθ/",
+            "example": "Pour hot fragrant broth over the silky rice noodles before serving."
+          },
+          {
+            "word": "culinary",
+            "type": "adj",
+            "phonetic": "/ˈkʌlɪneri/",
+            "example": "Our Saturday cooking club explores healthy culinary traditions."
           }
         ]
       }
