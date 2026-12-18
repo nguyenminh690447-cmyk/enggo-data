@@ -196,17 +196,17 @@
         ]
       }
     },
-       {
+          {
       "lessonNumber": 2,
       "title": "Topic 2: Smart Habits & Healthy Vibes",
       "background": "bg_u2.png",
       "partImages": {
-        "2": ["u2_p2_healthy_icons.png", "u2_p2_pronunciation.png"],
-        "3": ["u2_p3_simple_sentences.png"],
-        "4": ["u2_p4_wellness_tips.png"],
-        "5": ["u2_p5_teen_reset.png", "u2_p5_smoothie_bowl.png"],
-        "6": ["u2_p6_wellness_podcast.png"],
-        "7": ["u2_p7_habit_tracker.png"]
+        "2": ["u2_posture.png", "u2_stretch.png"],
+        "3": ["u2_smoothie.png"],
+        "4": ["u2_screen.png"],
+        "5": ["u2_routine.png"],
+        "6": ["u2_podcast.png"],
+        "7": ["u2_poster.png"]
       },
       "part1_getting_started": {
         "maxScore": 10,
@@ -215,17 +215,17 @@
           {
             "speaker": "Maya",
             "english": "Hey Khoa, you look super fresh today! Did you change your morning routine?",
-            "image": "u2_s1_morning_check.png"
+            "image": "u2_sleep.png"
           },
           {
             "speaker": "Khoa",
             "english": "Thanks, Maya! I follow a regular sleep schedule and drink a tall glass of water right after waking up for proper hydration.",
-            "image": "u2_s2_hydration_habit.png"
+            "image": "u2_water.png"
           },
           {
             "speaker": "Linh",
             "english": "Too much screen time at night ruins deep sleep. Let's start a seven-day smart habit challenge together!",
-            "image": "u2_s3_habit_challenge.png"
+            "image": "u2_screen.png"
           }
         ],
         "keyWords": ["hydration", "screen time", "posture", "balanced diet", "sleep schedule"],
@@ -240,6 +240,7 @@
           }
         ]
       },
+
       "part2_closer_look_1": {
         "maxScore": 15,
         "teacherIntro": "Welcome to Word & Sound Lab! Let's learn healthy lifestyle phrases and practice the sounds /f/ and /v/.",
