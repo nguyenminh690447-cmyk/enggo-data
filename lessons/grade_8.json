@@ -974,6 +974,330 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 4,
+      "title": "Topic 4: Diverse Cultures & Highland Heritage",
+      "background": "bg_u4.png",
+      "partImages": {
+        "2": ["u4_heritage_crafts.png", "u4_pronunciation.png"],
+        "3": ["u4_questions_nouns.png"],
+        "4": ["u4_stilt_house.png"],
+        "5": ["u4_brocade_loom.png"],
+        "6": ["u4_highland_radio.png"],
+        "7": ["u4_heritage_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben at the Highland Cultural Heritage Exhibition as they explore traditional crafts and stilt-house architecture.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Look at these hand-woven brocade scarves and silver wind chimes! Every highland community preserves its own colorful patterns.",
+            "image": "u4_exhibition_hall.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Yes! My cousin in Cloud Ridge Village lives in a wooden stilt house overlooking terraced fields. How many generations usually share one stilt house?",
+            "image": "u4_wooden_stilt.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Often three generations! Ben and I also learned how artisans use indigo leaves and beeswax to dye natural linen fabric.",
+            "image": "u4_indigo_craft.png"
+          }
+        ],
+        "keyWords": ["diversity", "brocade", "stilt house", "indigenous", "craftsmanship"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa's cousin in Cloud Ridge Village lives in a wooden stilt house overlooking terraced fields.",
+            "answer": true
+          },
+          {
+            "question": "Artisans use synthetic plastic paint to color traditional linen fabric.",
+            "answer": false
+          },
+          {
+            "question": "Often three generations share one traditional stilt house.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 cultural heritage vocabulary, Word Families, and practice the /k/ and /g/ consonant sounds.",
+        "vocabGroups": [
+          "architecture & spaces: timber stilt house, communal longhouse, open-air market, stone courtyard",
+          "crafts & attire: hand-woven brocade, indigo dyeing, wooden loom, silver necklace",
+          "music & rituals: bronze gong ensemble, bamboo panpipe, harvest thanksgiving, oral storytelling",
+          "word families: diverse (adj) -> diversity (n); tradition (n) -> traditional (adj) -> traditionally (adv)"
+        ],
+        "pronunciationRule": "Âm /k/ là âm bật vô thanh, cuống lưỡi nâng chạm ngạc mềm rồi bật hơi mạnh (culture, folk, market, architecture). Âm /g/ là âm bật hữu thanh, khẩu hình tương tự /k/ nhưng rung dây thanh quản (gong, gather, heritage, indigo).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Respecting cultural ___ helps young people appreciate different languages and customs.'",
+            "options": ["diversity", "diverse", "diversely"],
+            "answer": "diversity"
+          },
+          {
+            "question": "Choose the right phrase: 'playing a set of tuned ___ during the mountain harvest festival'",
+            "options": ["bronze gongs", "wooden looms", "indigo leaves"],
+            "answer": "bronze gongs"
+          },
+          {
+            "question": "Choose the right word form: 'Highland weavers ___ use natural forest plants to create vibrant dyes.'",
+            "options": ["traditionally", "traditional", "tradition"],
+            "answer": "traditionally"
+          }
+        ],
+        "pronunciationWords": ["culture", "market", "gong", "gather"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Yes/No & Wh-Questions and Countable vs. Uncountable Nouns in cultural contexts.",
+        "grammarCards": [
+          "1. Câu hỏi có từ để hỏi (Wh-Questions): Dùng từ để hỏi chính xác (Which ethnic craft, How many gongs, How much beeswax, Whose costume) + trợ động từ + S + V (Which highland village hosts the spring flute festival?).",
+          "2. Danh từ đếm được & Không đếm được nâng cao: Danh từ đếm được có dạng số nhiều (three stilt houses, twenty flutes); danh từ không đếm được chỉ chất liệu, kiến thức, di sản (bamboo, timber, heritage, information, knowledge) dùng với 'much / a little / some'."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ natural beeswax do highland artisans melt to draw patterns on hemp cloth?",
+            "options": ["How much", "How many", "Which"],
+            "answer": "How much",
+            "hint": "'Beeswax' (sáp ong) là danh từ không đếm được nên dùng 'How much'."
+          },
+          {
+            "question": "___ bamboo flutes are displayed inside the Rosewood Cultural Museum? — Twelve hand-carved flutes.",
+            "options": ["How many", "How much", "Whose"],
+            "answer": "How many",
+            "hint": "'Bamboo flutes' là danh từ đếm được số nhiều nên dùng 'How many'."
+          },
+          {
+            "question": "Local elders shared ___ valuable historical knowledge with Linh and Khoa during their interview.",
+            "options": ["a lot of", "many", "a few"],
+            "answer": "a lot of",
+            "hint": "'Knowledge' là danh từ không đếm được nên không dùng 'many' hay 'a few'; dùng 'a lot of'."
+          },
+          {
+            "question": "___ cultural workshop did Maya join yesterday afternoon—pottery or brocade weaving?",
+            "options": ["Which", "Where", "How far"],
+            "answer": "Which",
+            "hint": "Dùng 'Which + danh từ' khi hỏi lựa chọn giữa hai hoặc vài phương án xác định."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["How", "many", "generations", "live", "in", "that", "stilt", "house"],
+            "correct": "How many generations live in that stilt house"
+          },
+          {
+            "words": ["Highland", "artisans", "weave", "colorful", "brocade", "on", "wooden", "looms"],
+            "correct": "Highland artisans weave colorful brocade on wooden looms"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking respectful cultural questions and sharing heritage facts with Mr. Alex.",
+        "usefulExpressions": [
+          "Could you tell me the meaning behind the geometric patterns on this scarf?",
+          "What an extraordinary bamboo panpipe melody! How long does it take to learn?",
+          "Preserving indigenous languages and crafts keeps our shared heritage alive."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What traditional craft, festival, or cultural custom from your region are you most proud of?",
+            "expectedKeywords": ["festival", "food", "craft", "music", "dress", "weaving", "pottery", "proud"]
+          },
+          {
+            "teacherPrompt": "Why is it important for teenagers to learn about different cultural communities in their country?",
+            "expectedKeywords": ["respect", "understand", "preserve", "culture", "history", "friends", "diversity", "learn"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the Mist Peak Weaving Collective keeps traditional highland textile art thriving for younger generations.",
+        "readingPassage": "High in the misty northern mountains, the women of Mist Peak Village have practiced natural indigo weaving for over two centuries. Instead of relying on factory dyes, artisans harvest fresh indigo leaves every summer, soak them in spring water, and stir the mixture until it turns deep midnight blue. Using carved wooden looms, weavers create intricate diamond and star motifs that symbolize mountain streams and abundant harvests. Five years ago, fewer teenagers showed interest in learning the craft because weaving a single scarf took weeks of patient work. To revive this living heritage, young designer Lan partnered with village elders to open a Youth Textile Studio where students blend traditional brocade strips into modern backpacks and laptop sleeves. Today, orders from eco-conscious shoppers provide steady income while keeping ancestral skills vibrant.",
+        "readingQuiz": [
+          {
+            "question": "What do the geometric diamond and star motifs on Mist Peak textiles symbolize?",
+            "options": [
+              "Mountain streams and abundant harvests",
+              "Modern airplanes and city skyscrapers",
+              "Ocean waves and tropical coral reefs"
+            ],
+            "answer": "Mountain streams and abundant harvests"
+          },
+          {
+            "question": "In the passage, the word 'revive' is closest in meaning to ___.",
+            "options": [
+              "bring back to active life and popularity",
+              "hide away in an old museum",
+              "replace with plastic machines"
+            ],
+            "answer": "bring back to active life and popularity"
+          },
+          {
+            "question": "How did the Youth Textile Studio attract younger learners and modern shoppers?",
+            "options": [
+              "By blending traditional brocade strips into backpacks and laptop sleeves",
+              "By switching completely to synthetic factory dyes",
+              "By stopping all hand-weaving on wooden looms"
+            ],
+            "answer": "By blending traditional brocade strips into backpacks and laptop sleeves"
+          }
+        ],
+        "speakingPrompt": "Describe a traditional house, musical instrument, or handicraft from a cultural community you know and explain how young people can help preserve it."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Khoa's documentary report on the Mountain Gong & Panpipe Gathering and write a 70–90 word cultural summary.",
+        "listeningScript": "Welcome to Heritage Soundscapes! Last weekend, Khoa visited Silver Brook Valley to record the annual Autumn Gong and Panpipe Gathering. Around a crackling courtyard fire, elders played bronze gongs of varying sizes, creating rich, echoing harmonies that drifted across the terraced hills. Meanwhile, young dancers in embroidered indigo tunics performed circular harvest steps while playing curved bamboo panpipes. Khoa learned that gong melodies are never written down on paper; instead, elders pass each rhythm directly to teenagers through patient listening and community practice!",
+        "listeningQuiz": [
+          {
+            "question": "How are traditional bronze gong melodies passed down to younger generations in Silver Brook Valley?",
+            "options": [
+              "Directly from elders through patient listening and practice",
+              "Through printed sheet music textbooks",
+              "By downloading digital synthesizer apps"
+            ],
+            "answer": "Directly from elders through patient listening and practice"
+          },
+          {
+            "question": "What were the young dancers wearing during the circular harvest performance?",
+            "options": [
+              "Embroidered indigo tunics",
+              "Silver astronaut suits",
+              "Yellow raincoats and boots"
+            ],
+            "answer": "Embroidered indigo tunics"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words describing an interesting cultural tradition, traditional house, or craft from a highland or local community, explaining why it deserves to be preserved.",
+          "requiredKeywords": ["culture", "traditional", "community", "preserve"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Cultural Heritage Exhibition Card and pass the Topic 4 Mini-Test.",
+        "projectTitle": "Living Highland Heritage Showcase Card",
+        "projectTask": "Create an illustrated museum display card highlighting one traditional architectural style, one artisanal handicraft, and one musical tradition, explaining their cultural meaning.",
+        "finalQuiz": [
+          {
+            "question": "___ timber stilt houses still stand along the river in Cloud Ridge Village? — Around forty.",
+            "options": ["How many", "How much", "Which"],
+            "answer": "How many"
+          },
+          {
+            "question": "Which word starts with the voiced /g/ consonant sound like in 'gather'?",
+            "options": ["gong", "culture", "market"],
+            "answer": "gong"
+          },
+          {
+            "question": "Artisans shared ___ inspiring stories about natural indigo dyeing with our class.",
+            "options": ["some", "much", "a little"],
+            "answer": "some"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 4! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "diversity",
+            "type": "n",
+            "phonetic": "/daɪˈvɜːrsəti/",
+            "example": "Cultural diversity enriches our country with unique languages and arts."
+          },
+          {
+            "word": "brocade",
+            "type": "n",
+            "phonetic": "/broʊˈkeɪd/",
+            "example": "Maya admired the hand-woven brocade scarf with bright geometric stars."
+          },
+          {
+            "word": "stilt house",
+            "type": "n",
+            "phonetic": "/ˈstɪlt haʊs/",
+            "example": "A wooden stilt house stays cool in summer and safe from ground dampness."
+          },
+          {
+            "word": "indigenous",
+            "type": "adj",
+            "phonetic": "/ɪnˈdɪdʒənəs/",
+            "example": "Museums help protect indigenous crafts, songs, and storytelling traditions."
+          },
+          {
+            "word": "craftsmanship",
+            "type": "n",
+            "phonetic": "/ˈkræftsmənʃɪp/",
+            "example": "Carving a bamboo panpipe requires extraordinary skill and craftsmanship."
+          },
+          {
+            "word": "loom",
+            "type": "n",
+            "phonetic": "/luːm/",
+            "example": "Highland weavers work patiently at traditional wooden looms."
+          },
+          {
+            "word": "indigo",
+            "type": "n",
+            "phonetic": "/ˈɪndɪɡoʊ/",
+            "example": "Artisans soak fresh indigo leaves to produce a deep natural blue dye."
+          },
+          {
+            "word": "gong",
+            "type": "n",
+            "phonetic": "/ɡɔːŋ/",
+            "example": "The resonant sound of bronze gongs echoes across the mountain valley."
+          },
+          {
+            "word": "panpipe",
+            "type": "n",
+            "phonetic": "/ˈpænpaɪp/",
+            "example": "Khoa listened to a lively folk melody played on a bamboo panpipe."
+          },
+          {
+            "word": "communal",
+            "type": "adj",
+            "phonetic": "/kəˈmjuːnl/",
+            "example": "Villagers gather inside the tall communal house for harvest celebrations."
+          },
+          {
+            "word": "motif",
+            "type": "n",
+            "phonetic": "/moʊˈtiːf/",
+            "example": "Each woven diamond motif symbolizes mountain streams and good crops."
+          },
+          {
+            "word": "revive",
+            "type": "v",
+            "phonetic": "/rɪˈvaɪv/",
+            "example": "Young designers opened a studio to revive traditional textile weaving."
+          },
+          {
+            "word": "ancestral",
+            "type": "adj",
+            "phonetic": "/ænˈsestrəl/",
+            "example": "Elders pass ancestral wisdom and folk songs down to teenagers."
+          },
+          {
+            "word": "embroidered",
+            "type": "adj",
+            "phonetic": "/ɪmˈbrɔɪdərd/",
+            "example": "Linh examined an embroidered tunic decorated with colorful mountain flowers."
+          },
+          {
+            "word": "preserve",
+            "type": "v",
+            "phonetic": "/prɪˈzɜːrv/",
+            "example": "Schools encourage students to respect and preserve local cultural heritage."
+          }
+        ]
+      }
     }
   ]
 }
