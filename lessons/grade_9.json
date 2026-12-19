@@ -1,19 +1,364 @@
 {
   "grade": 9,
+  "level": "Secondary",
+  "title": "EngGo English Level 9",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 1",
-        "vi": "Bài học lớp 1 đầu tiên"
+      "lessonNumber": 1,
+      "title": "Topic 1: Community Roots & Local Heritage",
+      "background": "bg_u1.png",
+      "partImages": {
+        "2": ["u1_community_icons.png", "u1_pronunciation.png"],
+        "3": ["u1_wh_infinitive.png"],
+        "4": ["u1_craft_village.png"],
+        "5": ["u1_ceramic_workshop.png"],
+        "6": ["u1_heritage_radio.png"],
+        "7": ["u1_community_poster.png"]
       },
-      "sentences": [
-        {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson one.",
-          "vi": "Bài học lớp 1 đầu tiên"
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben as they map out historic craft guilds and community helpers in their district.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Hey everyone! For our ninth-grade social studies project, we need to decide where to explore local craft heritage and community spirit.",
+            "image": "u1_project_map.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Let's visit Riverbend Lacquerware Village! Master artisans there still pass down centuries-old bamboo carving and natural resin painting techniques.",
+            "image": "u1_lacquer_art.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Brilliant! And Ben and I can interview the neighborhood volunteer firefighters and library mentors who keep our streets safe and welcoming.",
+            "image": "u1_local_helpers.png"
+          }
+        ],
+        "keyWords": ["pass down", "artisan", "hospitality", "preserve", "civic pride"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's team is planning a ninth-grade project exploring local craft heritage and community spirit.",
+            "answer": true
+          },
+          {
+            "question": "Master artisans in Riverbend Village use plastic spray paint instead of natural resin.",
+            "answer": false
+          },
+          {
+            "question": "Maya and Ben plan to interview volunteer firefighters and library mentors.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 9 community vocabulary, Phrasal Verbs, and practice the /æ/, /ɑː/, and /e/ vowel sounds.",
+        "vocabGroups": [
+          "phrasal verbs: pass down (truyền lại), look around (tham quan), hand down (trao truyền), get on well with (hòa hợp với)",
+          "craft & heritage: master artisan, lacquerware studio, bamboo weaving, authentic souvenir",
+          "community roles: civic volunteer, heritage curator, neighborhood watch, youth ambassador",
+          "collocations: foster civic pride, bridge the generation gap, safeguard local heritage, build mutual trust"
+        ],
+        "pronunciationRule": "Phân biệt 3 nguyên âm dễ nhầm trong đề thi: /æ/ mở rộng khẩu hình ngang (handicraft, ambassador, gather); /ɑː/ mở sâu cuống họng và kéo dài (artisan, landmark, carve); /e/ mở vừa và phát âm gọn (heritage, preserve, mentor).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right phrasal verb: 'Skilled potters ___ their glazing secrets from parents to children across generations.'",
+            "options": ["pass down", "look around", "run out of"],
+            "answer": "pass down"
+          },
+          {
+            "question": "Choose the right collocation: 'organizing weekend craft fairs to ___ among young residents'",
+            "options": ["foster civic pride", "bridge plastic waste", "shorten library hours"],
+            "answer": "foster civic pride"
+          },
+          {
+            "question": "Choose the right noun: 'A museum ___ carefully catalogs vintage tools and documents local oral histories.'",
+            "options": ["curator", "firefighter", "commuter"],
+            "answer": "curator"
+          }
+        ],
+        "pronunciationWords": ["handicraft", "artisan", "heritage", "preserve"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Question Words + To-Infinitives and Transitive/Intransitive Phrasal Verbs.",
+        "grammarCards": [
+          "1. Từ để hỏi + To-infinitive (Wh-word + to V): Dùng 'what, where, when, how, who' + 'to V' sau các động từ 'ask, wonder, decide, know, tell, explain' để diễn đạt câu hỏi gián tiếp gọn nhẹ (Linh wondered where to find authentic silk lanterns; Mr. Alex showed us how to restore old wooden frames). Lưu ý: Không dùng 'why + to V'.",
+          "2. Cụm động từ tách được & không tách được (Separable vs. Inseparable Phrasal Verbs): Với cụm động từ tách được ('hand down', 'set up', 'turn down'), tân ngữ là đại từ BẮT BUỘC đứng giữa (They passed it down to us). Với cụm không tách được ('look after', 'get on with'), tân ngữ luôn đứng sau."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Exchange students often ask Khoa ___ (buy) hand-painted conical hats made by local craftswomen.",
+            "options": ["where to buy", "where buying", "where buy"],
+            "answer": "where to buy",
+            "hint": "Dùng cấu trúc 'where + to-infinitive' ('where to buy') sau động từ 'ask + O'."
+          },
+          {
+            "question": "These ceramic bowls are priceless family heirlooms; our grandparents ___ to us last spring.",
+            "options": ["handed them down", "handed down them", "them handed down"],
+            "answer": "handed them down",
+            "hint": "Khi tân ngữ là đại từ ('them'), bắt buộc đặt vào giữa cụm động từ tách được: 'handed them down'."
+          },
+          {
+            "question": "Maya couldn't decide ___ (present) first during the heritage exhibition—the bronze bells or the woven baskets.",
+            "options": ["what to present", "what presenting", "what presented"],
+            "answer": "what to present",
+            "hint": "Dùng 'what + to-infinitive' ('what to present') để diễn tả sự phân vân lựa chọn."
+          },
+          {
+            "question": "Thanks to weekly volunteer cleanups, residents in Maple Ward ___ one another remarkably well.",
+            "options": ["get on with", "pass down", "come back from"],
+            "answer": "get on with",
+            "hint": "'Get on with' có nghĩa là hòa hợp, có mối quan hệ tốt đẹp với ai."
+          },
+          {
+            "question": "Before starting the pottery workshop, the master artisan demonstrated ___ (shape) wet clay smoothly on the wheel.",
+            "options": ["how to shape", "how shaping", "how shaped"],
+            "answer": "how to shape",
+            "hint": "Dùng 'how + to-infinitive' ('how to shape') sau 'demonstrated' để chỉ cách thức thực hiện."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Linh", "wondered", "how", "to", "promote", "local", "handicrafts", "online"],
+            "correct": "Linh wondered how to promote local handicrafts online"
+          },
+          {
+            "words": ["Artisans", "pass", "traditional", "skills", "down", "to", "younger", "generations"],
+            "correct": "Artisans pass traditional skills down to younger generations"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice seeking polite advice, offering community assistance, and discussing local pride with Mr. Alex.",
+        "usefulExpressions": [
+          "Excuse me, could you tell me where to find the community heritage archive?",
+          "Would you like me to help set up the display tables for Sunday's craft fair?",
+          "Preserving neighborhood traditions requires both respect for elders and fresh youth ideas."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello ninth grader! What is one traditional craft, landmark, or community group in your area that deserves wider recognition?",
+            "expectedKeywords": ["pottery", "village", "market", "temple", "volunteer", "library", "craft", "heritage"]
+          },
+          {
+            "teacherPrompt": "If a newcomer moved into your neighborhood today, how would you help them feel welcome and connected?",
+            "expectedKeywords": ["show", "introduce", "invite", "help", "friendly", "neighbors", "tour", "club"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the Jade Brook Ceramic Guild modernized traditional pottery without losing its cultural soul.",
+        "readingPassage": "Nestled beside a winding river for over four centuries, Jade Brook Village earned national fame for its translucent celadon pottery. However, by the early 2010s, inexpensive mass-produced tableware threatened the guild's survival, and many young villagers left for factory jobs because they didn't know how to earn a steady living from traditional kilns. Determined to reverse this decline, master potter Uncle Minh teamed up with returning design graduates and local high school volunteers like Linh and Khoa. First, they replaced smoky coal kilns with clean electric firing chambers that cut air pollution while preserving authentic jade glazes. Next, they opened weekend experiential workshops where visitors learn to throw clay on wooden wheels and paint lotus motifs. Finally, students launched an online storytelling archive explaining the history behind every artisan's stamp. Today, Jade Brook exports eco-certified ceramics worldwide while inspiring teenagers to take pride in their ancestral roots.",
+        "readingQuiz": [
+          {
+            "question": "What is the main idea of the reading passage?",
+            "options": [
+              "How Jade Brook Village combined clean innovation and youth outreach to revive traditional pottery",
+              "Why mass-produced plastic dishes are superior to handcrafted celadon ceramics",
+              "How coal kilns helped reduce air pollution across river valleys"
+            ],
+            "answer": "How Jade Brook Village combined clean innovation and youth outreach to revive traditional pottery"
+          },
+          {
+            "question": "In the passage, the word 'translucent' is closest in meaning to ___.",
+            "options": [
+              "allowing soft light to pass through smoothly",
+              "heavy and completely pitch-black",
+              "broken into tiny sharp pieces"
+            ],
+            "answer": "allowing soft light to pass through smoothly"
+          },
+          {
+            "question": "Which of the following is NOT mentioned as an action taken to revitalize Jade Brook Village?",
+            "options": [
+              "Building a giant concrete shopping mall over the ancient kilns",
+              "Replacing smoky coal kilns with clean electric firing chambers",
+              "Launching an online storytelling archive about artisans' stamps"
+            ],
+            "answer": "Building a giant concrete shopping mall over the ancient kilns"
+          },
+          {
+            "question": "What can be inferred about the young villagers mentioned at the beginning of the passage?",
+            "options": [
+              "They originally left because traditional pottery seemed financially uncertain",
+              "They disliked living near rivers and green valleys",
+              "They were forbidden by elders from touching potter's wheels"
+            ],
+            "answer": "They originally left because traditional pottery seemed financially uncertain"
+          }
+        ],
+        "speakingPrompt": "Analyze two challenges facing traditional craft villages today and propose practical solutions involving teenagers and digital tools."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's community spotlight broadcast and write a 90–110 word proposal on strengthening neighborhood bonds.",
+        "listeningScript": "Welcome to Civic Pulse Radio! Today, Maya highlights the 'Green Alley Reading Corners' launched by ninth graders in Pinecrest District. Six months ago, narrow residential alleys were cluttered with parked scooters and unused flowerpots. Working alongside retired teachers and parents, students cleared the corners, painted cheerful murals celebrating local history, and installed weatherproof wooden bookshelves stocked with donated novels and science magazines. Every Saturday morning, teenagers read stories to younger children while elders share herbal tea and neighborhood memories. Maya explains that small, thoughtful improvements transform ordinary streets into vibrant spaces of trust and lifelong learning!",
+        "listeningQuiz": [
+          {
+            "question": "Who collaborated with ninth graders to create the 'Green Alley Reading Corners'?",
+            "options": [
+              "Retired teachers and parents",
+              "Professional architecture firms from overseas",
+              "Construction workers building highway bridges"
+            ],
+            "answer": "Retired teachers and parents"
+          },
+          {
+            "question": "What happens at the reading corners every Saturday morning?",
+            "options": [
+              "Teenagers read to younger children while elders share tea and memories",
+              "Students sell second-hand scooters and electronics",
+              "Neighbors hold silent chess tournaments until midnight"
+            ],
+            "answer": "Teenagers read to younger children while elders share tea and memories"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words proposing a practical community project to improve your neighborhood or preserve a local tradition, using at least one 'Wh-word + to-infinitive' structure (such as 'how to organize' or 'where to set up').",
+          "requiredKeywords": ["community", "tradition", "how to", "neighbors"],
+          "minWords": 90
         }
-      ]
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Local Heritage & Community Action Blueprint and pass the Grade 9 Topic 1 Entrance Quiz.",
+        "projectTitle": "Our Neighborhood Heritage & Civic Action Map",
+        "projectTask": "Create an illustrated district heritage guide mapping two local landmarks or craft studios, profiling one community helper group, and outlining a youth-led preservation action plan.",
+        "finalQuiz": [
+          {
+            "question": "Tourists visiting our craft guild always ask ___ (watch) artisans carving wooden dragon motifs.",
+            "options": ["where to watch", "where watching", "where watched"],
+            "answer": "where to watch"
+          },
+          {
+            "question": "These ancient bamboo flutes are community treasures; we must ___ carefully to future students.",
+            "options": ["pass them down", "pass down them", "them pass down"],
+            "answer": "pass them down"
+          },
+          {
+            "question": "Which word contains the long /ɑː/ vowel sound like in 'carve'?",
+            "options": ["artisan", "handicraft", "preserve"],
+            "answer": "artisan"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, phrasal verbs, and collocations from Topic 1! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "pass down",
+            "type": "phr v",
+            "phonetic": "/pæs daʊn/",
+            "example": "Master potters pass down traditional glazing formulas to young apprentices."
+          },
+          {
+            "word": "artisan",
+            "type": "n",
+            "phonetic": "/ˈɑːrtɪzən/",
+            "example": "Every skilled artisan signs the base of a finished ceramic vase."
+          },
+          {
+            "word": "civic pride",
+            "type": "n",
+            "phonetic": "/ˈsɪvɪk praɪd/",
+            "example": "Restoring historic landmarks strengthens civic pride among residents."
+          },
+          {
+            "word": "curator",
+            "type": "n",
+            "phonetic": "/kjʊˈreɪtər/",
+            "example": "The museum curator explained how villagers wove silk two hundred years ago."
+          },
+          {
+            "word": "get on with",
+            "type": "phr v",
+            "phonetic": "/ɡet ɑːn wɪð/",
+            "example": "Linh and Khoa get on well with all the volunteers at the community center."
+          },
+          {
+            "word": "handicraft",
+            "type": "n",
+            "phonetic": "/ˈhændikræft/",
+            "example": "Bamboo lacquerware is a celebrated traditional handicraft of our region."
+          },
+          {
+            "word": "authentic",
+            "type": "adj",
+            "phonetic": "/ɔːˈθentɪk/",
+            "example": "Visitors appreciate authentic handmade souvenirs over factory imitations."
+          },
+          {
+            "word": "revitalize",
+            "type": "v",
+            "phonetic": "/ˌriːˈvaɪtəlaɪz/",
+            "example": "Youth workshops helped revitalize the historic riverside pottery district."
+          },
+          {
+            "word": "heirloom",
+            "type": "n",
+            "phonetic": "/ˈerluːm/",
+            "example": "This carved wooden tea tray is a cherished family heirloom."
+          },
+          {
+            "word": "apprentice",
+            "type": "n",
+            "phonetic": "/əˈprentɪs/",
+            "example": "A young apprentice spends years practicing brushwork beside a master painter."
+          },
+          {
+            "word": "safeguard",
+            "type": "v",
+            "phonetic": "/ˈseɪfɡɑːrd/",
+            "example": "Communities work together to safeguard local heritage and green parks."
+          },
+          {
+            "word": "translucent",
+            "type": "adj",
+            "phonetic": "/trænzˈluːsnt/",
+            "example": "Fine celadon bowls have a smooth, translucent jade-green finish."
+          },
+          {
+            "word": "generation gap",
+            "type": "n",
+            "phonetic": "/ˌdʒenəˈreɪʃn ɡæp/",
+            "example": "Storytelling afternoons help bridge the generation gap between teens and elders."
+          },
+          {
+            "word": "experiential",
+            "type": "adj",
+            "phonetic": "/ɪkˌspɪriˈenʃl/",
+            "example": "Experiential pottery classes let students shape clay with their own hands."
+          },
+          {
+            "word": "archive",
+            "type": "n",
+            "phonetic": "/ˈɑːrkaɪv/",
+            "example": "Ninth graders built a digital archive preserving elders' oral histories."
+          },
+          {
+            "word": "cluttered",
+            "type": "adj",
+            "phonetic": "/ˈklʌtərd/",
+            "example": "Volunteers cleared the cluttered alley and turned it into a cozy reading nook."
+          },
+          {
+            "word": "mutual trust",
+            "type": "n",
+            "phonetic": "/ˈmjuːtʃuəl trʌst/",
+            "example": "Neighborhood cooperation grows from mutual trust and shared responsibility."
+          },
+          {
+            "word": "ancestral",
+            "type": "adj",
+            "phonetic": "/ænˈsestrəl/",
+            "example": "Cultural festivals remind teenagers to honor their ancestral roots."
+          }
+        ]
+      }
     }
   ]
 }
