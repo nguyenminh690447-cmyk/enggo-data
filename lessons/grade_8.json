@@ -1798,8 +1798,8 @@
           }
         ],
         "speakingPrompt": "Compare a fast-paced modern lifestyle with a slower, minimalist routine and explain which habits help teenagers stay happiest."
-      },
-
+      }
+     },
     {
       "lessonNumber": 7,
       "title": "Topic 7: Environmental Protection & Eco-Action",
@@ -2123,6 +2123,6 @@
           }
         ]
       }
-    
+    }
   ]
 }
