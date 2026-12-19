@@ -2153,6 +2153,368 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 7,
+      "title": "Topic 7: Natural Wonders & Eco-Exploration",
+      "background": "bg_u7.png",
+      "partImages": {
+        "2": ["u7_wonder_icons.png", "u7_pronunciation.png"],
+        "3": ["u7_reported_questions.png"],
+        "4": ["u7_eco_permission.png"],
+        "5": ["u7_bioluminescent_bay.png"],
+        "6": ["u7_geology_podcast.png"],
+        "7": ["u7_geopark_charter.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Khoa, Maya, and Ben at the Youth Geology Forum as they share discoveries from the world's most extraordinary natural wonders.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Look at these photos from our limestone cavern field trip! The park geologist asked us if we knew how many millennia it took for those giant stalactites to form.",
+            "image": "u7_cave_expedition.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "That subterranean river looks breathtaking! Last summer, my family trekked along a dramatic red-rock canyon with towering sandstone cliffs.",
+            "image": "u7_canyon_overlook.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Every fragile ecosystem deserves strict conservation. When visitors stick to designated trails, wildlife habitats remain undisturbed for generations.",
+            "image": "u7_glacier_lake.png"
+          }
+        ],
+        "keyWords": ["limestone", "stalactite", "subterranean", "ecosystem", "conservation"],
+        "trueFalseQuestions": [
+          {
+            "question": "The park geologist asked Khoa's group whether they knew how long it took giant stalactites to form.",
+            "answer": true
+          },
+          {
+            "question": "Maya trekked through an underwater coral tunnel last summer.",
+            "answer": false
+          },
+          {
+            "question": "Ben emphasizes that staying on designated trails helps keep wildlife habitats undisturbed.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 geological and ecological vocabulary and practice the /sl/ and /sn/ consonant clusters.",
+        "vocabGroups": [
+          "landforms & wonders: limestone cavern (hang đá vôi), subterranean river (sông ngầm), sandstone canyon (hẻm núi đá sa thạch), volcanic crater (miệng núi lửa)",
+          "descriptive adjectives: majestic (hùng vĩ), picturesque (đẹp như tranh), pristine (nguyên sơ), inaccessible (khó tiếp cận)",
+          "eco-management: biodiversity hotspot, fragile ecosystem, geological formation, designated trail",
+          "collocations: declare a World Heritage Site, limit visitor capacity, prevent habitat degradation, marvel at natural beauty"
+        ],
+        "pronunciationRule": "Phân biệt hai cụm phụ âm đầu /sl/ và /sn/ trong đề thi vào 10: Cụm /sl/ đẩy luồng hơi qua khe răng cho âm /s/ rồi nâng nhanh đầu lưỡi chạm lợi trên cho âm /l/ (slope, slippery, slender, landslide); Cụm /sn/ phát âm /s/ rồi khép đầu lưỡi chạm lợi trên để luồng hơi đi qua mũi cho âm /n/ (snow-capped, snorkel, snapshot, scenery-snow).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right adjective: 'Because helicopters cannot land in the dense jungle valley, the waterfall remains largely ___.'",
+            "options": ["inaccessible", "crowded", "artificial"],
+            "answer": "inaccessible"
+          },
+          {
+            "question": "Choose the right adjective: 'Environmentalists work tirelessly to protect ___ rainforests untouched by commercial logging.'",
+            "options": ["pristine", "polluted", "urbanized"],
+            "answer": "pristine"
+          },
+          {
+            "question": "Choose the right noun: 'Protecting coral reefs is essential because they support rich marine ___.'",
+            "options": ["biodiversity", "architecture", "infrastructure"],
+            "answer": "biodiversity"
+          }
+        ],
+        "pronunciationWords": ["slippery", "snow-capped", "slope", "snorkel"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Reported Speech for Yes/No Questions (Câu tường thuật dạng câu hỏi nghi vấn) for Grade 9 entrance exams.",
+        "grammarCards": [
+          "1. Công thức chuẩn: 'S + asked (+ O) / wanted to know / wondered + if / whether + S + V (lùi thì)'\n- Bỏ trợ động từ 'do / does / did' và dấu chấm hỏi '?'; đưa mệnh đề tường thuật về trật tự câu khẳng định (Chủ ngữ đứng trước Động từ).\n- Ví dụ trực tiếp: Ranger: 'Do visitors need a permit to enter the inner cave?' -> Tường thuật: The ranger asked us if / whether visitors needed a permit to enter the inner cave.",
+          "2. Bảng lùi thì & đổi trạng từ chuẩn đề thi vào 10:\n- Hiện tại đơn -> Quá khứ đơn (is -> was; explore -> explored)\n- Hiện tại tiếp diễn -> Quá khứ tiếp diễn (are hiking -> were hiking)\n- Quá khứ đơn / Hiện tại hoàn thành -> Quá khứ hoàn thành (visited / have visited -> had visited)\n- 'will -> would', 'can -> could', 'may -> might'; 'this -> that', 'here -> there', 'tomorrow -> the next day / the following day'."
+        ],
+        "verbQuiz": [
+          {
+            "question": "The tour guide asked us ___ we had brought waterproof flashlights for the underground boat ride.",
+            "options": ["whether", "what", "who"],
+            "answer": "whether",
+            "hint": "Câu hỏi Yes/No khi chuyển sang câu tường thuật luôn dùng 'if' hoặc 'whether' sau 'asked us'."
+          },
+          {
+            "question": "Maya asked the marine biologist if coral reefs ___ quickly when ocean temperatures rose.",
+            "options": ["bleached", "bleach", "are bleaching"],
+            "answer": "bleached",
+            "hint": "Động từ trong câu tường thuật phải lùi từ Hiện tại đơn ('bleach') về Quá khứ đơn ('bleached')."
+          },
+          {
+            "question": "Ben wanted to know whether his team ___ camp near the glacier lake the following night.",
+            "options": ["could", "can", "will"],
+            "answer": "could",
+            "hint": "Trong câu tường thuật, động từ khuyết thiếu 'can' lùi thì thành 'could'."
+          },
+          {
+            "question": "Linh asked Khoa if he ___ the documentary about subterranean caves the previous evening.",
+            "options": ["had watched", "watches", "is watching"],
+            "answer": "had watched",
+            "hint": "Trạng từ 'the previous evening' (tối hôm trước) cho thấy câu gốc ở Quá khứ đơn, nên lùi về Quá khứ hoàn thành ('had watched')."
+          },
+          {
+            "question": "The park ranger asked the hikers ___.",
+            "options": [
+              "if they were carrying reusable water bottles",
+              "if were they carrying reusable water bottles",
+              "whether are they carrying reusable water bottles"
+            ],
+            "answer": "if they were carrying reusable water bottles",
+            "hint": "Mệnh đề tường thuật giữ trật tự Chủ ngữ + Động từ ('they were carrying'), không đảo ngữ như câu hỏi trực tiếp."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["The", "geologist", "asked", "whether", "the", "volcanic", "crater", "was", "safe", "to", "explore"],
+            "correct": "The geologist asked whether the volcanic crater was safe to explore"
+          },
+          {
+            "words": ["Maya", "wanted", "to", "know", "if", "the", "national", "park", "limited", "daily", "visitors"],
+            "correct": "Maya wanted to know if the national park limited daily visitors"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking for permission politely in protected nature reserves and responding respectfully with Mr. Alex.",
+        "usefulExpressions": [
+          "Excuse me, may I take macro photos of these rare orchids from the wooden boardwalk?",
+          "Would you mind if our science group collected water samples from the stream?",
+          "Certainly, as long as you stay behind the safety barrier and leave no trace."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Suppose you are visiting a protected botanical reserve and want to fly a small camera drone over the canyon. How would you politely ask the park ranger for permission?",
+            "expectedKeywords": ["may i", "could i", "would you mind", "permission", "allowed", "drone", "please", "excuse me"]
+          },
+          {
+            "teacherPrompt": "Imagine a classmate asked you: 'Have you ever seen a waterfall or mountain cave?' Report their question starting with 'My classmate asked me if...'!",
+            "expectedKeywords": ["asked", "if", "whether", "had", "seen", "waterfall", "cave"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Discover the science behind bioluminescent bays and why delicate coastal ecosystems need eco-friendly tourism.",
+        "readingPassage": "In a handful of sheltered coastal lagoons around the world, nighttime waves shimmer with an ethereal blue-green glow whenever a kayak paddle touches the water. This phenomenon, known as bioluminescence, is produced by millions of microscopic marine organisms called dinoflagellates that emit brief flashes of light when disturbed. For a bioluminescent bay to thrive, specific natural conditions must align: narrow channels that keep organisms from drifting out to sea, surrounding mangrove roots that supply vital nutrients, and minimal artificial light pollution. Today, eco-guides ask visitors whether they have applied chemical sunscreens before entering the water, since synthetic lotions can harm these sensitive microbes. By switching to electric boats and strict visitor quotas, local communities protect this living wonder while educating travelers about marine ecology.",
+        "readingQuiz": [
+          {
+            "question": "What produces the blue-green glow in a bioluminescent bay?",
+            "options": [
+              "Millions of microscopic organisms called dinoflagellates that emit light when disturbed",
+              "Underwater LED spotlights installed along the mangrove roots",
+              "Reflective white limestone rocks at the bottom of the ocean"
+            ],
+            "answer": "Millions of microscopic organisms called dinoflagellates that emit light when disturbed"
+          },
+          {
+            "question": "Why do eco-guides ask visitors about chemical sunscreens before entering the bay?",
+            "options": [
+              "Because synthetic lotions can harm the sensitive light-producing microbes",
+              "Because sunscreen makes kayaks move too slowly in shallow water",
+              "Because chemical lotions turn the water bright red"
+            ],
+            "answer": "Because synthetic lotions can harm the sensitive light-producing microbes"
+          },
+          {
+            "question": "In the passage, the word 'ethereal' is closest in meaning to ___.",
+            "options": [
+              "delicate and otherworldly",
+              "noisy and chaotic",
+              "dark and polluted"
+            ],
+            "answer": "delicate and otherworldly"
+          },
+          {
+            "question": "How do local communities help preserve bioluminescent lagoons?",
+            "options": [
+              "By using electric boats and enforcing strict visitor quotas",
+              "By widening the bay channels with heavy machinery",
+              "By building bright hotels directly over the mangroves"
+            ],
+            "answer": "By using electric boats and enforcing strict visitor quotas"
+          }
+        ],
+        "speakingPrompt": "Describe a famous natural wonder in Vietnam or the world and explain two practical rules tourists must follow to protect it."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's geology podcast with Khoa and Linh, then write a 90–110 word paragraph about a natural wonder.",
+        "listeningScript": "Welcome to Earth Wonders Podcast! Today, Mr. Alex interviews Khoa and Linh after their virtual exchange with a national park ranger in a karst geopark. Khoa shares that he asked the ranger whether underground rivers inside limestone caves ever dried up during summer, and learned that forest canopies above the mountains act like giant sponges storing rainwater all year round. Linh adds that illegal littering and straying off marked paths pose the biggest threats to rare cave-dwelling species, reminding everyone to pack out every piece of waste!",
+        "listeningQuiz": [
+          {
+            "question": "What keeps underground cave rivers supplied with water during summer according to the ranger?",
+            "options": [
+              "Forest canopies above the mountains acting like sponges to store rainwater",
+              "Giant pipelines pumping seawater from the coast",
+              "Melting glaciers inside the limestone caverns"
+            ],
+            "answer": "Forest canopies above the mountains acting like sponges to store rainwater"
+          },
+          {
+            "question": "What did Linh identify as the biggest threats to rare cave-dwelling species?",
+            "options": [
+              "Illegal littering and straying off marked paths",
+              "Taking photographs without flash",
+              "Listening to audio guides on headphones"
+            ],
+            "answer": "Illegal littering and straying off marked paths"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words introducing a remarkable natural wonder (such as a bay, cave system, waterfall, or national park). Describe its unique scenery and explain how visitors can explore it responsibly.",
+          "requiredKeywords": ["wonder", "scenery", "protect", "ecosystem"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your 'Leave No Trace: Eco-Wonder Protection Charter' and complete the Topic 7 Entrance Quiz.",
+        "projectTitle": "Leave No Trace: Eco-Wonder Protection Charter",
+        "projectTask": "Select a vulnerable natural wonder, design a 5-point sustainable visitor code of conduct, and present how eco-tourism benefits both local communities and wildlife.",
+        "finalQuiz": [
+          {
+            "question": "The expedition leader asked us ___ we had packed warm jackets for the high-altitude ridge.",
+            "options": ["if", "what", "which"],
+            "answer": "if"
+          },
+          {
+            "question": "Tourists admired the ___ beauty of the misty canyon where no concrete buildings spoiled the horizon.",
+            "options": ["pristine", "congested", "artificial"],
+            "answer": "pristine"
+          },
+          {
+            "question": "Which word begins with the /sl/ consonant cluster as in 'slippery'?",
+            "options": ["slope", "snorkel", "snow-capped"],
+            "answer": "slope"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, geological terms, and eco-collations from Topic 7! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "limestone",
+            "type": "n",
+            "phonetic": "/ˈlaɪmstoʊn/",
+            "example": "Rainwater slowly dissolves limestone over millions of years to form caves."
+          },
+          {
+            "word": "cavern",
+            "type": "n",
+            "phonetic": "/ˈkævərn/",
+            "example": "Explorers discovered a vast underground cavern illuminated by shafts of sunlight."
+          },
+          {
+            "word": "stalactite",
+            "type": "n",
+            "phonetic": "/stəˈlæktaɪt/",
+            "example": "Each mineral stalactite hangs like an icicle from the cave ceiling."
+          },
+          {
+            "word": "subterranean",
+            "type": "adj",
+            "phonetic": "/ˌsʌbtəˈreɪniən/",
+            "example": "Visitors boarded small electric boats to glide along the subterranean river."
+          },
+          {
+            "word": "majestic",
+            "type": "adj",
+            "phonetic": "/məˈdʒestɪk/",
+            "example": "The majestic waterfall plunges two hundred meters into an emerald pool."
+          },
+          {
+            "word": "picturesque",
+            "type": "adj",
+            "phonetic": "/ˌpɪktʃəˈresk/",
+            "example": "Floating fishing villages sit peacefully inside the picturesque bay."
+          },
+          {
+            "word": "pristine",
+            "type": "adj",
+            "phonetic": "/ˈprɪstiːn/",
+            "example": "Strict park rules keep the coral lagoon in pristine condition."
+          },
+          {
+            "word": "inaccessible",
+            "type": "adj",
+            "phonetic": "/ˌɪnækˈsesəbl/",
+            "example": "Steep vertical cliffs make the upper plateau nearly inaccessible."
+          },
+          {
+            "word": "biodiversity",
+            "type": "n",
+            "phonetic": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+            "example": "Tropical cloud forests boast extraordinary plant and insect biodiversity."
+          },
+          {
+            "word": "ecosystem",
+            "type": "n",
+            "phonetic": "/ˈiːkoʊsɪstəm/",
+            "example": "Every mangrove tree plays a crucial role in the coastal ecosystem."
+          },
+          {
+            "word": "canyon",
+            "type": "n",
+            "phonetic": "/ˈkænjən/",
+            "example": "Over millennia, the winding river carved a deep sandstone canyon."
+          },
+          {
+            "word": "glacier",
+            "type": "n",
+            "phonetic": "/ˈɡleɪʃər/",
+            "example": "Rising global temperatures are causing ancient mountain glaciers to shrink."
+          },
+          {
+            "word": "bioluminescent",
+            "type": "adj",
+            "phonetic": "/ˌbaɪoʊˌluːmɪˈnesnt/",
+            "example": "Kayaking across bioluminescent waves at night feels like paddling through stars."
+          },
+          {
+            "word": "conservation",
+            "type": "n",
+            "phonetic": "/ˌkɑːnsərˈveɪʃn/",
+            "example": "Wildlife conservation requires cooperation between scientists and local residents."
+          },
+          {
+            "word": "geological",
+            "type": "adj",
+            "phonetic": "/ˌdʒiːəˈlɑːdʒɪkl/",
+            "example": "Layered rock cliffs reveal millions of years of geological history."
+          },
+          {
+            "word": "designated trail",
+            "type": "n",
+            "phonetic": "/ˈdezɪɡneɪtɪd treɪl/",
+            "example": "Hikers must stay on the designated trail to avoid trampling rare ferns."
+          },
+          {
+            "word": "marvel at",
+            "type": "phr v",
+            "phonetic": "/ˈmɑːrvl æt/",
+            "example": "Travelers from every continent come to marvel at the towering karst peaks."
+          },
+          {
+            "word": "leave no trace",
+            "type": "v phr",
+            "phonetic": "/liːv noʊ treɪs/",
+            "example": "Responsible campers always follow the 'leave no trace' principle outdoors."
+          }
+        ]
+      }
     }
   ]
 }
