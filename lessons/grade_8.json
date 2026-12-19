@@ -1,19 +1,331 @@
 {
   "grade": 8,
+  "level": "Secondary",
+  "title": "EngGo English Level 8",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 1",
-        "vi": "Bài học lớp 1 đầu tiên"
+      "lessonNumber": 1,
+      "title": "Topic 1: Teen Leisure & Digital Balance",
+      "background": "bg_u1.png",
+      "partImages": {
+        "2": ["u1_leisure_activities.png", "u1_pronunciation.png"],
+        "3": ["u1_verbs_gerunds.png"],
+        "4": ["u1_weekend_plan.png"],
+        "5": ["u1_makerspace_club.png"],
+        "6": ["u1_digital_detox.png"],
+        "7": ["u1_balance_poster.png"]
       },
-      "sentences": [
-        {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson one.",
-          "vi": "Bài học lớp 1 đầu tiên"
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 8 Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben as they discuss healthy weekend pastimes and screen-free hobbies.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Hey everyone! Now that we are in eighth grade, I'm trying to cut down on mindless scrolling and spend more time on hands-on hobbies.",
+            "image": "u1_club_meeting.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Same here! I adore assembling miniature wooden puzzles and playing board games with my cousins on Saturday evenings.",
+            "image": "u1_board_games.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "That sounds awesome! Linh and I fancy joining the outdoor photography and origami club—hanging out in nature beats staring at a screen!",
+            "image": "u1_outdoor_photo.png"
+          }
+        ],
+        "keyWords": ["pastime", "digital detox", "hands-on", "adore", "unplug"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa wants to reduce mindless phone scrolling and focus on hands-on hobbies.",
+            "answer": true
+          },
+          {
+            "question": "Maya dislikes playing board games with her cousins on weekends.",
+            "answer": false
+          },
+          {
+            "question": "Ben and Linh are interested in joining an outdoor photography and origami club.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 leisure vocabulary, Word Families, and practice the /ʊ/ and /uː/ sounds.",
+        "vocabGroups": [
+          "creative pastimes: paper folding (origami), DIY craft kits, portrait photography, acoustic jamming",
+          "social & outdoor: board game night, botanical sketching, kayaking adventure, community sports",
+          "digital mindfulness: screen-free hour, digital detox, offline reading, balanced routine",
+          "word families: relax (v) -> relaxation (n) -> relaxing (adj); create (v) -> creativity (n) -> creative (adj)"
+        ],
+        "pronunciationRule": "Nguyên âm ngắn /ʊ/ phát âm nhanh, môi hơi tròn và thả lỏng (book, wood, push, look). Nguyên âm dài /uː/ phát âm kéo dài hơi, môi chu tròn rõ rệt (cool, mood, outdoor, tune).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Doing origami after school brings Khoa a deep sense of ___.'",
+            "options": ["relaxation", "relax", "relaxing"],
+            "answer": "relaxation"
+          },
+          {
+            "question": "Choose the right phrase: 'taking a weekend ___ by turning off social media notifications'",
+            "options": ["digital detox", "board game night", "acoustic jamming"],
+            "answer": "digital detox"
+          },
+          {
+            "question": "Choose the right word form: 'Maya is a very ___ student who designs her own wooden bookmarks.'",
+            "options": ["creative", "create", "creativity"],
+            "answer": "creative"
+          }
+        ],
+        "pronunciationWords": ["book", "wood", "cool", "mood"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Verbs of Liking & Disliking followed by Gerunds (-ing) or To-infinitives.",
+        "grammarCards": [
+          "1. Nhóm động từ chỉ đi với V-ing (Gerund): adore, enjoy, fancy, detest, dislike, mind + V-ing (Ben fancies exploring forest trails; Linh detests wasting hours on noisy video ads).",
+          "2. Nhóm động từ đi được với cả V-ing và To-infinitive: like, love, hate, prefer. Lưu ý: 'prefer + V-ing + to + V-ing' diễn tả thích làm gì hơn làm gì (Maya prefers sketching outdoors to watching TV)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Khoa really fancies ___ (build) miniature solar boats with his younger brother on Sundays.",
+            "options": ["building", "to build", "build"],
+            "answer": "building",
+            "hint": "Động từ 'fancy' luôn theo sau bởi danh động từ (V-ing)."
+          },
+          {
+            "question": "Most students in our club detest ___ (receive) spam messages while they are studying.",
+            "options": ["receiving", "to receive", "receive"],
+            "answer": "receiving",
+            "hint": "Động từ 'detest' (ghét cay ghét đắng) chỉ đi với V-ing."
+          },
+          {
+            "question": "Linh prefers ___ (read) printed mystery novels ___ (scroll) through short phone clips.",
+            "options": ["reading / to scrolling", "to read / than scroll", "reading / than scrolling"],
+            "answer": "reading / to scrolling",
+            "hint": "Cấu trúc so sánh sở thích: 'prefer + V-ing + to + V-ing'."
+          },
+          {
+            "question": "Would you mind ___ (turn) down the speaker volume while Maya records her acoustic guitar?",
+            "options": ["turning", "to turn", "turn"],
+            "answer": "turning",
+            "hint": "Sau 'mind' luôn dùng V-ing."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Maya", "adores", "assembling", "wooden", "puzzles", "on", "weekends"],
+            "correct": "Maya adores assembling wooden puzzles on weekends"
+          },
+          {
+            "words": ["Ben", "prefers", "cycling", "outdoors", "to", "playing", "online"],
+            "correct": "Ben prefers cycling outdoors to playing online"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice inviting friends to weekend clubs and expressing preferences naturally with Mr. Alex.",
+        "usefulExpressions": [
+          "Are you keen on joining our Saturday morning botanical sketching walk?",
+          "I'm crazy about board games, especially strategy puzzles!",
+          "To be honest, I'm not really into competitive online gaming anymore."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What offline hobby do you adore doing in your free time, and how does it help you recharge?",
+            "expectedKeywords": ["reading", "drawing", "cycling", "music", "sports", "cooking", "relax", "happy"]
+          },
+          {
+            "teacherPrompt": "How do you balance your daily screen time with outdoor or family activities?",
+            "expectedKeywords": ["limit", "hour", "family", "friends", "outdoor", "phone", "sleep", "homework"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the EngGo Makerspace Club turned an unused room into a vibrant analog hobby hub.",
+        "readingPassage": "Recent youth surveys reveal that while teenagers enjoy connecting online, many feel mentally exhausted after spending over four hours a day on smartphones. At Oakridge Secondary School, Linh, Khoa, Maya, and Ben decided to offer a refreshing alternative by launching the Analog Makerspace Club. Every Friday afternoon, students leave their phones in a wooden charging locker and gather to explore tactile hobbies—from folding intricate geometric origami and carving linocut stamps to playing strategy board games. According to Khoa, working with physical materials demands patience and sparks genuine face-to-face conversations that digital chats rarely provide. Within two months, membership tripled, proving that teens still adore offline creativity when given an inspiring space.",
+        "readingQuiz": [
+          {
+            "question": "What is the main purpose of the Analog Makerspace Club at Oakridge Secondary School?",
+            "options": [
+              "To offer students refreshing screen-free hobbies and face-to-face connection",
+              "To teach teenagers how to design smartphone video games",
+              "To sell expensive wooden lockers to local schools"
+            ],
+            "answer": "To offer students refreshing screen-free hobbies and face-to-face connection"
+          },
+          {
+            "question": "In the passage, the word 'tactile' is closest in meaning to ___.",
+            "options": [
+              "hands-on and physical to touch",
+              "noisy and electronic",
+              "expensive and imported"
+            ],
+            "answer": "hands-on and physical to touch"
+          },
+          {
+            "question": "What evidence shows that the club was successful after two months?",
+            "options": [
+              "Its student membership tripled",
+              "Every student bought a newer smartphone",
+              "The club switched to online-only meetings"
+            ],
+            "answer": "Its student membership tripled"
+          }
+        ],
+        "speakingPrompt": "Compare an offline hobby with a digital pastime, explaining which one you prefer and why."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's podcast on Weekend Digital Balance and write a 70–90 word opinion paragraph.",
+        "listeningScript": "Welcome to Teen Mind & Balance Radio! Today, Maya shares how her family created a 'Screen-Free Sunday' tradition. Every Sunday from nine in the morning until six in the evening, everyone switches off tablets, laptops, and social media alerts. Instead, Maya and her brother bake oatmeal cookies, practice acoustic guitar duets, or kayak on Willow Lake with their parents. Although Maya felt restless during the very first weekend, she soon realized she slept deeper, felt more creative, and laughed much more with her family!",
+        "listeningQuiz": [
+          {
+            "question": "How long does Maya's family 'Screen-Free Sunday' last each week?",
+            "options": [
+              "Nine hours, from 9:00 AM to 6:00 PM",
+              "Twenty-four hours from Saturday night",
+              "Two hours after Sunday dinner"
+            ],
+            "answer": "Nine hours, from 9:00 AM to 6:00 PM"
+          },
+          {
+            "question": "How did Maya feel during the very first Screen-Free Sunday?",
+            "options": [
+              "She felt a little restless at first",
+              "She felt angry and refused to join",
+              "She slept through the entire afternoon"
+            ],
+            "answer": "She felt a little restless at first"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words sharing your opinion on why teenagers should balance online entertainment with offline hobbies, giving two practical examples.",
+          "requiredKeywords": ["hobbies", "screen", "enjoy", "balance"],
+          "minWords": 70
         }
-      ]
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Screen-Free Weekend Challenge Card and pass the Level 8 Topic 1 Mini-Test.",
+        "projectTitle": "48-Hour Analog Hobby Challenge",
+        "projectTask": "Create an illustrated weekend leisure plan featuring three offline activities (creative, physical, and social), estimated time for each, and expected wellness benefits.",
+        "finalQuiz": [
+          {
+            "question": "Ben adores ___ (capture) sunrise photos of birds along the river every Saturday.",
+            "options": ["capturing", "capture", "captured"],
+            "answer": "capturing"
+          },
+          {
+            "question": "Which word contains the long /uː/ sound like in 'outdoor'?",
+            "options": ["mood", "wood", "book"],
+            "answer": "mood"
+          },
+          {
+            "question": "Linh prefers ___ board games with friends ___ chatting online alone.",
+            "options": ["playing / to", "play / than", "to play / over"],
+            "answer": "playing / to"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 1! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "pastime",
+            "type": "n",
+            "phonetic": "/ˈpæstaɪm/",
+            "example": "Botanical sketching has become Linh's favorite weekend pastime."
+          },
+          {
+            "word": "digital detox",
+            "type": "n",
+            "phonetic": "/ˈdɪdʒɪtl ˈdiːtɑːks/",
+            "example": "Taking a Sunday digital detox helps teenagers rest their eyes and mind."
+          },
+          {
+            "word": "hands-on",
+            "type": "adj",
+            "phonetic": "/ˌhændz ˈɑːn/",
+            "example": "Khoa enjoys hands-on hobbies like building wooden ship models."
+          },
+          {
+            "word": "adore",
+            "type": "v",
+            "phonetic": "/əˈdɔːr/",
+            "example": "Maya and her cousins adore playing strategy board games together."
+          },
+          {
+            "word": "detest",
+            "type": "v",
+            "phonetic": "/dɪˈtest/",
+            "example": "Most students detest wasting study time on noisy pop-up ads."
+          },
+          {
+            "word": "fancy",
+            "type": "v",
+            "phonetic": "/ˈfænsi/",
+            "example": "Do you fancy joining our photography walk in the park tomorrow?"
+          },
+          {
+            "word": "tactile",
+            "type": "adj",
+            "phonetic": "/ˈtæktaɪl/",
+            "example": "Folding origami paper is a calming tactile craft for busy students."
+          },
+          {
+            "word": "relaxation",
+            "type": "n",
+            "phonetic": "/ˌriːlækˈseɪʃn/",
+            "example": "Acoustic guitar practice gives Ben pure relaxation after exams."
+          },
+          {
+            "word": "creativity",
+            "type": "n",
+            "phonetic": "/ˌkriːeɪˈtɪvəti/",
+            "example": "Offline art clubs inspire genuine teamwork and creativity."
+          },
+          {
+            "word": "intricate",
+            "type": "adj",
+            "phonetic": "/ˈɪntrɪkət/",
+            "example": "Linh folded an intricate geometric star from recycled paper."
+          },
+          {
+            "word": "exhausted",
+            "type": "adj",
+            "phonetic": "/ɪɡˈzɔːstɪd/",
+            "example": "Staring at bright phone screens late at night leaves you exhausted."
+          },
+          {
+            "word": "alternative",
+            "type": "n",
+            "phonetic": "/ɔːlˈtɜːrnətɪv/",
+            "example": "Kayaking on the lake is an exciting alternative to indoor gaming."
+          },
+          {
+            "word": "restless",
+            "type": "adj",
+            "phonetic": "/ˈrestləs/",
+            "example": "Although Maya felt restless at first without her phone, she soon relaxed."
+          },
+          {
+            "word": "unplug",
+            "type": "v",
+            "phonetic": "/ˌʌnˈplʌɡ/",
+            "example": "Experts advise teens to unplug from social media before bedtime."
+          },
+          {
+            "word": "mindfulness",
+            "type": "n",
+            "phonetic": "/ˈmaɪndflnəs/",
+            "example": "Practicing digital mindfulness improves focus and sleep quality."
+          }
+        ]
+      }
     }
   ]
 }
