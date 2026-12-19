@@ -8,7 +8,7 @@
       "title": "Topic 1: Community Roots & Local Heritage",
       "background": "bg_u1.png",
       "partImages": {
-        "2": ["u1_community_icons.png", "u1_pronunciation.png","u1_community_poster.png"],
+        "2": ["u1_community_icons.png", "u1_pronunciation.png"],
         "3": ["u1_wh_infinitive.png"],
         "4": ["u1_craft_village.png"],
         "5": ["u1_ceramic_workshop.png"],
@@ -718,6 +718,363 @@
             "type": "n",
             "phonetic": "/ˈrʌʃ ˌaʊər/",
             "example": "Taking the sky-metro saves thirty minutes during morning rush hour."
+          }
+        ]
+      }
+    },
+        {
+      "lessonNumber": 3,
+      "title": "Topic 3: Teen Wellness & Exam Balance",
+      "background": "bg_u3.png",
+      "partImages": {
+        "2": ["u3_wellness_icons.png", "u3_pronunciation.png"],
+        "3": ["u3_first_conditional.png"],
+        "4": ["u3_peer_counselor.png"],
+        "5": ["u3_circadian_rhythm.png"],
+        "6": ["u3_wellness_podcast.png"],
+        "7": ["u3_balance_campaign.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Khoa, Maya, and Linh in the school wellness garden as they share tips to beat exam burnout.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "I stayed up past midnight revising geometry, and now I feel totally burned out before our mock exam.",
+            "image": "u3_study_planner.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Cramming without sleep hurts your memory! Here, have some fresh fruit and water—if you fuel your brain properly, you can concentrate much better.",
+            "image": "u3_healthy_snack.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Maya is right. If we prioritize our tasks with a realistic timetable and take short mindful breaks, we might finish revision earlier without anxiety.",
+            "image": "u3_mindful_break.png"
+          }
+        ],
+        "keyWords": ["burned out", "cramming", "prioritize", "timetable", "anxiety"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa feels exhausted because he stayed up past midnight studying geometry.",
+            "answer": true
+          },
+          {
+            "question": "Maya recommends skipping meals and sleeping less before a mock exam.",
+            "answer": false
+          },
+          {
+            "question": "Linh suggests using a realistic timetable and short mindful breaks to reduce exam anxiety.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 teen health vocabulary and practice distinguishing the /h/ and /r/ sounds.",
+        "vocabGroups": [
+          "mental wellness: overcome anxiety, prevent burnout, build resilience, stay optimistic",
+          "study & time habits: prioritize urgent tasks, avoid last-minute cramming, meet deadlines, minimize distractions",
+          "physical health: balanced nutrition, regular workout, circadian rhythm, restorative sleep",
+          "collocations: strike a healthy balance, consult a school counselor, boost concentration, manage exam stress"
+        ],
+        "pronunciationRule": "Phân biệt phụ âm /h/ và /r/ trong đề thi vào 10: Âm /h/ bật hơi nhẹ từ cổ họng, không rung dây thanh quản (healthy, habit, homework, ahead); Âm /r/ uốn nhẹ đầu lưỡi lên trên nhưng không chạm vòm miệng, môi hơi tròn (routine, reduce, rest, prioritize).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right verb: 'When you have five subjects to review, you should ___ the hardest topics first.'",
+            "options": ["prioritize", "postpone", "overeat"],
+            "answer": "prioritize"
+          },
+          {
+            "question": "Choose the right adjective: 'Staying ___ helps teenagers bounce back quickly after a disappointing test score.'",
+            "options": ["optimistic", "exhausted", "distracted"],
+            "answer": "optimistic"
+          },
+          {
+            "question": "Choose the right noun: 'A supportive school ___ can help students talk through academic pressure safely.'",
+            "options": ["counselor", "deadline", "distraction"],
+            "answer": "counselor"
+          }
+        ],
+        "pronunciationWords": ["healthy", "routine", "habit", "reduce"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Modal Verbs in First Conditionals (Câu điều kiện loại 1 với động từ khuyết thiếu) for Grade 9 exams.",
+        "grammarCards": [
+          "1. Cấu trúc chuẩn: If + S + V (hiện tại đơn), S + will / can / should / may / might / must + V (nguyên mẫu).",
+          "2. Sắc thái ý nghĩa từng Modal Verb trong vế chính:\n- 'can': diễn tả khả năng hoặc sự cho phép (If you manage your time well, you can join the weekend music club).\n- 'should': đưa ra lời khuyên hợp lý (If you feel dizzy from screen time, you should rest your eyes for 15 minutes).\n- 'may / might': diễn tả kết quả có thể xảy ra nhưng chưa chắc chắn 100% (If we revise together, we might spot tricky grammar mistakes).\n- 'must': diễn tả sự cần thiết bắt buộc (If you want to stay energetic, you must get enough sleep)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "If you want to avoid feeling burned out before finals, you ___ establish a consistent sleep schedule.",
+            "options": ["should", "might not", "couldn't"],
+            "answer": "should",
+            "hint": "Dùng 'should' trong câu điều kiện loại 1 để đưa ra lời khuyên hữu ích."
+          },
+          {
+            "question": "Students ___ improve their memory retention significantly if they review notes within 24 hours.",
+            "options": ["can", "mustn't", "would"],
+            "answer": "can",
+            "hint": "'Can' diễn tả khả năng đạt được kết quả tích cực ở hiện tại/tương lai."
+          },
+          {
+            "question": "If Khoa keeps drinking energy drinks late at night, he ___ suffer from insomnia.",
+            "options": ["might", "shouldn't", "can't"],
+            "answer": "might",
+            "hint": "'Might' diễn tả một hệ quả tiêu cực có khả năng xảy ra."
+          },
+          {
+            "question": "You ___ silence your phone notifications if you truly want to eliminate study distractions.",
+            "options": ["must", "might not", "could"],
+            "answer": "must",
+            "hint": "'Must' nhấn mạnh điều kiện cần thiết phải làm để đạt mục tiêu."
+          },
+          {
+            "question": "If Maya finishes her biology summary early, she ___ join Ben for a relaxing jog in the park.",
+            "options": ["may", "mustn't", "had to"],
+            "answer": "may",
+            "hint": "'May' diễn tả khả năng/sự cho phép làm điều gì đó trong tương lai."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["If", "you", "prioritize", "your", "tasks", "you", "can", "reduce", "exam", "stress"],
+            "correct": "If you prioritize your tasks you can reduce exam stress"
+          },
+          {
+            "words": ["Teenagers", "should", "consult", "a", "counselor", "if", "they", "feel", "overwhelmed"],
+            "correct": "Teenagers should consult a counselor if they feel overwhelmed"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking for repetition politely and giving empathetic wellness advice with Mr. Alex.",
+        "usefulExpressions": [
+          "I beg your pardon? Could you repeat that study tip more slowly?",
+          "Sorry, I didn't quite catch what you said about Pomodoro breaks.",
+          "If you divide big projects into small steps, you will feel much calmer."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our wellness chat! Suppose you didn't hear your partner's advice clearly in a noisy library. How would you politely ask them to repeat it?",
+            "expectedKeywords": ["pardon", "repeat", "catch", "again", "sorry", "could you", "please"]
+          },
+          {
+            "teacherPrompt": "Your best friend is panicking about an upcoming English test tomorrow. Give them one encouraging 'If...' piece of advice!",
+            "expectedKeywords": ["if", "should", "can", "sleep", "relax", "breathe", "review", "calm", "rest"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Learn how the teenage biological clock (circadian rhythm) affects focus, mood, and exam performance.",
+        "readingPassage": "Many teenagers feel sluggish during early morning classes yet wide awake at midnight. Scientists explain that this pattern is not laziness; rather, it is caused by a natural shift in the adolescent circadian rhythm, which releases the sleep hormone melatonin about two hours later than in adults. However, staring at bright smartphone screens late at night delays melatonin even further, leading to chronic sleep debt, irritability, and poor concentration. Sleep researchers emphasize that if teenagers dim digital screens one hour before bedtime and keep a steady wake-up time, they can restore their natural energy cycle. Combining eight hours of quality sleep with morning sunlight and light stretching boosts both mood and academic memory.",
+        "readingQuiz": [
+          {
+            "question": "Why do many teenagers naturally feel wide awake late at night according to scientists?",
+            "options": [
+              "Because their circadian rhythm releases melatonin later than in adults",
+              "Because teenagers never need more than four hours of sleep",
+              "Because morning classes are always too easy"
+            ],
+            "answer": "Because their circadian rhythm releases melatonin later than in adults"
+          },
+          {
+            "question": "What happens when teenagers stare at bright screens late at night?",
+            "options": [
+              "It delays melatonin further and causes poor concentration",
+              "It immediately improves their exam memory",
+              "It helps them fall asleep twice as fast"
+            ],
+            "answer": "It delays melatonin further and causes poor concentration"
+          },
+          {
+            "question": "In the passage, the word 'sluggish' is closest in meaning to ___.",
+            "options": [
+              "slow and lacking energy",
+              "hyperactive and excited",
+              "confident and prepared"
+            ],
+            "answer": "slow and lacking energy"
+          },
+          {
+            "question": "What habit helps teenagers restore their natural energy cycle?",
+            "options": [
+              "Dimming digital screens an hour before bed and keeping a steady wake-up time",
+              "Studying under bright LED lights until 3:00 AM",
+              "Skipping breakfast to sleep an extra ten minutes"
+            ],
+            "answer": "Dimming digital screens an hour before bed and keeping a steady wake-up time"
+          }
+        ],
+        "speakingPrompt": "Describe your ideal daily routine during exam season and explain how sleep and exercise keep your mind sharp."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's wellness podcast with Maya and Ben, then write a 90–110 word paragraph on beating exam stress.",
+        "listeningScript": "Welcome to Teen Mind & Body Podcast! Today, Mr. Alex asks Maya and Ben how they stay balanced during Grade 9 entrance exam preparation. Maya shares that she uses the 25-minute focus rule followed by a 5-minute stretch away from her desk, explaining that if she studies nonstop for three hours, her brain stops absorbing new vocabulary. Meanwhile, Ben plays badminton every afternoon for thirty minutes and avoids sugary snacks before bed, noting that regular physical activity helps him sleep deeply and wake up optimistic!",
+        "listeningQuiz": [
+          {
+            "question": "How long does Maya focus before taking a 5-minute stretch break?",
+            "options": [
+              "25 minutes",
+              "3 hours",
+              "50 minutes"
+            ],
+            "answer": "25 minutes"
+          },
+          {
+            "question": "What sport does Ben play every afternoon to stay energetic and sleep deeply?",
+            "options": [
+              "Badminton",
+              "Swimming",
+              "Basketball"
+            ],
+            "answer": "Badminton"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words giving practical advice to a friend on how to balance Grade 9 exam preparation with physical and mental health. Include at least two First Conditional sentences with modal verbs ('If..., you should / can / might...').",
+          "requiredKeywords": ["balance", "should", "can", "sleep"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your 7-Day Teen Mind & Body Challenge and complete the Topic 3 Entrance Quiz.",
+        "projectTitle": "7-Day Teen Mind & Body Balance Challenge",
+        "projectTask": "Create a 7-day wellness tracker combining focused study blocks, 30 minutes of outdoor movement, screen-free wind-down time, and healthy hydration, then present your results.",
+        "finalQuiz": [
+          {
+            "question": "If you feel overwhelmed by revision deadlines, you ___ talk to a school counselor or trusted teacher.",
+            "options": ["should", "mustn't", "couldn't"],
+            "answer": "should"
+          },
+          {
+            "question": "Last-minute ___ the night before a test often increases anxiety instead of improving scores.",
+            "options": ["cramming", "nutrition", "resilience"],
+            "answer": "cramming"
+          },
+          {
+            "question": "Which word begins with the /h/ sound as in 'healthy'?",
+            "options": ["habit", "routine", "rhythm"],
+            "answer": "habit"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, collocations, and health terms from Topic 3! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "prioritize",
+            "type": "v",
+            "phonetic": "/praɪˈɒrətaɪz/",
+            "example": "You should prioritize urgent assignments before checking social media."
+          },
+          {
+            "word": "counselor",
+            "type": "n",
+            "phonetic": "/ˈkaʊnsələr/",
+            "example": "Our school counselor gives helpful advice on managing exam pressure."
+          },
+          {
+            "word": "anxiety",
+            "type": "n",
+            "phonetic": "/æŋˈzaɪəti/",
+            "example": "Deep breathing exercises can quickly calm pre-test anxiety."
+          },
+          {
+            "word": "optimistic",
+            "type": "adj",
+            "phonetic": "/ˌɒptɪˈmɪstɪk/",
+            "example": "Staying optimistic helps teenagers overcome difficult academic challenges."
+          },
+          {
+            "word": "distraction",
+            "type": "n",
+            "phonetic": "/dɪˈstrækʃn/",
+            "example": "Turning off phone alerts removes the biggest distraction during study time."
+          },
+          {
+            "word": "deadline",
+            "type": "n",
+            "phonetic": "/ˈdedlaɪn/",
+            "example": "Linh always finishes her science projects ahead of the deadline."
+          },
+          {
+            "word": "burnout",
+            "type": "n",
+            "phonetic": "/ˈbɜːrnaʊt/",
+            "example": "Studying without breaks for weeks can lead to mental burnout."
+          },
+          {
+            "word": "cramming",
+            "type": "n",
+            "phonetic": "/ˈkræmɪŋ/",
+            "example": "Spaced revision works far better than last-minute cramming."
+          },
+          {
+            "word": "resilience",
+            "type": "n",
+            "phonetic": "/rɪˈzɪliəns/",
+            "example": "Learning from mistakes builds strong emotional resilience."
+          },
+          {
+            "word": "nutrition",
+            "type": "n",
+            "phonetic": "/njuːˈtrɪʃn/",
+            "example": "Good nutrition gives teenagers steady energy throughout the school day."
+          },
+          {
+            "word": "timetable",
+            "type": "n",
+            "phonetic": "/ˈtaɪmteɪbl/",
+            "example": "Khoa designed a balanced weekly timetable for school and sports."
+          },
+          {
+            "word": "accomplish",
+            "type": "v",
+            "phonetic": "/əˈkʌmplɪʃ/",
+            "example": "If you break goals into small steps, you can accomplish much more."
+          },
+          {
+            "word": "overwhelmed",
+            "type": "adj",
+            "phonetic": "/ˌoʊvərˈwelmd/",
+            "example": "Whenever Ben feels overwhelmed, he takes a brisk walk outdoors."
+          },
+          {
+            "word": "concentrate",
+            "type": "v",
+            "phonetic": "/ˈkɑːnsntreɪt/",
+            "example": "A tidy desk makes it much easier to concentrate on reading."
+          },
+          {
+            "word": "circadian rhythm",
+            "type": "n",
+            "phonetic": "/sɜːrˈkeɪdiən ˈrɪðəm/",
+            "example": "Dimming screens at night protects your natural circadian rhythm."
+          },
+          {
+            "word": "strike a balance",
+            "type": "v phr",
+            "phonetic": "/straɪk ə ˈbæləns/",
+            "example": "Successful students strike a balance between study, sleep, and hobbies."
+          },
+          {
+            "word": "mindful break",
+            "type": "n",
+            "phonetic": "/ˈmaɪndfl breɪk/",
+            "example": "Taking a five-minute mindful break refreshes your focus."
+          },
+          {
+            "word": "physical workout",
+            "type": "n",
+            "phonetic": "/ˈfɪzɪkl ˈwɜːrkaʊt/",
+            "example": "A daily physical workout releases endorphins and lowers stress."
           }
         ]
       }
