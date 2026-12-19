@@ -360,41 +360,36 @@
         ]
       }
     },
-           {
+        {
       "lessonNumber": 2,
       "title": "Topic 2: Smart Cities & Urban Future",
       "background": "bg_u2.png",
       "partImages": {
-        "2": ["u2_v1.png", "u2_v2.png"],
-        "3": ["u2_g1.png"],
-        "4": ["u2_c1.png"],
-        "5": ["u2_r1.png"],
-        "6": ["u2_w1.png"],
-        "7": ["u2_p1.png"]
+        "2": ["u2_urban_icons.png", "u2_pronunciation.png"],
+        "3": ["u2_double_comparative.png"],
+        "4": ["u2_ticket_kiosk.png"],
+        "5": ["u2_vertical_forest.png"],
+        "6": ["u2_sky_park.png"],
+        "7": ["u2_eco_district_map.png"]
       },
       "part1_getting_started": {
         "maxScore": 10,
-        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Maya, Khoa, Ben, and Linh aboard the elevated sky-metro on their way to the Urban Innovation Expo.",
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Maya, Khoa, and Linh aboard the elevated sky-metro on their way to the Urban Innovation Expo.",
         "dialogue": [
           {
             "speaker": "Maya",
             "english": "Look out the window! The elevated sky-metro glides smoothly right above the congested highway.",
-            "image": "u2_s1.png"
+            "image": "u2_sky_metro.png"
           },
           {
             "speaker": "Khoa",
             "english": "It is way more reliable than getting stuck in gridlock during rush hour. The cleaner the public transit is, the more commuters leave their cars at home.",
-            "image": "u2_s2.png"
-          },
-          {
-            "speaker": "Ben",
-            "english": "True, though living downtown can still feel overwhelming with all the construction sites and bright digital billboards.",
-            "image": "u2_s3.png"
+            "image": "u2_smart_commuter.png"
           },
           {
             "speaker": "Linh",
-            "english": "That is why urban planners are carrying out a green-roof project to cut down on noise pollution and urban heat.",
-            "image": "u2_s4.png"
+            "english": "That is why urban planners are carrying out a green-roof project to cut down on noise pollution and urban heat downtown.",
+            "image": "u2_green_rooftop.png"
           }
         ],
         "keyWords": ["sky-metro", "gridlock", "commuter", "carry out", "cut down on"],
@@ -404,7 +399,7 @@
             "answer": true
           },
           {
-            "question": "Ben finds living downtown completely quiet with zero construction sites.",
+            "question": "The elevated sky-metro gets stuck in highway traffic jams every morning.",
             "answer": false
           },
           {
@@ -721,7 +716,7 @@
           {
             "word": "rush hour",
             "type": "n",
-            "phonetic": "/ˈrʌʃ aʊər/",
+            "phonetic": "/ˈrʌʃ ˌaʊər/",
             "example": "Taking the sky-metro saves thirty minutes during morning rush hour."
           }
         ]
@@ -730,3 +725,5 @@
   ]
 }
 
+
+      
