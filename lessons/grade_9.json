@@ -1437,9 +1437,367 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Topic 5: Memorable Journeys & Personal Growth",
+      "background": "bg_u5.png",
+      "partImages": {
+        "2": ["u5_experience_icons.png", "u5_pronunciation.png"],
+        "3": ["u5_present_perfect.png"],
+        "4": ["u5_apology_dialogue.png"],
+        "5": ["u5_wilderness_expedition.png"],
+        "6": ["u5_adventure_podcast.png"],
+        "7": ["u5_experience_scrapbook.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Ben, Linh, and Khoa as they share their most unforgettable outdoor discoveries at the Coastal Eco-Camp.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "Have you ever paddled a kayak through a dense mangrove forest? I have just finished the morning eco-tour, and it was exhilarating!",
+            "image": "u5_mangrove_kayak.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Not yet, I am signed up for tomorrow's session! Last night, though, I stayed up stargazing with a telescope for the very first time—it felt truly unforgettable.",
+            "image": "u5_stargazing_camp.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "I have already taken dozens of photos for our marine biology journal. Stepping outside our comfort zone has taught us so much about teamwork.",
+            "image": "u5_coral_snorkeling.png"
+          }
+        ],
+        "keyWords": ["exhilarating", "stargazing", "unforgettable", "comfort zone", "teamwork"],
+        "trueFalseQuestions": [
+          {
+            "question": "Ben has just completed an exhilarating kayak tour through a mangrove forest.",
+            "answer": true
+          },
+          {
+            "question": "Linh has already finished her kayaking session two days ago.",
+            "answer": false
+          },
+          {
+            "question": "Khoa believes stepping outside their comfort zone has taught them valuable lessons about teamwork.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 experience adjectives, outdoor verbs, and practice the /j/ and /w/ semivowel sounds.",
+        "vocabGroups": [
+          "vivid adjectives: exhilarating (phấn khích), breathtaking (ngoạn mục), unforgettable (khó quên), eye-opening (mở mang tầm mắt)",
+          "challenging moments: disorienting (mất phương hướng), nerve-racking (căng thẳng hồi hộp), exhausting (kiệt sức), embarrassing (xấu hổ)",
+          "adventure actions: navigate trails, pitch a tent, embark on a journey, overcome obstacles",
+          "collocations: step out of your comfort zone, broaden one's horizons, gain self-confidence, build lifelong memories"
+        ],
+        "pronunciationRule": "Phân biệt hai bán nguyên âm /j/ và /w/ trong đề thi vào 10: Âm /j/ nâng phần giữa lưỡi lên gần vòm cứng như khi phát âm /iː/ rồi lướt nhanh sang nguyên âm sau (journey-start: year, youth, beyond, yesterday); Âm /w/ chu tròn hai môi chặt rồi mở nhanh ra ngoài (wilderness, wander, wildlife, rewarding).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right adjective: 'Volunteering at a wildlife rescue center was an ___ experience that changed how I view nature.'",
+            "options": ["eye-opening", "embarrassing", "repetitive"],
+            "answer": "eye-opening"
+          },
+          {
+            "question": "Choose the right adjective: 'Giving my first speech in front of 300 campers felt ___ at first, but I succeeded.'",
+            "options": ["nerve-racking", "tasteless", "ordinary"],
+            "answer": "nerve-racking"
+          },
+          {
+            "question": "Choose the right collocation: 'Joining international youth exchanges helps students ___ their cultural horizons.'",
+            "options": ["broaden", "narrow", "postpone"],
+            "answer": "broaden"
+          }
+        ],
+        "pronunciationWords": ["yesterday", "wilderness", "youth", "rewarding"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master the Present Perfect tense (Thì Hiện tại hoàn thành) for life experiences and distinguish it from the Past Simple.",
+        "grammarCards": [
+          "1. Cấu trúc Thì Hiện tại hoàn thành (Present Perfect): 'S + have/has + V3/ed'\n- Dùng để hỏi và kể về trải nghiệm trong đời không nêu rõ thời điểm (Have you ever explored a limestone cave? — Yes, I have visited one twice).\n- Dùng cho hành động bắt đầu trong quá khứ và kéo dài đến hiện tại với 'for + khoảng thời gian' hoặc 'since + mốc thời gian' (Maya has been a member of the Eco-Explorers Club since 2024).",
+          "2. Dấu hiệu nhận biết chuẩn đề thi vào 10:\n- 'ever / never': đứng giữa 'have/has' và 'V3/ed' (She has never ridden a mountain bike).\n- 'just / already': hành động vừa mới hoặc đã hoàn thành sớm hơn dự kiến (We have just pitched our tent).\n- 'yet': dùng cuối câu phủ định hoặc nghi vấn (Have you packed your compass yet?)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ you ever ___ overnight under the stars in a national park?",
+            "options": ["Have / camped", "Did / camp", "Are / camping"],
+            "answer": "Have / camped",
+            "hint": "Từ 'ever' trong câu hỏi về trải nghiệm cuộc đời đi với thì Hiện tại hoàn thành ('Have you ever camped')."
+          },
+          {
+            "question": "Linh ___ part in three coastal clean-up expeditions since she entered Grade 9.",
+            "options": ["has taken", "took", "takes"],
+            "answer": "has taken",
+            "hint": "Mệnh đề 'since she entered Grade 9' chỉ mốc thời gian kéo dài đến hiện tại nên dùng Hiện tại hoàn thành ('has taken')."
+          },
+          {
+            "question": "We haven't finished mapping the forest trail ___ because the rain started early.",
+            "options": ["yet", "already", "just"],
+            "answer": "yet",
+            "hint": "'Yet' đứng ở cuối câu phủ định trong thì Hiện tại hoàn thành để diễn tả việc chưa hoàn tất."
+          },
+          {
+            "question": "Khoa ___ his waterproof camera last summer, and he has used it on every trip since then.",
+            "options": ["bought", "has bought", "buys"],
+            "answer": "bought",
+            "hint": "Vế đầu có thời gian xác định trong quá khứ ('last summer') nên chia Quá khứ đơn ('bought')."
+          },
+          {
+            "question": "This is the most breathtaking sunrise that Maya ___ in her entire life.",
+            "options": ["has ever witnessed", "ever witnessed", "was witnessing"],
+            "answer": "has ever witnessed",
+            "hint": "Sau cấu trúc so sánh nhất 'This is the most... that S + have/has ever + V3/ed' ta dùng Hiện tại hoàn thành."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Have", "you", "ever", "embarked", "on", "a", "wilderness", "expedition"],
+            "correct": "Have you ever embarked on a wilderness expedition"
+          },
+          {
+            "words": ["Stepping", "outside", "our", "comfort", "zone", "has", "boosted", "our", "confidence"],
+            "correct": "Stepping outside our comfort zone has boosted our confidence"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice apologizing sincerely and responding gracefully during unexpected travel hiccups with Mr. Alex.",
+        "usefulExpressions": [
+          "I'm terribly sorry for misreading the trail map and delaying our group.",
+          "Please accept my apologies—I didn't mean to forget the extra flashlights.",
+          "That's quite alright! Mistakes happen on adventures, and we can easily fix this together."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Suppose you accidentally arrived 15 minutes late to your team's camping departure point. How would you apologize politely and explain?",
+            "expectedKeywords": ["sorry", "apologize", "apologies", "late", "forgive", "didn't mean", "won't happen"]
+          },
+          {
+            "teacherPrompt": "Tell me about one memorable trip, school project, or new skill you have experienced recently using the Present Perfect ('I have...')!",
+            "expectedKeywords": ["have", "visited", "learned", "tried", "joined", "experienced", "memorable", "fun"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Discover how unplugged outdoor expeditions help teenagers build resilience and real-world confidence.",
+        "readingPassage": "In an era dominated by smartphones and instant digital entertainment, many educators worry that teenagers rarely experience genuine physical challenges. To counter this trend, experiential learning camps invite students to spend four days hiking, navigating with paper maps, and cooking meals outdoors without mobile signals. At first, participants often describe the lack of Wi-Fi as disorienting and exhausting. However, by the second day, remarkable shifts occur: teenagers begin collaborating closely to pitch tents before dusk, solving unexpected weather hurdles, and sharing stories around the campfire. Camp mentors observe that once students overcome a steep mountain trail together, they return home with stronger self-reliance and lasting empathy for their peers.",
+        "readingQuiz": [
+          {
+            "question": "What makes the experiential learning camps mentioned in the text unique?",
+            "options": [
+              "Students hike, use paper maps, and cook outdoors for four days without mobile signals",
+              "Students compete in video game tournaments inside luxury cabins",
+              "Students spend four days studying textbooks in silence"
+            ],
+            "answer": "Students hike, use paper maps, and cook outdoors for four days without mobile signals"
+          },
+          {
+            "question": "How do teenagers usually feel at the very beginning of the unplugged camp?",
+            "options": [
+              "They find the lack of Wi-Fi disorienting and exhausting",
+              "They immediately feel bored because the trails are too short",
+              "They refuse to talk to anyone for four days"
+            ],
+            "answer": "They find the lack of Wi-Fi disorienting and exhausting"
+          },
+          {
+            "question": "In the passage, the word 'hurdles' is closest in meaning to ___.",
+            "options": [
+              "obstacles or difficulties",
+              "comfortable shortcuts",
+              "camping souvenirs"
+            ],
+            "answer": "obstacles or difficulties"
+          },
+          {
+            "question": "What qualities do students gain after completing the mountain trail together?",
+            "options": [
+              "Stronger self-reliance and lasting empathy for their peers",
+              "Faster typing speed on their smartphones",
+              "A fear of ever going outdoors again"
+            ],
+            "answer": "Stronger self-reliance and lasting empathy for their peers"
+          }
+        ],
+        "speakingPrompt": "Describe a challenging or unforgettable experience you have had and explain what personal lesson you learned from it."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's adventure podcast with Khoa and Maya, then write a 90–110 word paragraph about an unforgettable journey.",
+        "listeningScript": "Welcome to Young Explorers Podcast! Today, Mr. Alex interviews Khoa and Maya about the most rewarding experience they have had this school year. Khoa recalls joining a coastal mangrove reforestation project where he waded knee-deep in mud to plant fifty saplings, admitting it was exhausting yet deeply meaningful. Meanwhile, Maya shares her experience leading a bilingual cultural tour for visiting exchange students, explaining that overcoming her initial nervousness helped her gain genuine public-speaking confidence!",
+        "listeningQuiz": [
+          {
+            "question": "What environmental activity did Khoa take part in during his most rewarding experience?",
+            "options": [
+              "Planting fifty saplings in a coastal mangrove reforestation project",
+              "Building a concrete bridge across a river",
+              "Collecting seashells for an art contest"
+            ],
+            "answer": "Planting fifty saplings in a coastal mangrove reforestation project"
+          },
+          {
+            "question": "What skill did Maya gain after leading a bilingual tour for exchange students?",
+            "options": [
+              "Genuine public-speaking confidence",
+              "Advanced scuba-diving certification",
+              "Professional map-drawing skills"
+            ],
+            "answer": "Genuine public-speaking confidence"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words about a memorable trip, volunteer activity, or personal achievement you have experienced. Describe what happened, how you felt, and what you learned using at least two Present Perfect verbs.",
+          "requiredKeywords": ["have", "memorable", "experience", "learned"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your Life Milestones & Growth Scrapbook and complete the Topic 5 Entrance Quiz.",
+        "projectTitle": "Life Milestones & Growth Scrapbook",
+        "projectTask": "Create a visual scrapbook featuring three memorable experiences (an outdoor adventure, a community activity, and a proud skill milestone), explaining how each shaped your character.",
+        "finalQuiz": [
+          {
+            "question": "Maya ___ in three regional science fairs since she joined the STEM club.",
+            "options": ["has competed", "competed", "is competing"],
+            "answer": "has competed"
+          },
+          {
+            "question": "Watching the sunrise from the misty summit was truly a ___ moment that none of us will forget.",
+            "options": ["breathtaking", "disorienting", "helpless"],
+            "answer": "breathtaking"
+          },
+          {
+            "question": "Which word begins with the /w/ sound as in 'wilderness'?",
+            "options": ["wander", "yesterday", "youth"],
+            "answer": "wander"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, adjectives, and experience collocations from Topic 5! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "exhilarating",
+            "type": "adj",
+            "phonetic": "/ɪɡˈzɪləreɪtɪŋ/",
+            "example": "Kayaking across the clear bay at sunrise was an exhilarating adventure."
+          },
+          {
+            "word": "breathtaking",
+            "type": "adj",
+            "phonetic": "/ˈbreθteɪkɪŋ/",
+            "example": "The mountain ridge offered a breathtaking view of the valley below."
+          },
+          {
+            "word": "unforgettable",
+            "type": "adj",
+            "phonetic": "/ˌʌnfərˈɡetəbl/",
+            "example": "Stargazing with friends at the eco-camp created unforgettable memories."
+          },
+          {
+            "word": "eye-opening",
+            "type": "adj",
+            "phonetic": "/ˈaɪ oʊpnɪŋ/",
+            "example": "Visiting a marine conservation lab was an eye-opening learning experience."
+          },
+          {
+            "word": "nerve-racking",
+            "type": "adj",
+            "phonetic": "/ˈnɜːrv rækɪŋ/",
+            "example": "Crossing the high rope bridge felt nerve-racking until I reached the other side."
+          },
+          {
+            "word": "disorienting",
+            "type": "adj",
+            "phonetic": "/dɪsˈɔːrientɪŋ/",
+            "example": "Walking in thick mountain fog can be disorienting without a compass."
+          },
+          {
+            "word": "exhausting",
+            "type": "adj",
+            "phonetic": "/ɪɡˈzɔːstɪŋ/",
+            "example": "Planting mangrove saplings in deep mud was exhausting but rewarding."
+          },
+          {
+            "word": "embarrassing",
+            "type": "adj",
+            "phonetic": "/ɪmˈbærəsɪŋ/",
+            "example": "Forgetting my lines during rehearsal felt embarrassing, yet it taught me preparation."
+          },
+          {
+            "word": "rewarding",
+            "type": "adj",
+            "phonetic": "/rɪˈwɔːrdɪŋ/",
+            "example": "Helping younger students learn English is a deeply rewarding experience."
+          },
+          {
+            "word": "expedition",
+            "type": "n",
+            "phonetic": "/ˌekspəˈdɪʃn/",
+            "example": "Our biology class organized a weekend field expedition to the wetland reserve."
+          },
+          {
+            "word": "milestone",
+            "type": "n",
+            "phonetic": "/ˈmaɪlstoʊn/",
+            "example": "Completing a 10-kilometer charity hike was a major personal milestone."
+          },
+          {
+            "word": "self-reliance",
+            "type": "n",
+            "phonetic": "/ˌself rɪˈlaɪəns/",
+            "example": "Outdoor survival camps help teenagers develop practical self-reliance."
+          },
+          {
+            "word": "navigate",
+            "type": "v",
+            "phonetic": "/ˈnævɪɡeɪt/",
+            "example": "Ben learned how to navigate forest trails using only a topographic map."
+          },
+          {
+            "word": "embark on",
+            "type": "phr v",
+            "phonetic": "/ɪmˈbɑːrk ɑːn/",
+            "example": "Every summer, our youth club embarks on an environmental service trip."
+          },
+          {
+            "word": "comfort zone",
+            "type": "n",
+            "phonetic": "/ˈkʌmfərt zoʊn/",
+            "example": "Trying public speaking pushed Linh outside her comfort zone."
+          },
+          {
+            "word": "broaden horizons",
+            "type": "v phr",
+            "phonetic": "/ˈbrɔːdn həˈraɪznz/",
+            "example": "Reading world literature and traveling broaden teenagers' horizons."
+          },
+          {
+            "word": "pitch a tent",
+            "type": "v phr",
+            "phonetic": "/pɪtʃ ə tent/",
+            "example": "We worked together to pitch a tent before the evening breeze arrived."
+          },
+          {
+            "word": "overcome obstacles",
+            "type": "v phr",
+            "phonetic": "/ˌoʊvərˈkʌm ˈɑːbstəklz/",
+            "example": "Strong teamwork enabled our group to overcome unexpected weather obstacles."
+          }
+        ]
+      }
     }
   ]
 }
+
 
 
 
