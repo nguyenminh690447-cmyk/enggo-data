@@ -1298,6 +1298,330 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 5,
+      "title": "Topic 5: Living Traditions & Modern Etiquette",
+      "background": "bg_u5.png",
+      "partImages": {
+        "2": ["u5_etiquette_icons.png", "u5_pronunciation.png"],
+        "3": ["u5_articles_customs.png"],
+        "4": ["u5_family_dinner.png"],
+        "5": ["u5_tea_ceremony.png"],
+        "6": ["u5_customs_radio.png"],
+        "7": ["u5_etiquette_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Ben, Maya, Linh, and Khoa as they prepare for an international exchange dinner and share family table manners.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "Hey Linh, Maya and I are invited to Khoa's family reunion dinner this Sunday! Could you share a few local table etiquette tips?",
+            "image": "u5_invitation_chat.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Gladly! It's a cherished custom to greet elders warmly first and wait until grandparents pick up their chopsticks before starting the meal.",
+            "image": "u5_greeting_elders.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "And bringing a small basket of seasonal fruit or roasted lotus tea is always a thoughtful gesture of appreciation!",
+            "image": "u5_gift_basket.png"
+          }
+        ],
+        "keyWords": ["etiquette", "custom", "reunion", "gesture", "courtesy"],
+        "trueFalseQuestions": [
+          {
+            "question": "Ben and Maya are invited to Khoa's family reunion dinner this Sunday.",
+            "answer": true
+          },
+          {
+            "question": "Linh advises guests to start eating immediately before grandparents sit down.",
+            "answer": false
+          },
+          {
+            "question": "Bringing seasonal fruit or roasted lotus tea is considered a thoughtful gesture.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 customs & etiquette vocabulary, Word Families, and practice the /n/ and /ŋ/ nasal sounds.",
+        "vocabGroups": [
+          "social etiquette: polite bow, table manners, punctual arrival, mutual courtesy",
+          "family rituals: ancestor worship, longevity wish, family reunion, housewarming gift",
+          "cultural values: filial piety, hospitality spirit, community bonding, respectful greeting",
+          "word families: custom (n) -> customary (adj); respect (v/n) -> respectful (adj) -> respectfully (adv)"
+        ],
+        "pronunciationRule": "Âm mũi /n/ đặt đầu lưỡi chạm lợi trên và đẩy âm qua mũi (lantern, reunion, manner, tradition). Âm mũi /ŋ/ nâng cuống lưỡi chạm ngạc mềm, đầu lưỡi thả lỏng (offering, blessing, longevity, custom-making).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'In many Asian households, it is ___ to remove shoes before stepping onto wooden floors.'",
+            "options": ["customary", "custom", "customs"],
+            "answer": "customary"
+          },
+          {
+            "question": "Choose the right phrase: 'arriving on time with a small plant to celebrate a friend's new home'",
+            "options": ["housewarming gift", "longevity wish", "table manners"],
+            "answer": "housewarming gift"
+          },
+          {
+            "question": "Choose the right word form: 'Teenagers should speak ___ when asking elders about family history.'",
+            "options": ["respectfully", "respectful", "respect"],
+            "answer": "respectfully"
+          }
+        ],
+        "pronunciationWords": ["reunion", "manner", "offering", "blessing"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Zero Article (Ø) vs. Definite/Indefinite Articles ('a', 'an', 'the') with customs, meals, and traditions.",
+        "grammarCards": [
+          "1. Không dùng mạo từ (Zero Article Ø): Trước tên các bữa ăn nói chung (breakfast, lunch, dinner), các môn thể thao, ngôn ngữ, và danh từ số nhiều/không đếm được mang nghĩa khái quát (Table manners build trust; We eat dinner together at seven).",
+          "2. Dùng 'a / an' và 'the': Dùng 'a / an' trước danh từ đếm được số ít chỉ một phong tục cụ thể lần đầu nhắc tới (Giving red envelopes is a joyful custom); dùng 'the' khi danh từ đã xác định rõ ngữ cảnh (The reunion dinner on Sunday was unforgettable)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "In Khoa's family, everyone gathers around the table for ___ dinner at seven o'clock sharp.",
+            "options": ["Ø", "a", "an"],
+            "answer": "Ø",
+            "hint": "Không dùng mạo từ trước tên các bữa ăn nói chung (breakfast, lunch, dinner)."
+          },
+          {
+            "question": "Offering fresh tea with both hands is ___ important sign of courtesy in Vietnamese culture.",
+            "options": ["an", "a", "Ø"],
+            "answer": "an",
+            "hint": "'Important' bắt đầu bằng nguyên âm /ɪ/ và 'sign' là danh từ đếm được số ít nên dùng 'an'."
+          },
+          {
+            "question": "___ fruit basket that Maya brought to Sunday's family gathering was filled with sweet pomelos.",
+            "options": ["The", "A", "Ø"],
+            "answer": "The",
+            "hint": "Giỏ trái cây đã được xác định cụ thể ('that Maya brought...') nên dùng 'The'."
+          },
+          {
+            "question": "___ kindness and punctuality are valued across almost every culture around the world.",
+            "options": ["Ø", "A", "An"],
+            "answer": "Ø",
+            "hint": "Danh từ trừu tượng không đếm được ('kindness', 'punctuality') mang nghĩa khái quát không dùng mạo từ."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Sharing", "family", "meals", "strengthens", "generational", "bonds"],
+            "correct": "Sharing family meals strengthens generational bonds"
+          },
+          {
+            "words": ["A", "warm", "greeting", "shows", "sincere", "courtesy"],
+            "correct": "A warm greeting shows sincere courtesy"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice giving polite etiquette advice and sharing family traditions with Mr. Alex.",
+        "usefulExpressions": [
+          "It's a good idea to hold the teacup with both hands when serving elders.",
+          "In my family, we have the tradition of writing New Year wishes on red paper.",
+          "Respecting local etiquette helps visitors feel right at home anywhere!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What is one meaningful tradition or custom your family practices during holidays or weekends?",
+            "expectedKeywords": ["dinner", "visit", "elders", "gifts", "wishes", "food", "family", "together"]
+          },
+          {
+            "teacherPrompt": "What advice would you give a foreign friend who is invited to a Vietnamese family meal for the first time?",
+            "expectedKeywords": ["greet", "elders", "chopsticks", "wait", "smile", "thank", "polite", "hands"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the Sunday Lotus Tea Circle connects grandparents and teenagers in Riverview Neighborhood.",
+        "readingPassage": "In a fast-paced digital age, busy schedules sometimes leave little time for grandparents and teenagers to share stories. Two years ago, Linh's grandmother started the Sunday Lotus Tea Circle at their neighborhood community house. Every Sunday morning, families gather on woven bamboo mats to brew fragrant lotus tea and prepare traditional sesame rice cakes. Before pouring the first cup, young participants practice bowing politely and serving elders in order of age—a timeless custom symbolizing gratitude and harmony. After tea, seniors teach teenagers calligraphy and folk riddles, while students help elders send video messages to distant relatives. According to Linh, blending respectful etiquette with modern friendship keeps living traditions meaningful rather than outdated.",
+        "readingQuiz": [
+          {
+            "question": "What does bowing politely and serving elders in order of age symbolize at the Tea Circle?",
+            "options": [
+              "Gratitude and family harmony",
+              "Competition for the fastest tea drinker",
+              "Silence during the entire morning"
+            ],
+            "answer": "Gratitude and family harmony"
+          },
+          {
+            "question": "In the passage, the word 'timeless' is closest in meaning to ___.",
+            "options": [
+              "lasting and valuable across all generations",
+              "forgotten after a few days",
+              "rushed without checking a clock"
+            ],
+            "answer": "lasting and valuable across all generations"
+          },
+          {
+            "question": "How do teenagers help elders during the second half of the gathering?",
+            "options": [
+              "By helping them send video messages to distant relatives",
+              "By replacing lotus tea with canned energy drinks",
+              "By selling bamboo mats to passing tourists"
+            ],
+            "answer": "By helping them send video messages to distant relatives"
+          }
+        ],
+        "speakingPrompt": "Explain one family or community tradition you cherish and describe how it brings different generations closer together."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's reflection after visiting Khoa's family reunion dinner and write a 70–90 word etiquette guide.",
+        "listeningScript": "Welcome to Cultural Bridges Podcast! Today, Maya shares what she learned during her first Sunday reunion dinner at Khoa's home. When Maya and Ben arrived at six-thirty with a basket of ripe pomelos, Khoa's grandparents welcomed them at the doorway with warm smiles. Before dinner, Maya noticed everyone placing fresh incense and flowers on the family altar to honor ancestors. At the table, Khoa passed dishes using both hands and placed the choicest pieces of steamed fish onto his grandparents' bowls first. Maya realized that thoughtful table manners turn an ordinary meal into a heartfelt celebration of respect!",
+        "listeningQuiz": [
+          {
+            "question": "What gift did Maya and Ben bring when they arrived at Khoa's home?",
+            "options": [
+              "A basket of ripe pomelos",
+              "A box of imported chocolates",
+              "A set of plastic chopsticks"
+            ],
+            "answer": "A basket of ripe pomelos"
+          },
+          {
+            "question": "How did Khoa show respect to his grandparents at the dinner table?",
+            "options": [
+              "He passed dishes with both hands and served them the choicest pieces first",
+              "He ate quickly so he could play video games upstairs",
+              "He sat at a separate table near the front door"
+            ],
+            "answer": "He passed dishes with both hands and served them the choicest pieces first"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words introducing a special custom or polite table etiquette rule in your family or country to an international student.",
+          "requiredKeywords": ["custom", "respect", "family", "polite"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Cultural Etiquette & Customs Welcome Guide and pass the Topic 5 Mini-Test.",
+        "projectTitle": "Visitor's Guide to Local Customs & Etiquette",
+        "projectTask": "Create an illustrated two-page etiquette guide for exchange students explaining four polite greetings, table manners, and thoughtful gift-giving customs.",
+        "finalQuiz": [
+          {
+            "question": "In Vietnam, offering a cup of tea with both hands is ___ wonderful custom of respect.",
+            "options": ["a", "an", "Ø"],
+            "answer": "a"
+          },
+          {
+            "question": "Which word ends with the velar nasal /ŋ/ sound like in 'blessing'?",
+            "options": ["offering", "reunion", "manner"],
+            "answer": "offering"
+          },
+          {
+            "question": "In our home, ___ breakfast is usually quick on weekdays, but Sunday lunch lasts two hours.",
+            "options": ["Ø", "a", "an"],
+            "answer": "Ø"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 5! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "etiquette",
+            "type": "n",
+            "phonetic": "/ˈetɪket/",
+            "example": "Good table etiquette shows appreciation for the host and elders."
+          },
+          {
+            "word": "custom",
+            "type": "n",
+            "phonetic": "/ˈkʌstəm/",
+            "example": "Visiting grandparents on the first day of the year is a cherished custom."
+          },
+          {
+            "word": "reunion",
+            "type": "n",
+            "phonetic": "/ˌriːˈjuːniən/",
+            "example": "Relatives travel from many cities to attend the annual family reunion."
+          },
+          {
+            "word": "gesture",
+            "type": "n",
+            "phonetic": "/ˈdʒestʃər/",
+            "example": "Bringing fresh fruit when visiting a neighbor is a kind gesture."
+          },
+          {
+            "word": "courtesy",
+            "type": "n",
+            "phonetic": "/ˈkɜːrtəsi/",
+            "example": "Holding the door open for others is a simple act of everyday courtesy."
+          },
+          {
+            "word": "customary",
+            "type": "adj",
+            "phonetic": "/ˈkʌstəmeri/",
+            "example": "It is customary to greet elders warmly before sitting down to eat."
+          },
+          {
+            "word": "punctual",
+            "type": "adj",
+            "phonetic": "/ˈpʌŋktʃuəl/",
+            "example": "Being punctual for a dinner invitation demonstrates genuine respect."
+          },
+          {
+            "word": "longevity",
+            "type": "n",
+            "phonetic": "/lɔːnˈdʒevəti/",
+            "example": "Children wish their grandparents good health and longevity at New Year."
+          },
+          {
+            "word": "housewarming",
+            "type": "n",
+            "phonetic": "/ˈhaʊswɔːrmɪŋ/",
+            "example": "Linh brought a potted bamboo plant as a thoughtful housewarming gift."
+          },
+          {
+            "word": "gratitude",
+            "type": "n",
+            "phonetic": "/ˈɡrætɪtuːd/",
+            "example": "Bowing slightly while serving tea expresses sincere gratitude."
+          },
+          {
+            "word": "harmony",
+            "type": "n",
+            "phonetic": "/ˈhɑːrməni/",
+            "example": "Mutual respect helps multi-generational families live in harmony."
+          },
+          {
+            "word": "ancestor",
+            "type": "n",
+            "phonetic": "/ˈænsestər/",
+            "example": "Families light fragrant incense to remember and honor their ancestors."
+          },
+          {
+            "word": "timeless",
+            "type": "adj",
+            "phonetic": "/ˈtaɪmləs/",
+            "example": "Kindness and hospitality are timeless values across every generation."
+          },
+          {
+            "word": "heartfelt",
+            "type": "adj",
+            "phonetic": "/ˈhɑːrtfelt/",
+            "example": "Maya wrote a heartfelt thank-you card after Sunday's family dinner."
+          },
+          {
+            "word": "respectfully",
+            "type": "adv",
+            "phonetic": "/rɪˈspektfəli/",
+            "example": "Khoa passed the teapot respectfully using both hands."
+          }
+        ]
+      }
     }
   ]
 }
