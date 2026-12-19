@@ -3743,6 +3743,329 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Topic 13: Grand Level 8 Finale & Mini-Test",
+      "background": "bg_u13.png",
+      "partImages": {
+        "2": ["u13_master_vocab.png", "u13_pronunciation.png"],
+        "3": ["u13_grammar_arena.png"],
+        "4": ["u13_summit_panel.png"],
+        "5": ["u13_innovation_expo.png"],
+        "6": ["u13_graduation_radio.png"],
+        "7": ["u13_level8_diploma.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, Ben, and Mr. Alex at the Level 8 Global Youth Innovation Summit as they celebrate a year of breakthroughs.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Can you believe we have completed all twelve Level 8 themes—from digital mindfulness and highland heritage to robotics and exoplanets?",
+            "image": "u13_summit_opening.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "What an incredible year! Yesterday, Mr. Alex told us that our cross-disciplinary projects proved how well teenagers can solve real community problems.",
+            "image": "u13_project_gallery.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "And if we keep practicing curious thinking and empathetic teamwork, Ben and I know we will thrive in Level 9 next semester!",
+            "image": "u13_champions_toast.png"
+          }
+        ],
+        "keyWords": ["capstone", "cross-disciplinary", "breakthrough", "resilience", "synthesis"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh, Khoa, Maya, and Ben are celebrating at the Level 8 Global Youth Innovation Summit.",
+            "answer": true
+          },
+          {
+            "question": "Mr. Alex told the students that teenagers cannot solve real community problems.",
+            "answer": false
+          },
+          {
+            "question": "Maya believes curious thinking and empathetic teamwork will help the group thrive in Level 9.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's synthesize core Level 8 academic vocabulary, Word Families, and master stress & intonation patterns.",
+        "vocabGroups": [
+          "leisure & lifestyle: digital detox, intentional minimalism, warm hospitality, mutual courtesy",
+          "culture & society: indigenous craftsmanship, bronze gong ensemble, conscious consumer, storm preparedness",
+          "science & cosmos: biometric prototype, hydroponic tower, real-time telepresence, habitable exoplanet",
+          "word families: innovate (v) -> innovation (n) -> innovative (adj); sustain (v) -> sustainability (n) -> sustainable (adj)"
+        ],
+        "pronunciationRule": "Tổng ôn Ngữ âm, Trọng âm & Ngữ điệu Level 8: Trọng âm hậu tố '-al / -ous' (tropical, dangerous), hậu tố '-ese / -ee' (Vietnamese, attendee), cụm phụ âm đầu (/br/, /pr/, /bl/, /kl/, /sp/, /st/), và ngữ điệu lên giọng ở các mục liệt kê trước khi xuống giọng ở mục cuối cùng.",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Designing solar desalination units requires bold scientific ___ and teamwork.'",
+            "options": ["innovation", "innovate", "innovatively"],
+            "answer": "innovation"
+          },
+          {
+            "question": "Choose the right theme pair: 'hydroponic tower, biometric scanner, habitable exoplanet'",
+            "options": ["science & cosmos", "culture & society", "leisure & lifestyle"],
+            "answer": "science & cosmos"
+          },
+          {
+            "question": "Choose the right word form: 'Practicing zero-waste habits supports long-term environmental ___.'",
+            "options": ["sustainability", "sustain", "sustainably"],
+            "answer": "sustainability"
+          }
+        ],
+        "pronunciationWords": ["attendee", "tropical", "biometric", "habitable"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's conquer the Level 8 Grammar Arena: Gerunds, Comparative Adverbs, Conditionals, Past Continuous, and Reported Speech.",
+        "grammarCards": [
+          "1. Tổng hợp Động từ & Câu phức: Gerunds sau 'fancy / detest / prefer... to' (Topic 1); So sánh trạng từ 'more peacefully / better' (Topic 2); Liên từ 'Although / However / When / As soon as' (Topics 3 & 7); Quá khứ tiếp diễn với 'when / while' (Topic 9).",
+          "2. Tổng hợp Điều kiện & Câu tường thuật: Câu điều kiện loại 1 với 'If / Unless' (Topic 6); Lịch trình Hiện tại đơn (Topic 8); Câu tường thuật trần thuật & câu hỏi với lùi thì 'said / told / asked if / whether' (Topics 11 & 12)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Unless coastal towns ___ (protect) mangrove wetlands, storm waves will cause severe erosion.",
+            "options": ["protect", "will protect", "don't protect"],
+            "answer": "protect",
+            "hint": "Sau 'Unless' (= If ... not) trong câu điều kiện loại 1, chia động từ khẳng định ở Hiện tại đơn (Topic 6)."
+          },
+          {
+            "question": "While Khoa ___ (calibrate) the rooftop rain gauge, Linh was recording humidity data on her tablet.",
+            "options": ["was calibrating", "calibrated", "calibrates"],
+            "answer": "was calibrating",
+            "hint": "Hai hành động song song trong quá khứ nối bằng 'While' đều chia Quá khứ tiếp diễn (Topic 9)."
+          },
+          {
+            "question": "Dr. Lin asked Maya ___ astronauts could recycle water vapor inside closed-loop space greenhouses.",
+            "options": ["whether", "that", "which"],
+            "answer": "whether",
+            "hint": "Tường thuật câu hỏi Yes/No dùng 'asked + O + if / whether' (Topic 12)."
+          },
+          {
+            "question": "After practicing daily, Ben speaks English much ___ (fluently) and more confidently than last year.",
+            "options": ["more fluently", "fluentlier", "most fluently"],
+            "answer": "more fluently",
+            "hint": "'Fluently' là trạng từ dài có đuôi '-ly' nên dùng 'more + trạng từ + than' (Topic 2)."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Linh", "said", "that", "smart", "habits", "would", "improve", "student", "focus"],
+            "correct": "Linh said that smart habits would improve student focus"
+          },
+          {
+            "words": ["As", "soon", "as", "we", "arrive", "we", "will", "visit", "the", "observatory"],
+            "correct": "As soon as we arrive we will visit the observatory"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Reflect on your Level 8 milestones and articulate your vision for Level 9 with Mr. Alex.",
+        "usefulExpressions": [
+          "Looking back on Level 8, combining science with cultural respect inspired me most!",
+          "Our advisor asked us whether our green prototypes could scale to other schools.",
+          "Congratulations on completing Level 8—your critical thinking shines brightly!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello Level 8 Scholar! Which topic in Level 8 challenged and inspired you the most—digital balance, rural innovation, cultural heritage, eco-action, robotics, or space frontiers?",
+            "expectedKeywords": ["digital", "culture", "environment", "robotics", "space", "science", "village", "shopping"]
+          },
+          {
+            "teacherPrompt": "How has learning English at Level 8 helped you express deeper opinions and understand the wider world?",
+            "expectedKeywords": ["confident", "opinions", "articles", "science", "world", "read", "speak", "future"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the EngGo Youth Ambassadors united twelve themes into one Capstone Community Blueprint.",
+        "readingPassage": "At the close of eighth grade, Sunrise Academy hosted the annual Youth Horizons Capstone Forum, challenging student teams to connect local heritage with sustainable future technology. Linh, Khoa, Maya, and Ben designed an integrated exhibit called 'Harmony Valley 2040.' On one side of their display, hand-woven highland textiles and traditional lotus tea etiquette reminded visitors of timeless community values. On the other side, a working hydroponic tower, a solar weather sensor, and a recycled-plastic 3D printer demonstrated practical solutions for climate resilience. When visiting educators asked the team how they managed such an ambitious project without burnout, Maya explained that practicing weekly digital detoxes and sharing tasks fairly kept everyone energized. By linking cultural wisdom with scientific curiosity, the four friends showed that young learners can shape a thoughtful, sustainable tomorrow.",
+        "readingQuiz": [
+          {
+            "question": "What was the main goal of the 'Harmony Valley 2040' exhibit created by the four friends?",
+            "options": [
+              "To connect timeless cultural values with sustainable future technology",
+              "To replace all traditional tea customs with robotic vending machines",
+              "To prove that teenagers should never use computers or 3D printers"
+            ],
+            "answer": "To connect timeless cultural values with sustainable future technology"
+          },
+          {
+            "question": "In the passage, the word 'ambitious' is closest in meaning to ___.",
+            "options": [
+              "requiring strong effort, vision, and determination",
+              "tiny and finished in five minutes",
+              "careless and poorly organized"
+            ],
+            "answer": "requiring strong effort, vision, and determination"
+          },
+          {
+            "question": "How did the team prevent burnout while preparing their Capstone Forum exhibit?",
+            "options": [
+              "By practicing weekly digital detoxes and sharing tasks fairly",
+              "By skipping sleep for two weeks before the event",
+              "By asking parents to build every model for them"
+            ],
+            "answer": "By practicing weekly digital detoxes and sharing tasks fairly"
+          }
+        ],
+        "speakingPrompt": "Present a three-minute capstone summary connecting two Level 8 themes (for example, how science protects the environment or how technology preserves cultural heritage)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's Level 8 Capstone Address and write a 70–90 word reflective essay.",
+        "listeningScript": "Welcome students, families, and mentors to our Level 8 Capstone Celebration! Over the past twelve topics, you have grown from practicing mindful digital habits and honoring highland traditions to analyzing climate resilience, assistive robotics, and habitable exoplanets. Remember that true fluency is never just memorizing grammar rules—it is using clear, empathetic language to ask bold questions, verify truth, and collaborate across cultures. Carry that spirit of curiosity forward as you step into Level 9!",
+        "listeningQuiz": [
+          {
+            "question": "According to Mr. Alex, what is true fluency beyond memorizing grammar rules?",
+            "options": [
+              "Using clear, empathetic language to ask questions, verify truth, and collaborate",
+              "Speaking as fast as possible without listening to others",
+              "Reading only comic books without ever writing essays"
+            ],
+            "answer": "Using clear, empathetic language to ask questions, verify truth, and collaborate"
+          },
+          {
+            "question": "Which level are students stepping into after completing the Level 8 Capstone Celebration?",
+            "options": ["Level 9", "Level 6", "Level 7"],
+            "answer": "Level 9"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words reflecting on your greatest achievement in Level 8, mentioning at least two topics you enjoyed and one goal for Level 9.",
+          "requiredKeywords": ["Level 8", "learned", "future", "confident"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Level 8 Capstone Portfolio Diploma and pass the Final Level 8 Mini-Test.",
+        "projectTitle": "Level 8 Capstone Scholar Portfolio",
+        "projectTask": "Create an illustrated Level 8 capstone summary card showcasing your top three project takeaways, five advanced vocabulary words, and your personal pledge for sustainable, lifelong learning.",
+        "finalQuiz": [
+          {
+            "question": "If students ___ (verify) online sources carefully, they won't be misled by fake headlines.",
+            "options": ["verify", "will verify", "verified"],
+            "answer": "verify"
+          },
+          {
+            "question": "Linh asked Khoa whether the solar hydroponic tower ___ (use) ninety percent less water.",
+            "options": ["used", "uses", "will use"],
+            "answer": "used"
+          },
+          {
+            "question": "Maya prefers ___ hands-on prototypes ___ scrolling endlessly on social media.",
+            "options": ["building / to", "build / than", "to build / over"],
+            "answer": "building / to"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 capstone words from Topic 13! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "capstone",
+            "type": "n",
+            "phonetic": "/ˈkæpstoʊn/",
+            "example": "The Youth Horizons Forum was an inspiring capstone to eighth grade."
+          },
+          {
+            "word": "cross-disciplinary",
+            "type": "adj",
+            "phonetic": "/ˌkrɔːs ˈdɪsəpləneri/",
+            "example": "Cross-disciplinary projects combine science, art, and cultural studies."
+          },
+          {
+            "word": "synthesis",
+            "type": "n",
+            "phonetic": "/ˈsɪnθəsɪs/",
+            "example": "Their exhibit was a creative synthesis of heritage crafts and solar tech."
+          },
+          {
+            "word": "ambitious",
+            "type": "adj",
+            "phonetic": "/æmˈbɪʃəs/",
+            "example": "Building a working weather network was an ambitious student goal."
+          },
+          {
+            "word": "fluency",
+            "type": "n",
+            "phonetic": "/ˈfluːənsi/",
+            "example": "Weekly debates and podcasts noticeably improved Maya's English fluency."
+          },
+          {
+            "word": "sustainability",
+            "type": "n",
+            "phonetic": "/səˌsteɪnəˈbɪləti/",
+            "example": "Environmental sustainability guides every eco-club initiative at school."
+          },
+          {
+            "word": "collaborate",
+            "type": "v",
+            "phonetic": "/kəˈlæbəreɪt/",
+            "example": "Students collaborate across countries using real-time translation tools."
+          },
+          {
+            "word": "perspective",
+            "type": "n",
+            "phonetic": "/pərˈspektɪv/",
+            "example": "Learning about diverse cultures broadens every teenager's perspective."
+          },
+          {
+            "word": "innovative",
+            "type": "adj",
+            "phonetic": "/ˈɪnəveɪtɪv/",
+            "example": "Khoa and Ben proposed an innovative robotic arm for sorting recyclables."
+          },
+          {
+            "word": "initiative",
+            "type": "n",
+            "phonetic": "/ɪˈnɪʃətɪv/",
+            "example": "The zero-waste canteen initiative cut plastic trash by seventy percent."
+          },
+          {
+            "word": "critical thinking",
+            "type": "n",
+            "phonetic": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/",
+            "example": "Critical thinking helps readers evaluate evidence before sharing news."
+          },
+          {
+            "word": "empower",
+            "type": "v",
+            "phonetic": "/ɪmˈpaʊər/",
+            "example": "Practical science skills empower young people to protect their communities."
+          },
+          {
+            "word": "resilient",
+            "type": "adj",
+            "phonetic": "/rɪˈzɪliənt/",
+            "example": "Well-prepared neighborhoods remain resilient even during severe storms."
+          },
+          {
+            "word": "global citizen",
+            "type": "n",
+            "phonetic": "/ˌɡloʊbl ˈsɪtɪzn/",
+            "example": "A responsible global citizen respects both local traditions and our shared planet."
+          },
+          {
+            "word": "lifelong",
+            "type": "adj",
+            "phonetic": "/ˈlaɪflɔːŋ/",
+            "example": "Curiosity turns English study into a rewarding lifelong adventure."
+          }
+        ]
+      }
     }
+  ]
+}
+
   ]
 }
