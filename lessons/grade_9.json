@@ -2872,9 +2872,372 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Topic 9: Global Englishes & Connected Voices",
+      "background": "bg_u9.png",
+      "partImages": {
+        "2": ["u9_language_icons.png", "u9_word_stress.png"],
+        "3": ["u9_defining_clauses.png"],
+        "4": ["u9_compliment_dialogue.png"],
+        "5": ["u9_lingua_franca.png"],
+        "6": ["u9_polyglot_podcast.png"],
+        "7": ["u9_varieties_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Maya, Khoa, and Linh at the Youth Global Exchange Lab as they explore how English connects speakers across continents.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Our live video session with exchange students from Sydney, Toronto, and Singapore just wrapped up! Every region has a distinct accent that makes English sound so vibrant.",
+            "image": "u9_global_summit.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Definitely! A student who speaks English as an official second language often blends charming local expressions into everyday conversation.",
+            "image": "u9_accent_explorer.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "That is why bilingual proficiency is such a superpower—it acts as a global lingua franca that lets young innovators collaborate across borders.",
+            "image": "u9_bilingual_journal.png"
+          }
+        ],
+        "keyWords": ["accent", "official language", "bilingual", "proficiency", "lingua franca"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya noticed that students from Sydney, Toronto, and Singapore spoke with distinct regional accents.",
+            "answer": true
+          },
+          {
+            "question": "Khoa thinks local expressions make global varieties of English confusing and useless.",
+            "answer": false
+          },
+          {
+            "question": "Linh describes English as a global lingua franca that helps young innovators collaborate internationally.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 World Englishes vocabulary and practice word stress in words ending in '-ion' and '-ity'.",
+        "vocabGroups": [
+          "language status: native speaker (người bản ngữ), official language (ngôn ngữ chính thức), lingua franca (ngôn ngữ chung toàn cầu), concentric circles (các vòng tròn đồng tâm)",
+          "vocabulary & structure: regional dialect (phương ngữ vùng miền), borrowed loanword (từ mượn), mother tongue (tiếng mẹ đẻ), standard variety (biến thể chuẩn)",
+          "learning skills: bilingual fluency, clear pronunciation, cross-cultural communication, contextual guessing",
+          "collocations: pick up a language naturally, look up unfamiliar idioms, master communicative competence, bridge linguistic barriers"
+        ],
+        "pronunciationRule": "Quy tắc trọng âm chuẩn đề thi vào 10 với hậu tố '-ion' và '-ity': Trọng âm chính luôn rơi vào âm tiết ĐỨNG NGAY TRƯỚC hậu tố '-ion' hoặc '-ity' (ví dụ: communi'cation, pronuncia'tion, trans'lation, edu'cation; di'versity, com'munity, a'bility, flexi'bility).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right term: 'A shared bridge language used for communication between speakers of different native languages is called a ___.'",
+            "options": ["lingua franca", "mother tongue", "regional dialect"],
+            "answer": "lingua franca"
+          },
+          {
+            "question": "Choose the right phrasal verb: 'When you encounter an unfamiliar idiom while reading, try to guess its meaning before you ___ it in a dictionary.'",
+            "options": ["look up", "give up", "turn down"],
+            "answer": "look up"
+          },
+          {
+            "question": "Choose the right adjective: 'Students who grow up speaking two languages fluently from childhood are ___.'",
+            "options": ["bilingual", "monolingual", "unfamiliar"],
+            "answer": "bilingual"
+          }
+        ],
+        "pronunciationWords": ["communication", "diversity", "translation", "community"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Defining Relative Clauses (Mệnh đề quan hệ xác định) and know when relative pronouns can be omitted.",
+        "grammarCards": [
+          "1. Mệnh đề quan hệ xác định (Defining Relative Clauses):\n- Cung cấp thông tin BẮT BUỘC để xác định danh từ đứng trước là ai hoặc cái gì; KHÔNG dùng dấu phẩy ngăn cách.\n- Dùng 'who / that' cho người làm chủ ngữ; 'whom / who / that' cho người làm tân ngữ; 'which / that' cho vật.\n- Ví dụ: Languages that adapt to modern technology continue to grow worldwide.",
+          "2. Quy tắc LƯỢC BỎ đại từ quan hệ (Omitting Relative Pronouns) chuẩn đề thi vào 10:\n- Ta CÓ THỂ lược bỏ 'who, whom, which, that' khi chúng đóng vai trò TÂN NGỮ (tức là ngay sau đại từ quan hệ có một Chủ ngữ + Động từ khác).\n- Ví dụ: The podcast (which/that) Khoa recommended helped me understand Australian slang.\n- Lưu ý: KHÔNG ĐƯỢC lược bỏ đại từ quan hệ khi nó làm CHỦ NGỮ (đứng ngay trước động từ) hoặc với 'whose'."
+        ],
+        "verbQuiz": [
+          {
+            "question": "A dictionary ___ provides audio examples in multiple global accents is super helpful for learners.",
+            "options": ["which", "who", "whose"],
+            "answer": "which",
+            "hint": "Danh từ 'A dictionary' chỉ vật và đại từ làm chủ ngữ cho động từ 'provides', nên dùng 'which' (hoặc 'that')."
+          },
+          {
+            "question": "Students ___ practice speaking English with international peers every week build natural fluency.",
+            "options": ["who", "which", "whom"],
+            "answer": "who",
+            "hint": "Danh từ 'Students' chỉ người và cần đại từ làm chủ ngữ cho động từ 'practice', nên dùng 'who'."
+          },
+          {
+            "question": "In which sentence can the relative pronoun 'which' be safely OMITTED?",
+            "options": [
+              "The travel vlog which Ben filmed in Singapore got ten thousand views.",
+              "The app which translates spoken idioms works offline.",
+              "English is a language which connects millions of researchers."
+            ],
+            "answer": "The travel vlog which Ben filmed in Singapore got ten thousand views.",
+            "hint": "Sau 'which' có chủ ngữ 'Ben' + động từ 'filmed', nghĩa là 'which' làm tân ngữ nên có thể lược bỏ."
+          },
+          {
+            "question": "Many English words ___ we use daily, such as 'safari' and 'tsunami', were borrowed from other languages.",
+            "options": ["that", "who", "whose"],
+            "answer": "that",
+            "hint": "Danh từ 'Many English words' chỉ vật nên dùng 'that' hoặc 'which'."
+          },
+          {
+            "question": "We interviewed a linguist ___ research focuses on how teenagers invent digital English slang.",
+            "options": ["whose", "who", "which"],
+            "answer": "whose",
+            "hint": "Danh từ 'research' thuộc sở hữu của 'a linguist', nên dùng đại từ sở hữu 'whose'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["English", "is", "a", "global", "language", "which", "connects", "learners", "across", "continents"],
+            "correct": "English is a global language which connects learners across continents"
+          },
+          {
+            "words": ["Students", "who", "read", "bilingual", "articles", "pick", "up", "new", "vocabulary", "faster"],
+            "correct": "Students who read bilingual articles pick up new vocabulary faster"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice giving sincere compliments on language skills and responding modestly with Mr. Alex.",
+        "usefulExpressions": [
+          "Your English pronunciation is remarkably clear and natural—you sounded just like a conference host!",
+          "I really admire how effortlessly you explained those idioms during our group debate.",
+          "Thank you so much! Practicing with podcasts every morning has really helped me improve."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Suppose your classmate just delivered an impressive English presentation without looking at any notes. Give them a warm, specific compliment!",
+            "expectedKeywords": ["impressive", "great", "amazing", "confident", "clear", "pronunciation", "fluent", "well done", "proud"]
+          },
+          {
+            "teacherPrompt": "What is one daily habit that helps you pick up new English words or improve your listening skills? Answer using 'which' or 'that'!",
+            "expectedKeywords": ["which", "that", "watch", "listen", "read", "songs", "podcasts", "movies", "practice", "words"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Discover how English evolved into diverse global varieties and why mutual intelligibility matters more than sounding identical.",
+        "readingPassage": "Today, fewer than one in four English speakers worldwide uses the language as a mother tongue; the vast majority are multilingual communicators across Asia, Europe, Africa, and Latin America. Linguists often describe this landscape using three concentric circles: countries where English is the primary native language, nations where it serves as an official second language in education and law, and expanding regions where learners study it for international trade, science, and digital media. As a result, distinct varieties such as Singaporean English, Indian English, and Nigerian English have flourished, each enriching the global vocabulary with unique expressions. Language educators now emphasize that successful global communication does not require erasing one's cultural accent; rather, it depends on clear articulation, active listening, and respect for linguistic diversity.",
+        "readingQuiz": [
+          {
+            "question": "According to the passage, who makes up the vast majority of English speakers worldwide today?",
+            "options": [
+              "Multilingual communicators outside traditional native-speaking countries",
+              "People who speak English as their only mother tongue",
+              "Professional translators working at international airports"
+            ],
+            "answer": "Multilingual communicators outside traditional native-speaking countries"
+          },
+          {
+            "question": "Why do learners in the 'expanding' circle study English according to the text?",
+            "options": [
+              "For international trade, science, and digital media",
+              "To replace their local languages completely at home",
+              "Because printed books only exist in English"
+            ],
+            "answer": "For international trade, science, and digital media"
+          },
+          {
+            "question": "In the passage, the word 'articulation' is closest in meaning to ___.",
+            "options": [
+              "clear pronunciation and expression",
+              "silent reading speed",
+              "handwriting neatness"
+            ],
+            "answer": "clear pronunciation and expression"
+          },
+          {
+            "question": "What do language educators emphasize for successful global communication?",
+            "options": [
+              "Clear articulation, active listening, and respect for linguistic diversity",
+              "Copying a single accent and avoiding all regional idioms",
+              "Memorizing dictionaries without speaking to anyone"
+            ],
+            "answer": "Clear articulation, active listening, and respect for linguistic diversity"
+          }
+        ],
+        "speakingPrompt": "Explain why learning English as a global bridge language is valuable for Vietnamese students and share two effective ways to practice outside class."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's language podcast with Linh and Ben, then write a 90–110 word paragraph about effective English learning habits.",
+        "listeningScript": "Welcome to Global Voices Podcast! Today, Mr. Alex asks Linh and Ben how they boost their English communication skills outside the classroom. Linh shares that she follows science and travel channels hosted by speakers from different countries, which trains her ear to understand diverse accents naturally. Ben adds that he keeps a small pocket notebook where he writes new phrases in full context sentences rather than memorizing isolated word lists, noting that using new vocabulary in weekly peer chats makes it stick permanently!",
+        "listeningQuiz": [
+          {
+            "question": "How does Linh train her ear to understand diverse English accents?",
+            "options": [
+              "By following science and travel channels hosted by speakers from different countries",
+              "By reading grammar textbooks silently for three hours daily",
+              "By translating every movie subtitle word for word"
+            ],
+            "answer": "By following science and travel channels hosted by speakers from different countries"
+          },
+          {
+            "question": "How does Ben record new English phrases in his pocket notebook?",
+            "options": [
+              "In full context sentences rather than isolated word lists",
+              "By drawing pictures without writing any English words",
+              "By copying alphabetical pages from a dictionary"
+            ],
+            "answer": "In full context sentences rather than isolated word lists"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words sharing the most effective ways for Grade 9 students to improve their English communication skills and confidence. Include at least two defining relative clauses ('who', 'which', or 'that').",
+          "requiredKeywords": ["English", "which", "who", "practice"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your 'Varieties of Global English & Loanwords' Poster and complete the Topic 9 Entrance Quiz.",
+        "projectTitle": "Varieties of Global English & Loanwords Map",
+        "projectTask": "Research two regional varieties of English (such as British vs. Australian or Singaporean English) and five everyday English loanwords borrowed from other cultures, then present them with clear example sentences.",
+        "finalQuiz": [
+          {
+            "question": "Learners ___ immerse themselves in English podcasts and articles every day develop stronger intuition.",
+            "options": ["who", "which", "whose"],
+            "answer": "who"
+          },
+          {
+            "question": "English serves as an international ___ that enables scientists from dozens of nations to publish joint discoveries.",
+            "options": ["lingua franca", "mother tongue", "loanword"],
+            "answer": "lingua franca"
+          },
+          {
+            "question": "Which word has its primary stress on the syllable right before '-ity'?",
+            "options": ["diversity", "bilingual", "official"],
+            "answer": "diversity"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, linguistic terms, and learning collocations from Topic 9! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "bilingual",
+            "type": "adj",
+            "phonetic": "/ˌbaɪˈlɪŋɡwəl/",
+            "example": "Bilingual graduates often enjoy wider career opportunities in global companies."
+          },
+          {
+            "word": "proficiency",
+            "type": "n",
+            "phonetic": "/prəˈfɪʃnsi/",
+            "example": "Consistent speaking practice steadily builds English proficiency."
+          },
+          {
+            "word": "lingua franca",
+            "type": "n",
+            "phonetic": "/ˌlɪŋɡwə ˈfræŋkə/",
+            "example": "English functions as a practical lingua franca in aviation and science."
+          },
+          {
+            "word": "accent",
+            "type": "n",
+            "phonetic": "/ˈæksent/",
+            "example": "Every English-speaking region has a distinct and recognizable accent."
+          },
+          {
+            "word": "dialect",
+            "type": "n",
+            "phonetic": "/ˈdaɪəlekt/",
+            "example": "A regional dialect often includes unique local vocabulary and rhythm."
+          },
+          {
+            "word": "official language",
+            "type": "n",
+            "phonetic": "/əˈfɪʃl ˈlæŋɡwɪdʒ/",
+            "example": "English is an official language in Singapore, India, and Canada."
+          },
+          {
+            "word": "mother tongue",
+            "type": "n",
+            "phonetic": "/ˌmʌðər ˈtʌŋ/",
+            "example": "Respecting your mother tongue goes hand in hand with learning global languages."
+          },
+          {
+            "word": "loanword",
+            "type": "n",
+            "phonetic": "/ˈloʊnwɜːrd/",
+            "example": "Words like 'origami' and 'ballet' entered English as popular loanwords."
+          },
+          {
+            "word": "concentric",
+            "type": "adj",
+            "phonetic": "/kənˈsentrɪk/",
+            "example": "Linguists model World Englishes using three concentric circles."
+          },
+          {
+            "word": "diversity",
+            "type": "n",
+            "phonetic": "/daɪˈvɜːrsəti/",
+            "example": "Cultural and linguistic diversity enriches international youth forums."
+          },
+          {
+            "word": "fluency",
+            "type": "n",
+            "phonetic": "/ˈfluːənsi/",
+            "example": "Joining weekly debate clubs helps teenagers achieve natural fluency."
+          },
+          {
+            "word": "articulation",
+            "type": "n",
+            "phonetic": "/ɑːrˌtɪkjuˈleɪʃn/",
+            "example": "Clear articulation ensures listeners from any country understand your ideas."
+          },
+          {
+            "word": "multilingual",
+            "type": "adj",
+            "phonetic": "/ˌmʌltiˈlɪŋɡwəl/",
+            "example": "Most modern global cities are vibrant multilingual communities."
+          },
+          {
+            "word": "variety",
+            "type": "n",
+            "phonetic": "/vəˈraɪəti/",
+            "example": "British English and Australian English are two well-known varieties."
+          },
+          {
+            "word": "idiom",
+            "type": "n",
+            "phonetic": "/ˈɪdiəm/",
+            "example": "Learning common idioms makes your spoken English sound more expressive."
+          },
+          {
+            "word": "pick up",
+            "type": "phr v",
+            "phonetic": "/pɪk ʌp/",
+            "example": "Young travelers quickly pick up useful phrases by chatting with locals."
+          },
+          {
+            "word": "look up",
+            "type": "phr v",
+            "phonetic": "/lʊk ʌp/",
+            "example": "Use an online learner's dictionary to look up word stress and examples."
+          },
+          {
+            "word": "communicative competence",
+            "type": "n",
+            "phonetic": "/kəˈmjuːnɪkətɪv ˈkɑːmpɪtəns/",
+            "example": "Communicative competence means expressing ideas clearly and politely in real situations."
+          }
+        ]
+      }
     }
   ]
 }
+
+
 
 
 
