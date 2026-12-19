@@ -3233,9 +3233,372 @@
           }
         ]
       }
+    },
+       {
+      "lessonNumber": 10,
+      "title": "Topic 10: Planet Earth & Global Ecosystems",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": ["u10_ecology_icons.png", "u10_pronunciation.png"],
+        "3": ["u10_non_defining.png"],
+        "4": ["u10_persuasion_dialogue.png"],
+        "5": ["u10_pollinator_crisis.png"],
+        "6": ["u10_planet_podcast.png"],
+        "7": ["u10_habitat_blueprint.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Khoa, Linh, and Ben at the Botanical Biosphere Dome as they explore how Earth's delicate ecosystems stay in balance.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Look at this climate simulation of the Amazon Basin, which produces nearly twenty percent of Earth's oxygen through its dense rainforest canopy!",
+            "image": "u10_biosphere_dome.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Every species plays an irreplaceable role in the food web. If key pollinators like wild bees decline, hundreds of flowering plants and crops struggle to reproduce.",
+            "image": "u10_food_web_chart.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "That is why restoring coastal wetlands and planting native trees is vital—healthy habitats absorb carbon emissions and protect wildlife from extreme weather.",
+            "image": "u10_wetland_restoration.png"
+          }
+        ],
+        "keyWords": ["canopy", "food web", "pollinator", "wetland", "habitat"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa notes that the Amazon rainforest canopy generates nearly twenty percent of Earth's oxygen.",
+            "answer": true
+          },
+          {
+            "question": "Linh believes flowering plants and crops can easily reproduce without any pollinators.",
+            "answer": false
+          },
+          {
+            "question": "Ben explains that restoring wetlands and planting native trees helps absorb carbon emissions.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 Earth & Ecology vocabulary and practice stress in three-syllable words and rhythm in sentences.",
+        "vocabGroups": [
+          "biomes & habitats: tropical rainforest (rừng mưa nhiệt đới), coastal wetland (vùng đất ngập nước ven biển), coral reef (rạn san hô), temperate grassland (đồng cỏ ôn đới)",
+          "ecological roles: apex predator (động vật săn mồi đầu bảng), vital pollinator (loài thụ phấn thiết yếu), primary producer (sinh vật sản xuất), endangered flora and fauna (hệ thực vật và động vật nguy cấp)",
+          "environmental threats: habitat fragmentation (chia cắt môi trường sống), deforestation (nạn phá rừng), soil erosion (xói mòn đất), ocean acidification (axit hóa đại dương)",
+          "collocations: maintain ecological balance, curb greenhouse emissions, rehabilitate damaged ecosystems, champion green initiatives"
+        ],
+        "pronunciationRule": "Trọng âm từ 3 âm tiết & nhịp điệu câu chuẩn đề thi vào 10: Các từ 3 âm tiết chủ đề sinh thái thường nhấn âm 1 ('habitat, 'canopy, 'predator, 'fertilize) hoặc âm 2 với hậu tố '-ic / -al' (a'quatic, e'cology, e'rosion, pol'lutant). Trong câu nói tự nhiên, nhấn mạnh vào từ mang nội dung chính (danh từ, động từ chính, tính từ) và đọc lướt các từ chức năng (mạo từ, giới từ, trợ động từ).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right term: 'Building highways straight through a forest causes ___, isolating wildlife populations.'",
+            "options": ["habitat fragmentation", "ocean acidification", "solar radiation"],
+            "answer": "habitat fragmentation"
+          },
+          {
+            "question": "Choose the right noun: 'Honeybees, butterflies, and hummingbirds are essential ___ that help fruit trees bear crops.'",
+            "options": ["pollinators", "predators", "decomposers"],
+            "answer": "pollinators"
+          },
+          {
+            "question": "Choose the right collocation: 'Protecting top predators and plant life together helps ___ in national parks.'",
+            "options": ["maintain ecological balance", "accelerate soil erosion", "increase carbon emissions"],
+            "answer": "maintain ecological balance"
+          }
+        ],
+        "pronunciationWords": ["habitat", "canopy", "aquatic", "erosion"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Non-defining Relative Clauses (Mệnh đề quan hệ không xác định) and comma rules for Grade 9 entrance exams.",
+        "grammarCards": [
+          "1. Mệnh đề quan hệ không xác định (Non-defining Relative Clauses):\n- Dùng để bổ sung thông tin THÊM cho một danh từ ĐÃ XÁC ĐỊNH RÕ (tên riêng như 'Cuc Phuong National Park', danh từ có 'this / that / these / those' hoặc tính từ sở hữu 'my / our / Earth's').\n- BẮT BUỘC có dấu phẩy ',' ngăn cách mệnh đề phụ với mệnh đề chính (nếu bỏ mệnh đề này đi, câu chính vẫn đầy đủ nghĩa).\n- Ví dụ: Mangrove forests, which grow along tropical coastlines, shield villages from storm surges.",
+          "2. Hai quy tắc 'VÀNG' tránh bẫy đề thi vào 10:\n- TUYỆT ĐỐI KHÔNG dùng 'that' sau dấu phẩy trong mệnh đề quan hệ không xác định (Sai: ..., that is... -> Đúng: ..., which is...).\n- KHÔNG ĐƯỢC lược bỏ đại từ quan hệ ('who, whom, which') trong mệnh đề không xác định, kể cả khi nó đóng vai trò tân ngữ."
+        ],
+        "verbQuiz": [
+          {
+            "question": "The Great Barrier Reef, ___ stretches over 2,300 kilometers off Australia, supports thousands of marine species.",
+            "options": ["which", "that", "whose"],
+            "answer": "which",
+            "hint": "Sau dấu phẩy của mệnh đề quan hệ không xác định chỉ vật ta dùng 'which', tuyệt đối không dùng 'that'."
+          },
+          {
+            "question": "Dr. Elena Vance, ___ led our wetland conservation workshop, has studied migratory birds for twenty years.",
+            "options": ["who", "that", "whom"],
+            "answer": "who",
+            "hint": "'Dr. Elena Vance' là tên riêng chỉ người và làm chủ ngữ sau dấu phẩy, nên dùng 'who'."
+          },
+          {
+            "question": "Sea otters, ___ thick fur keeps them warm in icy waters, help protect kelp forests from overgrazing.",
+            "options": ["whose", "which", "who"],
+            "answer": "whose",
+            "hint": "'Whose thick fur' diễn tả quan hệ sở hữu ('bộ lông dày của loài rái cá biển')."
+          },
+          {
+            "question": "Which sentence is grammatically CORRECT?",
+            "options": [
+              "Mount Kilimanjaro, which rises above the Tanzanian plains, is famous for its unique climate zones.",
+              "Mount Kilimanjaro, that rises above the Tanzanian plains, is famous for its unique climate zones.",
+              "Mount Kilimanjaro which rises above the Tanzanian plains is famous for its unique climate zones."
+            ],
+            "answer": "Mount Kilimanjaro, which rises above the Tanzanian plains, is famous for its unique climate zones.",
+            "hint": "'Mount Kilimanjaro' là tên riêng đã xác định nên cần hai dấu phẩy bao quanh mệnh đề quan hệ và dùng 'which'."
+          },
+          {
+            "question": "Our school's rooftop botanical garden, ___ students water every afternoon, attracts dozens of monarch butterflies.",
+            "options": ["which", "that", "where"],
+            "answer": "which",
+            "hint": "Động từ 'water' cần một tân ngữ trực tiếp ('water the garden'), và có dấu phẩy nên dùng 'which'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Wetlands", "which", "filter", "freshwater", "naturally", "support", "diverse", "bird", "populations"],
+            "correct": "Wetlands which filter freshwater naturally support diverse bird populations"
+          },
+          {
+            "words": ["Mr. Alex", "who", "teaches", "environmental", "science", "organized", "our", "forest", "cleanup"],
+            "correct": "Mr. Alex who teaches environmental science organized our forest cleanup"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice persuading classmates to adopt eco-friendly habits and responding constructively with Mr. Alex.",
+        "usefulExpressions": [
+          "Why don't we plant native wildflowers along the school fence to attract pollinators?",
+          "Have you considered switching to a refillable stainless-steel bottle? It cuts down plastic waste dramatically!",
+          "That is a convincing point—count me in for this Saturday's green campaign!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Suppose your friend still buys single-use plastic water bottles every day at school. Persuade them kindly to switch to a reusable bottle!",
+            "expectedKeywords": ["reusable", "plastic", "ocean", "environment", "money", "save", "consider", "why don't", "planet"]
+          },
+          {
+            "teacherPrompt": "Write one sentence about Earth, a river, or a national park using a Non-defining Relative Clause with commas (', which ...,')!",
+            "expectedKeywords": ["which", "earth", "park", "river", "forest", "ocean", "mountain", "protect", "home"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Discover why tiny pollinators like bees and butterflies hold the key to global food security and ecosystem health.",
+        "readingPassage": "Although elephants and whales often capture public imagination, some of Planet Earth's most indispensable environmental guardians are smaller than a paperclip. Wild bees, butterflies, beetles, and hummingbirds act as pollinators, transferring pollen from flower to flower so plants can produce seeds and fruits. Nearly seventy-five percent of the world's leading food crops—including apples, almonds, tomatoes, and cacao—depend on animal pollination. Unfortunately, intensive pesticide use, monoculture farming, and urban sprawl have triggered sharp declines in insect populations. Ecologists warn that losing pollinators would trigger a domino effect across terrestrial food webs, threatening both wildlife and human nutrition. Encouragingly, cities and schools are fighting back by replacing sterile concrete corners with native wildflower corridors, which provide safe nectar stations and nesting habitats throughout the year.",
+        "readingQuiz": [
+          {
+            "question": "Approximately what percentage of the world's leading food crops relies on animal pollination?",
+            "options": [
+              "Nearly seventy-five percent",
+              "Less than ten percent",
+              "Exactly one hundred percent"
+            ],
+            "answer": "Nearly seventy-five percent"
+          },
+          {
+            "question": "Which factors have caused sharp declines in insect pollinator populations?",
+            "options": [
+              "Intensive pesticide use, monoculture farming, and urban sprawl",
+              "Planting too many native wildflower corridors in cities",
+              "Seasonal rainfall in tropical rainforests"
+            ],
+            "answer": "Intensive pesticide use, monoculture farming, and urban sprawl"
+          },
+          {
+            "question": "In the passage, the word 'indispensable' is closest in meaning to ___.",
+            "options": [
+              "absolutely essential and irreplaceable",
+              "harmful and unnecessary",
+              "invisible and rare"
+            ],
+            "answer": "absolutely essential and irreplaceable"
+          },
+          {
+            "question": "How are cities and schools helping pollinators recover?",
+            "options": [
+              "By replacing concrete corners with native wildflower corridors that offer nectar and shelter",
+              "By spraying chemical fertilizers across school sports fields",
+              "By importing exotic palm trees from deserts"
+            ],
+            "answer": "By replacing concrete corners with native wildflower corridors that offer nectar and shelter"
+          }
+        ],
+        "speakingPrompt": "Explain why protecting small creatures like bees and earthworms is just as important as saving large endangered mammals."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's Earth science podcast with Khoa and Maya, then write a 90–110 word paragraph on protecting local ecosystems.",
+        "listeningScript": "Welcome to Planet Guardians Podcast! Today, Mr. Alex interviews Khoa and Maya about their school's 'Rewild the Campus' initiative. Khoa explains that his biology team mapped every tree and bird species on school grounds, discovering that concrete walls had blocked natural rainwater drainage. Maya adds that her group designed a small rain garden filled with native ferns and flowering shrubs, which now filters stormwater runoff while attracting colorful sunbirds and dragonflies right outside their classroom window!",
+        "listeningQuiz": [
+          {
+            "question": "What problem did Khoa's biology team discover when mapping the school grounds?",
+            "options": [
+              "Concrete walls had blocked natural rainwater drainage",
+              "Too many wild birds were nesting inside the library",
+              "The school roof was covered in thick snow"
+            ],
+            "answer": "Concrete walls had blocked natural rainwater drainage"
+          },
+          {
+            "question": "What ecological benefit does Maya's rain garden provide?",
+            "options": [
+              "It filters stormwater runoff and attracts sunbirds and dragonflies",
+              "It generates electricity for all classroom computers",
+              "It grows tropical bananas for the school cafeteria"
+            ],
+            "answer": "It filters stormwater runoff and attracts sunbirds and dragonflies"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words about one major threat facing Earth's ecosystems today (such as deforestation, plastic pollution, or habitat loss) and propose two realistic actions students can take to help. Include at least one Non-defining Relative Clause with commas.",
+          "requiredKeywords": ["ecosystem", "which", "protect", "planet"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your 'Schoolyard Wildlife Corridor & Pollinator Sanctuary' Blueprint and complete the Topic 10 Entrance Quiz.",
+        "projectTitle": "Schoolyard Wildlife Corridor & Pollinator Sanctuary",
+        "projectTask": "Design a mini-ecosystem plan for your school or neighborhood featuring native nectar plants, a rainwater collection basin, and bird nesting boxes, explaining how each element supports local biodiversity.",
+        "finalQuiz": [
+          {
+            "question": "Mangrove forests, ___ thrive in salty coastal waters, protect shorelines from severe tropical storms.",
+            "options": ["which", "that", "who"],
+            "answer": "which"
+          },
+          {
+            "question": "Illegal logging and road construction cause ___, dividing large forests into isolated patches.",
+            "options": ["habitat fragmentation", "ocean current", "solar eclipse"],
+            "answer": "habitat fragmentation"
+          },
+          {
+            "question": "Which three-syllable word has its primary stress on the FIRST syllable?",
+            "options": ["canopy", "aquatic", "erosion"],
+            "answer": "canopy"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, ecological terms, and Earth collocations from Topic 10! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "biosphere",
+            "type": "n",
+            "phonetic": "/ˈbaɪoʊsfɪr/",
+            "example": "Every living organism on Earth interacts within our shared biosphere."
+          },
+          {
+            "word": "canopy",
+            "type": "n",
+            "phonetic": "/ˈkænəpi/",
+            "example": "The dense rainforest canopy shelters thousands of birds and tree frogs."
+          },
+          {
+            "word": "pollinator",
+            "type": "n",
+            "phonetic": "/ˈpɑːləneɪtər/",
+            "example": "Wild bees are vital pollinators for both orchards and meadow wildflowers."
+          },
+          {
+            "word": "food web",
+            "type": "n",
+            "phonetic": "/ˈfuːd web/",
+            "example": "Removing one key species can disrupt an entire marine food web."
+          },
+          {
+            "word": "wetland",
+            "type": "n",
+            "phonetic": "/ˈwetlənd/",
+            "example": "Coastal wetlands act as natural sponges that absorb floodwaters."
+          },
+          {
+            "word": "habitat",
+            "type": "n",
+            "phonetic": "/ˈhæbɪtæt/",
+            "example": "Preserving bamboo forests protects the natural habitat of giant pandas."
+          },
+          {
+            "word": "predator",
+            "type": "n",
+            "phonetic": "/ˈpredətər/",
+            "example": "Owls are nocturnal predators that help keep rodent populations balanced."
+          },
+          {
+            "word": "flora and fauna",
+            "type": "n phr",
+            "phonetic": "/ˈflɔːrə ənd ˈfɔːnə/",
+            "example": "National parks safeguard rare native flora and fauna from poaching."
+          },
+          {
+            "word": "deforestation",
+            "type": "n",
+            "phonetic": "/ˌdiːˌfɔːrɪˈsteɪʃn/",
+            "example": "Rapid deforestation accelerates climate change and destroys wildlife homes."
+          },
+          {
+            "word": "erosion",
+            "type": "n",
+            "phonetic": "/ɪˈroʊʒn/",
+            "example": "Planting deep-rooted grasses on hillsides prevents topsoil erosion."
+          },
+          {
+            "word": "terrestrial",
+            "type": "adj",
+            "phonetic": "/təˈrestriəl/",
+            "example": "Tropical forests are the richest terrestrial ecosystems on the planet."
+          },
+          {
+            "word": "aquatic",
+            "type": "adj",
+            "phonetic": "/əˈkwætɪk/",
+            "example": "Chemical runoff from factories harms both freshwater and marine aquatic life."
+          },
+          {
+            "word": "indispensable",
+            "type": "adj",
+            "phonetic": "/ˌɪndɪˈspensəbl/",
+            "example": "Clean oceans are indispensable for regulating Earth's global climate."
+          },
+          {
+            "word": "fragmentation",
+            "type": "n",
+            "phonetic": "/ˌfræɡmənˈteɪʃn/",
+            "example": "Wildlife bridges help reconnect forests split by habitat fragmentation."
+          },
+          {
+            "word": "rehabilitate",
+            "type": "v",
+            "phonetic": "/ˌriːəˈbɪlɪteɪt/",
+            "example": "Volunteers worked together to rehabilitate the polluted river estuary."
+          },
+          {
+            "word": "ecological balance",
+            "type": "n",
+            "phonetic": "/ˌiːkəˈlɑːdʒɪkl ˈbæləns/",
+            "example": "Sustainable forestry maintains ecological balance while supporting local jobs."
+          },
+          {
+            "word": "carbon emissions",
+            "type": "n",
+            "phonetic": "/ˈkɑːrbən ɪˈmɪʃnz/",
+            "example": "Switching to renewable energy sharply reduces global carbon emissions."
+          },
+          {
+            "word": "domino effect",
+            "type": "n",
+            "phonetic": "/ˈdɑːmɪnoʊ ɪˈfekt/",
+            "example": "Coral bleaching triggers a domino effect across ocean ecosystems."
+          }
+        ]
+      }
     }
   ]
 }
+ 
+ 
 
 
 
