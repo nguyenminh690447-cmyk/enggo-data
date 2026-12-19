@@ -359,6 +359,409 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 2,
+      "unitNumber": 2,
+      "title": "Topic 2: Smart Cities & Urban Future",
+      "subtitle": "Life in modern metropolises, urban challenges & green transit",
+      "background": "https://githubusercontent.com",
+      "partImages": {
+        "2": [
+          "https://githubusercontent.com",
+          "https://githubusercontent.com"
+        ],
+        "3": [
+          "https://githubusercontent.com"
+        ],
+        "4": [
+          "https://githubusercontent.com"
+        ],
+        "5": [
+          "https://githubusercontent.com"
+        ],
+        "6": [
+          "https://githubusercontent.com"
+        ],
+        "7": [
+          "https://githubusercontent.com"
+        ]
+      },
+      "part1_getting_started": {
+        "title": "Part 1: Getting Started – Riding the Sky-Metro",
+        "context": "Linh, Khoa, Maya, and Ben are taking the new elevated electric train on their way to the Urban Innovation Expo.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "text": "Look out the window! The elevated sky-metro glides smoothly right above the congested highway.",
+            "image": "https://githubusercontent.com"
+          },
+          {
+            "speaker": "Khoa",
+            "text": "It is way more reliable than getting stuck in gridlock during rush hour. The cleaner the public transit is, the more commuters leave their cars at home.",
+            "image": "https://githubusercontent.com"
+          },
+          {
+            "speaker": "Ben",
+            "text": "True, though living downtown can still feel overwhelming with all the construction sites and bright digital billboards.",
+            "image": "https://githubusercontent.com"
+          },
+          {
+            "speaker": "Linh",
+            "text": "That is why urban planners are carrying out a green-roof project to cut down on noise pollution and urban heat.",
+            "image": "https://githubusercontent.com"
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "question": "Why does Khoa prefer the elevated sky-metro over driving?",
+            "options": [
+              "Because it avoids rush-hour gridlock and is more reliable",
+              "Because it stops right in front of Ben's house",
+              "Because tickets are completely free for tourists"
+            ],
+            "correctIndex": 0,
+            "explanation": "Khoa states that the sky-metro is way more reliable than getting stuck in gridlock during rush hour."
+          },
+          {
+            "question": "What are urban planners doing to reduce noise and heat downtown?",
+            "options": [
+              "Banning all digital billboards",
+              "Carrying out a green-roof project",
+              "Closing down the Urban Innovation Expo"
+            ],
+            "correctIndex": 1,
+            "explanation": "Linh mentions that urban planners are carrying out a green-roof project to cut down on noise pollution and urban heat."
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "title": "Part 2: A Closer Look 1 – Urban Vocabulary & Diphthongs /aʊ/, /əʊ/, /eə/",
+        "pronunciationFocus": {
+          "sounds": "/aʊ/ (crowded, downtown), /əʊ/ (metro, global), /eə/ (square, airfare)",
+          "tip": "Glide smoothly from the first vowel to the second. Keep /aʊ/ wide at the start, round your lips for /əʊ/, and keep /eə/ relaxed before the schwa."
+        },
+        "exercises": [
+          {
+            "question": "Choose the word whose underlined part is pronounced differently from the others (focus on /aʊ/, /əʊ/, /eə/).",
+            "options": [
+              "downtown",
+              "crowded",
+              "coastal",
+              "council"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Coastal' contains the diphthong /əʊ/, whereas 'downtown', 'crowded', and 'council' have /aʊ/."
+          },
+          {
+            "question": "To reduce exhaust fumes, the city council decided to ______ on private vehicles entering the central square.",
+            "options": [
+              "cut down",
+              "get around",
+              "come down with",
+              "hang out with"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Cut down on' means to reduce the amount or number of something."
+          },
+          {
+            "question": "A city with modern hospitals, green parks, and efficient transport offers a high ______ of living.",
+            "options": [
+              "amenity",
+              "standard",
+              "gridlock",
+              "suburb"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Standard of living' is a fixed collocation referring to the level of comfort and wealth available in an area."
+          }
+        ]
+      },
+      "part3_closer_look_2": {
+        "title": "Part 3: A Closer Look 2 – Double Comparatives & Phrasal Verbs",
+        "grammarNote": "1. Double Comparatives: 'The + comparative + S + V, the + comparative + S + V' (e.g., The greener a city becomes, the healthier its residents feel).\n2. Phrasal Verbs: carry out (thực hiện), get around (đi lại), cut down on (cắt giảm), come down with (mắc bệnh), hang out with (đi chơi cùng).",
+        "exercises": [
+          {
+            "question": "______ the public metro network becomes, ______ residents rely on personal motorbikes.",
+            "options": [
+              "The more convenient / the less",
+              "More convenient / less",
+              "The convenienter / the fewer",
+              "The most convenient / the least"
+            ],
+            "correctIndex": 0,
+            "explanation": "Double comparative structure: 'The + comparative (more convenient)..., the + comparative (less)...'."
+          },
+          {
+            "question": "Because of heavy smog near the industrial zone, several commuters ______ respiratory allergies.",
+            "options": [
+              "carried out",
+              "came down with",
+              "got around",
+              "looked forward to"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Come down with' means to start suffering from an illness or allergy."
+          },
+          {
+            "question": "The harder urban engineers work on smart traffic lights, ______ traffic congestion gets.",
+            "options": [
+              "the more manageable",
+              "more manageable",
+              "the most manageable",
+              "manageable"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Manageable' is a multi-syllable adjective, so its comparative form in a double comparative clause is 'the more manageable'."
+          }
+        ]
+      },
+      "part4_communication": {
+        "title": "Part 4: Communication – Offering Help & Asking for Urban Directions",
+        "usefulExpressions": [
+          "Would you like me to show you how to use the smart ticket kiosk?",
+          "Do you need a hand finding the nearest sky-metro terminal?",
+          "That would be super helpful, thank you!"
+        ],
+        "exercises": [
+          {
+            "question": "A visitor looks confused in front of the automated metro map. Ben says: '______' — Visitor: 'Oh, thank you! I am trying to reach the Central Tech Hub.'",
+            "options": [
+              "Do you need a hand finding your platform?",
+              "Why didn't you take a taxi instead?",
+              "The metro ticket is quite expensive today.",
+              "You should walk along the highway."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Do you need a hand...?' is a polite, natural way to offer help to someone."
+          },
+          {
+            "question": "How can tourists easily ______ a mega-city without speaking the local language?",
+            "options": [
+              "get around",
+              "run out of",
+              "put up with",
+              "turn down"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Get around' means to travel from place to place within a city or area."
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "title": "Part 5: Skills 1 – Reading: Vertical Forests in Modern Metropolises",
+        "readingPassage": "As concrete skyscrapers continue to dominate modern skylines, many rapidly growing cities face the 'urban heat island' effect, where packed buildings trap heat and raise local temperatures. To combat this challenge, architects are designing 'vertical forests'—residential towers covered with thousands of trees, shrubs, and climbing plants on every balcony. These living facades absorb carbon dioxide, filter fine dust particles, and naturally cool apartments during scorching summers. Furthermore, smart sensors embedded in the walls monitor soil moisture and recycle rainwater automatically. Although constructing vertical forests requires higher initial investment, urban researchers note that the greener these neighborhoods become, the lower energy bills and stress levels are for city dwellers.",
+        "exercises": [
+          {
+            "question": "What is the primary cause of the 'urban heat island' effect mentioned in the text?",
+            "options": [
+              "Packed concrete buildings trapping heat in the city",
+              "Smart sensors overheating on apartment balconies",
+              "Too many rainwater recycling tanks underground"
+            ],
+            "correctIndex": 0,
+            "explanation": "The text explains that packed buildings trap heat and raise local temperatures."
+          },
+          {
+            "question": "How do vertical forests reduce maintenance effort for residents?",
+            "options": [
+              "By using plastic plants instead of real trees",
+              "By using smart sensors to check soil moisture and recycle rainwater",
+              "By hiring helicopters to water the balconies daily"
+            ],
+            "correctIndex": 1,
+            "explanation": "Smart sensors embedded in the walls monitor soil moisture and recycle rainwater automatically."
+          },
+          {
+            "question": "What does the word 'combat' in the second sentence most closely mean?",
+            "options": [
+              "ignore",
+              "tackle or fight against",
+              "accelerate"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Combat' in this context means to take action to reduce or solve a problem."
+          }
+        ]
+      },
+      "part6_skills_2": {
+        "title": "Part 6: Skills 2 – Listening Notes & Paragraph Writing",
+        "listeningSummary": "In a student podcast, Mr. Alex interviews Linh and Khoa about turning an abandoned railway viaduct into an elevated pedestrian park with solar streetlights and cycling lanes.",
+        "writingPrompt": "Write a paragraph (90–110 words) about what makes a city livable for teenagers. Discuss public amenities, green spaces, and safe transport using at least one double comparative.",
+        "minWords": 90,
+        "sampleWriting": "A truly livable city for teenagers should combine modern public amenities with accessible green spaces and safe transportation. First, the more dedicated cycling lanes and reliable electric buses a city builds, the easier it is for students to travel independently to school without relying on parents. Second, urban neighborhoods need well-equipped community libraries, sports courts, and pocket parks where young people can unwind and socialize after stressful exam weeks. Finally, keeping streets clean and well-lit ensures safety at night. When urban planners prioritize both sustainability and youth-friendly spaces, city life becomes healthier and more inspiring for everyone."
+      },
+      "part7_looking_back": {
+        "title": "Part 7: Looking Back & Project – Designing a 15-Minute Eco-District",
+        "projectTitle": "Blueprint for a 15-Minute Smart District",
+        "projectTask": "In groups of four, design a map of a '15-minute neighborhood' where residents can reach schools, clinics, parks, and metro stations within a 15-minute walk or bike ride. Present your key eco-amenities.",
+        "finalQuiz": [
+          {
+            "question": "The more crowded the city center becomes, ______ peaceful the quiet suburbs look.",
+            "options": [
+              "the more",
+              "more",
+              "the most",
+              "most"
+            ],
+            "correctIndex": 0,
+            "explanation": "Double comparative structure requires 'the more' before the multi-syllable adjective 'peaceful'."
+          },
+          {
+            "question": "The local authority is ______ a survey to improve metro schedules for night-shift workers.",
+            "options": [
+              "carrying out",
+              "coming down with",
+              "cutting down",
+              "getting over"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Carry out a survey' means to conduct or perform a survey."
+          },
+          {
+            "question": "Modern public ______ such as smart libraries, skateparks, and free Wi-Fi zones attract many young residents.",
+            "options": [
+              "amenities",
+              "gridlocks",
+              "emissions",
+              "suburbs"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Amenities' refers to useful or desirable features and facilities of a building or place."
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "title": "Part 8: Exam Vocabulary, Phrasal Verbs & Collocations (18 Items)",
+        "words": [
+          {
+            "word": "metropolis",
+            "phonetic": "/məˈtrɒp.ə.lɪs/",
+            "pos": "n.",
+            "meaning": "đô thị lớn, thủ phủ",
+            "example": "Tokyo and Seoul are bustling metropolises with advanced transit systems."
+          },
+          {
+            "word": "amenity",
+            "phonetic": "/əˈmiː.nə.ti/",
+            "pos": "n.",
+            "meaning": "tiện nghi công cộng",
+            "example": "Our new apartment complex offers great amenities like a rooftop garden and gym."
+          },
+          {
+            "word": "gridlock",
+            "phonetic": "/ˈɡrɪd.lɒk/",
+            "pos": "n.",
+            "meaning": "tình trạng kẹt xe nghiêm trọng (tê liệt giao thông)",
+            "example": "Heavy rain caused total gridlock across the downtown intersections."
+          },
+          {
+            "word": "commuter",
+            "phonetic": "/kəˈmjuː.tər/",
+            "pos": "n.",
+            "meaning": "người đi làm/đi học hằng ngày bằng phương tiện giao thông",
+            "example": "Thousands of commuters rely on the sky-metro every morning."
+          },
+          {
+            "word": "congested",
+            "phonetic": "/kənˈdʒes.tɪd/",
+            "pos": "adj.",
+            "meaning": "đông nghịt, tắc nghẽn",
+            "example": "Narrow streets often become congested during peak hours."
+          },
+          {
+            "word": "livable",
+            "phonetic": "/ˈlɪv.ə.bəl/",
+            "pos": "adj.",
+            "meaning": "đáng sống",
+            "example": "Clean air and safe parks make a city truly livable."
+          },
+          {
+            "word": "infrastructure",
+            "phonetic": "/ˈɪn.frəˌstrʌk.tʃər/",
+            "pos": "n.",
+            "meaning": "cơ sở hạ tầng",
+            "example": "The city is upgrading its digital and transport infrastructure."
+          },
+          {
+            "word": "pedestrian",
+            "phonetic": "/pəˈdes.tri.ən/",
+            "pos": "n./adj.",
+            "meaning": "người đi bộ / dành cho người đi bộ",
+            "example": "The central square is now a lively pedestrian zone on weekends."
+          },
+          {
+            "word": "suburb",
+            "phonetic": "/ˈsʌb.ɜːb/",
+            "pos": "n.",
+            "meaning": "vùng ngoại ô",
+            "example": "Ben's family moved to a quiet suburb to enjoy fresher air."
+          },
+          {
+            "word": "skyscraper",
+            "phonetic": "/ˈskaɪˌskreɪ.pər/",
+            "pos": "n.",
+            "meaning": "tòa nhà chọc trời",
+            "example": "Solar-powered skyscrapers are reshaping the city skyline."
+          },
+          {
+            "word": "carry out",
+            "phonetic": "/ˈkær.i aʊt/",
+            "pos": "phr.v.",
+            "meaning": "tiến hành, thực hiện (kế hoạch, khảo sát)",
+            "example": "Engineers are carrying out tests on the new driverless shuttle."
+          },
+          {
+            "word": "cut down on",
+            "phonetic": "/kʌt daʊn ɒn/",
+            "pos": "phr.v.",
+            "meaning": "cắt giảm",
+            "example": "Using electric buses helps cut down on carbon emissions."
+          },
+          {
+            "word": "get around",
+            "phonetic": "/ɡet əˈraʊnd/",
+            "pos": "phr.v.",
+            "meaning": "đi lại, di chuyển quanh khu vực",
+            "example": "With a smart transit card, it is easy to get around the whole city."
+          },
+          {
+            "word": "come down with",
+            "phonetic": "/kʌm daʊn wɪð/",
+            "pos": "phr.v.",
+            "meaning": "mắc bệnh (cảm, dị ứng...)",
+            "example": "Maya came down with a mild cough after walking near the dusty road."
+          },
+          {
+            "word": "hang out with",
+            "phonetic": "/hæŋ aʊt wɪð/",
+            "pos": "phr.v.",
+            "meaning": "tụ tập, đi chơi cùng",
+            "example": "Linh and Maya often hang out with friends at the eco-library."
+          },
+          {
+            "word": "urban heat island",
+            "phonetic": "/ˈɜː.bən hiːt ˈaɪ.lənd/",
+            "pos": "n.phr.",
+            "meaning": "hiệu ứng đảo nhiệt đô thị",
+            "example": "Planting rooftop trees helps reduce the urban heat island effect."
+          },
+          {
+            "word": "standard of living",
+            "phonetic": "/ˈstæn.dəd əv ˈlɪv.ɪŋ/",
+            "pos": "n.phr.",
+            "meaning": "mức sống",
+            "example": "Smart healthcare and education raise the local standard of living."
+          },
+          {
+            "word": "rush hour",
+            "phonetic": "/ˈrʌʃ ˌaʊər/",
+            "pos": "n.phr.",
+            "meaning": "giờ cao điểm",
+            "example": "Taking the sky-metro saves thirty minutes during morning rush hour."
+          }
+        ]
+      }
     }
   ]
 }
