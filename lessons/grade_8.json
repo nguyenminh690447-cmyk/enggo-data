@@ -1622,6 +1622,507 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 6,
+      "title": "Topic 6: Modern Lifestyles & Global Trends",
+      "background": "bg_u6.png",
+      "partImages": {
+        "2": ["u6_lifestyle_trends.png", "u6_pronunciation.png"],
+        "3": ["u6_first_conditional.png"],
+        "4": ["u6_urban_street.png"],
+        "5": ["u6_arctic_nomads.png"],
+        "6": ["u6_future_radio.png"],
+        "7": ["u6_lifestyle_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Maya, Khoa, Linh, and Ben as they compare fast-paced urban routines with unique global lifestyles.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Hey everyone! Our geography club is comparing how people live in bustling metropolises versus remote northern regions.",
+            "image": "u6_club_globe.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Fascinating! In modern cities, busy commuters often order meals online and attend hybrid classes from home.",
+            "image": "u6_hybrid_study.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Meanwhile, nomadic reindeer herders in the Arctic still travel across snowy plains in cozy portable tents! If we study both, we'll understand how human lifestyles adapt to nature.",
+            "image": "u6_nomad_camp.png"
+          }
+        ],
+        "keyWords": ["lifestyle", "nomadic", "hybrid", "adapt", "minimalist"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya's geography club is comparing lifestyles in bustling cities and remote northern regions.",
+            "answer": true
+          },
+          {
+            "question": "Nomadic reindeer herders live in tall glass skyscrapers in the Arctic.",
+            "answer": false
+          },
+          {
+            "question": "Khoa mentions that modern city residents often attend hybrid classes from home.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 modern lifestyle vocabulary, Word Families, and practice the /br/ and /pr/ consonant clusters.",
+        "vocabGroups": [
+          "modern living: hybrid learning, remote workspace, minimalist apartment, cashless payment",
+          "global cultures: nomadic lifestyle, igloo shelter, reindeer herding, dogsled transport",
+          "daily habits: time management, mindful consumption, community co-working, eco-commuting",
+          "word families: adapt (v) -> adaptation (n) -> adaptable (adj); modern (adj) -> modernize (v) -> modernization (n)"
+        ],
+        "pronunciationRule": "Cụm phụ âm /br/ kết hợp âm môi /b/ rung thanh quản lướt nhanh sang /r/ (breeze, brilliant, breakfast, hybrid). Cụm phụ âm /pr/ kết hợp âm môi /p/ bật hơi vô thanh lướt nhanh sang /r/ (practice, present, prefer, progress).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Being ___ helps exchange students adjust smoothly to new schedules and cuisines.'",
+            "options": ["adaptable", "adapt", "adaptation"],
+            "answer": "adaptable"
+          },
+          {
+            "question": "Choose the right phrase: 'combining in-person classroom labs with live online video lessons'",
+            "options": ["hybrid learning", "reindeer herding", "cashless payment"],
+            "answer": "hybrid learning"
+          },
+          {
+            "question": "Choose the right word form: 'Rapid ___ has brought high-speed internet and smart transit to rural towns.'",
+            "options": ["modernization", "modern", "modernize"],
+            "answer": "modernization"
+          }
+        ],
+        "pronunciationWords": ["breeze", "hybrid", "practice", "progress"]
+      },
+
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master the Future Simple Tense ('will') and First Conditional Sentences ('If + Present Simple, S + will/can/should + V-inf').",
+        "grammarCards": [
+          "1. Câu điều kiện loại 1 (First Conditional): Diễn tả sự việc có thể xảy ra ở hiện tại hoặc tương lai nếu điều kiện được đáp ứng. Công thức: 'If + S + V(hiện tại đơn), S + will / can / may + V-inf' (If Linh organizes her weekly schedule well, she will have plenty of time for music).",
+          "2. Lưu ý 'Unless' (= If ... not): Dùng 'Unless' để diễn tả 'Trừ khi / Nếu không...' và theo sau luôn là động từ khẳng định (Unless we reduce single-use plastic, urban waste will keep rising)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "If Khoa ___ (adopt) a minimalist study desk, he will find his notebooks much faster.",
+            "options": ["adopts", "will adopt", "adopted"],
+            "answer": "adopts",
+            "hint": "Mệnh đề 'If' trong câu điều kiện loại 1 chia ở thì Hiện tại đơn ('adopts' với chủ ngữ số ít 'Khoa')."
+          },
+          {
+            "question": "Unless cities ___ (invest) in shaded cycle paths, more commuters will rely on private cars.",
+            "options": ["invest", "will invest", "don't invest"],
+            "answer": "invest",
+            "hint": "'Unless' đã mang nghĩa phủ định ('Nếu không...') nên động từ theo sau chia ở dạng khẳng định thì Hiện tại đơn."
+          },
+          {
+            "question": "When remote digital tools become affordable, small island schools ___ (connect) with science mentors worldwide.",
+            "options": ["will connect", "connects", "connected"],
+            "answer": "will connect",
+            "hint": "Mệnh đề chính chỉ kết quả tương lai dùng 'will + động từ nguyên thể'."
+          },
+          {
+            "question": "If Maya and Ben finish their lifestyle survey early, they ___ (present) the charts to Mr. Alex before lunch.",
+            "options": ["can present", "presented", "presenting"],
+            "answer": "can present",
+            "hint": "Mệnh đề chính của câu điều kiện loại 1 có thể dùng 'will', 'can' hoặc 'should' + V-inf."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["If", "we", "plan", "wisely", "we", "will", "reduce", "daily", "stress"],
+            "correct": "If we plan wisely we will reduce daily stress"
+          },
+          {
+            "words": ["Unless", "it", "snows", "heavily", "the", "dogsled", "team", "will", "arrive", "soon"],
+            "correct": "Unless it snows heavily the dogsled team will arrive soon"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing certainty, making predictions, and discussing lifestyle choices with Mr. Alex.",
+        "usefulExpressions": [
+          "I'm sure that flexible hybrid learning will stay popular in future schools!",
+          "If you try minimalist decluttering, your bedroom will feel twice as spacious.",
+          "Every lifestyle—whether nomadic or urban—reflects how people value community."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What modern habit or technology makes your daily student life easier today?",
+            "expectedKeywords": ["online", "app", "tablet", "bicycle", "calendar", "music", "internet", "study"]
+          },
+          {
+            "teacherPrompt": "If you could spend one week experiencing a completely different lifestyle (like living on an island or in a mountain village), what would you do?",
+            "expectedKeywords": ["explore", "nature", "learn", "fish", "hike", "cook", "meet", "friends"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the Slow Living & Minimalist Youth Movement is reshaping busy city routines.",
+        "readingPassage": "In megacities across the globe, constant notifications, packed schedules, and fast-fashion trends often leave families feeling rushed. Recently, a growing lifestyle movement called 'Intentional Minimalism' has inspired both adults and teenagers to simplify their daily routines. Rather than buying dozens of trendy gadgets or clothes every season, minimalists focus on owning fewer, higher-quality items and protecting unhurried time for family meals, outdoor walks, and reading. At Riverside Academy, Linh and Maya tested a thirty-day minimalist challenge by clearing clutter from their study desks and limiting after-school activities to two meaningful clubs. They quickly noticed that if students eliminate unnecessary distractions, they concentrate deeper and enjoy stronger friendships. As Mr. Alex reminds his class, modern progress works best when technology serves human well-being rather than controlling every minute.",
+        "readingQuiz": [
+          {
+            "question": "What do followers of 'Intentional Minimalism' focus on instead of buying trendy items every season?",
+            "options": [
+              "Owning fewer, higher-quality items and protecting unhurried time for family and reading",
+              "Moving away from cities to live inside underground caves",
+              "Working two extra part-time jobs every weekend"
+            ],
+            "answer": "Owning fewer, higher-quality items and protecting unhurried time for family and reading"
+          },
+          {
+            "question": "In the passage, the word 'eliminate' is closest in meaning to ___.",
+            "options": [
+              "remove completely",
+              "collect in large boxes",
+              "advertise on television"
+            ],
+            "answer": "remove completely"
+          },
+          {
+            "question": "What result did Linh and Maya notice after clearing clutter and focusing on two clubs?",
+            "options": [
+              "They concentrated deeper and enjoyed stronger friendships",
+              "They felt bored because they had no homework",
+              "They forgot how to use school computers"
+            ],
+            "answer": "They concentrated deeper and enjoyed stronger friendships"
+          }
+        ],
+        "speakingPrompt": "Compare a fast-paced modern lifestyle with a slower, minimalist routine and explain which habits help teenagers stay happiest."
+      },
+
+    {
+      "lessonNumber": 7,
+      "title": "Topic 7: Environmental Protection & Eco-Action",
+      "background": "bg_u7.png",
+      "partImages": {
+        "2": ["u7_eco_icons.png", "u7_pronunciation.png"],
+        "3": ["u7_time_clauses.png"],
+        "4": ["u7_river_cleanup.png"],
+        "5": ["u7_mangrove_forest.png"],
+        "6": ["u7_planet_radio.png"],
+        "7": ["u7_eco_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben at the Green Watershed Initiative as they organize a river cleanup and tree-planting drive.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Look at how much clearer Silver Stream looks after our weekend cleanup! Every single-use plastic bottle we remove protects aquatic wildlife.",
+            "image": "u7_stream_team.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Definitely! As soon as the spring rain arrives next week, our eco-club will plant two hundred native saplings along the riverbank.",
+            "image": "u7_tree_planting.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "And Ben and I are setting up a zero-waste refill station at school so students stop buying disposable plastic cups!",
+            "image": "u7_refill_station.png"
+          }
+        ],
+        "keyWords": ["ecosystem", "single-use", "conservation", "biodiversity", "sustainable"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's eco-club removed single-use plastic bottles to protect aquatic wildlife in Silver Stream.",
+            "answer": true
+          },
+          {
+            "question": "Maya and Ben are selling disposable plastic cups at the school gate.",
+            "answer": false
+          },
+          {
+            "question": "Khoa's club plans to plant two hundred native saplings along the riverbank.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 environmental vocabulary, Word Families, and practice the /bl/ and /kl/ consonant clusters.",
+        "vocabGroups": [
+          "nature & habitats: coral reef, mangrove wetland, endangered species, tropical rainforest",
+          "environmental threats: toxic runoff, habitat loss, plastic pollution, carbon footprint",
+          "green solutions: zero-waste refill, wildlife corridor, compost bin, organic farming",
+          "word families: pollute (v) -> pollution (n) -> polluted (adj); conserve (v) -> conservation (n) -> conservationist (n)"
+        ],
+        "pronunciationRule": "Cụm phụ âm /bl/ kết hợp âm môi /b/ rung thanh quản lướt nhanh sang /l/ (bloom, blanket, blueprint, biodegradable). Cụm phụ âm /kl/ kết hợp âm bật vô thanh /k/ lướt nhanh sang /l/ (clean, climate, recycle, clear).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Marine ___ work tirelessly to protect sea turtles and restore coral reefs.'",
+            "options": ["conservationists", "conserve", "conservation"],
+            "answer": "conservationists"
+          },
+          {
+            "question": "Choose the right phrase: 'a coastal forest of salt-tolerant trees that shelters young fish and stops storm waves'",
+            "options": ["mangrove wetland", "toxic runoff", "carbon footprint"],
+            "answer": "mangrove wetland"
+          },
+          {
+            "question": "Choose the right word form: 'Untreated factory waste left the downstream canal heavily ___.'",
+            "options": ["polluted", "pollute", "pollution"],
+            "answer": "polluted"
+          }
+        ],
+        "pronunciationWords": ["bloom", "biodegradable", "climate", "recycle"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Complex Sentences with Adverbial Clauses of Time ('before', 'after', 'when', 'while', 'as soon as', 'until').",
+        "grammarCards": [
+          "1. Mệnh đề trạng ngữ chỉ thời gian (Adverbial Clauses of Time): Dùng liên từ 'when', 'while', 'before', 'after', 'as soon as', 'until' để nối hai hành động theo trình tự thời gian. Nếu mệnh đề thời gian đứng đầu câu thì có dấu phẩy ngăn cách (Before we leave the campsite, we always collect every piece of litter).",
+          "2. Quy tắc thì với tương lai: Trong mệnh đề thời gian nói về tương lai (sau 'when', 'as soon as', 'until', 'before'), KHÔNG dùng 'will' mà chia ở thì Hiện tại đơn (As soon as the refill station opens, students will bring reusable flasks)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "As soon as the morning bell ___ (ring), our eco-club will gather at the school garden.",
+            "options": ["rings", "will ring", "rang"],
+            "answer": "rings",
+            "hint": "Sau 'As soon as' chỉ hành động tương lai, động từ chia ở thì Hiện tại đơn ('rings')."
+          },
+          {
+            "question": "Volunteers will keep sorting plastic and aluminum cans ___ the recycling truck arrives at noon.",
+            "options": ["until", "while", "after"],
+            "answer": "until",
+            "hint": "Dùng 'until' (cho đến khi) để chỉ hành động kéo dài tới một mốc thời gian."
+          },
+          {
+            "question": "___ Maya was labeling the compost bins, Ben watered the newly planted saplings.",
+            "options": ["While", "Before", "Until"],
+            "answer": "While",
+            "hint": "Dùng 'While' (trong khi) để nối hai hành động diễn ra song song cùng lúc."
+          },
+          {
+            "question": "Always wash and flatten cardboard boxes ___ you place them inside the blue paper bin.",
+            "options": ["before", "until", "as soon"],
+            "answer": "before",
+            "hint": "Dùng 'before' (trước khi) để chỉ bước cần làm trước một hành động khác."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["As", "soon", "as", "rain", "stops", "we", "will", "plant", "trees"],
+            "correct": "As soon as rain stops we will plant trees"
+          },
+          {
+            "words": ["Turn", "off", "the", "tap", "while", "you", "brush", "your", "teeth"],
+            "correct": "Turn off the tap while you brush your teeth"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking for clarification and proposing green school initiatives with Mr. Alex.",
+        "usefulExpressions": [
+          "Excuse me, could you clarify which bin takes biodegradable food scraps?",
+          "What if our class organizes a 'Zero-Plastic Lunchbox Week' next month?",
+          "Protecting local biodiversity starts with small, consistent daily choices!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What is one serious environmental issue in your city or town, and how can students help solve it?",
+            "expectedKeywords": ["plastic", "waste", "air", "trees", "recycle", "water", "clean", "trash"]
+          },
+          {
+            "teacherPrompt": "What reusable items do you carry every day to cut down on single-use plastic?",
+            "expectedKeywords": ["bottle", "bag", "lunchbox", "cup", "bamboo", "cloth", "reusable", "metal"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how student volunteers helped restore the Emerald Coast Mangrove Sanctuary.",
+        "readingPassage": "Along tropical coastlines, mangrove forests act as nature's living seawalls—their tangled roots trap sediment, filter murky water, and shelter young crabs, fish, and migratory birds. Five years ago, rapid coastal construction and dumped plastic debris threatened the Emerald Coast Mangrove Sanctuary. Determined to reverse the damage, local marine biologists invited secondary school students like Linh, Khoa, Maya, and Ben to join a weekend restoration program. Before planting young mangrove propagules in the tidal mud, volunteers carefully cleared tangled fishing nets and sorted washed-up bottles for recycling. Within three years, dense green canopies returned, bird populations doubled, and coastal villages experienced far less storm erosion. As Khoa noted in his field journal, when communities protect fragile ecosystems, nature recovers with remarkable strength.",
+        "readingQuiz": [
+          {
+            "question": "How do mangrove forests help protect coastal environments according to the passage?",
+            "options": [
+              "Their roots trap sediment, filter water, and shelter marine wildlife",
+              "They produce solar electricity for nearby hotels",
+              "They block all rainwater from reaching the ocean"
+            ],
+            "answer": "Their roots trap sediment, filter water, and shelter marine wildlife"
+          },
+          {
+            "question": "In the passage, the word 'fragile' is closest in meaning to ___.",
+            "options": [
+              "delicate and easily harmed",
+              "noisy and overcrowded",
+              "frozen throughout the year"
+            ],
+            "answer": "delicate and easily harmed"
+          },
+          {
+            "question": "What happened three years after volunteers cleared debris and planted young mangroves?",
+            "options": [
+              "Green canopies returned, bird populations doubled, and storm erosion dropped",
+              "All migratory birds flew away to distant cities",
+              "The sanctuary was closed permanently to students"
+            ],
+            "answer": "Green canopies returned, bird populations doubled, and storm erosion dropped"
+          }
+        ],
+        "speakingPrompt": "Explain why protecting trees, rivers, or wildlife habitats is vital for our future and describe one green project your school should launch."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Linh's report on the Zero-Waste School Canteen Campaign and write a 70–90 word eco-action proposal.",
+        "listeningScript": "Welcome to Planet Guardians Radio! Today, Linh shares how eighth graders cut cafeteria plastic waste by seventy percent at Sunrise Academy. Before launching the campaign, students counted over four hundred disposable foam boxes and plastic straws thrown away every lunch break. Working with kitchen staff, the eco-club introduced washable stainless-steel trays, bamboo cutlery, and filtered water refill stations. As soon as students bring their own reusable tumblers, they earn green points toward classroom tree-planting rewards. Linh proves that smart teamwork turns environmental awareness into lasting daily habits!",
+        "listeningQuiz": [
+          {
+            "question": "By what percentage did eighth graders cut cafeteria plastic waste at Sunrise Academy?",
+            "options": [
+              "Seventy percent",
+              "Ten percent",
+              "Ninety-nine percent"
+            ],
+            "answer": "Seventy percent"
+          },
+          {
+            "question": "What reward do students earn when they bring their own reusable tumblers?",
+            "options": [
+              "Green points toward classroom tree-planting rewards",
+              "Free disposable plastic straws every Friday",
+              "Extra video game hours after school"
+            ],
+            "answer": "Green points toward classroom tree-planting rewards"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words proposing a practical green activity for your school or neighborhood, using at least two time connectors ('when', 'before', 'after', or 'as soon as').",
+          "requiredKeywords": ["environment", "plastic", "when", "protect"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your School Zero-Waste Action Blueprint and pass the Topic 7 Mini-Test.",
+        "projectTitle": "Our School Zero-Waste & Biodiversity Plan",
+        "projectTask": "Create an illustrated environmental campaign poster identifying one local pollution problem, three step-by-step student solutions, and measurable goals for this semester.",
+        "finalQuiz": [
+          {
+            "question": "We will start planting native saplings along the riverbank as soon as the morning mist ___ (clear).",
+            "options": ["clears", "will clear", "cleared"],
+            "answer": "clears"
+          },
+          {
+            "question": "Which word starts with the voiceless /kl/ consonant cluster like in 'clean'?",
+            "options": ["climate", "bloom", "biodegradable"],
+            "answer": "climate"
+          },
+          {
+            "question": "Bringing a reusable water bottle is an easy way to reduce ___ plastic waste.",
+            "options": ["single-use", "endangered", "mangrove"],
+            "answer": "single-use"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 7! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "ecosystem",
+            "type": "n",
+            "phonetic": "/ˈiːkoʊsɪstəm/",
+            "example": "Every frog, bird, and tree plays a vital role in a forest ecosystem."
+          },
+          {
+            "word": "single-use",
+            "type": "adj",
+            "phonetic": "/ˌsɪŋɡl ˈjuːs/",
+            "example": "Replacing single-use plastic bags with cloth totes keeps oceans cleaner."
+          },
+          {
+            "word": "conservation",
+            "type": "n",
+            "phonetic": "/ˌkɑːnsərˈveɪʃn/",
+            "example": "Wildlife conservation protects rare animals and their natural homes."
+          },
+          {
+            "word": "biodiversity",
+            "type": "n",
+            "phonetic": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+            "example": "Coral reefs support extraordinary marine biodiversity."
+          },
+          {
+            "word": "sustainable",
+            "type": "adj",
+            "phonetic": "/səˈsteɪnəbl/",
+            "example": "Using solar power and compost promotes sustainable community living."
+          },
+          {
+            "word": "mangrove",
+            "type": "n",
+            "phonetic": "/ˈmæŋɡroʊv/",
+            "example": "Coastal mangrove forests shield villages from strong storm waves."
+          },
+          {
+            "word": "endangered",
+            "type": "adj",
+            "phonetic": "/ɪnˈdeɪndʒərd/",
+            "example": "National parks provide safe sanctuaries for endangered species."
+          },
+          {
+            "word": "biodegradable",
+            "type": "adj",
+            "phonetic": "/ˌbaɪoʊdɪˈɡreɪdəbl/",
+            "example": "Bamboo straws and paper wrappers are naturally biodegradable."
+          },
+          {
+            "word": "habitat",
+            "type": "n",
+            "phonetic": "/ˈhæbɪtæt/",
+            "example": "Planting native trees restores lost forest habitat for wild birds."
+          },
+          {
+            "word": "debris",
+            "type": "n",
+            "phonetic": "/dəˈbriː/",
+            "example": "Student volunteers cleared floating plastic debris from the stream."
+          },
+          {
+            "word": "fragile",
+            "type": "adj",
+            "phonetic": "/ˈfrædʒl/",
+            "example": "Mountain meadows are fragile ecosystems that need careful protection."
+          },
+          {
+            "word": "erosion",
+            "type": "n",
+            "phonetic": "/ɪˈroʊʒn/",
+            "example": "Deep tree roots prevent soil erosion along steep riverbanks."
+          },
+          {
+            "word": "reusable",
+            "type": "adj",
+            "phonetic": "/ˌriːˈjuːzəbl/",
+            "example": "Maya carries a stainless-steel reusable bottle to school every day."
+          },
+          {
+            "word": "compost",
+            "type": "v",
+            "phonetic": "/ˈkɑːmpoʊst/",
+            "example": "Our school garden team learned how to compost fruit peels and dry leaves."
+          },
+          {
+            "word": "awareness",
+            "type": "n",
+            "phonetic": "/əˈwernəs/",
+            "example": "Eco-posters raise student awareness about saving water and electricity."
+          }
+        ]
+      }
     }
   ]
 }
