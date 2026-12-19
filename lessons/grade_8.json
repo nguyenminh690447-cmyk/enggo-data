@@ -3419,6 +3419,330 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 12,
+      "title": "Topic 12: Life Beyond Earth & Space Frontiers",
+      "background": "bg_u12.png",
+      "partImages": {
+        "2": ["u12_space_icons.png", "u12_pronunciation.png"],
+        "3": ["u12_reported_questions.png"],
+        "4": ["u12_astronomy_night.png"],
+        "5": ["u12_mars_greenhouse.png"],
+        "6": ["u12_cosmos_radio.png"],
+        "7": ["u12_exoplanet_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Ben, Khoa, Linh, and Maya at the Starlight Planetarium as they examine exoplanets and lunar habitat models.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "Look through this digital telescope projection! Astronomers have discovered thousands of rocky exoplanets orbiting distant stars.",
+            "image": "u12_planetarium_dome.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Incredible! Yesterday, our guest astrophysicist asked us whether liquid water and a breathable atmosphere were essential for life beyond Earth.",
+            "image": "u12_exoplanet_model.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "And Linh and I inspected a pressurized lunar dome model where astronauts grow microgreens under zero-gravity LED lamps!",
+            "image": "u12_lunar_habitat.png"
+          }
+        ],
+        "keyWords": ["exoplanet", "atmosphere", "gravity", "astronomer", "habitable"],
+        "trueFalseQuestions": [
+          {
+            "question": "Astronomers have discovered thousands of rocky exoplanets orbiting distant stars.",
+            "answer": true
+          },
+          {
+            "question": "Maya and Linh saw astronauts farming outdoors on Mars without any spacesuits.",
+            "answer": false
+          },
+          {
+            "question": "The guest astrophysicist asked whether liquid water and a breathable atmosphere were essential for life.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 astronomy & space exploration vocabulary, Word Families, and practice intonation in listing series.",
+        "vocabGroups": [
+          "celestial bodies: rocky exoplanet, red dwarf star, icy moon, asteroid belt",
+          "space exploration: orbital station, planetary rover, deep-space telescope, pressurized dome",
+          "conditions for life: liquid water, magnetic shield, breathable atmosphere, surface gravity",
+          "word families: astronomy (n) -> astronomer (n) -> astronomical (adj); inhabit (v) -> habitable (adj) -> habitat (n)"
+        ],
+        "pronunciationRule": "Ngữ điệu khi liệt kê (Intonation in Lists): Khi liệt kê một chuỗi từ hoặc cụm từ trong câu trần thuật, ta lên giọng nhẹ ở mỗi mục đứng trước (rocky planets ↗, icy moons ↗, thick atmospheres ↗) và xuống giọng rõ ở mục cuối cùng (and liquid water ↘).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Scientists search the Goldilocks zone around stars to find ___ planets with mild temperatures.'",
+            "options": ["habitable", "inhabit", "habitat"],
+            "answer": "habitable"
+          },
+          {
+            "question": "Choose the right phrase: 'a robotic wheeled vehicle designed to explore and analyze soil on another planet'",
+            "options": ["planetary rover", "asteroid belt", "orbital station"],
+            "answer": "planetary rover"
+          },
+          {
+            "question": "Choose the right word form: 'Every ___ at the observatory uses infrared cameras to study distant galaxies.'",
+            "options": ["astronomer", "astronomy", "astronomical"],
+            "answer": "astronomer"
+          }
+        ],
+        "pronunciationWords": ["exoplanet", "atmosphere", "gravity", "habitable"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Reported Speech (Questions) — tường thuật câu hỏi Yes/No với 'if / whether' và câu hỏi Wh-questions.",
+        "grammarCards": [
+          "1. Tường thuật câu hỏi Yes/No: Dùng 'asked (+ O) + if / whether + S + V(lùi thì)'. Lưu ý: Đưa chủ ngữ lên trước động từ như câu trần thuật và KHÔNG dùng dấu chấm hỏi (Linh asked Ben, 'Are there traces of ice on Europa?' -> Linh asked Ben if there were traces of ice on Europa).",
+          "2. Tường thuật câu hỏi có từ để hỏi (Wh-Questions): Dùng 'asked (+ O) + Wh-word + S + V(lùi thì)' (Khoa asked Mr. Alex, 'How long does a signal take to reach Mars?' -> Khoa asked Mr. Alex how long a signal took to reach Mars)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Maya asked the planetarium guide ___ astronauts could sleep comfortably in zero gravity.",
+            "options": ["whether", "that", "what"],
+            "answer": "whether",
+            "hint": "Dùng 'if' hoặc 'whether' để tường thuật câu hỏi Yes/No ('Could astronauts sleep...')."
+          },
+          {
+            "question": "Ben asked Khoa how many moons ___ (orbit) around Jupiter.",
+            "options": ["orbited", "did orbit", "orbiting"],
+            "answer": "orbited",
+            "hint": "Trong câu hỏi tường thuật, giữ trật tự 'từ để hỏi + chủ ngữ + động từ lùi thì' ('orbited'), không đảo trợ động từ 'did'."
+          },
+          {
+            "question": "Mr. Alex asked us what we ___ (will) pack if we joined a lunar research mission.",
+            "options": ["would", "will", "can"],
+            "answer": "would",
+            "hint": "Động từ tường thuật 'asked' ở quá khứ nên lùi 'will' thành 'would'."
+          },
+          {
+            "question": "Linh asked her pen-pal in Ottawa ___ he had ever seen the northern lights from his backyard.",
+            "options": ["if", "where", "which"],
+            "answer": "if",
+            "hint": "Câu gốc là câu hỏi Yes/No ('Have you ever seen...') nên dùng 'if' sau 'asked'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Linh", "asked", "whether", "liquid", "water", "existed", "beneath", "icy", "moons"],
+            "correct": "Linh asked whether liquid water existed beneath icy moons"
+          },
+          {
+            "words": ["Ben", "asked", "Mr", "Alex", "how", "space", "telescopes", "captured", "clear", "images"],
+            "correct": "Ben asked Mr Alex how space telescopes captured clear images"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing wonder about space discoveries and reporting classmates' questions with Mr. Alex.",
+        "usefulExpressions": [
+          "That's out of this world! Imagine watching a blue sunset from a Martian crater!",
+          "Maya asked me whether I would ever volunteer for a six-month orbital mission.",
+          "Exploring distant planets also teaches us how precious Earth's fragile climate is!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! Which planet, moon, or space mystery fascinates you the most, and why?",
+            "expectedKeywords": ["Mars", "Moon", "Saturn", "Jupiter", "stars", "water", "life", "planet"]
+          },
+          {
+            "teacherPrompt": "If you could ask a real astronaut one question during a live space-station video call, what would you ask?",
+            "expectedKeywords": ["sleep", "eat", "float", "gravity", "Earth", "view", "work", "space"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how scientists are testing closed-loop Astro-Greenhouses for future lunar and Martian explorers.",
+        "readingPassage": "If astronauts ever build long-term research bases on the Moon or Mars, shipping fresh groceries from Earth every month will be far too costly. To prepare for deep-space missions, botanists and aerospace engineers have created closed-loop Astro-Greenhouses inside desert test domes. Inside these sealed chambers, dwarf tomatoes, sweet potatoes, and protein-rich spirulina grow without soil under purple-pink LED spectra calibrated for maximum photosynthesis. Every drop of water vapor breathed out by plants is condensed, filtered, and recycled back to the roots. During a virtual tour, mission specialist Dr. Lin asked Linh, Khoa, Maya, and Ben how growing food in space could also help farmers on Earth. Khoa replied that closed-loop water recycling could transform dry desert towns into productive green communities right here on our home planet.",
+        "readingQuiz": [
+          {
+            "question": "Why are scientists developing closed-loop Astro-Greenhouses for lunar and Martian bases?",
+            "options": [
+              "Because shipping fresh groceries from Earth every month is too costly",
+              "Because astronauts dislike eating dried space snacks",
+              "Because purple LED lamps only work inside desert domes"
+            ],
+            "answer": "Because shipping fresh groceries from Earth every month is too costly"
+          },
+          {
+            "question": "In the passage, the word 'calibrated' is closest in meaning to ___.",
+            "options": [
+              "carefully adjusted for exact performance",
+              "turned off during daytime",
+              "painted with bright silver stripes"
+            ],
+            "answer": "carefully adjusted for exact performance"
+          },
+          {
+            "question": "How did Khoa say space greenhouse technology could help people on Earth?",
+            "options": [
+              "Closed-loop water recycling could help dry desert towns grow crops",
+              "Astronauts could send Martian rocks to decorate city parks",
+              "Purple lamps could replace sunlight in every rainforest"
+            ],
+            "answer": "Closed-loop water recycling could help dry desert towns grow crops"
+          }
+        ],
+        "speakingPrompt": "Discuss whether humanity should invest in space exploration and explain one way space technology improves everyday life on Earth."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Ben's astronomy podcast on Searching for Habitable Worlds and write a 70–90 word space exploration paragraph.",
+        "listeningScript": "Welcome to Cosmic Horizons Radio! Today, Ben shares what he learned at the National Observatory's 'Life Beyond Earth' exhibition. Astronomers explain that a planet sits in a star's 'habitable zone' when temperatures allow liquid water to pool on its surface—neither boiling away nor freezing solid. Using giant space telescopes, scientists analyze starlight passing through an exoplanet's atmosphere to search for oxygen, methane, and water vapor. When Maya asked the observatory director whether humans would visit another star system soon, he smiled and said that robotic probes would explore neighboring planets first while teenagers today become the engineers of tomorrow!",
+        "listeningQuiz": [
+          {
+            "question": "What defines a star's 'habitable zone' according to astronomers in the broadcast?",
+            "options": [
+              "A region where temperatures allow liquid water to exist on a planet's surface",
+              "An area filled with fiery comets and asteroid collisions",
+              "A dark zone completely hidden from starlight"
+            ],
+            "answer": "A region where temperatures allow liquid water to exist on a planet's surface"
+          },
+          {
+            "question": "What did the observatory director say when Maya asked about visiting another star system?",
+            "options": [
+              "Robotic probes would explore neighboring planets first",
+              "Passenger rockets already depart every Friday afternoon",
+              "Telescopes are no longer needed for space discovery"
+            ],
+            "answer": "Robotic probes would explore neighboring planets first"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words sharing your thoughts on space exploration and the possibility of life on other planets, including at least one reported question (using 'asked if' or 'asked whether').",
+          "requiredKeywords": ["space", "planet", "asked", "life"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Exoplanet & Lunar Base Exploration Card and pass the Topic 12 Mini-Test.",
+        "projectTitle": "Exoplanet & Lunar Habitat Discovery Poster",
+        "projectTask": "Create an illustrated space science poster designing a habitable exoplanet or lunar research station, labeling its atmosphere, water recycling system, and robotic rover tools.",
+        "finalQuiz": [
+          {
+            "question": "Khoa asked the astrophysicist ___ robotic rovers had found ancient riverbeds on Mars.",
+            "options": ["whether", "that", "which"],
+            "answer": "whether"
+          },
+          {
+            "question": "Ben asked Linh what instruments astronomers ___ (use) to study distant galaxies.",
+            "options": ["used", "did use", "using"],
+            "answer": "used"
+          },
+          {
+            "question": "A planet must have a protective ___ and liquid water to support Earth-like life.",
+            "options": ["atmosphere", "crater", "asteroid"],
+            "answer": "atmosphere"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 12! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "exoplanet",
+            "type": "n",
+            "phonetic": "/ˈeksoʊˌplænɪt/",
+            "example": "Space telescopes help astronomers discover rocky exoplanets beyond our solar system."
+          },
+          {
+            "word": "atmosphere",
+            "type": "n",
+            "phonetic": "/ˈætməsfɪr/",
+            "example": "Earth's atmosphere shields living creatures from harmful solar radiation."
+          },
+          {
+            "word": "gravity",
+            "type": "n",
+            "phonetic": "/ˈɡrævəti/",
+            "example": "Astronauts float effortlessly inside orbital stations where gravity is very weak."
+          },
+          {
+            "word": "astronomer",
+            "type": "n",
+            "phonetic": "/əˈstrɑːnəmər/",
+            "example": "Every astronomer at the observatory tracks planetary orbits with precision."
+          },
+          {
+            "word": "habitable",
+            "type": "adj",
+            "phonetic": "/ˈhæbɪtəbl/",
+            "example": "Scientists look for habitable worlds with mild temperatures and liquid water."
+          },
+          {
+            "word": "rover",
+            "type": "n",
+            "phonetic": "/ˈroʊvər/",
+            "example": "A solar-powered planetary rover collected rock samples across the Martian valley."
+          },
+          {
+            "word": "orbital",
+            "type": "adj",
+            "phonetic": "/ˈɔːrbɪtl/",
+            "example": "Researchers conduct zero-gravity plant experiments aboard an orbital laboratory."
+          },
+          {
+            "word": "pressurized",
+            "type": "adj",
+            "phonetic": "/ˈpreʃəraɪzd/",
+            "example": "Future lunar explorers will live and work inside pressurized glass domes."
+          },
+          {
+            "word": "telescope",
+            "type": "n",
+            "phonetic": "/ˈtelɪskoʊp/",
+            "example": "Ben spotted Saturn's glowing rings through the school roof telescope."
+          },
+          {
+            "word": "microgreens",
+            "type": "n",
+            "phonetic": "/ˈmaɪkroʊɡriːnz/",
+            "example": "Fast-growing microgreens provide fresh vitamins for astronauts on long missions."
+          },
+          {
+            "word": "vapor",
+            "type": "n",
+            "phonetic": "/ˈveɪpər/",
+            "example": "Closed-loop greenhouses recycle water vapor back into clean irrigation water."
+          },
+          {
+            "word": "probe",
+            "type": "n",
+            "phonetic": "/proʊb/",
+            "example": "An unmanned space probe sent back close-up photos of Jupiter's icy moons."
+          },
+          {
+            "word": "crater",
+            "type": "n",
+            "phonetic": "/ˈkreɪtər/",
+            "example": "Ancient meteor impacts formed deep circular craters across the Moon's surface."
+          },
+          {
+            "word": "celestial",
+            "type": "adj",
+            "phonetic": "/səˈlestʃl/",
+            "example": "Stars, planets, and comets are fascinating celestial objects in the night sky."
+          },
+          {
+            "word": "frontier",
+            "type": "n",
+            "phonetic": "/frʌnˈtɪr/",
+            "example": "Deep-space exploration remains humanity's most exciting scientific frontier."
+          }
+        ]
+      }
     }
   ]
 }
