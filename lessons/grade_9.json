@@ -3955,9 +3955,371 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 12,
+      "title": "Topic 12: Future Careers & Vocational Pathways",
+      "background": "bg_u12.png",
+      "partImages": {
+        "2": ["u12_career_icons.png", "u12_intonation_wave.png"],
+        "3": ["u12_adverbial_clauses.png"],
+        "4": ["u12_hope_dialogue.png"],
+        "5": ["u12_vocational_training.png"],
+        "6": ["u12_career_podcast.png"],
+        "7": ["u12_career_roadmap.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Linh, Khoa, and Ben at the Youth Career Discovery Expo as they explore academic and vocational pathways after Grade 9.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "This Career Discovery Expo is so inspiring! Although choosing a future profession feels overwhelming at fifteen, talking to real mentors makes every pathway clearer.",
+            "image": "u12_career_fair.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "I just spoke with a renewable energy engineer. Since clean technology is expanding rapidly, she advised building strong problem-solving and coding skills early.",
+            "image": "u12_robotics_mentor.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Meanwhile, I visited the vocational culinary studio—it was such a hands-on workshop that I decided to take a weekend baking course this summer!",
+            "image": "u12_culinary_studio.png"
+          }
+        ],
+        "keyWords": ["profession", "mentor", "pathway", "vocational", "hands-on"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh feels that speaking with real mentors at the expo makes future career pathways clearer.",
+            "answer": true
+          },
+          {
+            "question": "The renewable energy engineer told Khoa that coding and problem-solving skills are useless.",
+            "answer": false
+          },
+          {
+            "question": "Ben enjoyed the hands-on vocational culinary workshop so much that he plans to join a weekend baking course.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 career choice vocabulary and practice intonation in statements and confirmation questions.",
+        "vocabGroups": [
+          "career pathways: academic track (hướng học thuật/đại học), vocational training (đào tạo nghề thực hành), apprenticeship (học việc có hướng dẫn), lifelong learning (học tập suốt đời)",
+          "workplace traits: adaptable (thích nghi linh hoạt), well-paid (thu nhập tốt), demanding (đòi hỏi cao), rewarding (xứng đáng/ý nghĩa)",
+          "modern professions: software architect, environmental engineer, surgical technician, artisan pastry chef",
+          "collocations: pursue a fulfilling career, acquire transferable skills, weigh up pros and cons, follow one's passion"
+        ],
+        "pronunciationRule": "Ngữ điệu câu chuẩn đề thi vào 10 (Intonation in Statements & Confirmation):\n1. Câu trần thuật (Statements) đưa thông tin chắc chắn: Hạ giọng ở cuối câu (Falling intonation ↘) (ví dụ: She works as an environmental engi'neer ↘).\n2. Câu hỏi đuôi xác nhận thông tin đã biết (Confirmation tag questions): Hạ giọng ở phần đuôi (↘) để mong người nghe đồng tình (ví dụ: Hands-on training builds real confidence, doesn't it ↘?). Nếu thực sự chưa biết và muốn hỏi, lên giọng ở cuối (↗).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right adjective: 'In a fast-changing job market, workers must stay ___ so they can master new digital tools quickly.'",
+            "options": ["adaptable", "repetitive", "inflexible"],
+            "answer": "adaptable"
+          },
+          {
+            "question": "Choose the right term: 'A paid program where a trainee learns a skilled trade directly under an experienced master is an ___.'",
+            "options": ["apprenticeship", "exhibition", "itinerary"],
+            "answer": "apprenticeship"
+          },
+          {
+            "question": "Choose the right collocation: 'Before choosing between high school tracks, students should ___ the pros and cons of each option.'",
+            "options": ["weigh up", "cut down", "pass out"],
+            "answer": "weigh up"
+          }
+        ],
+        "pronunciationWords": ["vocational", "adaptable", "architect", "apprenticeship"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Adverbial Clauses of Concession, Reason, and Result (Mệnh đề trạng ngữ chỉ sự nhượng bộ, nguyên nhân & kết quả) for Grade 9 exams.",
+        "grammarCards": [
+          "1. Nhượng bộ (Concession) & Nguyên nhân (Reason):\n- 'Although / Though / Even though + S + V, S + V' (Mặc dù... nhưng... — lưu ý KHÔNG dùng 'but' trong cùng câu!).\n- 'Because / Since / As + S + V, S + V' (Bởi vì... nên... — lưu ý KHÔNG dùng 'so' trong cùng câu!).\n- Ví dụ: Although vocational college takes less time than university, graduates often secure jobs immediately.",
+          "2. Kết quả (Result) với 'so... that' và 'such... that' chuẩn đề thi vào 10:\n- 'S + V + so + adj / adv + that + S + V' (Quá... đến nỗi mà...): The surgical robot was so precise that doctors completed the procedure safely.\n- 'S + V + such + (a/an) + adj + Noun + that + S + V' (Thật là một... đến nỗi mà...): Maya has such strong communication skills that she led the youth panel effortlessly."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ becoming a wildlife veterinarian requires years of intensive study, Khoa is determined to pursue his dream.",
+            "options": ["Although", "Because", "So"],
+            "answer": "Although",
+            "hint": "Hai vế mang nghĩa tương phản (học tập vất vả >< vẫn quyết tâm theo đuổi) nên dùng liên từ nhượng bộ 'Although'."
+          },
+          {
+            "question": "The robotics workshop was ___ engaging that none of the students noticed the lunch bell ringing.",
+            "options": ["so", "such", "although"],
+            "answer": "so",
+            "hint": "Trước tính từ 'engaging' không kèm danh từ ta dùng cấu trúc 'so + adj + that'."
+          },
+          {
+            "question": "Linh chose to enroll in a graphic design course ___ she enjoys blending visual art with digital storytelling.",
+            "options": ["since", "though", "such"],
+            "answer": "since",
+            "hint": "'Since' ở giữa câu mang nghĩa 'bởi vì', giải thích lý do Linh chọn khóa học."
+          },
+          {
+            "question": "Mr. Alex gave ___ inspiring career advice that every student left the counseling session feeling confident.",
+            "options": ["such", "so", "because"],
+            "answer": "such",
+            "hint": "'Advice' là danh từ không đếm được đi kèm tính từ 'inspiring', nên dùng 'such + adj + uncountable noun + that'."
+          },
+          {
+            "question": "Which sentence is grammatically CORRECT?",
+            "options": [
+              "Even though Ben works part-time at a bakery, he always finishes his school assignments on time.",
+              "Even though Ben works part-time at a bakery, but he always finishes his school assignments on time.",
+              "Because Ben works part-time at a bakery, so he learns practical time management."
+            ],
+            "answer": "Even though Ben works part-time at a bakery, he always finishes his school assignments on time.",
+            "hint": "Trong tiếng Anh, đã dùng 'Even though / Although' thì KHÔNG dùng 'but', và đã dùng 'Because' thì KHÔNG dùng 'so'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Although", "vocational", "training", "is", "practical", "many", "students", "still", "overlook", "its", "value"],
+            "correct": "Although vocational training is practical many students still overlook its value"
+          },
+          {
+            "words": ["Maya", "gave", "such", "a", "clear", "presentation", "that", "everyone", "applauded", "enthusiastically"],
+            "correct": "Maya gave such a clear presentation that everyone applauded enthusiastically"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing hopes for future careers and responding encouragingly with Mr. Alex.",
+        "usefulExpressions": [
+          "Hopefully, I will qualify for an internship at a green architecture studio after high school.",
+          "I am keeping my fingers crossed that my coding portfolio earns a scholarship next year!",
+          "With your dedication and curiosity, I am confident you will achieve that goal."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Tell me about a career field or skill you hope to explore in the future using 'Hopefully...' or 'I hope...'!",
+            "expectedKeywords": ["hope", "hopefully", "want", "dream", "career", "engineer", "doctor", "teacher", "designer", "coder", "chef"]
+          },
+          {
+            "teacherPrompt": "Complete this sentence truthfully about yourself using 'Although...' or 'Because...': 'I would enjoy a career in...'",
+            "expectedKeywords": ["although", "though", "because", "since", "enjoy", "help", "creative", "people", "technology", "nature"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Discover why modern economies value both university degrees and skilled vocational pathways equally.",
+        "readingPassage": "For years, many teenagers assumed that attending a four-year academic university was the single route to a respected, well-paid career. Today, however, rapid advances in clean energy, healthcare technology, and smart manufacturing have reshaped global job markets. Employers now face such high demand for practical specialists that vocational graduates—including solar technicians, culinary artisans, and robotics maintenance experts—often secure steady employment faster than general degree holders. Unlike purely theoretical programs, vocational colleges combine classroom foundations with paid apprenticeships, allowing students to earn income while mastering real workplace equipment. Career counselors emphasize that whether young people choose an academic or vocational track, long-term success belongs to adaptable lifelong learners who align their daily work with their genuine strengths.",
+        "readingQuiz": [
+          {
+            "question": "Why are skilled vocational graduates securing steady employment quickly today?",
+            "options": [
+              "Because modern industries have high demand for practical specialists in clean energy, healthcare, and tech",
+              "Because all academic universities around the world have closed down",
+              "Because vocational students never have to study any classroom theory"
+            ],
+            "answer": "Because modern industries have high demand for practical specialists in clean energy, healthcare, and tech"
+          },
+          {
+            "question": "What key advantage do paid apprenticeships offer vocational students?",
+            "options": [
+              "They allow students to earn income while gaining hands-on experience with real equipment",
+              "They guarantee instant promotion to company president on day one",
+              "They eliminate the need to ever learn new skills again"
+            ],
+            "answer": "They allow students to earn income while gaining hands-on experience with real equipment"
+          },
+          {
+            "question": "In the passage, the word 'align' is closest in meaning to ___.",
+            "options": [
+              "match or bring into harmony",
+              "separate completely",
+              "hide from others"
+            ],
+            "answer": "match or bring into harmony"
+          },
+          {
+            "question": "According to career counselors, who achieves long-term career success?",
+            "options": [
+              "Adaptable lifelong learners who match their work with their genuine strengths",
+              "People who refuse to update their skills after age twenty",
+              "Students who copy their friends' career choices without thinking"
+            ],
+            "answer": "Adaptable lifelong learners who match their work with their genuine strengths"
+          }
+        ],
+        "speakingPrompt": "Compare the benefits of an academic university pathway and a hands-on vocational pathway, and explain which suits your personality best."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's career podcast with Maya and Ben, then write a 90–110 word paragraph about your dream profession.",
+        "listeningScript": "Welcome to Career Compass Podcast! Today, Mr. Alex asks Maya and Ben what qualities matter most when planning a career after Grade 9. Maya shares that she hopes to become a UX designer for educational apps because she loves combining psychology, illustration, and coding to make learning accessible for children. Ben adds that although his relatives initially expected him to pick an office job, they supported his passion for sustainable culinary arts once they saw how dedicated and creative he was in the kitchen!",
+        "listeningQuiz": [
+          {
+            "question": "Why does Maya hope to become a UX designer for educational apps?",
+            "options": [
+              "Because she loves combining psychology, illustration, and coding to help children learn",
+              "Because she wants to avoid working with computers and art",
+              "Because she plans to open a physical bookstore"
+            ],
+            "answer": "Because she loves combining psychology, illustration, and coding to help children learn"
+          },
+          {
+            "question": "How did Ben's relatives react after seeing his dedication and creativity in culinary arts?",
+            "options": [
+              "They supported his passion for sustainable culinary arts",
+              "They forced him to quit cooking immediately",
+              "They asked him to become an airline pilot instead"
+            ],
+            "answer": "They supported his passion for sustainable culinary arts"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words about a career or profession you would like to pursue in the future. Explain what skills or qualifications it requires and why it suits your strengths, using at least two adverbial clauses ('although', 'because / since', or 'so... that').",
+          "requiredKeywords": ["career", "skills", "because", "although"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your 'My 5-Year Skills & Career Roadmap' and complete the Topic 12 Entrance Quiz.",
+        "projectTitle": "My 5-Year Skills & Career Roadmap",
+        "projectTask": "Create a visual 5-year action plan mapping your top personal strengths, high school subject choices, extracurricular skill-building activities, and two potential career pathways.",
+        "finalQuiz": [
+          {
+            "question": "___ surgical technology evolves rapidly, hospital technicians attend annual training workshops.",
+            "options": ["Since", "Although", "Such"],
+            "answer": "Since"
+          },
+          {
+            "question": "Communication, teamwork, and critical thinking are valuable ___ that apply to almost every modern profession.",
+            "options": ["transferable skills", "traffic gridlocks", "ancient relics"],
+            "answer": "transferable skills"
+          },
+          {
+            "question": "In a straightforward statement like 'Maya wants to design educational apps', how does the speaker's voice move at the end?",
+            "options": ["It falls at the end", "It rises sharply at the end", "It stays completely monotone"],
+            "answer": "It falls at the end"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, career terms, and workplace collocations from Topic 12! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "vocational",
+            "type": "adj",
+            "phonetic": "/voʊˈkeɪʃənl/",
+            "example": "Vocational schools prepare students with practical skills for specific trades."
+          },
+          {
+            "word": "profession",
+            "type": "n",
+            "phonetic": "/prəˈfeʃn/",
+            "example": "Teaching and medicine are respected professions dedicated to serving society."
+          },
+          {
+            "word": "pathway",
+            "type": "n",
+            "phonetic": "/ˈpæθweɪ/",
+            "example": "Students can choose between an academic pathway or a technical apprenticeship."
+          },
+          {
+            "word": "apprenticeship",
+            "type": "n",
+            "phonetic": "/əˈprentɪsʃɪp/",
+            "example": "Completing a two-year apprenticeship gave Ben real-world kitchen experience."
+          },
+          {
+            "word": "adaptable",
+            "type": "adj",
+            "phonetic": "/əˈdæptəbl/",
+            "example": "Adaptable employees thrive when workplaces introduce new AI tools."
+          },
+          {
+            "word": "rewarding",
+            "type": "adj",
+            "phonetic": "/rɪˈwɔːrdɪŋ/",
+            "example": "Designing clean water systems for rural communities is a rewarding career."
+          },
+          {
+            "word": "demanding",
+            "type": "adj",
+            "phonetic": "/dɪˈmændɪŋ/",
+            "example": "Emergency nursing is physically demanding yet deeply meaningful."
+          },
+          {
+            "word": "well-paid",
+            "type": "adj",
+            "phonetic": "/ˌwel ˈpeɪd/",
+            "example": "Cybersecurity analysts enjoy well-paid positions across global industries."
+          },
+          {
+            "word": "hands-on",
+            "type": "adj",
+            "phonetic": "/ˌhændz ˈɑːn/",
+            "example": "Robotics clubs offer hands-on engineering practice outside textbooks."
+          },
+          {
+            "word": "mentor",
+            "type": "n",
+            "phonetic": "/ˈmentɔːr/",
+            "example": "Having an experienced career mentor helps teenagers avoid common mistakes."
+          },
+          {
+            "word": "qualification",
+            "type": "n",
+            "phonetic": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+            "example": "Every applicant needs a recognized safety qualification to operate lab equipment."
+          },
+          {
+            "word": "architect",
+            "type": "n",
+            "phonetic": "/ˈɑːrkɪtekt/",
+            "example": "Linh dreams of becoming a green architect who designs solar-powered schools."
+          },
+          {
+            "word": "technician",
+            "type": "n",
+            "phonetic": "/tekˈnɪʃn/",
+            "example": "Wind-turbine technicians inspect and maintain clean energy generators."
+          },
+          {
+            "word": "artisan",
+            "type": "n",
+            "phonetic": "/ˈɑːrtəzn/",
+            "example": "Skilled culinary artisans craft healthy pastries using organic local grains."
+          },
+          {
+            "word": "fulfilling",
+            "type": "adj",
+            "phonetic": "/fʊlˈfɪlɪŋ/",
+            "example": "Aligning your daily work with your values leads to a fulfilling life."
+          },
+          {
+            "word": "transferable skills",
+            "type": "n",
+            "phonetic": "/trænsˈfɜːrəbl skɪlz/",
+            "example": "Public speaking and problem-solving are transferable skills valued in every field."
+          },
+          {
+            "word": "lifelong learning",
+            "type": "n",
+            "phonetic": "/ˌlaɪflɔːŋ ˈlɜːrnɪŋ/",
+            "example": "Embracing lifelong learning keeps professionals curious and competitive."
+          },
+          {
+            "word": "weigh up",
+            "type": "phr v",
+            "phonetic": "/weɪ ʌp/",
+            "example": "Take time to weigh up your strengths and interests before picking a major."
+          }
+        ]
+      }
     }
   ]
 }
+
 
 
  
