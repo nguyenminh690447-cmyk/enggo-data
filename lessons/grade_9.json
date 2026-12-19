@@ -2515,9 +2515,367 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 8,
+      "title": "Topic 8: Smart Tourism & Global Explorers",
+      "background": "bg_u8.png",
+      "partImages": {
+        "2": ["u8_tourism_icons.png", "u8_word_stress.png"],
+        "3": ["u8_relative_clauses.png"],
+        "4": ["u8_obligation_dialogue.png"],
+        "5": ["u8_slow_travel.png"],
+        "6": ["u8_travel_podcast.png"],
+        "7": ["u8_eco_tour_brochure.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Maya, Linh, and Ben as they design a smart, low-carbon travel itinerary at the Youth Explorers Expo.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "I have just finalized our digital itinerary using an offline navigation app which highlights electric trains and community-run cafes.",
+            "image": "u8_digital_itinerary.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "That sounds awesome! Travelers who choose local homestays over mega-resorts get to experience authentic hospitality while supporting village artisans.",
+            "image": "u8_homestay_village.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Agreed! Rather than rushing through crowded landmarks during peak season, we can enjoy slow, immersive sightseeing off the beaten track.",
+            "image": "u8_passport_lounge.png"
+          }
+        ],
+        "keyWords": ["itinerary", "homestay", "hospitality", "immersive", "off the beaten track"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya used an offline navigation app that highlights electric trains and community-run cafes.",
+            "answer": true
+          },
+          {
+            "question": "Linh prefers staying in mega-resorts rather than supporting local homestays.",
+            "answer": false
+          },
+          {
+            "question": "Ben thinks exploring off the beaten track is better than rushing through crowded peak-season landmarks.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 tourism vocabulary and practice word stress in words ending in '-ic' and '-ious'.",
+        "vocabGroups": [
+          "types of travel: sustainable ecotourism, domestic getaway, package tour, self-guided backpacking",
+          "planning & logistics: detailed itinerary, boarding pass, travel insurance, currency exchange",
+          "travel qualities: hospitable (hiếu khách), ruinous (tàn phá), affordable (giá cả phải chăng), prestigious (danh tiếng)",
+          "collocations: go off the beaten track, immerse oneself in local culture, book in advance, minimize carbon footprint"
+        ],
+        "pronunciationRule": "Quy tắc trọng âm chuẩn đề thi vào 10 với hậu tố '-ic' và '-ious': Trọng âm luôn rơi vào âm tiết ĐỨNG NGAY TRƯỚC hậu tố '-ic' hoặc '-ious' (ví dụ: do'mestic, eco'nomic, his'toric, fa'ntastic; am'bitious, de'licious, pre'stigious, 'spacious).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right noun: 'Before flying abroad, make sure your detailed ___ lists flight times, train connections, and homestay addresses.'",
+            "options": ["itinerary", "souvenir", "brochure"],
+            "answer": "itinerary"
+          },
+          {
+            "question": "Choose the right idiom: 'True explorers love going ___ to discover quiet mountain villages untouched by mass tourism.'",
+            "options": ["off the beaten track", "behind schedule", "out of pocket"],
+            "answer": "off the beaten track"
+          },
+          {
+            "question": "Choose the right adjective: 'Overcrowded cruise ships can have a ___ impact on fragile coastal reefs.'",
+            "options": ["ruinous", "hospitable", "affordable"],
+            "answer": "ruinous"
+          }
+        ],
+        "pronunciationWords": ["domestic", "historic", "ambitious", "prestigious"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Defining Relative Clauses with 'who', 'whom', 'which', and 'whose' for Grade 9 entrance exams.",
+        "grammarCards": [
+          "1. Đại từ quan hệ chỉ người & vật (Relative Pronouns):\n- 'who': thay thế cho danh từ chỉ NGƯỜI, làm chủ ngữ hoặc tân ngữ (Tourists who respect local customs are always welcomed warmly).\n- 'whom': thay thế cho danh từ chỉ NGƯỜI, làm TÂN NGỮ hoặc đứng sau giới từ (The tour guide whom we met at the museum spoke four languages).\n- 'which': thay thế cho danh từ chỉ VẬT, sự việc hoặc địa điểm (The digital map which Maya downloaded works completely offline).",
+          "2. Đại từ quan hệ sở hữu 'whose':\n- 'whose + Noun': thay thế cho tính từ sở hữu (his, her, their, its) cho cả người và vật (We stayed with a host family whose organic orchard overlooks the valley; Travelers whose passports expire within six months cannot board international flights)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Travelers ___ pack reusable bottles and cloth bags significantly reduce plastic waste at tourist sites.",
+            "options": ["who", "which", "whose"],
+            "answer": "who",
+            "hint": "Danh từ đứng trước là 'Travelers' (chỉ người) và cần đại từ làm chủ ngữ nên dùng 'who'."
+          },
+          {
+            "question": "The eco-resort ___ solar panels generate 100% of its electricity won a green tourism award.",
+            "options": ["whose", "which", "whom"],
+            "answer": "whose",
+            "hint": "Sau chỗ trống là danh từ 'solar panels' thuộc sở hữu của 'The eco-resort', nên dùng 'whose'."
+          },
+          {
+            "question": "The coastal railway ___ connects the two historic harbors offers stunning ocean views.",
+            "options": ["which", "who", "whom"],
+            "answer": "which",
+            "hint": "Danh từ đứng trước là 'The coastal railway' (chỉ vật) nên dùng 'which'."
+          },
+          {
+            "question": "The local historian ___ Mr. Alex invited to lead our walking tour shared fascinating legends.",
+            "options": ["whom", "which", "whose"],
+            "answer": "whom",
+            "hint": "'The local historian' là người đóng vai trò tân ngữ của động từ 'invited', nên dùng 'whom'."
+          },
+          {
+            "question": "We booked a cozy homestay ___ host teaches guests how to cook traditional herbal dishes.",
+            "options": ["whose", "who", "which"],
+            "answer": "whose",
+            "hint": "'Whose host' mang nghĩa 'chủ nhà của homestay đó', chỉ quan hệ sở hữu."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Tourists", "who", "support", "local", "artisans", "help", "preserve", "cultural", "traditions"],
+            "correct": "Tourists who support local artisans help preserve cultural traditions"
+          },
+          {
+            "words": ["We", "chose", "an", "itinerary", "which", "minimizes", "our", "carbon", "footprint"],
+            "correct": "We chose an itinerary which minimizes our carbon footprint"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice expressing travel obligations and responding politely at airports and heritage sites with Mr. Alex.",
+        "usefulExpressions": [
+          "It is mandatory for international passengers to present a valid passport at check-in.",
+          "Visitors are required to remove their shoes before entering the historic wooden hall.",
+          "Thanks for reminding me! I will make sure to follow every guideline."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Suppose your friend is packing for their first international flight and doesn't know airport rules. Remind them of one important obligation!",
+            "expectedKeywords": ["must", "have to", "required", "mandatory", "passport", "liquid", "check-in", "ticket", "early"]
+          },
+          {
+            "teacherPrompt": "Describe your dream vacation destination using at least one relative clause ('...which...', '...who...', or '...whose...')!",
+            "expectedKeywords": ["which", "who", "whose", "where", "beach", "mountain", "city", "food", "culture"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Discover the 'Slow Travel' movement and how mindful journeys enrich both travelers and local communities.",
+        "readingPassage": "For decades, conventional sightseeing meant racing through five cities in four days, snapping hasty photos, and leaving exhausted. Today, however, a growing number of mindful explorers are embracing 'slow travel'—a philosophy which prioritizes deeper cultural connection over checklist tourism. Instead of flying between crowded capitals, slow travelers ride regional trains, rent bicycles, and spend an entire week in one neighborhood. By shopping at family-owned bakeries, learning basic greetings in the local language, and chatting with elders whose families have lived there for generations, visitors gain authentic insights into daily life. Equally important, slow tourism spreads economic benefits directly to small businesses while dramatically lowering transport carbon emissions.",
+        "readingQuiz": [
+          {
+            "question": "What is the core philosophy of 'slow travel' mentioned in the passage?",
+            "options": [
+              "Prioritizing deeper cultural connection over rushing through tourist checklists",
+              "Visiting as many capital cities as possible within a single weekend",
+              "Avoiding all conversations with local shopkeepers and residents"
+            ],
+            "answer": "Prioritizing deeper cultural connection over rushing through tourist checklists"
+          },
+          {
+            "question": "How do slow travelers typically get around during their trips?",
+            "options": [
+              "By riding regional trains, renting bicycles, and walking through one neighborhood",
+              "By taking short domestic flights every morning",
+              "By staying inside tour buses with tinted windows"
+            ],
+            "answer": "By riding regional trains, renting bicycles, and walking through one neighborhood"
+          },
+          {
+            "question": "In the passage, the word 'hasty' is closest in meaning to ___.",
+            "options": [
+              "rushed and hurried",
+              "carefully planned",
+              "artistic and peaceful"
+            ],
+            "answer": "rushed and hurried"
+          },
+          {
+            "question": "What dual benefit does slow tourism bring to destinations?",
+            "options": [
+              "It supports small local businesses directly and lowers transport carbon emissions",
+              "It increases ticket prices at airports and builds larger mega-hotels",
+              "It eliminates the need for local languages"
+            ],
+            "answer": "It supports small local businesses directly and lowers transport carbon emissions"
+          }
+        ],
+        "speakingPrompt": "Compare 'package tours' and 'self-guided slow travel', and explain which style you prefer for a cultural trip."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's global tourism podcast with Maya and Ben, then write a 90–110 word paragraph about a dream cultural trip.",
+        "listeningScript": "Welcome to Global Explorers Podcast! Today, Mr. Alex asks Maya and Ben how teenagers can become more responsible travelers. Maya recommends booking eco-certified homestays whose hosts use solar water heaters and serve farm-to-table meals, noting that money spent there stays directly in the village. Ben adds that travelers who research basic cultural etiquette before arriving show genuine respect, turning ordinary sightseeing into meaningful cross-cultural friendships!",
+        "listeningQuiz": [
+          {
+            "question": "Why does Maya recommend booking eco-certified homestays?",
+            "options": [
+              "Because hosts use solar energy, serve local food, and keep revenue inside the village",
+              "Because they offer free international flight upgrades",
+              "Because they are located inside shopping malls"
+            ],
+            "answer": "Because hosts use solar energy, serve local food, and keep revenue inside the village"
+          },
+          {
+            "question": "What does Ben suggest travelers do before arriving at a new destination?",
+            "options": [
+              "Research basic cultural etiquette to show genuine respect",
+              "Pack ten suitcases of imported snacks",
+              "Avoid learning any local greetings"
+            ],
+            "answer": "Research basic cultural etiquette to show genuine respect"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words introducing a 2-day cultural or eco-friendly tour in your city or province for an international exchange student. Include at least two relative clauses ('who', 'which', or 'whose').",
+          "requiredKeywords": ["itinerary", "which", "local", "culture"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your '3-Day Sustainable Cultural Discovery Itinerary' and complete the Topic 8 Entrance Quiz.",
+        "projectTitle": "3-Day Sustainable Cultural Discovery Itinerary",
+        "projectTask": "Design a 3-day low-carbon travel brochure for visitors to your region, highlighting green transport options, local culinary spots, cultural workshops, and responsible visitor tips.",
+        "finalQuiz": [
+          {
+            "question": "We met a welcoming pottery master ___ studio has stood beside the river for four generations.",
+            "options": ["whose", "who", "which"],
+            "answer": "whose"
+          },
+          {
+            "question": "Booking train tickets and homestays ___ helps travelers avoid high peak-season prices.",
+            "options": ["in advance", "off track", "by accident"],
+            "answer": "in advance"
+          },
+          {
+            "question": "Which word has its primary stress on the second syllable right before '-ic'?",
+            "options": ["domestic", "digital", "cultural"],
+            "answer": "domestic"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, travel idioms, and tourism collocations from Topic 8! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "itinerary",
+            "type": "n",
+            "phonetic": "/aɪˈtɪnəreri/",
+            "example": "Our three-day itinerary includes cycling through ancient villages and tasting street food."
+          },
+          {
+            "word": "homestay",
+            "type": "n",
+            "phonetic": "/ˈhoʊmsteɪ/",
+            "example": "Staying at a family homestay helps visitors experience authentic daily life."
+          },
+          {
+            "word": "hospitality",
+            "type": "n",
+            "phonetic": "/ˌhɑːspɪˈtæləti/",
+            "example": "Tourists always remember the warm hospitality of local residents."
+          },
+          {
+            "word": "ecotourism",
+            "type": "n",
+            "phonetic": "/ˈiːkoʊtʊrɪzəm/",
+            "example": "Responsible ecotourism funds wildlife protection and supports rural schools."
+          },
+          {
+            "word": "domestic",
+            "type": "adj",
+            "phonetic": "/dəˈmestɪk/",
+            "example": "High-speed trains have made domestic weekend getaways much greener."
+          },
+          {
+            "word": "immersive",
+            "type": "adj",
+            "phonetic": "/ɪˈmɜːrsɪv/",
+            "example": "Taking a traditional cooking class offers an immersive cultural experience."
+          },
+          {
+            "word": "ruinous",
+            "type": "adj",
+            "phonetic": "/ˈruːɪnəs/",
+            "example": "Uncontrolled mass tourism can have a ruinous effect on fragile ecosystems."
+          },
+          {
+            "word": "affordable",
+            "type": "adj",
+            "phonetic": "/əˈfɔːrdəbl/",
+            "example": "Youth hostels and public buses keep student travel affordable."
+          },
+          {
+            "word": "prestigious",
+            "type": "adj",
+            "phonetic": "/preˈstɪdʒəs/",
+            "example": "The eco-village received a prestigious international award for sustainability."
+          },
+          {
+            "word": "destination",
+            "type": "n",
+            "phonetic": "/ˌdestɪˈneɪʃn/",
+            "example": "Hoi An and Phong Nha are popular destinations for nature and heritage lovers."
+          },
+          {
+            "word": "sightseeing",
+            "type": "n",
+            "phonetic": "/ˈsaɪtsiːɪŋ/",
+            "example": "We spent the morning sightseeing along the historic riverfront."
+          },
+          {
+            "word": "etiquette",
+            "type": "n",
+            "phonetic": "/ˈetɪkət/",
+            "example": "Learning basic temple etiquette shows respect for local traditions."
+          },
+          {
+            "word": "brochure",
+            "type": "n",
+            "phonetic": "/broʊˈʃʊr/",
+            "example": "Linh designed a bilingual travel brochure featuring eco-friendly tours."
+          },
+          {
+            "word": "package tour",
+            "type": "n",
+            "phonetic": "/ˈpækɪdʒ tʊr/",
+            "example": "Some travelers prefer a package tour because transport and hotels are pre-arranged."
+          },
+          {
+            "word": "off the beaten track",
+            "type": "idiom",
+            "phonetic": "/ɔːf ðə ˈbiːtn træk/",
+            "example": "Explorers enjoy discovering peaceful valleys off the beaten track."
+          },
+          {
+            "word": "in advance",
+            "type": "phr",
+            "phonetic": "/ɪn ədˈvæns/",
+            "example": "Booking train seats in advance saves money during holiday seasons."
+          },
+          {
+            "word": "carbon footprint",
+            "type": "n",
+            "phonetic": "/ˈkɑːrbən ˈfʊtprɪnt/",
+            "example": "Choosing trains over short flights significantly lowers your carbon footprint."
+          },
+          {
+            "word": "immerse oneself in",
+            "type": "v phr",
+            "phonetic": "/ɪˈmɜːrs wʌnˈself ɪn/",
+            "example": "Exchange students love to immerse themselves in local music and festivals."
+          }
+        ]
+      }
     }
   ]
 }
+
 
 
 
