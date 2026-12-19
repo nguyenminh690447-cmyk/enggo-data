@@ -4316,9 +4316,376 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Topic 13: Grand Level 9 Entrance Finale & Mock Exam",
+      "background": "bg_u13.png",
+      "partImages": {
+        "2": ["u13_mastery_icons.png", "u13_phonics_review.png"],
+        "3": ["u13_grammar_matrix.png"],
+        "4": ["u13_exam_encouragement.png"],
+        "5": ["u13_lifelong_horizon.png"],
+        "6": ["u13_finale_podcast.png"],
+        "7": ["u13_graduation_trophy.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to the Grand Level 9 Entrance Finale! Join Mr. Alex, Linh, Khoa, Maya, and Ben as they celebrate completing all twelve topics and prepare for high school entrance success.",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Congratulations, team! You have explored everything from local heritage and smart cities to global ecosystems and future careers. Are you ready for the Level 9 Entrance Finale?",
+            "image": "u13_finale_briefing.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Absolutely, Mr. Alex! Although our mock entrance exam covers twelve comprehensive topics, reviewing step by step has made complex grammar feel crystal clear.",
+            "image": "u13_team_strategy.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "The more consistently we practice together, the more confident we feel—and we know that every skill we have built will help us thrive in high school!",
+            "image": "u13_confidence_cheer.png"
+          }
+        ],
+        "keyWords": ["comprehensive", "entrance exam", "consistently", "milestone", "thrive"],
+        "trueFalseQuestions": [
+          {
+            "question": "Mr. Alex congratulates the students on completing twelve topics across Level 9.",
+            "answer": true
+          },
+          {
+            "question": "Linh feels that reviewing step by step made Level 9 grammar even more confusing.",
+            "answer": false
+          },
+          {
+            "question": "Maya believes consistent practice boosts confidence for high school success.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to the Final Word & Sound Arena! Consolidate high-frequency Grade 9 exam vocabulary, phrasal verbs, and pronunciation rules.",
+        "vocabGroups": [
+          "core phrasal verbs: carry out (tiến hành), cut down on (cắt giảm), pass down (truyền lại), get around (đi lại), look up (tra cứu)",
+          "high-value nouns: biodiversity (đa dạng sinh học), infrastructure (cơ sở hạ tầng), apprenticeship (học việc), proficiency (sự thành thạo)",
+          "academic adjectives: sustainable (bền vững), adaptable (thích nghi linh hoạt), well-preserved (được bảo tồn tốt), indispensable (không thể thiếu)",
+          "entrance exam collocations: strike a healthy balance, bridge the generation gap, broaden one's horizons, minimize carbon footprint"
+        ],
+        "pronunciationRule": "Tổng hợp 3 quy tắc Phát âm & Trọng âm chốt điểm thi vào 10:\n1. Trọng âm trước hậu tố '-ic', '-ious', '-ion', '-ity': Luôn nhấn vào âm tiết đứng NGAY TRƯỚC hậu tố (do'mestic, pre'stigious, communi'cation, di'versity).\n2. Phân biệt nguyên âm đôi & bán nguyên âm: /əʊ/ tròn môi (coastal, metro) vs. /aʊ/ mở rộng (crowded, council); /j/ (youth, beyond) vs. /w/ (wilderness, wander).\n3. Trọng âm câu & ngữ điệu: Nhấn mạnh từ mang nội dung (danh từ, động từ chính, tính từ) và hạ giọng cuối câu trần thuật (↘).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right phrasal verb: 'Our community club will ___ an environmental survey across three neighborhoods this Saturday.'",
+            "options": ["carry out", "come down with", "hang out with"],
+            "answer": "carry out"
+          },
+          {
+            "question": "Choose the right adjective: 'Clean water and pollinators are ___ for maintaining ecological balance on Earth.'",
+            "options": ["indispensable", "obsolete", "ruinous"],
+            "answer": "indispensable"
+          },
+          {
+            "question": "Choose the right word stress pattern: Which word has its primary stress on the SECOND syllable?",
+            "options": ["diversity", "habitat", "canopy"],
+            "answer": "diversity"
+          }
+        ],
+        "pronunciationWords": ["diversity", "historic", "coastal", "wilderness"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to the Grand Grammar Mock Exam! Tackle 5 classic Grade 9 entrance exam questions covering Relative Clauses, Reported Speech, Double Comparatives, Wishes, and Adverbial Clauses.",
+        "grammarCards": [
+          "1. Bốn chuyên đề Ngữ pháp trọng tâm đề thi vào lớp 10:\n- Mệnh đề quan hệ (Relative Clauses): Phân biệt mệnh đề xác định (không dấu phẩy, dùng được 'that') và không xác định (có dấu phẩy ',', TUYỆT ĐỐI KHÔNG dùng 'that').\n- Câu tường thuật Yes/No: 'S + asked (+ O) + if / whether + S + V (lùi thì, không đảo ngữ)'.\n- Câu ước & Điều kiện loại 1: 'S + wish(es) + S + V2/ed (were)' và 'If + S + V(s/es), S + can / should / might / must + V'.",
+          "2. Liên từ & So sánh kép:\n- So sánh kép: 'The + comparative + S + V, the + comparative + S + V'.\n- Nhượng bộ & Kết quả: 'Although / Even though + S + V' (không dùng 'but'); 'so + adj/adv + that' vs. 'such + (a/an) + adj + N + that'.\n- Đề xuất / Khuyên nhủ: 'suggest / advise / recommend + V-ing' hoặc '+ that + S + V (nguyên mẫu)'."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Cuc Phuong National Park, ___ is home to thousands of rare plant and animal species, attracts many eco-tourists.",
+            "options": ["which", "that", "where"],
+            "answer": "which",
+            "hint": "Sau dấu phẩy của mệnh đề quan hệ không xác định chỉ vật/địa điểm làm chủ ngữ, ta dùng 'which', không dùng 'that'."
+          },
+          {
+            "question": "The examiner asked Linh ___ she had ever participated in an international youth exchange forum.",
+            "options": ["whether", "what", "which"],
+            "answer": "whether",
+            "hint": "Tường thuật câu hỏi Yes/No ('Have you ever participated...?') dùng 'if' hoặc 'whether'."
+          },
+          {
+            "question": "___ teenagers balance study time with regular sleep and exercise, ___ resilient they become during exam season.",
+            "options": [
+              "The better / the more",
+              "Better / more",
+              "The best / the most"
+            ],
+            "answer": "The better / the more",
+            "hint": "Cấu trúc so sánh kép: 'The + so sánh hơn (better)..., the + so sánh hơn (more resilient)...'."
+          },
+          {
+            "question": "Mr. Alex recommended that every candidate ___ all instructions carefully before writing their essay.",
+            "options": ["read", "reads", "reading"],
+            "answer": "read",
+            "hint": "Cấu trúc giả định sau 'recommended that + S + (should) + V nguyên mẫu ('read')'."
+          },
+          {
+            "question": "___ designing a smart eco-district required intense teamwork, all four students enjoyed every minute of the project.",
+            "options": ["Although", "Because", "So"],
+            "answer": "Although",
+            "hint": "Hai vế mang ý nghĩa tương phản nhượng bộ nên dùng liên từ 'Although'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["The", "more", "consistently", "students", "practice", "the", "more", "confident", "they", "feel"],
+            "correct": "The more consistently students practice the more confident they feel"
+          },
+          {
+            "words": ["Although", "exams", "are", "challenging", "smart", "preparation", "helps", "us", "succeed"],
+            "correct": "Although exams are challenging smart preparation helps us succeed"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to the Final Speaking & AI Graduation Interview! Reflect on your Level 9 journey and share your high school aspirations with Mr. Alex.",
+        "usefulExpressions": [
+          "Thank you for guiding us through all twelve topics—we feel ready for the entrance exam!",
+          "Hopefully, I will pass my first-choice high school exam and join the English debate club.",
+          "Congratulations on your hard work! Keep believing in your curiosity and resilience."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to your Level 9 Graduation Interview! Looking back at all twelve topics, which theme or grammar skill do you feel proudest of mastering?",
+            "expectedKeywords": ["proud", "mastered", "topic", "grammar", "vocabulary", "environment", "city", "career", "English", "confident"]
+          },
+          {
+            "teacherPrompt": "Share one personal goal or hope for your upcoming high school journey using 'Hopefully...' or a conditional sentence ('If I...')!",
+            "expectedKeywords": ["hopefully", "hope", "if", "high school", "pass", "study", "learn", "achieve", "future"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to the Final Reading Comprehension Challenge! Read a synthesis passage on how Grade 9 learners become adaptable global citizens.",
+        "readingPassage": "Completing lower secondary school marks an exciting turning point where teenagers transition from memorizing isolated facts to solving real-world problems. Across modern classrooms, students no longer study English merely to pass written tests; instead, they use it as a living bridge to explore environmental science, digital innovation, cultural heritage, and future career pathways. Research shows that learners who combine disciplined study routines with curiosity, empathy, and ecological awareness adapt far more smoothly to upper secondary education. Whether a student chooses an academic high school track or a hands-on vocational program, the ability to communicate clearly across cultures, evaluate information critically, and collaborate with diverse teammates remains indispensable. Ultimately, the true reward of mastering Grade 9 English is not just a high exam score, but the confidence to keep learning throughout life.",
+        "readingQuiz": [
+          {
+            "question": "How has the purpose of studying English changed for modern Grade 9 students according to the passage?",
+            "options": [
+              "They use it as a living bridge to explore science, innovation, culture, and careers rather than just passing tests",
+              "They only study English to translate ancient Latin manuscripts",
+              "They no longer take any written assessments in school"
+            ],
+            "answer": "They use it as a living bridge to explore science, innovation, culture, and careers rather than just passing tests"
+          },
+          {
+            "question": "Which qualities help teenagers transition smoothly into upper secondary education?",
+            "options": [
+              "Disciplined study routines combined with curiosity, empathy, and ecological awareness",
+              "Last-minute cramming without sleeping before exams",
+              "Avoiding teamwork and working completely alone"
+            ],
+            "answer": "Disciplined study routines combined with curiosity, empathy, and ecological awareness"
+          },
+          {
+            "question": "In the passage, the word 'turning point' is closest in meaning to ___.",
+            "options": [
+              "an important moment of change and new direction",
+              "a sharp corner on a mountain highway",
+              "a repetitive daily chore"
+            ],
+            "answer": "an important moment of change and new direction"
+          },
+          {
+            "question": "What does the author consider the ultimate reward of mastering Grade 9 English?",
+            "options": [
+              "The confidence to keep learning throughout life alongside a strong exam foundation",
+              "Never having to read another English book again",
+              "Winning a free ticket to a theme park"
+            ],
+            "answer": "The confidence to keep learning throughout life alongside a strong exam foundation"
+          }
+        ],
+        "speakingPrompt": "Summarize the three most valuable lessons you have learned in Level 9 and explain how you will apply them in high school."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to the Final Listening & Essay Challenge! Listen to Mr. Alex's Graduation Podcast with all four EngGo friends, then write your 100-word Level 9 reflection.",
+        "listeningScript": "Welcome to the Special Level 9 Graduation Podcast! Today, Mr. Alex gathers Linh, Khoa, Maya, and Ben to celebrate finishing all thirteen units of EngGo Level 9. Linh shares that building a balanced study timetable helped her overcome pre-exam anxiety, while Khoa says exploring green cities and biodiversity inspired his dream of becoming an environmental engineer. Maya highlights how global English connects young voices worldwide, and Ben reminds everyone that stepping outside our comfort zone turns everyday challenges into lifelong confidence!",
+        "listeningQuiz": [
+          {
+            "question": "What helped Linh overcome pre-exam anxiety according to the podcast?",
+            "options": [
+              "Building a balanced study timetable",
+              "Studying nonstop until 2:00 AM every night",
+              "Skipping all practice quizzes"
+            ],
+            "answer": "Building a balanced study timetable"
+          },
+          {
+            "question": "Which career dream was inspired by Khoa's interest in green cities and biodiversity?",
+            "options": [
+              "Becoming an environmental engineer",
+              "Becoming a commercial airline pilot",
+              "Becoming a professional ice hockey player"
+            ],
+            "answer": "Becoming an environmental engineer"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-120 words reflecting on your Grade 9 English learning journey and your goals for high school. Include at least two advanced structures from Level 9 (such as a Relative Clause, Double Comparative, 'Although', or 'If... can/should').",
+          "requiredKeywords": ["English", "high school", "confident", "future"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to the Level 9 Graduation Capstone & Final Entrance Quiz! Complete this final challenge to earn your EngGo Level 9 Mastery Badge.",
+        "projectTitle": "EngGo Level 9 Capstone Portfolio & High School Vision",
+        "projectTask": "Assemble your favorite mini-projects from Level 9 (Eco-District Map, Heritage Time Capsule, or 5-Year Career Roadmap) and deliver a 2-minute graduation speech sharing your vision for a sustainable, connected future.",
+        "finalQuiz": [
+          {
+            "question": "I wish every student ___ access to interactive learning tools that make studying joyful and effective.",
+            "options": ["had", "has", "will have"],
+            "answer": "had"
+          },
+          {
+            "question": "Local communities must ___ ancient traditions while adapting to modern technological innovation.",
+            "options": ["safeguard", "demolish", "neglect"],
+            "answer": "safeguard"
+          },
+          {
+            "question": "Which sentence is 100% grammatically CORRECT for the Grade 9 Entrance Exam?",
+            "options": [
+              "Professor Lin, whose research focuses on urban ecology, invited our club to her lab.",
+              "Professor Lin, that research focuses on urban ecology, invited our club to her lab.",
+              "Professor Lin who research focuses on urban ecology invited our club to her lab."
+            ],
+            "answer": "Professor Lin, whose research focuses on urban ecology, invited our club to her lab."
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Congratulations! Review these 18 essential Grade 9 Entrance Exam Power Words & Collocations to lock in your Level 9 mastery!",
+        "words": [
+          {
+            "word": "comprehensive",
+            "type": "adj",
+            "phonetic": "/ˌkɑːmprɪˈhensɪv/",
+            "example": "Topic 13 provides a comprehensive review of all Grade 9 grammar and vocabulary."
+          },
+          {
+            "word": "milestone",
+            "type": "n",
+            "phonetic": "/ˈmaɪlstoʊn/",
+            "example": "Graduating from Grade 9 is an exciting academic milestone for every student."
+          },
+          {
+            "word": "thrive",
+            "type": "v",
+            "phonetic": "/θraɪv/",
+            "example": "Curious and resilient learners thrive in challenging high school environments."
+          },
+          {
+            "word": "sustainable",
+            "type": "adj",
+            "phonetic": "/səˈsteɪnəbl/",
+            "example": "Smart cities rely on sustainable energy and green public transportation."
+          },
+          {
+            "word": "indispensable",
+            "type": "adj",
+            "phonetic": "/ˌɪndɪˈspensəbl/",
+            "example": "Critical thinking and teamwork are indispensable skills in the modern world."
+          },
+          {
+            "word": "adaptable",
+            "type": "adj",
+            "phonetic": "/əˈdæptəbl/",
+            "example": "Being adaptable helps teenagers turn unexpected changes into new opportunities."
+          },
+          {
+            "word": "proficiency",
+            "type": "n",
+            "phonetic": "/prəˈfɪʃnsi/",
+            "example": "Daily reading and speaking practice steadily elevate your English proficiency."
+          },
+          {
+            "word": "resilience",
+            "type": "n",
+            "phonetic": "/rɪˈzɪliəns/",
+            "example": "Academic resilience means staying calm and learning from difficult mock tests."
+          },
+          {
+            "word": "safeguard",
+            "type": "v",
+            "phonetic": "/ˈseɪfɡɑːrd/",
+            "example": "Young citizens play a vital role in helping safeguard cultural heritage and nature."
+          },
+          {
+            "word": "biodiversity",
+            "type": "n",
+            "phonetic": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+            "example": "Protecting wetlands and forests preserves Planet Earth's rich biodiversity."
+          },
+          {
+            "word": "infrastructure",
+            "type": "n",
+            "phonetic": "/ˈɪnfrəstrʌktʃər/",
+            "example": "Modern green infrastructure makes urban neighborhoods cleaner and safer."
+          },
+          {
+            "word": "lingua franca",
+            "type": "n",
+            "phonetic": "/ˌlɪŋɡwə ˈfræŋkə/",
+            "example": "English serves as a global lingua franca connecting youth across continents."
+          },
+          {
+            "word": "apprenticeship",
+            "type": "n",
+            "phonetic": "/əˈprentɪsʃɪp/",
+            "example": "A vocational apprenticeship combines hands-on training with real workplace mentorship."
+          },
+          {
+            "word": "prioritize",
+            "type": "v",
+            "phonetic": "/praɪˈɒrətaɪz/",
+            "example": "Successful exam candidates prioritize high-value revision tasks each week."
+          },
+          {
+            "word": "carry out",
+            "type": "phr v",
+            "phonetic": "/ˈkæri aʊt/",
+            "example": "Students worked in teams to carry out community greening projects."
+          },
+          {
+            "word": "pass down",
+            "type": "phr v",
+            "phonetic": "/pæs daʊn/",
+            "example": "Artisans pass down traditional crafts from generation to generation."
+          },
+          {
+            "word": "strike a balance",
+            "type": "v phr",
+            "phonetic": "/straɪk ə ˈbæləns/",
+            "example": "Remember to strike a balance between focused exam study and restful sleep."
+          },
+          {
+            "word": "broaden horizons",
+            "type": "v phr",
+            "phonetic": "/ˈbrɔːdn həˈraɪznz/",
+            "example": "Exploring global cultures and ideas broadens every learner's horizons."
+          }
+        ]
+      }
     }
   ]
 }
+
+
 
 
 
