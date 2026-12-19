@@ -367,10 +367,10 @@
       "partImages": {
         "2": ["u2_urban_icons.png", "u2_pronunciation.png"],
         "3": ["u2_double_comparative.png"],
-        "4": ["u2_ticket_kiosk.png"],
-        "5": ["u2_vertical_forest.png"],
-        "6": ["u2_sky_park.png"],
-        "7": ["u2_eco_district_map.png"]
+        "4": ["u2_smart_city_poster.png"],
+        "5": ["u2_metro_commute.png"],
+        "6": ["u2_green_skyline.png"],
+        "7": ["u2_sponge_city.png"]
       },
       "part1_getting_started": {
         "maxScore": 10,
@@ -379,17 +379,17 @@
           {
             "speaker": "Maya",
             "english": "Look out the window! The elevated sky-metro glides smoothly right above the congested highway.",
-            "image": "u2_sky_metro.png"
+            "image": "u2_city_model.png"
           },
           {
             "speaker": "Khoa",
             "english": "It is way more reliable than getting stuck in gridlock during rush hour. The cleaner the public transit is, the more commuters leave their cars at home.",
-            "image": "u2_smart_commuter.png"
+            "image": "u2_traffic_hub.png"
           },
           {
             "speaker": "Linh",
             "english": "That is why urban planners are carrying out a green-roof project to cut down on noise pollution and urban heat downtown.",
-            "image": "u2_green_rooftop.png"
+            "image": "u2_urban_radio.png"
           }
         ],
         "keyWords": ["sky-metro", "gridlock", "commuter", "carry out", "cut down on"],
