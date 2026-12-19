@@ -1794,9 +1794,370 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 6,
+      "title": "Topic 6: Evolving Lifestyles Across Generations",
+      "background": "bg_u6.png",
+      "partImages": {
+        "2": ["u6_lifestyle_icons.png", "u6_pronunciation.png"],
+        "3": ["u6_verb_patterns.png"],
+        "4": ["u6_promise_dialogue.png"],
+        "5": ["u6_extended_nuclear.png"],
+        "6": ["u6_generation_podcast.png"],
+        "7": ["u6_then_now_exhibit.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Linh, Khoa, and Maya as they compare daily life decades ago with modern teen routines using vintage family albums.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Look at this photo from 1975! My grandparents used to live in an extended family with three generations sharing one tiled-roof house.",
+            "image": "u6_vintage_album.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Back then, students avoided wasting paper and relied on handwritten notes, whereas today we prefer to use digital tablets for instant research.",
+            "image": "u6_learning_tools.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Even though modern life offers greater privacy and convenience, my family still enjoys gathering for unplugged Sunday dinners to stay connected.",
+            "image": "u6_family_dinner.png"
+          }
+        ],
+        "keyWords": ["extended family", "generation", "privacy", "convenience", "unplugged"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's grandparents used to live in a three-generation extended family in 1975.",
+            "answer": true
+          },
+          {
+            "question": "Khoa says students in 1975 used digital tablets for instant internet research.",
+            "answer": false
+          },
+          {
+            "question": "Maya's family still enjoys having unplugged Sunday dinners together despite busy modern schedules.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 lifestyle & generation vocabulary and practice the /fl/ and /fr/ consonant clusters.",
+        "vocabGroups": [
+          "family & society: extended family (gia đình nhiều thế hệ), nuclear family (gia đình hạt nhân), generation gap (khoảng cách thế hệ), close-knit community (cộng đồng gắn bó)",
+          "values & mindset: family-oriented (hướng về gia đình), independent (tự lập), open-minded (cởi mở), traditional (truyền thống)",
+          "daily shifts: electronic device, personal privacy, living standard, leisure pastime",
+          "collocations: bridge the generation gap, pursue personal ambitions, cherish family bonds, adapt to modern technology"
+        ],
+        "pronunciationRule": "Phân biệt hai cụm phụ âm đầu /fl/ và /fr/ trong đề thi vào 10: Cụm /fl/ kết hợp răng trên chạm nhẹ môi dưới cho âm /f/ rồi chuyển nhanh đầu lưỡi chạm lợi trên cho âm /l/ (flashback, flexible, influence, flourish); Cụm /fr/ bật âm /f/ rồi uốn nhẹ đầu lưỡi lên trên cho âm /r/ không chạm vòm miệng (freedom, generation-free, framework, frequent).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right term: 'A household consisting only of parents and their children is called a ___.'",
+            "options": ["nuclear family", "extended family", "generation gap"],
+            "answer": "nuclear family"
+          },
+          {
+            "question": "Choose the right adjective: 'People who are ___ willingly listen to new perspectives from both elders and teenagers.'",
+            "options": ["open-minded", "dependent", "outdated"],
+            "answer": "open-minded"
+          },
+          {
+            "question": "Choose the right collocation: 'Open conversations help parents and teenagers ___ the generation gap.'",
+            "options": ["bridge", "widen", "ignore"],
+            "answer": "bridge"
+          }
+        ],
+        "pronunciationWords": ["flexible", "freedom", "flourish", "frequent"]
+      },
+
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Verbs followed by 'to-infinitive' vs. 'V-ing' (Động từ đi với to-V và V-ing) for Grade 9 entrance exams.",
+        "grammarCards": [
+          "1. Động từ theo sau bởi 'to-V' (Verbs + to-infinitive): Thường chỉ mục đích, quyết định hoặc dự định hướng tới tương lai.\n- Nhóm tiêu biểu: decide, plan, promise, agree, refuse, hope, expect, learn, manage, afford + to-V (Teenagers today often plan to study abroad; My grandfather agreed to share his wartime diary).",
+          "2. Động từ theo sau bởi 'V-ing' (Verbs + V-ing): Thường chỉ sở thích, thói quen, sự tránh né hoặc trải nghiệm đã/đang diễn ra.\n- Nhóm tiêu biểu: enjoy, fancy, avoid, mind, finish, suggest, practice, consider, admit, keep + V-ing (Grandma enjoys telling folk tales; Many families avoid using phones during meals).\n- Lưu ý đặc biệt: 'remember / forget / stop + to-V' (nhớ/quên/dừng để làm việc gì) khác với '+ V-ing' (nhớ/quên việc đã làm hoặc dừng hẳn việc đang làm)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Grandparents often enjoy ___ stories about how children played folk games without smartphones.",
+            "options": ["sharing", "to share", "share"],
+            "answer": "sharing",
+            "hint": "Sau động từ chỉ sở thích 'enjoy' ta luôn dùng dạng V-ing ('sharing')."
+          },
+          {
+            "question": "Linh decided ___ a digital archive of her family's old black-and-white photographs.",
+            "options": ["to create", "creating", "create"],
+            "answer": "to create",
+            "hint": "Động từ 'decide' (quyết định) luôn đi với 'to-infinitive' ('to create')."
+          },
+          {
+            "question": "To maintain healthy family bonds, we should avoid ___ at screens during dinner.",
+            "options": ["staring", "to stare", "stare"],
+            "answer": "staring",
+            "hint": "Sau 'avoid' (tránh né) ta sử dụng động từ đuôi -ing ('staring')."
+          },
+          {
+            "question": "My uncle promised ___ us how to repair vintage wooden bicycles this weekend.",
+            "options": ["to teach", "teaching", "teach"],
+            "answer": "to teach",
+            "hint": "Động từ 'promise' (hứa) đi kèm 'to-V' ('to teach')."
+          },
+          {
+            "question": "Do you mind ___ down the volume so Grandpa can rest peacefully in the next room?",
+            "options": ["turning", "to turn", "turn"],
+            "answer": "turning",
+            "hint": "Cấu trúc lịch sự 'Do you mind + V-ing...?' yêu cầu dùng 'turning'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Many", "young", "people", "prefer", "to", "pursue", "independent", "careers", "today"],
+            "correct": "Many young people prefer to pursue independent careers today"
+          },
+          {
+            "words": ["Our", "family", "enjoys", "cooking", "traditional", "meals", "together", "every", "weekend"],
+            "correct": "Our family enjoys cooking traditional meals together every weekend"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice making sincere promises and responding politely across generations with Mr. Alex.",
+        "usefulExpressions": [
+          "I promise to write down all of Grandma's traditional recipes before the festival.",
+          "You have my word that I won't spend too much time on my phone during family trips.",
+          "Thank you! I trust you will keep that promise."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Suppose your grandparents asked you to help digitize old family photos this Sunday. How would you make a sincere promise?",
+            "expectedKeywords": ["promise", "word", "will", "definitely", "help", "Sunday", "won't forget"]
+          },
+          {
+            "teacherPrompt": "What is one positive change in modern teenage lifestyle compared to your parents' school days?",
+            "expectedKeywords": ["technology", "internet", "learning", "information", "creative", "travel", "easier", "modern"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Explore how Vietnamese family structures and learning habits have transformed over the past fifty years.",
+        "readingPassage": "Over the past five decades, daily life in Vietnam has shifted dramatically from agrarian routines to a fast-paced digital society. Fifty years ago, most households were extended families where grandparents, parents, and children lived under one roof, sharing chores and relying on face-to-face storytelling for evening entertainment. Children walked to local schools and prized rare printed books. Today, urbanization has made smaller nuclear families much more common, offering young people greater personal privacy and freedom to choose diverse careers. Moreover, modern students enjoy accessing global knowledge instantly through laptops and online platforms. Despite these sweeping changes, core values such as respecting elders, supporting relatives in tough times, and gathering for ancestral celebrations remain deeply cherished across generations.",
+        "readingQuiz": [
+          {
+            "question": "How did families typically spend their evenings fifty years ago according to the passage?",
+            "options": [
+              "Sharing chores and enjoying face-to-face storytelling together",
+              "Watching international channels on smart televisions",
+              "Working separately on personal laptops in private rooms"
+            ],
+            "answer": "Sharing chores and enjoying face-to-face storytelling together"
+          },
+          {
+            "question": "What advantages do modern nuclear families offer young people today?",
+            "options": [
+              "Greater personal privacy and freedom to choose diverse careers",
+              "More farmland and fewer digital devices",
+              "Shorter school years with no exams"
+            ],
+            "answer": "Greater personal privacy and freedom to choose diverse careers"
+          },
+          {
+            "question": "In the passage, the word 'prized' is closest in meaning to ___.",
+            "options": [
+              "valued highly",
+              "threw away",
+              "ignored completely"
+            ],
+            "answer": "valued highly"
+          },
+          {
+            "question": "Which traditional values continue to survive despite modern lifestyle changes?",
+            "options": [
+              "Respecting elders, supporting relatives, and gathering for ancestral celebrations",
+              "Walking ten miles to school without shoes",
+              "Avoiding all forms of modern communication"
+            ],
+            "answer": "Respecting elders, supporting relatives, and gathering for ancestral celebrations"
+          }
+        ],
+        "speakingPrompt": "Compare how teenagers studied and spent their free time in the past with how you and your classmates live today."
+      },
+
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's podcast with Linh and Ben about childhood games then and now, then write a 90–110 word paragraph.",
+        "listeningScript": "Welcome to Generations Podcast! Today, Mr. Alex asks Linh and Ben what surprised them most after interviewing their grandparents about childhood leisure. Linh discovered that her grandfather used to craft spinning tops from wood and play outdoor group games like hide-and-seek until sunset, which kept children active and sociable. Ben adds that although modern teenagers love interactive video games and coding clubs, his grandfather agreed to teach him how to fly a handmade bamboo kite next weekend!",
+        "listeningQuiz": [
+          {
+            "question": "What toys did Linh's grandfather use to make during his childhood?",
+            "options": [
+              "Wooden spinning tops",
+              "Remote-controlled drones",
+              "Plastic building robots"
+            ],
+            "answer": "Wooden spinning tops"
+          },
+          {
+            "question": "What traditional activity did Ben's grandfather agree to teach him next weekend?",
+            "options": [
+              "Flying a handmade bamboo kite",
+              "Baking mooncakes from scratch",
+              "Painting calligraphy scrolls"
+            ],
+            "answer": "Flying a handmade bamboo kite"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words comparing one aspect of family or school life in the past with today (e.g., entertainment, communication, or learning tools). Include at least two 'Verb + to-V' or 'Verb + V-ing' structures.",
+          "requiredKeywords": ["past", "today", "family", "modern"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your 'Then & Now: Life Across Three Generations' Exhibition and complete the Topic 6 Entrance Quiz.",
+        "projectTitle": "Then & Now: Life Across Three Generations",
+        "projectTask": "Interview a grandparent or older neighbor about school, transport, and entertainment in their youth, then create a side-by-side comparison poster contrasting past routines with modern teen life.",
+        "finalQuiz": [
+          {
+            "question": "My grandmother suggested ___ a family photo wall so everyone remembers our shared roots.",
+            "options": ["creating", "to create", "create"],
+            "answer": "creating"
+          },
+          {
+            "question": "Although Linh enjoys modern digital convenience, she still ___ close-knit family traditions.",
+            "options": ["cherishes", "forgets", "delays"],
+            "answer": "cherishes"
+          },
+          {
+            "question": "Which word begins with the /fr/ consonant cluster as in 'freedom'?",
+            "options": ["framework", "flexible", "flourish"],
+            "answer": "framework"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, collocations, and lifestyle terms from Topic 6! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "extended family",
+            "type": "n",
+            "phonetic": "/ɪkˌstendɪd ˈfæməli/",
+            "example": "Living in an extended family teaches children daily respect for elders."
+          },
+          {
+            "word": "nuclear family",
+            "type": "n",
+            "phonetic": "/ˌnuːkliər ˈfæməli/",
+            "example": "A nuclear family usually includes parents and their children in one home."
+          },
+          {
+            "word": "generation gap",
+            "type": "n",
+            "phonetic": "/ˌdʒenəˈreɪʃn ɡæp/",
+            "example": "Patient listening helps parents and teens narrow the generation gap."
+          },
+          {
+            "word": "family-oriented",
+            "type": "adj",
+            "phonetic": "/ˈfæməli ˈɔːrientɪd/",
+            "example": "Khoa comes from a family-oriented household that celebrates every milestone together."
+          },
+          {
+            "word": "open-minded",
+            "type": "adj",
+            "phonetic": "/ˌoʊpən ˈmaɪndɪd/",
+            "example": "Being open-minded allows different generations to learn from one another."
+          },
+          {
+            "word": "independent",
+            "type": "adj",
+            "phonetic": "/ˌɪndɪˈpendənt/",
+            "example": "Modern teenagers often strive to become financially and emotionally independent."
+          },
+          {
+            "word": "privacy",
+            "type": "n",
+            "phonetic": "/ˈpraɪvəsi/",
+            "example": "Having a separate study room gives students quiet privacy for reading."
+          },
+          {
+            "word": "convenience",
+            "type": "n",
+            "phonetic": "/kənˈviːniəns/",
+            "example": "Online libraries offer remarkable convenience for researching school projects."
+          },
+          {
+            "word": "close-knit",
+            "type": "adj",
+            "phonetic": "/ˌkloʊs ˈnɪt/",
+            "example": "They grew up in a close-knit neighborhood where everyone helped each other."
+          },
+          {
+            "word": "pastime",
+            "type": "n",
+            "phonetic": "/ˈpæstaɪm/",
+            "example": "Flying handmade kites was a favorite outdoor pastime decades ago."
+          },
+          {
+            "word": "cherish",
+            "type": "v",
+            "phonetic": "/ˈtʃerɪʃ/",
+            "example": "We cherish the handwritten letters our grandparents kept from their youth."
+          },
+          {
+            "word": "pursue",
+            "type": "v",
+            "phonetic": "/pərˈsuː/",
+            "example": "Young people today have more opportunities to pursue creative careers."
+          },
+          {
+            "word": "agrarian",
+            "type": "adj",
+            "phonetic": "/əˈɡreriən/",
+            "example": "Life in an agrarian community revolved around planting and harvest seasons."
+          },
+          {
+            "word": "unplugged",
+            "type": "adj",
+            "phonetic": "/ˌʌnˈplʌɡd/",
+            "example": "Our family reserves Sunday evenings for unplugged board games and tea."
+          },
+          {
+            "word": "urbanization",
+            "type": "n",
+            "phonetic": "/ˌɜːrbənəˈzeɪʃn/",
+            "example": "Rapid urbanization has reshaped housing styles and daily commutes."
+          },
+          {
+            "word": "bridge the gap",
+            "type": "v phr",
+            "phonetic": "/brɪdʒ ðə ɡæp/",
+            "example": "Sharing music and stories helps bridge the gap between teens and elders."
+          },
+          {
+            "word": "living standard",
+            "type": "n",
+            "phonetic": "/ˈlɪvɪŋ ˈstændərd/",
+            "example": "Economic growth has steadily improved the national living standard."
+          },
+          {
+            "word": "digital era",
+            "type": "n",
+            "phonetic": "/ˈdɪdʒɪtl ˈɪrə/",
+            "example": "Students growing up in the digital era collaborate easily across borders."
+          }
+        ]
+      }
     }
   ]
 }
+
+
 
 
 
