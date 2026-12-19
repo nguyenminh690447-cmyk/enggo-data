@@ -2123,6 +2123,330 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 8,
+      "title": "Topic 8: Smart Shopping & Conscious Consumers",
+      "background": "bg_u8.png",
+      "partImages": {
+        "2": ["u8_shopping_icons.png", "u8_pronunciation.png"],
+        "3": ["u8_schedule_adverbs.png"],
+        "4": ["u8_thrift_market.png"],
+        "5": ["u8_repair_cafe.png"],
+        "6": ["u8_consumer_radio.png"],
+        "7": ["u8_shopping_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Maya, Linh, Khoa, and Ben at the Youth Green Swap & Farmers' Market as they practice mindful shopping.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Hey everyone! The weekend Eco-Swap Fair opens at 8:30 AM tomorrow. I brought two canvas tote bags so we avoid plastic packaging.",
+            "image": "u8_eco_market.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Smart move! Before buying anything, I always check product labels for durable materials and fair-trade certifications.",
+            "image": "u8_label_check.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "And instead of chasing overpriced fast-fashion discounts, Linh and I are trading gently used books and sports gear at the swap booth!",
+            "image": "u8_swap_booth.png"
+          }
+        ],
+        "keyWords": ["conscious", "bargain", "durable", "receipt", "overconsumption"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya brought canvas tote bags to the Eco-Swap Fair to avoid plastic packaging.",
+            "answer": true
+          },
+          {
+            "question": "Ben and Linh are buying expensive fast-fashion jackets on credit.",
+            "answer": false
+          },
+          {
+            "question": "Khoa always checks product labels for durable materials before buying anything.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 smart shopping vocabulary, Word Families, and practice the /sp/ and /st/ consonant clusters.",
+        "vocabGroups": [
+          "shopping venues: open-air farmers' market, community swap fair, second-hand boutique, zero-waste refill store",
+          "smart habits: compare unit prices, inspect quality labels, keep warranty receipts, resist impulse buying",
+          "ethical choices: locally sourced produce, durable craftsmanship, fair-trade goods, eco-friendly packaging",
+          "word families: consume (v) -> consumer (n) -> consumption (n); afford (v) -> affordable (adj) -> affordability (n)"
+        ],
+        "pronunciationRule": "Cụm phụ âm /sp/ kết hợp âm xát /s/ với âm bật môi vô thanh /p/ (spend, special, inspect, display). Cụm phụ âm /st/ kết hợp âm xát /s/ với âm bật đầu lưỡi vô thanh /t/ (store, stall, customer, sustainable).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Responsible ___ read ingredient labels and choose products with minimal plastic wrapping.'",
+            "options": ["consumers", "consume", "consumption"],
+            "answer": "consumers"
+          },
+          {
+            "question": "Choose the right phrase: 'buying an item suddenly without planning or checking whether you truly need it'",
+            "options": ["impulse buying", "fair-trade goods", "warranty receipt"],
+            "answer": "impulse buying"
+          },
+          {
+            "question": "Choose the right word form: 'The student book swap offers ___ novels and science guides for every budget.'",
+            "options": ["affordable", "afford", "affordability"],
+            "answer": "affordable"
+          }
+        ],
+        "pronunciationWords": ["spend", "display", "stall", "customer"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Adverbs of Frequency and the Present Simple Tense for fixed schedules and timetables.",
+        "grammarCards": [
+          "1. Vị trí Trạng từ chỉ tần suất (always, usually, often, sometimes, rarely, never): Đứng TRƯỚC động từ thường (Linh rarely buys items on flash sales) và đứng SAU động từ 'to be' (Local farmers' markets are always lively on Sunday mornings).",
+          "2. Thì Hiện tại đơn mang nghĩa tương lai (Timetables & Schedules): Dùng để nói về lịch trình cố định của cửa hàng, sự kiện, phương tiện công cộng (The green craft fair starts at 9:00 AM tomorrow; The shuttle bus to the market leaves every twenty minutes)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "According to the festival brochure, the Saturday Book & Toy Swap ___ (begin) at 8:00 AM sharp.",
+            "options": ["begins", "is beginning", "began"],
+            "answer": "begins",
+            "hint": "Lịch trình sự kiện cố định trong tương lai chia ở thì Hiện tại đơn ('begins' với chủ ngữ số ít)."
+          },
+          {
+            "question": "Khoa ___ (carry / never) single-use plastic bags because he keeps a foldable cloth tote in his backpack.",
+            "options": ["never carries", "carries never", "never carry"],
+            "answer": "never carries",
+            "hint": "Trạng từ tần suất 'never' đứng trước động từ thường ('carries')."
+          },
+          {
+            "question": "The zero-waste refill shop ___ (close) at 7:30 PM tonight, so Maya should visit right after music practice.",
+            "options": ["closes", "will closed", "closing"],
+            "answer": "closes",
+            "hint": "Giờ đóng cửa cố định của cửa hàng chia ở thì Hiện tại đơn ('closes')."
+          },
+          {
+            "question": "Homemade organic jams at the village cooperative ___ (be / usually) fresher than imported canned jars.",
+            "options": ["are usually", "usually are", "is usually"],
+            "answer": "are usually",
+            "hint": "Trạng từ tần suất 'usually' đứng sau động từ 'to be' ('are')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["The", "farmers", "market", "opens", "at", "seven", "tomorrow", "morning"],
+            "correct": "The farmers market opens at seven tomorrow morning"
+          },
+          {
+            "words": ["Smart", "shoppers", "always", "compare", "prices", "before", "buying"],
+            "correct": "Smart shoppers always compare prices before buying"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice asking about prices, warranties, and making smart shopping decisions with Mr. Alex.",
+        "usefulExpressions": [
+          "Excuse me, is this stainless-steel thermos covered by a one-year warranty?",
+          "Although that jacket is on sale, I already have a warm coat at home.",
+          "Buying durable, repairable items saves money and reduces landfill waste!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! Before buying something new, what questions do you ask yourself to avoid wasting money?",
+            "expectedKeywords": ["need", "price", "quality", "use", "budget", "save", "compare", "durable"]
+          },
+          {
+            "teacherPrompt": "Do you prefer shopping at local open-air markets or modern online stores? Explain one reason!",
+            "expectedKeywords": ["market", "online", "fresh", "convenient", "see", "price", "compare", "local"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the Maple Street Youth Repair Cafe helps families fix broken gadgets instead of throwing them away.",
+        "readingPassage": "Every second Saturday of the month, a lively crowd gathers inside the Maple Street Community Hall for the Youth Repair Cafe. Instead of discarding slightly damaged bicycles, wooden chairs, or desk lamps, residents bring them to work alongside volunteer engineers and skilled teens like Khoa and Ben. While visitors enjoy complimentary herbal tea, mentors demonstrate how to stitch torn backpacks, replace worn bicycle brake cables, and tighten loose table legs. Last month, Linh helped mend twelve broken study lamps that would otherwise have ended up in a landfill. According to organizer Mr. Alex, learning basic repair skills challenges the modern 'throwaway culture' and teaches teenagers that true value comes from caring for the things we already own.",
+        "readingQuiz": [
+          {
+            "question": "What happens every second Saturday of the month at the Maple Street Community Hall?",
+            "options": [
+              "Residents and volunteers repair damaged household items together",
+              "Stores sell brand-new smartphones at half price",
+              "Students throw old bicycles into a recycling truck"
+            ],
+            "answer": "Residents and volunteers repair damaged household items together"
+          },
+          {
+            "question": "In the passage, the word 'complimentary' is closest in meaning to ___.",
+            "options": [
+              "free of charge",
+              "extremely expensive",
+              "bottled in plastic"
+            ],
+            "answer": "free of charge"
+          },
+          {
+            "question": "According to Mr. Alex, what lesson does the Repair Cafe teach teenagers?",
+            "options": [
+              "True value comes from caring for and fixing things we already own",
+              "Buying new gadgets every month is the best way to help the economy",
+              "Broken lamps can never be repaired safely"
+            ],
+            "answer": "True value comes from caring for and fixing things we already own"
+          }
+        ],
+        "speakingPrompt": "Explain three smart habits of a conscious consumer and describe how repairing or swapping items helps both families and the planet."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Maya's podcast on Smart Teen Budgeting and write a 70–90 word shopping advice paragraph.",
+        "listeningScript": "Welcome to Smart Choices Radio! Today, Maya shares her 'Twenty-Four-Hour Pause Rule' for avoiding impulse shopping. Whenever Maya spots a trendy notebook, gadget, or accessory she wants to buy, she writes the price down and waits twenty-four hours before purchasing it. Half the time, she realizes she doesn't actually need the item, saving her allowance for meaningful experiences like art supplies or charity donations. When she does decide to buy, she compares prices across local shops and always keeps the receipt!",
+        "listeningQuiz": [
+          {
+            "question": "How long does Maya wait before buying a trendy item under her 'Pause Rule'?",
+            "options": [
+              "Twenty-four hours",
+              "Five seconds",
+              "Six months"
+            ],
+            "answer": "Twenty-four hours"
+          },
+          {
+            "question": "What does Maya do with the allowance money she saves from avoiding impulse purchases?",
+            "options": [
+              "She saves it for art supplies or charity donations",
+              "She buys dozens of disposable plastic toys",
+              "She spends it all on online video game skins"
+            ],
+            "answer": "She saves it for art supplies or charity donations"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words giving advice to a friend on how to become a smart, eco-conscious shopper, using at least two adverbs of frequency ('always', 'usually', 'rarely', or 'never').",
+          "requiredKeywords": ["shop", "always", "money", "need"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Conscious Consumer Checklist Poster and pass the Topic 8 Mini-Test.",
+        "projectTitle": "5-Step Conscious Consumer Checklist",
+        "projectTask": "Create an illustrated smart-shopping guide poster featuring five practical steps to check quality, compare value, avoid single-use packaging, and support local artisans.",
+        "finalQuiz": [
+          {
+            "question": "The Sunday Eco-Craft Market ___ (open) at 7:30 AM and closes at 1:00 PM.",
+            "options": ["opens", "is opening", "opened"],
+            "answer": "opens"
+          },
+          {
+            "question": "Which word starts with the /sp/ consonant cluster like in 'special'?",
+            "options": ["inspect", "stall", "customer"],
+            "answer": "inspect"
+          },
+          {
+            "question": "Linh and Khoa ___ (be / always) careful to check product labels for eco-friendly materials.",
+            "options": ["are always", "always are", "is always"],
+            "answer": "are always"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 8! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "conscious",
+            "type": "adj",
+            "phonetic": "/ˈkɑːnʃəs/",
+            "example": "Conscious shoppers think about how their purchases affect the planet."
+          },
+          {
+            "word": "consumer",
+            "type": "n",
+            "phonetic": "/kənˈsuːmər/",
+            "example": "Every smart consumer compares quality and durability before paying."
+          },
+          {
+            "word": "durable",
+            "type": "adj",
+            "phonetic": "/ˈdʊrəbl/",
+            "example": "A durable stainless-steel lunchbox lasts for many school years."
+          },
+          {
+            "word": "bargain",
+            "type": "n",
+            "phonetic": "/ˈbɑːrɡən/",
+            "example": "Maya found a great bargain on second-hand astronomy books at the swap fair."
+          },
+          {
+            "word": "receipt",
+            "type": "n",
+            "phonetic": "/rɪˈsiːt/",
+            "example": "Always keep your receipt in case you need to exchange a faulty item."
+          },
+          {
+            "word": "warranty",
+            "type": "n",
+            "phonetic": "/ˈwɔːrənti/",
+            "example": "This solar desk lamp includes a two-year manufacturer warranty."
+          },
+          {
+            "word": "impulse",
+            "type": "n",
+            "phonetic": "/ˈɪmpʌls/",
+            "example": "Waiting one day before buying stops sudden shopping impulses."
+          },
+          {
+            "word": "affordable",
+            "type": "adj",
+            "phonetic": "/əˈfɔːrdəbl/",
+            "example": "Community swap markets make sports gear affordable for students."
+          },
+          {
+            "word": "packaging",
+            "type": "n",
+            "phonetic": "/ˈpækɪdʒɪŋ/",
+            "example": "Refill stores help families cut down on unnecessary plastic packaging."
+          },
+          {
+            "word": "allowance",
+            "type": "n",
+            "phonetic": "/əˈlaʊəns/",
+            "example": "Ben saves half of his weekly allowance for science club projects."
+          },
+          {
+            "word": "complimentary",
+            "type": "adj",
+            "phonetic": "/ˌkɑːmplɪˈmentri/",
+            "example": "Visitors at the Repair Cafe enjoyed complimentary cups of herbal tea."
+          },
+          {
+            "word": "discard",
+            "type": "v",
+            "phonetic": "/dɪˈskɑːrd/",
+            "example": "Repairing torn backpacks means we discard far fewer useful items."
+          },
+          {
+            "word": "inspect",
+            "type": "v",
+            "phonetic": "/ɪnˈspekt/",
+            "example": "Khoa likes to inspect stitching and zippers carefully before buying a bag."
+          },
+          {
+            "word": "ethical",
+            "type": "adj",
+            "phonetic": "/ˈeθɪkl/",
+            "example": "Supporting fair-trade artisans is an ethical way to shop."
+          },
+          {
+            "word": "overconsumption",
+            "type": "n",
+            "phonetic": "/ˌoʊvərkənˈsʌmpʃn/",
+            "example": "Sharing and repairing tools helps reduce wasteful overconsumption."
+          }
+        ]
+      }
     }
   ]
 }
