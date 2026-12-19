@@ -2447,6 +2447,330 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 9,
+      "title": "Topic 9: Natural Disasters & Emergency Readiness",
+      "background": "bg_u9.png",
+      "partImages": {
+        "2": ["u9_disaster_icons.png", "u9_pronunciation.png"],
+        "3": ["u9_past_continuous.png"],
+        "4": ["u9_safety_drill.png"],
+        "5": ["u9_weather_station.png"],
+        "6": ["u9_rescue_radio.png"],
+        "7": ["u9_emergency_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Khoa, Linh, Maya, and Ben at the Youth Safety & Weather Readiness Workshop as they assemble emergency kits.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Hey everyone! Yesterday afternoon, while we were testing our school weather station, a sudden tropical squall swept across the river valley.",
+            "image": "u9_storm_alert.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Good thing the early warning siren sounded! Every classroom stayed calm, unplugged electronics, and moved safely to the reinforced assembly hall.",
+            "image": "u9_calm_evacuation.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Today, Mr. Alex is teaching Ben and me how to pack a waterproof emergency kit with a hand-crank flashlight, whistle, first-aid supplies, and bottled water!",
+            "image": "u9_emergency_kit.png"
+          }
+        ],
+        "keyWords": ["evacuate", "emergency kit", "landslide", "early warning", "resilient"],
+        "trueFalseQuestions": [
+          {
+            "question": "A sudden tropical squall swept across the valley while Khoa and his friends were testing the school weather station.",
+            "answer": true
+          },
+          {
+            "question": "Students panicked and ran outside into the storm when the early warning siren sounded.",
+            "answer": false
+          },
+          {
+            "question": "Maya and Ben are learning how to pack a waterproof emergency kit with Mr. Alex.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 natural disaster vocabulary, Word Families, and practice word stress ending in '-al' and '-ous'.",
+        "vocabGroups": [
+          "natural phenomena: tropical typhoon, flash flood, mountain landslide, volcanic eruption",
+          "safety preparedness: emergency kit, evacuation route, storm shelter, weather forecast",
+          "relief & response: rescue team, first-aid bandage, solar radio, community solidarity",
+          "word families: erupt (v) -> eruption (n); destroy (v) -> destruction (n) -> destructive (adj); prepare (v) -> preparedness (n)"
+        ],
+        "pronunciationRule": "Trọng âm từ kết thúc bằng hậu tố '-al' và '-ous': Các hậu tố '-al' và '-ous' không làm thay đổi trọng âm của từ gốc, trọng âm thường rơi vào âm tiết trước nó hoặc âm tiết thứ nhất của từ 3 âm tiết (natural, tropical, dangerous, mountainous, disastrous).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Heavy monsoon rains can trigger ___ flash floods in steep mountain valleys.'",
+            "options": ["destructive", "destroy", "destruction"],
+            "answer": "destructive"
+          },
+          {
+            "question": "Choose the right phrase: 'a waterproof backpack containing a whistle, flashlight, bandages, and three days of drinking water'",
+            "options": ["emergency kit", "volcanic eruption", "weather forecast"],
+            "answer": "emergency kit"
+          },
+          {
+            "question": "Choose the right word form: 'Regular school safety drills improve emergency ___ for both students and teachers.'",
+            "options": ["preparedness", "prepare", "prepared"],
+            "answer": "preparedness"
+          }
+        ],
+        "pronunciationWords": ["natural", "tropical", "dangerous", "mountainous"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master the Past Continuous Tense ('was / were + V-ing') combined with the Past Simple ('when' and 'while').",
+        "grammarCards": [
+          "1. Hành động đang diễn ra thì có hành động khác xen vào: Hành động đang diễn ra chia Quá khứ tiếp diễn ('was / were + V-ing'), hành động ngắn xen vào chia Quá khứ đơn (Linh was reading a book when the earthquake tremor shook the bookshelf).",
+          "2. Hai hành động diễn ra song song trong quá khứ: Dùng 'While' nối hai mệnh đề đều chia ở thì Quá khứ tiếp diễn (While Khoa was checking the barometer, Maya was recording wind speeds on her tablet)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "When the coastal flood alert ___ (flash) on the screen, volunteers were loading sandbags onto the truck.",
+            "options": ["flashed", "was flashing", "flashes"],
+            "answer": "flashed",
+            "hint": "Hành động ngắn xen vào ('flashed') sau 'When' chia ở thì Quá khứ đơn."
+          },
+          {
+            "question": "At 8:00 PM last night, residents in Oak Town ___ (listen) closely to the local weather broadcast.",
+            "options": ["were listening", "listened", "are listening"],
+            "answer": "were listening",
+            "hint": "Có mốc giờ xác định trong quá khứ ('At 8:00 PM last night') nên dùng thì Quá khứ tiếp diễn."
+          },
+          {
+            "question": "While the rescue crew ___ (clear) fallen branches from the highway, neighbors brought them hot ginger tea.",
+            "options": ["was clearing", "cleared", "clears"],
+            "answer": "was clearing",
+            "hint": "Sau 'While' diễn tả hành động nền đang diễn ra nên dùng Quá khứ tiếp diễn ('was clearing')."
+          },
+          {
+            "question": "Ben was packing spare batteries into his emergency bag when his sister ___ (hand) him a solar whistle.",
+            "options": ["handed", "was handing", "hands"],
+            "answer": "handed",
+            "hint": "Hành động ngắn xảy ra xen ngang ('handed') chia ở thì Quá khứ đơn."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["We", "were", "practicing", "safety", "drills", "when", "the", "alarm", "rang"],
+            "correct": "We were practicing safety drills when the alarm rang"
+          },
+          {
+            "words": ["While", "rain", "was", "falling", "volunteers", "were", "protecting", "the", "library"],
+            "correct": "While rain was falling volunteers were protecting the library"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice giving calm emergency instructions and responding to storm alerts with Mr. Alex.",
+        "usefulExpressions": [
+          "Stay calm, step away from glass windows, and move toward the interior hallway!",
+          "That's awful! Did everyone in the riverside village evacuate safely?",
+          "Checking official weather bulletins every morning keeps families well prepared."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! What essential items would you pack inside a family emergency readiness kit?",
+            "expectedKeywords": ["water", "flashlight", "food", "whistle", "first-aid", "battery", "radio", "blanket"]
+          },
+          {
+            "teacherPrompt": "What should students do first if a severe thunderstorm or flood warning is announced while they are at school?",
+            "expectedKeywords": ["calm", "listen", "teacher", "inside", "windows", "shelter", "safe", "follow"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the Hillcrest Junior Weather Network helps mountain villages prepare early for heavy storms.",
+        "readingPassage": "In steep mountain valleys, sudden cloudbursts can trigger flash floods and landslides within hours. Three years ago, science teacher Mr. Alex helped Linh, Khoa, Maya, and Ben launch the Hillcrest Junior Weather Network. Using solar-powered rain gauges and soil-moisture sensors mounted on school rooftops, student teams track rainfall data every thirty minutes. Whenever cumulative rainfall approaches a critical threshold, automated text alerts notify village elders and rescue coordinators so families living near steep slopes can relocate early to sturdy community shelters. During last autumn's typhoon season, while heavy rain was pouring across the ridge, early sensor warnings gave forty households plenty of time to secure livestock and move to higher ground without a single injury. Khoa notes that combining modern science with neighborly care turns vulnerable towns into resilient communities.",
+        "readingQuiz": [
+          {
+            "question": "What instruments does the Hillcrest Junior Weather Network use to track storm risks?",
+            "options": [
+              "Solar-powered rain gauges and soil-moisture sensors",
+              "Underwater submarines and deep-sea cameras",
+              "Hot-air balloons and paper kites"
+            ],
+            "answer": "Solar-powered rain gauges and soil-moisture sensors"
+          },
+          {
+            "question": "In the passage, the word 'threshold' is closest in meaning to ___.",
+            "options": [
+              "a critical limit or starting level",
+              "a wooden front door",
+              "a peaceful sunny afternoon"
+            ],
+            "answer": "a critical limit or starting level"
+          },
+          {
+            "question": "How did the early sensor warnings help forty households during last autumn's typhoon?",
+            "options": [
+              "They gave families time to secure livestock and move to higher ground safely",
+              "They stopped the rain from falling over the mountain ridge",
+              "They powered all household refrigerators for three weeks"
+            ],
+            "answer": "They gave families time to secure livestock and move to higher ground safely"
+          }
+        ],
+        "speakingPrompt": "Describe three safety steps families should take before, during, and after a severe tropical storm or flood."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Ben's safety broadcast on Youth Readiness Radio and write a 70–90 word emergency preparedness guide.",
+        "listeningScript": "Welcome to Youth Readiness Radio! Today, Ben shares four golden safety rules for surviving severe storms and power outages. First, keep a waterproof emergency kit near your front door containing bottled water, non-perishable snacks, a whistle, and a hand-crank flashlight. Second, unplug computers and televisions before lightning storms arrive to prevent electrical damage. Third, never walk or cycle through moving floodwater, because even shallow currents can sweep you off your feet. Finally, stay tuned to official local radio broadcasts until authorities declare it safe to return outdoors!",
+        "listeningQuiz": [
+          {
+            "question": "Why does Ben warn listeners never to walk or cycle through moving floodwater?",
+            "options": [
+              "Because even shallow currents can sweep you off your feet",
+              "Because floodwater ruins new sneakers",
+              "Because traffic lights turn purple during floods"
+            ],
+            "answer": "Because even shallow currents can sweep you off your feet"
+          },
+          {
+            "question": "What should families do with computers and televisions before lightning storms arrive?",
+            "options": [
+              "Unplug them to prevent electrical damage",
+              "Turn the volume up to maximum",
+              "Move them outside onto the balcony"
+            ],
+            "answer": "Unplug them to prevent electrical damage"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words explaining how teenagers and families can prepare safely before a storm or natural disaster strikes, using 'when' or 'while' at least once.",
+          "requiredKeywords": ["emergency", "safe", "when", "prepare"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Family Emergency Readiness Plan Poster and pass the Topic 9 Mini-Test.",
+        "projectTitle": "Our Family & School Emergency Readiness Poster",
+        "projectTask": "Create an illustrated safety preparedness poster displaying five essential items inside an emergency kit, safe evacuation steps, and emergency contact reminders.",
+        "finalQuiz": [
+          {
+            "question": "While Maya ___ (pack) first-aid bandages, Khoa checked the battery level of the solar radio.",
+            "options": ["was packing", "packed", "packs"],
+            "answer": "was packing"
+          },
+          {
+            "question": "Which three-syllable word has primary stress on the FIRST syllable?",
+            "options": ["dangerous", "eruption", "destruction"],
+            "answer": "dangerous"
+          },
+          {
+            "question": "Early warning systems help coastal residents ___ smoothly before a typhoon reaches land.",
+            "options": ["evacuate", "erupt", "collapse"],
+            "answer": "evacuate"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 9! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "evacuate",
+            "type": "v",
+            "phonetic": "/ɪˈvækjueɪt/",
+            "example": "Residents must evacuate low-lying areas before floodwaters rise."
+          },
+          {
+            "word": "emergency kit",
+            "type": "n",
+            "phonetic": "/ɪˈmɜːrdʒənsi kɪt/",
+            "example": "Every household should keep a waterproof emergency kit ready."
+          },
+          {
+            "word": "landslide",
+            "type": "n",
+            "phonetic": "/ˈlændslaɪd/",
+            "example": "Planting deep-rooted trees helps prevent a mountain landslide."
+          },
+          {
+            "word": "typhoon",
+            "type": "n",
+            "phonetic": "/taɪˈfuːn/",
+            "example": "Fishermen secured their boats safely before the tropical typhoon arrived."
+          },
+          {
+            "word": "flash flood",
+            "type": "n",
+            "phonetic": "/ˌflæʃ ˈflʌd/",
+            "example": "Heavy mountain rain can cause a sudden flash flood in narrow valleys."
+          },
+          {
+            "word": "eruption",
+            "type": "n",
+            "phonetic": "/ɪˈrʌpʃn/",
+            "example": "Seismologists monitor active volcanoes to predict any eruption early."
+          },
+          {
+            "word": "tremor",
+            "type": "n",
+            "phonetic": "/ˈtremər/",
+            "example": "When the mild tremor shook the classroom, students stayed calm under desks."
+          },
+          {
+            "word": "shelter",
+            "type": "n",
+            "phonetic": "/ˈʃeltər/",
+            "example": "The reinforced community center serves as a safe storm shelter."
+          },
+          {
+            "word": "preparedness",
+            "type": "n",
+            "phonetic": "/prɪˈperdənəs/",
+            "example": "Practicing safety drills builds strong disaster preparedness at school."
+          },
+          {
+            "word": "first-aid",
+            "type": "n",
+            "phonetic": "/ˌfɜːrst ˈeɪd/",
+            "example": "Linh checked that the first-aid box had clean bandages and antiseptic."
+          },
+          {
+            "word": "gauge",
+            "type": "n",
+            "phonetic": "/ɡeɪdʒ/",
+            "example": "Khoa reads the rooftop rain gauge every morning during monsoon season."
+          },
+          {
+            "word": "relocate",
+            "type": "v",
+            "phonetic": "/ˌriːˈloʊkeɪt/",
+            "example": "Early alerts gave river families plenty of time to relocate safely."
+          },
+          {
+            "word": "solidarity",
+            "type": "n",
+            "phonetic": "/ˌsɑːlɪˈdærəti/",
+            "example": "Neighbors showed wonderful solidarity by sharing food and warm blankets."
+          },
+          {
+            "word": "destructive",
+            "type": "adj",
+            "phonetic": "/dɪˈstrʌktɪv/",
+            "example": "Strong coastal mangroves reduce the power of destructive ocean waves."
+          },
+          {
+            "word": "authority",
+            "type": "n",
+            "phonetic": "/əˈθɔːrəti/",
+            "example": "Always follow safety instructions from local weather authorities."
+          }
+        ]
+      }
     }
   ]
 }
