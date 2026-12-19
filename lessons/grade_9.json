@@ -3594,9 +3594,372 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Topic 11: Next-Gen Smart Gadgets & Digital Innovation",
+      "background": "bg_u11.png",
+      "partImages": {
+        "2": ["u11_gadget_icons.png", "u11_sentence_stress.png"],
+        "3": ["u11_suggest_grammar.png"],
+        "4": ["u11_check_understanding.png"],
+        "5": ["u11_modular_devices.png"],
+        "6": ["u11_tech_podcast.png"],
+        "7": ["u11_smart_gadget_pitch.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 9 Story & Warm-up! Let's join Khoa, Maya, and Ben in the Digital Makerspace as they test eco-friendly smart devices for students.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Check out this paper-like e-ink tablet! Mr. Alex suggested using it for textbook reading because its anti-glare screen reduces eye strain.",
+            "image": "u11_foldable_tablet.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "And these lightweight translation earbuds can transcribe live lectures into bilingual notes while charging via a tiny solar case!",
+            "image": "u11_smart_wearable.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "I love smart hardware, though I recommend that our tech club also set up an e-waste recycling station so broken gadgets don't end up in landfills.",
+            "image": "u11_ewaste_station.png"
+          }
+        ],
+        "keyWords": ["e-ink tablet", "anti-glare", "transcribe", "wearable", "e-waste"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa says the paper-like e-ink tablet helps reduce eye strain during reading.",
+            "answer": true
+          },
+          {
+            "question": "Maya's translation earbuds require heavy petrol generators to recharge.",
+            "answer": false
+          },
+          {
+            "question": "Ben recommends setting up an e-waste recycling station at the school tech club.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Grade 9 electronic device vocabulary and practice sentence stress on content vs. function words.",
+        "vocabGroups": [
+          "hardware & devices: foldable touchscreen, portable e-reader, wireless earbuds, smart stylus",
+          "device qualities: lightweight (nhẹ), durable (bền bỉ), energy-efficient (tiết kiệm năng lượng), user-friendly (thân thiện người dùng)",
+          "tech actions & parts: upgrade firmware, synchronize data, recharge wirelessly, recycle e-waste",
+          "collocations: reduce digital eye strain, extend battery lifespan, boost study productivity, bridge the digital divide"
+        ],
+        "pronunciationRule": "Trọng âm câu (Sentence Stress) chuẩn đề thi vào 10: Trong một câu tiếng Anh tự nhiên, người nói nhấn mạnh (đọc to, rõ, cao giọng hơn) vào các TỪ MANG NỘI DUNG (Content words: danh từ, động từ chính, tính từ, trạng từ, từ để hỏi) và đọc lướt nhẹ các TỪ CHỨC NĂNG (Function words: mạo từ 'a/the', giới từ 'in/on/to', đại từ 'it/they', trợ động từ 'can/should').",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right adjective: 'A ___ laptop built with an aluminum frame can survive daily school commutes for years.'",
+            "options": ["durable", "fragile", "obsolete"],
+            "answer": "durable"
+          },
+          {
+            "question": "Choose the right verb: 'Cloud storage lets students ___ their study notes automatically across tablets and laptops.'",
+            "options": ["synchronize", "dismantle", "overheat"],
+            "answer": "synchronize"
+          },
+          {
+            "question": "Choose the right noun: 'Discarded smartphones and old batteries are forms of ___ that contain toxic metals.'",
+            "options": ["e-waste", "firmware", "bandwidth"],
+            "answer": "e-waste"
+          }
+        ],
+        "pronunciationWords": ["portable", "wireless", "durable", "synchronize"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master 'suggest / advise / recommend' structures for Grade 9 entrance exams.",
+        "grammarCards": [
+          "1. Cấu trúc 1 — Đề xuất chung chung (không chỉ định đối tượng thực hiện):\n- 'S + suggest / advise / recommend + V-ing'\n- Ví dụ: Tech experts recommend dimming screen brightness at night; Linh suggested using an offline dictionary app during class.",
+          "2. Cấu trúc 2 — Khuyên nhủ / Đề xuất cho một đối tượng cụ thể (Mệnh đề giả định):\n- 'S + suggest / advise / recommend + (that) + S2 + (should) + V (nguyên mẫu không chia)'\n- Lưu ý bẫy đề thi vào 10: Động từ sau 'S2' LUÔN ở dạng nguyên mẫu (kể cả khi S2 là 'he, she, it' và kể cả khi động từ chính chia ở quá khứ 'suggested / advised')!\n- Ví dụ: Mr. Alex advised that Khoa (should) back up his coding project before updating the system."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Eye doctors recommend ___ the 20-20-20 rule whenever you study on a laptop for long hours.",
+            "options": ["following", "to follow", "follow"],
+            "answer": "following",
+            "hint": "Không có tân ngữ/chủ ngữ thứ hai phía sau 'recommend', nên ta dùng trực tiếp V-ing ('following')."
+          },
+          {
+            "question": "Ben suggested that Maya ___ a solar power bank for her weekend camping expedition.",
+            "options": ["bring", "brings", "brought"],
+            "answer": "bring",
+            "hint": "Cấu trúc 'suggest + that + S + (should) + V nguyên mẫu': dù chủ ngữ là 'Maya' và động từ chính là 'suggested', động từ vẫn giữ nguyên mẫu 'bring'."
+          },
+          {
+            "question": "Environmentalists advise ___ old smartphones to certified repair hubs instead of throwing them away.",
+            "options": ["donating", "to donate", "donated"],
+            "answer": "donating",
+            "hint": "Sau 'advise' không có tân ngữ chỉ người ta dùng dạng V-ing ('donating')."
+          },
+          {
+            "question": "The lab instructor recommended that every student ___ strong passwords to protect personal data.",
+            "options": ["create", "creates", "creating"],
+            "answer": "create",
+            "hint": "Sau 'recommended that + S', động từ luôn chia ở dạng nguyên mẫu '(should) create'."
+          },
+          {
+            "question": "Which sentence is grammatically CORRECT?",
+            "options": [
+              "Linh suggested that Khoa install an anti-glare filter on his monitor.",
+              "Linh suggested that Khoa installs an anti-glare filter on his monitor.",
+              "Linh suggested Khoa to install an anti-glare filter on his monitor."
+            ],
+            "answer": "Linh suggested that Khoa install an anti-glare filter on his monitor.",
+            "hint": "'Suggest' không dùng cấu trúc 'suggest sb to V'; dùng 'suggest that + S + V nguyên mẫu ('install')'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Mr. Alex", "recommended", "that", "students", "use", "digital", "planners", "for", "homework"],
+            "correct": "Mr. Alex recommended that students use digital planners for homework"
+          },
+          {
+            "words": ["Experts", "advise", "recycling", "broken", "electronic", "devices", "responsibly"],
+            "correct": "Experts advise recycling broken electronic devices responsibly"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice checking comprehension when explaining tech steps and responding clearly with Mr. Alex.",
+        "usefulExpressions": [
+          "First, press the side button to pair the wireless stylus. Are you following me so far?",
+          "Does that make sense, or would you like me to demonstrate the calibration step again?",
+          "Got it! Everything is crystal clear now—thank you for explaining it step by step."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Suppose you just showed a younger student how to back up photos to cloud storage. How would you politely check if they understood your instructions?",
+            "expectedKeywords": ["follow", "following", "sense", "clear", "understand", "got it", "questions", "repeat"]
+          },
+          {
+            "teacherPrompt": "What is one smart gadget or app you recommend for Grade 9 students to study English better? Answer using 'I recommend...' or 'I suggest...'!",
+            "expectedKeywords": ["recommend", "suggest", "advise", "using", "that", "tablet", "app", "earbuds", "dictionary", "laptop"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Discover how modular electronics are fighting planned obsolescence and reducing global e-waste.",
+        "readingPassage": "Every year, millions of tons of discarded smartphones, tablets, and laptops pile up in landfills, often because a single worn-out battery or cracked screen forces owners to buy an entirely new device. To solve this environmental crisis, innovative engineers are championing 'modular electronics'—gadgets designed like interlocking building blocks. Instead of gluing components tightly together, manufacturers build modular phones and laptops with snap-in batteries, cameras, and memory modules that users can swap out in minutes using a simple screwdriver. Sustainability advocates recommend that governments encourage modular standards, since extending a device's lifespan by just two years dramatically cuts manufacturing carbon emissions. For students and families, modular tech offers both lower long-term repair costs and a cleaner planet.",
+        "readingQuiz": [
+          {
+            "question": "Why do people often throw away entire smartphones or laptops according to the passage?",
+            "options": [
+              "Because a single worn-out battery or cracked screen makes glued devices hard to repair",
+              "Because electronic devices automatically dissolve after twelve months",
+              "Because governments ban repairing old tablets"
+            ],
+            "answer": "Because a single worn-out battery or cracked screen makes glued devices hard to repair"
+          },
+          {
+            "question": "How are modular electronics designed differently from conventional gadgets?",
+            "options": [
+              "They use snap-in components that users can easily replace with a simple screwdriver",
+              "They are carved entirely out of solid bamboo without batteries",
+              "They permanently seal all parts inside titanium cases"
+            ],
+            "answer": "They use snap-in components that users can easily replace with a simple screwdriver"
+          },
+          {
+            "question": "In the passage, the word 'interlocking' is closest in meaning to ___.",
+            "options": [
+              "fitting securely together like puzzle pieces",
+              "permanently welded shut",
+              "overheating rapidly"
+            ],
+            "answer": "fitting securely together like puzzle pieces"
+          },
+          {
+            "question": "What benefits do modular devices bring to students and the environment?",
+            "options": [
+              "Lower long-term repair costs and reduced carbon emissions from manufacturing",
+              "Heavier backpacks and shorter battery life",
+              "Higher electricity bills at home"
+            ],
+            "answer": "Lower long-term repair costs and reduced carbon emissions from manufacturing"
+          }
+        ],
+        "speakingPrompt": "Discuss the pros and cons of using electronic devices in the classroom and suggest two healthy digital habits for teenagers."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Mr. Alex's tech podcast with Khoa and Linh, then write a 90–110 word paragraph about an essential smart device for learning.",
+        "listeningScript": "Welcome to Future Makers Podcast! Today, Mr. Alex asks Khoa and Linh which electronic device has transformed their study routine most. Khoa picks his lightweight e-reader tablet, explaining that he can carry hundreds of reference books and annotate PDFs with a stylus without hurting his eyes. Linh chooses her noise-canceling wireless headphones, noting that Mr. Alex advised that she keep the volume moderate while listening to English podcasts on busy morning buses!",
+        "listeningQuiz": [
+          {
+            "question": "What feature of the e-reader tablet does Khoa appreciate most for studying?",
+            "options": [
+              "Carrying hundreds of books and annotating PDFs with a stylus without eye strain",
+              "Playing loud multiplayer action games during break time",
+              "Printing color posters wirelessly"
+            ],
+            "answer": "Carrying hundreds of books and annotating PDFs with a stylus without eye strain"
+          },
+          {
+            "question": "What advice did Mr. Alex give Linh regarding her noise-canceling headphones?",
+            "options": [
+              "Keep the volume moderate while listening on busy buses",
+              "Wear them while swimming in the school pool",
+              "Leave them plugged in for 48 hours straight"
+            ],
+            "answer": "Keep the volume moderate while listening on busy buses"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 90-110 words describing a smart electronic device that helps students learn effectively (such as a tablet, laptop, or e-reader) and suggest how to use it responsibly. Include at least one 'suggest / advise / recommend' structure.",
+          "requiredKeywords": ["device", "learning", "recommend", "screen"],
+          "minWords": 90
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Present your 'Eco-Smart Student Learning Device Blueprint' and complete the Topic 11 Entrance Quiz.",
+        "projectTitle": "Eco-Smart Student Learning Device Blueprint",
+        "projectTask": "Invent a futuristic, eco-friendly electronic device designed specifically for students. Present its key hardware features, solar or modular power system, and eye-protection tools.",
+        "finalQuiz": [
+          {
+            "question": "Tech mentors recommend that teenagers ___ all social media alerts while revising for exams.",
+            "options": ["mute", "mutes", "muting"],
+            "answer": "mute"
+          },
+          {
+            "question": "Because the tablet is remarkably ___ and thin, Maya carries it effortlessly in her daypack.",
+            "options": ["lightweight", "bulky", "stationary"],
+            "answer": "lightweight"
+          },
+          {
+            "question": "In the sentence 'Students use tablets to read e-books', which word is a FUNCTION word that is unstressed?",
+            "options": ["to", "Students", "tablets"],
+            "answer": "to"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 18 Grade 9 academic words, tech terms, and innovation collocations from Topic 11! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "portable",
+            "type": "adj",
+            "phonetic": "/ˈpɔːrtəbl/",
+            "example": "A portable solar charger keeps your devices powered during outdoor field trips."
+          },
+          {
+            "word": "lightweight",
+            "type": "adj",
+            "phonetic": "/ˈlaɪtweɪt/",
+            "example": "Modern carbon-fiber laptops are both lightweight and sturdy."
+          },
+          {
+            "word": "durable",
+            "type": "adj",
+            "phonetic": "/ˈdʊrəbl/",
+            "example": "Choosing durable electronics reduces repair costs and environmental waste."
+          },
+          {
+            "word": "touchscreen",
+            "type": "n",
+            "phonetic": "/ˈtʌtʃskriːn/",
+            "example": "The interactive touchscreen allows students to sketch geometry diagrams directly."
+          },
+          {
+            "word": "stylus",
+            "type": "n",
+            "phonetic": "/ˈstaɪləs/",
+            "example": "Khoa uses a digital stylus to highlight key vocabulary on his tablet."
+          },
+          {
+            "word": "wearable",
+            "type": "n",
+            "phonetic": "/ˈwerəbl/",
+            "example": "Smartwatches and fitness bands are popular everyday wearables."
+          },
+          {
+            "word": "wireless",
+            "type": "adj",
+            "phonetic": "/ˈwaɪərləs/",
+            "example": "Wireless earbuds let learners listen to audio lessons hands-free."
+          },
+          {
+            "word": "anti-glare",
+            "type": "adj",
+            "phonetic": "/ˌænti ˈɡler/",
+            "example": "An anti-glare display makes reading outdoors in bright sunlight comfortable."
+          },
+          {
+            "word": "modular",
+            "type": "adj",
+            "phonetic": "/ˈmɑːdʒələr/",
+            "example": "Modular smartphones allow users to upgrade cameras or batteries easily."
+          },
+          {
+            "word": "e-waste",
+            "type": "n",
+            "phonetic": "/ˈiː weɪst/",
+            "example": "Recycling e-waste recovers valuable metals like copper and gold safely."
+          },
+          {
+            "word": "synchronize",
+            "type": "v",
+            "phonetic": "/ˈsɪŋkrənaɪz/",
+            "example": "You can synchronize your calendar across your phone and laptop in seconds."
+          },
+          {
+            "word": "transcribe",
+            "type": "v",
+            "phonetic": "/trænˈskraɪb/",
+            "example": "AI voice tools accurately transcribe recorded interviews into text."
+          },
+          {
+            "word": "user-friendly",
+            "type": "adj",
+            "phonetic": "/ˌjuːzər ˈfrendli/",
+            "example": "EngGo features a clean, user-friendly interface for learners of all ages."
+          },
+          {
+            "word": "energy-efficient",
+            "type": "adj",
+            "phonetic": "/ˈenərdʒi ɪˈfɪʃnt/",
+            "example": "E-ink screens are remarkably energy-efficient compared to bright LCD panels."
+          },
+          {
+            "word": "obsolete",
+            "type": "adj",
+            "phonetic": "/ˌɑːbsəˈliːt/",
+            "example": "Software updates keep older tablets useful instead of becoming obsolete."
+          },
+          {
+            "word": "eye strain",
+            "type": "n",
+            "phonetic": "/ˈaɪ streɪn/",
+            "example": "Taking regular screen breaks prevents digital eye strain and headaches."
+          },
+          {
+            "word": "back up",
+            "type": "phr v",
+            "phonetic": "/bæk ʌp/",
+            "example": "Always back up your important school projects to cloud storage."
+          },
+          {
+            "word": "digital divide",
+            "type": "n",
+            "phonetic": "/ˈdɪdʒɪtl dɪˈvaɪd/",
+            "example": "Community laptop programs help narrow the digital divide for rural students."
+          }
+        ]
+      }
     }
   ]
 }
+
+
  
  
 
