@@ -3095,6 +3095,330 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Topic 11: Science & Future Innovations",
+      "background": "bg_u11.png",
+      "partImages": {
+        "2": ["u11_science_icons.png", "u11_pronunciation.png"],
+        "3": ["u11_reported_speech.png"],
+        "4": ["u11_robotics_demo.png"],
+        "5": ["u11_vertical_farm.png"],
+        "6": ["u11_innovation_radio.png"],
+        "7": ["u11_invention_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Khoa, Linh, Maya, and Ben at the Youth Science & Robotics Fair as they showcase smart inventions.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Hey everyone! Look at the robotic sorting arm that Ben and I programmed for the Regional Science Fair!",
+            "image": "u11_robotic_arm.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Brilliant! Using optical sensors, it recognizes aluminum, glass, and cardboard in milliseconds. Yesterday, Dr. Tran told us that automated recycling would cut campus waste in half!",
+            "image": "u11_optical_sensor.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "And over at our booth, we built a fingerprint-unlocked smart locker and an AI plant-health scanner for our school greenhouse!",
+            "image": "u11_smart_scanner.png"
+          }
+        ],
+        "keyWords": ["breakthrough", "biometric", "prototype", "automate", "artificial intelligence"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa and Ben programmed a robotic sorting arm that uses optical sensors to recognize recyclable materials.",
+            "answer": true
+          },
+          {
+            "question": "Linh's team built a coal-burning steam engine for the school library.",
+            "answer": false
+          },
+          {
+            "question": "Dr. Tran told the students that automated recycling would cut campus waste in half.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 science & innovation vocabulary, Word Families, and practice sentence stress in statements.",
+        "vocabGroups": [
+          "smart technologies: artificial intelligence, biometric scanner, nanotechnology, 3D bioprinting",
+          "scientific process: test a prototype, conduct an experiment, analyze data, patent an invention",
+          "future applications: vertical hydroponics, wearable health monitor, robotic assistant, clean desalination",
+          "word families: invent (v) -> invention (n) -> inventor (n) -> inventive (adj); science (n) -> scientist (n) -> scientific (adj)"
+        ],
+        "pronunciationRule": "Trọng âm câu (Sentence Stress) trong phát biểu khoa học: Các từ mang thông tin chính như danh từ, động từ chính, tính từ, trạng từ được đọc to, rõ và chậm hơn (ROBOTS will ASSIST DOCTORS in SURGERY); các từ chức năng như mạo từ, giới từ, trợ động từ được đọc nhẹ và lướt nhanh (will, in, the, to).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Young ___ from twelve secondary schools presented solar inventions at the annual science expo.'",
+            "options": ["inventors", "invent", "inventive"],
+            "answer": "inventors"
+          },
+          {
+            "question": "Choose the right phrase: 'building a working first model to test how a new machine operates'",
+            "options": ["test a prototype", "patent an invention", "analyze data"],
+            "answer": "test a prototype"
+          },
+          {
+            "question": "Choose the right word form: 'Every ___ conclusion must be supported by repeatable laboratory measurements.'",
+            "options": ["scientific", "science", "scientist"],
+            "answer": "scientific"
+          }
+        ],
+        "pronunciationWords": ["prototype", "biometric", "breakthrough", "automate"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Reported Speech (Statements) — quy tắc lùi thì, đổi đại từ và trạng từ chỉ thời gian/nơi chốn.",
+        "grammarCards": [
+          "1. Quy tắc lùi thì trong Câu tường thuật (Reported Statements): Khi động từ tường thuật ở quá khứ ('said', 'told + O'), ta lùi động từ chính về một bậc quá khứ: Hiện tại đơn -> Quá khứ đơn; Hiện tại tiếp diễn -> Quá khứ tiếp diễn; 'will' -> 'would'; 'can' -> 'could' (Khoa said, 'Solar drones will map forests' -> Khoa said that solar drones would map forests).",
+          "2. Đổi đại từ & trạng từ chỉ thời gian/nơi chốn: 'now' -> 'then'; 'today' -> 'that day'; 'tomorrow' -> 'the next day / the following day'; 'here' -> 'there'; 'this' -> 'that' (Maya told Ben, 'We are testing the sensor now' -> Maya told Ben they were testing the sensor then)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Mr. Alex told our class that 3D printers ___ (can) produce affordable prosthetic hands for children.",
+            "options": ["could", "can", "will"],
+            "answer": "could",
+            "hint": "Động từ tường thuật 'told' ở quá khứ nên lùi 'can' thành 'could'."
+          },
+          {
+            "question": "Linh said that her robotics team ___ (test) the new optical sensor in the lab that afternoon.",
+            "options": ["was testing", "is testing", "tests"],
+            "answer": "was testing",
+            "hint": "Lùi thì Hiện tại tiếp diễn ('is testing') thành Quá khứ tiếp diễn ('was testing')."
+          },
+          {
+            "question": "Dr. Tran ___ Ben that clean desalination plants would provide fresh water for coastal towns.",
+            "options": ["told", "said", "spoke"],
+            "answer": "told",
+            "hint": "Có tân ngữ trực tiếp 'Ben' ngay phía sau nên dùng 'told Ben' (không dùng 'said Ben')."
+          },
+          {
+            "question": "Khoa said, 'We will launch our weather balloon tomorrow.' -> Khoa said they would launch their weather balloon ___.",
+            "options": ["the next day", "tomorrow", "yesterday"],
+            "answer": "the next day",
+            "hint": "Trong câu tường thuật, 'tomorrow' đổi thành 'the next day' hoặc 'the following day'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Maya", "said", "that", "smart", "sensors", "would", "save", "irrigation", "water"],
+            "correct": "Maya said that smart sensors would save irrigation water"
+          },
+          {
+            "words": ["Mr", "Alex", "told", "us", "curiosity", "drives", "every", "great", "discovery"],
+            "correct": "Mr Alex told us curiosity drives every great discovery"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice sharing exciting scientific discoveries and responding to good news with Mr. Alex.",
+        "usefulExpressions": [
+          "Guess what! Our solar water-purifier prototype won first prize at the innovation fair!",
+          "Congratulations! That's a fantastic breakthrough for clean drinking water!",
+          "Scientist Dr. Lee said that wearable health bands could detect dehydration early."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! Which modern scientific invention do you think has improved students' daily lives the most?",
+            "expectedKeywords": ["internet", "computer", "tablet", "solar", "medical", "robot", "AI", "phone"]
+          },
+          {
+            "teacherPrompt": "If you were a young inventor with a science lab, what helpful machine or app would you create?",
+            "expectedKeywords": ["robot", "clean", "ocean", "plastic", "solar", "health", "study", "help"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the SkyHarvest Vertical Farm uses hydroponics and AI lighting to grow fresh crops inside cities.",
+        "readingPassage": "As urban populations grow, transporting fresh vegetables hundreds of kilometers from rural farms consumes fuel and causes food spoilage. To solve this challenge, agricultural engineers in Harbor City designed the SkyHarvest Vertical Tower, a ten-story indoor farm using soil-free hydroponic trays and energy-saving LED panels. Instead of relying on unpredictable weather, computer sensors monitor nutrient levels, humidity, and light wavelengths twenty-four hours a day. During a school field trip, tower director Dr. Minh told Linh, Khoa, Maya, and Ben that vertical farming used ninety percent less water than conventional fields while producing leafy greens all year round. Even better, rooftop solar panels supply half of the building's electricity. Ben remarked that bringing high-tech agriculture directly into neighborhoods would make future cities greener and far more self-reliant.",
+        "readingQuiz": [
+          {
+            "question": "How much less water does the SkyHarvest Vertical Tower use compared to conventional fields?",
+            "options": [
+              "Ninety percent less water",
+              "Ten percent less water",
+              "Fifty percent more water"
+            ],
+            "answer": "Ninety percent less water"
+          },
+          {
+            "question": "In the passage, the word 'spoilage' is closest in meaning to ___.",
+            "options": [
+              "food going bad or becoming wasted during transport",
+              "vegetables growing twice as large",
+              "seeds being planted in spring"
+            ],
+            "answer": "food going bad or becoming wasted during transport"
+          },
+          {
+            "question": "What supplies half of the SkyHarvest building's electricity?",
+            "options": [
+              "Rooftop solar panels",
+              "Underground coal generators",
+              "Diesel trucks parked outside"
+            ],
+            "answer": "Rooftop solar panels"
+          }
+        ],
+        "speakingPrompt": "Describe one scientific innovation (such as vertical farming, medical robotics, or AI translation) and explain how it will benefit society in the next twenty years."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Linh's report from the Youth Robotics Symposium and write a 70–90 word paragraph on future science.",
+        "listeningScript": "Welcome to Future Lab Radio! Today, Linh reports from the Youth Robotics Symposium where student teams unveiled helpful assistive devices. One standout project was the 'GuideGrip Smart Cane' built by three eighth graders to help visually impaired pedestrians navigate crowded sidewalks. Using ultrasonic distance sensors and gentle handle vibrations, the cane warns users about low branches or steps ahead. During the Q&A session, the student inventors said that open-source blueprints would allow community workshops anywhere to build the device for under thirty dollars!",
+        "listeningQuiz": [
+          {
+            "question": "How does the 'GuideGrip Smart Cane' warn users about obstacles ahead?",
+            "options": [
+              "Through ultrasonic sensors and gentle handle vibrations",
+              "By flashing bright red laser beams at cars",
+              "By playing loud siren alarms every two seconds"
+            ],
+            "answer": "Through ultrasonic sensors and gentle handle vibrations"
+          },
+          {
+            "question": "What did the student inventors say about their open-source blueprints?",
+            "options": [
+              "They would allow workshops anywhere to build the cane for under thirty dollars",
+              "They were locked inside a secret bank vault",
+              "They required expensive space-station metals"
+            ],
+            "answer": "They would allow workshops anywhere to build the cane for under thirty dollars"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words describing a useful future invention or scientific breakthrough, including at least one reported statement (using 'said that' or 'told us that').",
+          "requiredKeywords": ["science", "invention", "said", "future"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Youth Science Fair Invention Pitch Card and pass the Topic 11 Mini-Test.",
+        "projectTitle": "My Youth Science Fair Invention Pitch",
+        "projectTask": "Create an illustrated invention concept card presenting an original science or robotics solution for school, health, or the environment, labeling its sensors, clean power source, and social impact.",
+        "finalQuiz": [
+          {
+            "question": "Khoa said that his automated sorting arm ___ (recognize) glass and metal bottles in milliseconds.",
+            "options": ["recognized", "recognizes", "will recognize"],
+            "answer": "recognized"
+          },
+          {
+            "question": "Dr. Minh ___ Linh and Maya that vertical hydroponic farms could grow fresh greens all year.",
+            "options": ["told", "said", "talked"],
+            "answer": "told"
+          },
+          {
+            "question": "Before mass-producing a new robot, engineers always build and test a working ___.",
+            "options": ["prototype", "spoilage", "wavelength"],
+            "answer": "prototype"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 11! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "breakthrough",
+            "type": "n",
+            "phonetic": "/ˈbreɪkθruː/",
+            "example": "Solar battery storage was a major breakthrough for clean energy."
+          },
+          {
+            "word": "biometric",
+            "type": "adj",
+            "phonetic": "/ˌbaɪoʊˈmetrɪk/",
+            "example": "Linh built a biometric locker that unlocks with a student's fingerprint."
+          },
+          {
+            "word": "prototype",
+            "type": "n",
+            "phonetic": "/ˈproʊtətaɪp/",
+            "example": "Ben and Khoa tested their robotic arm prototype before the science fair."
+          },
+          {
+            "word": "automate",
+            "type": "v",
+            "phonetic": "/ˈɔːtəmeɪt/",
+            "example": "Optical sensors help automate waste sorting at recycling centers."
+          },
+          {
+            "word": "artificial intelligence",
+            "type": "n",
+            "phonetic": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+            "example": "Artificial intelligence helps doctors analyze medical scans more accurately."
+          },
+          {
+            "word": "hydroponics",
+            "type": "n",
+            "phonetic": "/ˌhaɪdrəˈpɑːnɪks/",
+            "example": "Vertical farms use hydroponics to grow vegetables in nutrient-rich water."
+          },
+          {
+            "word": "desalination",
+            "type": "n",
+            "phonetic": "/ˌdiːˌsælɪˈneɪʃn/",
+            "example": "Solar desalination turns ocean water into safe drinking water for islands."
+          },
+          {
+            "word": "patent",
+            "type": "v",
+            "phonetic": "/ˈpætnt/",
+            "example": "Young inventors can patent original machines to protect their designs."
+          },
+          {
+            "word": "nanotechnology",
+            "type": "n",
+            "phonetic": "/ˌnænoʊtekˈnɑːlədʒi/",
+            "example": "Nanotechnology enables scientists to build microscopic water filters."
+          },
+          {
+            "word": "wearable",
+            "type": "adj",
+            "phonetic": "/ˈwerəbl/",
+            "example": "Maya designed a wearable wristband that monitors heart rate during sports."
+          },
+          {
+            "word": "ultrasonic",
+            "type": "adj",
+            "phonetic": "/ˌʌltrəˈsɑːnɪk/",
+            "example": "Ultrasonic sensors help smart canes detect obstacles silently."
+          },
+          {
+            "word": "prosthetic",
+            "type": "adj",
+            "phonetic": "/prɑːsˈθetɪk/",
+            "example": "3D printers can create lightweight prosthetic hands at low cost."
+          },
+          {
+            "word": "experiment",
+            "type": "n",
+            "phonetic": "/ɪkˈsperɪmənt/",
+            "example": "Mr. Alex guided students through a safe chemistry experiment in the lab."
+          },
+          {
+            "word": "self-reliant",
+            "type": "adj",
+            "phonetic": "/ˌself rɪˈlaɪənt/",
+            "example": "Urban rooftop gardens help cities become greener and more self-reliant."
+          },
+          {
+            "word": "assistive",
+            "type": "adj",
+            "phonetic": "/əˈsɪstɪv/",
+            "example": "Student engineers built assistive devices to support people with disabilities."
+          }
+        ]
+      }
     }
   ]
 }
