@@ -650,6 +650,330 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 3,
+      "title": "Topic 3: Teen Voices & Smart Digital Media",
+      "background": "bg_u3.png",
+      "partImages": {
+        "2": ["u3_social_media.png", "u3_pronunciation.png"],
+        "3": ["u3_compound_complex.png"],
+        "4": ["u3_peer_support.png"],
+        "5": ["u3_cyber_safety.png"],
+        "6": ["u3_teen_podcast.png"],
+        "7": ["u3_digital_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Linh, Khoa, Maya, and Ben as they prepare a student forum on healthy social media habits and handling peer pressure.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Hey everyone! Our student council is hosting a Teen Voices Forum next week, so we are collecting ideas on smart digital media use.",
+            "image": "u3_forum_prep.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Great topic! Many eighth graders feel unnecessary peer pressure when they compare their real lives with filtered photos online.",
+            "image": "u3_peer_pressure.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "True! Although social platforms help us share study notes and club updates, we must verify news sources and protect our privacy.",
+            "image": "u3_privacy_check.png"
+          }
+        ],
+        "keyWords": ["peer pressure", "cyberbullying", "verify", "self-esteem", "digital footprint"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's student council is hosting a Teen Voices Forum on smart digital media use.",
+            "answer": true
+          },
+          {
+            "question": "Maya thinks comparing real life with filtered photos online always makes teens happier.",
+            "answer": false
+          },
+          {
+            "question": "Khoa emphasizes verifying news sources and protecting online privacy.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 teen life & digital media vocabulary, Word Families, and practice the /ʊə/ and /ɔɪ/ diphthongs.",
+        "vocabGroups": [
+          "teen challenges: peer pressure, exam anxiety, unrealistic expectation, self-doubt",
+          "smart media habits: verify information, adjust privacy settings, curate positive feeds, report cyberbullying",
+          "positive mindset: genuine friendship, mutual respect, emotional resilience, open communication",
+          "word families: press (v) -> pressure (n); anxious (adj) -> anxiety (n); resilient (adj) -> resilience (n)"
+        ],
+        "pronunciationRule": "Nguyên âm đôi /ʊə/ bắt đầu từ /ʊ/ ngắn rồi lướt nhẹ sang /ə/ (tour, secure, mature, ensure). Nguyên âm đôi /ɔɪ/ bắt đầu từ /ɔ/ tròn môi rồi lướt lên /ɪ/ (voice, choice, join, avoid).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Many students experience exam ___ before final tests, but good planning keeps them calm.'",
+            "options": ["anxiety", "anxious", "anxiously"],
+            "answer": "anxiety"
+          },
+          {
+            "question": "Choose the right phrase: 'checking two reliable websites to ___ before sharing a viral post'",
+            "options": ["verify information", "feel self-doubt", "ignore privacy"],
+            "answer": "verify information"
+          },
+          {
+            "question": "Choose the right word form: 'Supportive friends and family help teenagers build strong emotional ___.'",
+            "options": ["resilience", "resilient", "resiliently"],
+            "answer": "resilience"
+          }
+        ],
+        "pronunciationWords": ["secure", "ensure", "voice", "choice"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Compound Sentences (for, and, nor, but, or, yet, so) and Complex Sentences (because, although, when, if, while).",
+        "grammarCards": [
+          "1. Câu ghép (Compound Sentences): Nối hai mệnh đề độc lập bằng liên từ kết hợp (FANBOYS: for, and, nor, but, or, yet, so) và luôn có dấu phẩy phía trước (Ben wanted to join the debate team, so he practiced speaking every evening).",
+          "2. Câu phức (Complex Sentences): Gồm một mệnh đề chính và một mệnh đề phụ thuộc bắt đầu bằng liên từ phụ thuộc (because, since, although, though, when, while, if). Nếu mệnh đề phụ đứng đầu câu thì có dấu phẩy ngăn cách (Although social media connects friends, offline chats build deeper trust)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Maya wanted to stay focused on her science essay, ___ she switched her phone to airplane mode.",
+            "options": ["so", "yet", "or"],
+            "answer": "so",
+            "hint": "Dùng ', so' trong câu ghép để chỉ kết quả hợp lý của vế trước."
+          },
+          {
+            "question": "___ a headline sounds shocking or too good to be true, students should check official sources first.",
+            "options": ["When", "So", "But"],
+            "answer": "When",
+            "hint": "Dùng liên từ phụ thuộc 'When' ở đầu câu phức để chỉ điều kiện/thời điểm."
+          },
+          {
+            "question": "Khoa invited Ben to buy expensive branded sneakers, ___ Ben politely chose to save his money for a telescope.",
+            "options": ["yet", "for", "nor"],
+            "answer": "yet",
+            "hint": "Dùng ', yet' (= nhưng) trong câu ghép để nối hai hành động tương phản."
+          },
+          {
+            "question": "___ Linh receives helpful advice from Mr. Alex, she feels much more confident about public speaking.",
+            "options": ["Because", "However", "Therefore"],
+            "answer": "Because",
+            "hint": "Dùng liên từ phụ thuộc 'Because' ở đầu câu phức để nêu nguyên nhân."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["We", "can", "post", "kind", "comments", "or", "share", "useful", "tips"],
+            "correct": "We can post kind comments or share useful tips"
+          },
+          {
+            "words": ["Although", "exams", "are", "challenging", "teamwork", "reduces", "stress"],
+            "correct": "Although exams are challenging teamwork reduces stress"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice making polite requests, resisting peer pressure, and encouraging classmates with Mr. Alex.",
+        "usefulExpressions": [
+          "Could you help me double-check whether this science article is accurate?",
+          "Thanks for inviting me, but I prefer sticking to my own study schedule!",
+          "Don't compare your behind-the-scenes effort with someone else's highlight reel."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! How do you decide whether an online story or video is trustworthy before sharing it?",
+            "expectedKeywords": ["check", "source", "verify", "official", "ask", "teacher", "parents", "fake"]
+          },
+          {
+            "teacherPrompt": "What is a polite and confident way to say 'no' when friends pressure you to do something you don't want to do?",
+            "expectedKeywords": ["thanks", "prefer", "sorry", "busy", "focus", "choice", "respect", "no"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how the Digital Lighthouse Mentors at Horizon Middle School help eighth graders navigate online life.",
+        "readingPassage": "As teenagers spend more time in group chats and video apps, subtle peer pressure and misleading headlines can quietly affect their self-esteem. At Horizon Middle School, Linh, Khoa, Maya, and Ben teamed up with school counselor Mr. Alex to form the Digital Lighthouse Mentors. Instead of lecturing classmates with strict rules, the student mentors run interactive lunchtime workshops using real-life roleplay cards. Participants practice spotting edited images, setting strong account passwords, and turning down risky online dares without losing friendships. Whenever a student feels overwhelmed by rumors or exam stress, mentors encourage open conversations with trusted adults. Within one semester, classroom surveys showed that students felt safer online and more willing to support peers who stood up for kindness.",
+        "readingQuiz": [
+          {
+            "question": "How do the Digital Lighthouse Mentors run their lunchtime workshops?",
+            "options": [
+              "By using interactive real-life roleplay cards instead of strict lectures",
+              "By confiscating every student's phone at the school gate",
+              "By posting anonymous rumors on the school website"
+            ],
+            "answer": "By using interactive real-life roleplay cards instead of strict lectures"
+          },
+          {
+            "question": "In the passage, the word 'overwhelmed' is closest in meaning to ___.",
+            "options": [
+              "stressed and unable to cope easily",
+              "bored and sleepy after lunch",
+              "excited about winning a prize"
+            ],
+            "answer": "stressed and unable to cope easily"
+          },
+          {
+            "question": "What positive change appeared in classroom surveys after one semester?",
+            "options": [
+              "Students felt safer online and more willing to support kind peers",
+              "Students stopped talking to teachers and parents",
+              "Students spent twice as much time watching viral dares"
+            ],
+            "answer": "Students felt safer online and more willing to support kind peers"
+          }
+        ],
+        "speakingPrompt": "Explain two smart rules teenagers should follow on social media and how friends can support each other against peer pressure."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Linh's broadcast on Teen Resilience Radio and write a 70–90 word advice paragraph.",
+        "listeningScript": "Welcome to Teen Resilience Radio! Today, Linh shares three practical strategies for handling academic stress and social media pressure in eighth grade. First, unfollow accounts that trigger self-doubt and follow creators who teach science, art, or music. Second, break big study goals into twenty-five-minute focus blocks followed by five-minute stretch breaks, because steady progress beats last-minute cramming. Finally, talk openly with a parent, teacher, or close friend whenever worries feel too heavy to carry alone!",
+        "listeningQuiz": [
+          {
+            "question": "What kind of online accounts does Linh advise students to follow?",
+            "options": [
+              "Creators who teach science, art, or music",
+              "Accounts that constantly post luxury shopping hauls",
+              "Pages that spread unverified school gossip"
+            ],
+            "answer": "Creators who teach science, art, or music"
+          },
+          {
+            "question": "How does Linh recommend organizing study time?",
+            "options": [
+              "Twenty-five-minute focus blocks with five-minute stretch breaks",
+              "Studying five hours straight without drinking water",
+              "Waiting until midnight before the exam day"
+            ],
+            "answer": "Twenty-five-minute focus blocks with five-minute stretch breaks"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words giving advice to an eighth-grade friend on how to use social media wisely and stay confident despite peer pressure.",
+          "requiredKeywords": ["social media", "because", "confident", "friends"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Smart Teen Digital Charter Poster and pass the Topic 3 Mini-Test.",
+        "projectTitle": "Our Class Smart Digital Charter",
+        "projectTask": "Create an illustrated classroom charter poster listing four golden commitments for respectful online communication, privacy protection, and mutual peer support.",
+        "finalQuiz": [
+          {
+            "question": "Ben checked three official science websites, ___ he wanted to verify the climate report before sharing it.",
+            "options": ["for", "or", "yet"],
+            "answer": "for"
+          },
+          {
+            "question": "Which word contains the /ɔɪ/ diphthong sound like in 'voice'?",
+            "options": ["choice", "secure", "tour"],
+            "answer": "choice"
+          },
+          {
+            "question": "___ Maya saw an unkind comment in the group chat, she immediately reported it and encouraged her classmate.",
+            "options": ["When", "So", "But"],
+            "answer": "When"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 3! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "peer pressure",
+            "type": "n",
+            "phonetic": "/ˈpɪr ˌpreʃər/",
+            "example": "Strong self-confidence helps teens resist negative peer pressure."
+          },
+          {
+            "word": "cyberbullying",
+            "type": "n",
+            "phonetic": "/ˈsaɪbərbʊliɪŋ/",
+            "example": "Students must report cyberbullying to teachers and trusted adults."
+          },
+          {
+            "word": "verify",
+            "type": "v",
+            "phonetic": "/ˈverɪfaɪ/",
+            "example": "Always verify news facts before reposting them on social media."
+          },
+          {
+            "word": "self-esteem",
+            "type": "n",
+            "phonetic": "/ˌself ɪˈstiːm/",
+            "example": "Celebrating personal progress builds healthy self-esteem."
+          },
+          {
+            "word": "digital footprint",
+            "type": "n",
+            "phonetic": "/ˈdɪdʒɪtl ˈfʊtprɪnt/",
+            "example": "Think carefully before posting so you keep a positive digital footprint."
+          },
+          {
+            "word": "anxiety",
+            "type": "n",
+            "phonetic": "/æŋˈzaɪəti/",
+            "example": "Deep breathing and good preparation reduce pre-exam anxiety."
+          },
+          {
+            "word": "resilience",
+            "type": "n",
+            "phonetic": "/rɪˈzɪliəns/",
+            "example": "Supportive friendships strengthen emotional resilience in teenagers."
+          },
+          {
+            "word": "privacy",
+            "type": "n",
+            "phonetic": "/ˈpraɪvəsi/",
+            "example": "Khoa updated his account settings to protect his personal privacy."
+          },
+          {
+            "word": "accurate",
+            "type": "adj",
+            "phonetic": "/ˈækjərət/",
+            "example": "Library encyclopedias provide accurate information for school reports."
+          },
+          {
+            "word": "overwhelmed",
+            "type": "adj",
+            "phonetic": "/ˌoʊvərˈwelmd/",
+            "example": "Talk to a mentor whenever you feel overwhelmed by schoolwork."
+          },
+          {
+            "word": "misleading",
+            "type": "adj",
+            "phonetic": "/ˌmɪsˈliːdɪŋ/",
+            "example": "Edited photos online can create misleading impressions of daily life."
+          },
+          {
+            "word": "mature",
+            "type": "adj",
+            "phonetic": "/məˈtʃʊr/",
+            "example": "Choosing kind words during an online disagreement shows a mature attitude."
+          },
+          {
+            "word": "curate",
+            "type": "v",
+            "phonetic": "/ˈkjʊreɪt/",
+            "example": "Linh likes to curate her feed with educational science and art channels."
+          },
+          {
+            "word": "mutual",
+            "type": "adj",
+            "phonetic": "/ˈmjuːtʃuəl/",
+            "example": "Healthy friendships grow from mutual respect and honest communication."
+          },
+          {
+            "word": "forum",
+            "type": "n",
+            "phonetic": "/ˈfɔːrəm/",
+            "example": "Our student council organized an open forum on teen wellness."
+          }
+        ]
+      }
     }
   ]
 }
