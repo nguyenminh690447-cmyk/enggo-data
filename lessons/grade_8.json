@@ -326,6 +326,330 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 2,
+      "title": "Topic 2: Countryside Horizons & Rural Innovation",
+      "background": "bg_u2.png",
+      "partImages": {
+        "2": ["u2_rural_life.png", "u2_pronunciation.png"],
+        "3": ["u2_comparative_adverbs.png"],
+        "4": ["u2_village_hospitality.png"],
+        "5": ["u2_smart_orchard.png"],
+        "6": ["u2_countryside_radio.png"],
+        "7": ["u2_rural_poster.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Story & Warm-up! Let's join Khoa, Linh, Maya, and Ben as they visit Khoa's grandparents' eco-farm in Green Valley Village.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Welcome to Green Valley Village! Life moves much more peacefully here than in the busy downtown district.",
+            "image": "u2_valley_arrival.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Look at those golden rice terraces and solar-powered irrigation sprinklers! Farmers here combine traditional wisdom with smart technology.",
+            "image": "u2_smart_terraces.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "And everyone greets us so warmly! Linh and I are going to help harvest organic dragon fruit and load the bamboo baskets onto the electric cart.",
+            "image": "u2_orchard_harvest.png"
+          }
+        ],
+        "keyWords": ["picturesque", "hospitality", "cultivate", "irrigation", "tranquil"],
+        "trueFalseQuestions": [
+          {
+            "question": "Farmers in Green Valley Village use solar-powered irrigation sprinklers alongside traditional methods.",
+            "answer": true
+          },
+          {
+            "question": "Ben and Linh are harvesting winter apples inside a city supermarket.",
+            "answer": false
+          },
+          {
+            "question": "Khoa says life in the village moves more peacefully than in the downtown district.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Word & Sound Lab! Let's master Level 8 countryside vocabulary, Word Families, and practice the /ə/ and /ɪ/ sounds.",
+        "vocabGroups": [
+          "rural landscapes: golden rice terrace, winding river delta, bamboo grove, vast pasture",
+          "farming & innovation: cultivate crops, solar irrigation, harvest produce, herd cattle",
+          "village community: warm hospitality, close-knit neighbors, folk market, artisanal craft",
+          "word families: peace (n) -> peaceful (adj) -> peacefully (adv); hospitable (adj) -> hospitality (n)"
+        ],
+        "pronunciationRule": "Âm /ə/ (schwa) là âm ngắn, nhẹ, không nhấn trọng âm (villager, peaceful, orchard, buffalo). Âm /ɪ/ là âm ngắn, hơi nâng lưỡi trước (harvest, picturesque, district, cultivate).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right word form: 'Villagers welcomed our student group with remarkable ___ and fresh herbal tea.'",
+            "options": ["hospitality", "hospitable", "hospitably"],
+            "answer": "hospitality"
+          },
+          {
+            "question": "Choose the right verb phrase: 'using drip pipes and sunlight to ___ organic fruit trees'",
+            "options": ["cultivate", "herd", "unload"],
+            "answer": "cultivate"
+          },
+          {
+            "question": "Choose the right word form: 'Without honking traffic, the river valley rests ___ under the evening stars.'",
+            "options": ["peacefully", "peaceful", "peace"],
+            "answer": "peacefully"
+          }
+        ],
+        "pronunciationWords": ["orchard", "buffalo", "harvest", "picturesque"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grammar Studio! Let's master Comparative Forms of Adverbs (trạng từ ngắn, trạng từ dài và trạng từ bất quy tắc).",
+        "grammarCards": [
+          "1. Trạng từ ngắn (1 âm tiết: fast, hard, early, late) & Trạng từ dài (đuôi -ly: peacefully, efficiently): Thêm '-er + than' cho trạng từ ngắn (Solar pumps work faster than hand buckets); dùng 'more / less + adv + than' cho trạng từ dài (Rural families live more calmly than city commuters).",
+          "2. Trạng từ bất quy tắc: well -> better than; badly -> worse than; far -> farther/further than (Khoa's grandfather drives the tractor better than anyone else in the cooperative)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "With automated soil sensors, farmers can water their orchards ___ (efficiently) than before.",
+            "options": ["more efficiently", "efficientlier", "most efficiently"],
+            "answer": "more efficiently",
+            "hint": "'Efficiently' là trạng từ dài có đuôi '-ly' nên dùng 'more + trạng từ + than'."
+          },
+          {
+            "question": "During harvest season, villagers wake up ___ (early) than office workers in the capital.",
+            "options": ["earlier", "more early", "earliest"],
+            "answer": "earlier",
+            "hint": "'Early' là trạng từ ngắn tận cùng bằng '-y' nên đổi 'y' thành 'i' rồi thêm '-er'."
+          },
+          {
+            "question": "After practicing for a week, Linh woven bamboo baskets much ___ (well) than on her first day.",
+            "options": ["better", "gooder", "more well"],
+            "answer": "better",
+            "hint": "Dạng so sánh hơn bất quy tắc của trạng từ 'well' là 'better'."
+          },
+          {
+            "question": "Because the country road was wet after rain, Ben cycled ___ (carefully) than usual.",
+            "options": ["more carefully", "carefullier", "careful"],
+            "answer": "more carefully",
+            "hint": "Cần trạng từ so sánh hơn 'more carefully' để bổ nghĩa cho động từ 'cycled'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["People", "in", "villages", "live", "more", "peacefully", "than", "city", "dwellers"],
+            "correct": "People in villages live more peacefully than city dwellers"
+          },
+          {
+            "words": ["Solar", "dryers", "preserve", "fruit", "faster", "than", "cloudy", "weather"],
+            "correct": "Solar dryers preserve fruit faster than cloudy weather"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Real Talk & AI Chat! Practice giving compliments on rural scenery and comparing lifestyles with Mr. Alex.",
+        "usefulExpressions": [
+          "What a breathtaking view of the emerald rice terraces!",
+          "You did an amazing job weaving that bamboo fruit basket!",
+          "Countryside air feels fresher, though big cities offer faster public transit."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Hello! Have you ever visited a countryside village or farm? What impressed you most about it?",
+            "expectedKeywords": ["quiet", "fresh", "trees", "river", "friendly", "nature", "peaceful", "air"]
+          },
+          {
+            "teacherPrompt": "In your opinion, how is daily life in a village different from life in a crowded city?",
+            "expectedKeywords": ["slower", "quieter", "traffic", "people", "nature", "convenient", "peacefully", "faster"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Read & Speak! Read how Willow Bend Cooperative transformed traditional farming into a thriving eco-tourism village.",
+        "readingPassage": "Ten years ago, many young adults left Willow Bend Village because small-scale rice farming earned barely enough income. Rather than abandoning their heritage, a group of returning graduates formed the Willow Bend Eco-Cooperative. First, they replaced chemical fertilizers with natural compost and installed solar-powered drip irrigation across hillside fruit orchards. Next, villagers restored century-old wooden stilt houses into welcoming homestays where guests learn bamboo weaving and herbal tea roasting. Because the community kept the river spotless and preserved lush bamboo groves, travelers now arrive steadily throughout the year. Last month, Linh, Khoa, Maya, and Ben interviewed cooperative leader Aunt Lan, who explained that rural areas thrive fastest when innovation respects local nature and close-knit traditions.",
+        "readingQuiz": [
+          {
+            "question": "Why did many young adults leave Willow Bend Village ten years ago?",
+            "options": [
+              "Because small-scale rice farming earned barely enough income",
+              "Because there were no rivers or hills in the region",
+              "Because the village banned all visitors and tourists"
+            ],
+            "answer": "Because small-scale rice farming earned barely enough income"
+          },
+          {
+            "question": "In the passage, the word 'thrive' is closest in meaning to ___.",
+            "options": [
+              "grow and succeed strongly",
+              "disappear during winter",
+              "move to crowded cities"
+            ],
+            "answer": "grow and succeed strongly"
+          },
+          {
+            "question": "According to Aunt Lan, what is the key to helping rural areas succeed?",
+            "options": [
+              "Combining innovation with respect for nature and local traditions",
+              "Cutting down bamboo groves to build concrete factories",
+              "Using heavy chemical fertilizers on every hill"
+            ],
+            "answer": "Combining innovation with respect for nature and local traditions"
+          }
+        ],
+        "speakingPrompt": "Discuss two advantages and one challenge of living in the countryside compared to a modern city."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Listen & Write! Listen to Ben's audio diary from Green Valley Village and write a 70–90 word paragraph comparing rural and urban life.",
+        "listeningScript": "Welcome to Youth Field Notes! Today, Ben records his impressions after spending three days on Khoa's family farm in Green Valley Village. Every morning at five-thirty, roosters crowed as golden mist drifted over the emerald paddy fields. Ben helped feed free-range ducks, pick ripe guavas, and pack crates onto a quiet electric farm cart. In the evenings, neighbors gathered under a giant banyan tree to share roasted sweet potatoes and folk flute melodies. Ben noticed that without constant traffic noise, everyone slept more soundly and talked much more warmly with one another!",
+        "listeningQuiz": [
+          {
+            "question": "What drifted over the emerald paddy fields every morning at 5:30 AM?",
+            "options": [
+              "Golden morning mist",
+              "Thick factory smoke",
+              "Heavy winter snow"
+            ],
+            "answer": "Golden morning mist"
+          },
+          {
+            "question": "What did neighbors do under the giant banyan tree in the evenings?",
+            "options": [
+              "Shared roasted sweet potatoes and folk flute melodies",
+              "Watched action movies on a giant TV screen",
+              "Repaired noisy diesel motorcycles"
+            ],
+            "answer": "Shared roasted sweet potatoes and folk flute melodies"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write 70-90 words comparing daily life in the countryside with life in a big city, using at least two comparative adverbs (such as 'more peacefully', 'faster', or 'better').",
+          "requiredKeywords": ["countryside", "than", "peacefully", "people"],
+          "minWords": 70
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Challenge & Project! Design your Eco-Village Tourism & Innovation Brochure and pass the Topic 2 Mini-Test.",
+        "projectTitle": "Smart Eco-Village Showcase Poster",
+        "projectTask": "Create an illustrated village guide highlighting two natural landscapes, one smart green farming method, and two cultural activities for weekend visitors.",
+        "finalQuiz": [
+          {
+            "question": "Modern solar irrigation waters hillside orchards ___ (quickly) than carrying buckets by hand.",
+            "options": ["more quickly", "quicklier", "most quickly"],
+            "answer": "more quickly"
+          },
+          {
+            "question": "Villagers in Green Valley are famous for their warm ___ toward visiting students.",
+            "options": ["hospitality", "irrigation", "pasture"],
+            "answer": "hospitality"
+          },
+          {
+            "question": "Ben drove the electric farm cart ___ (carefully) along the narrow river dike than on the main road.",
+            "options": ["more carefully", "carefuller", "careful"],
+            "answer": "more carefully"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Let's master all 15 Level 8 key words and word families from Topic 2! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "picturesque",
+            "type": "adj",
+            "phonetic": "/ˌpɪktʃəˈresk/",
+            "example": "Green Valley is a picturesque village surrounded by misty hills."
+          },
+          {
+            "word": "hospitality",
+            "type": "n",
+            "phonetic": "/ˌhɑːspɪˈtæləti/",
+            "example": "Local families welcomed Linh and Maya with sincere hospitality."
+          },
+          {
+            "word": "cultivate",
+            "type": "v",
+            "phonetic": "/ˈkʌltɪveɪt/",
+            "example": "Farmers cultivate organic tea and tropical fruit on the terraced slopes."
+          },
+          {
+            "word": "irrigation",
+            "type": "n",
+            "phonetic": "/ˌɪrɪˈɡeɪʃn/",
+            "example": "Solar-powered drip irrigation saves water during dry summer months."
+          },
+          {
+            "word": "tranquil",
+            "type": "adj",
+            "phonetic": "/ˈtræŋkwɪl/",
+            "example": "The tranquil river delta is ideal for morning kayaking and sketching."
+          },
+          {
+            "word": "terrace",
+            "type": "n",
+            "phonetic": "/ˈterəs/",
+            "example": "Golden rice terraces glow warmly under the late afternoon sun."
+          },
+          {
+            "word": "cooperative",
+            "type": "n",
+            "phonetic": "/koʊˈɑːpərətɪv/",
+            "example": "Young engineers joined the village cooperative to promote eco-farming."
+          },
+          {
+            "word": "harvest",
+            "type": "v",
+            "phonetic": "/ˈhɑːrvɪst/",
+            "example": "Khoa and Ben helped harvest sweet dragon fruit in the orchard."
+          },
+          {
+            "word": "orchard",
+            "type": "n",
+            "phonetic": "/ˈɔːrtʃərd/",
+            "example": "Blooming pomelo trees fill the family orchard with a sweet scent."
+          },
+          {
+            "word": "close-knit",
+            "type": "adj",
+            "phonetic": "/ˌkloʊs ˈnɪt/",
+            "example": "Neighbors in a close-knit community always support one another."
+          },
+          {
+            "word": "pasture",
+            "type": "n",
+            "phonetic": "/ˈpæstʃər/",
+            "example": "Water buffaloes graze calmly across the lush green pasture."
+          },
+          {
+            "word": "artisanal",
+            "type": "adj",
+            "phonetic": "/ɑːrˈtɪzənl/",
+            "example": "The Sunday folk market sells handmade artisanal bamboo crafts."
+          },
+          {
+            "word": "peacefully",
+            "type": "adv",
+            "phonetic": "/ˈpiːsfəli/",
+            "example": "People in the countryside live more peacefully than city commuters."
+          },
+          {
+            "word": "compost",
+            "type": "n",
+            "phonetic": "/ˈkɑːmpoʊst/",
+            "example": "Using natural compost keeps orchard soil rich without harsh chemicals."
+          },
+          {
+            "word": "thrive",
+            "type": "v",
+            "phonetic": "/θraɪv/",
+            "example": "Rural villages thrive when smart green technology protects nature."
+          }
+        ]
+      }
     }
   ]
 }
