@@ -773,8 +773,400 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Topic 3: Cities of the Future & Smart Urban Living",
+      "background": "bg_u3.png",
+      "partImages": {
+        "2": ["u3_smart_grid_icons.png", "u3_linking_sounds.png"],
+        "3": ["u3_stative_linking_verbs.png"],
+        "4": ["u3_urban_planning_debate.png"],
+        "5": ["u3_vertical_forest_city.png"],
+        "6": ["u3_smart_city_podcast.png"],
+        "7": ["u3_eco_district_model.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 3 of Level 11! Join Khoa, Linh, and Ben as they explore how AI-driven transit, vertical forests, and renewable microgrids are transforming tomorrow's cities into livable green hubs.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Look at this 3D urban model, Linh! Every skyscraper has rooftop solar panels and vertical gardens that look stunning against the skyline.",
+            "image": "u3_skyline_3d_model.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "I'm thinking about how clean the air feels when electric buses and autonomous shuttles replace noisy petrol traffic!",
+            "image": "u3_autonomous_shuttle.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Smart sensors also monitor water pipelines and street lighting automatically, so future megacities will become far more sustainable and resilient.",
+            "image": "u3_smart_sensor_street.png"
+          }
+        ],
+        "keyWords": ["skyline", "autonomous", "sensors", "sustainable", "resilient"],
+        "trueFalseQuestions": [
+          {
+            "question": "The 3D urban model features skyscrapers equipped with rooftop solar panels and vertical gardens.",
+            "answer": true
+          },
+          {
+            "question": "Linh believes replacing petrol traffic with electric shuttles will make urban air cleaner.",
+            "answer": true
+          },
+          {
+            "question": "According to Ben, smart sensors require constant manual operation to adjust street lighting.",
+            "answer": false
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 urban planning and smart infrastructure vocabulary, word families, and consonant-to-vowel linking in connected speech.",
+        "vocabGroups": [
+          "smart infrastructure: smart grid (lưới điện thông minh), autonomous vehicle (phương tiện tự hành), high-rise building (tòa nhà cao tầng), urban sprawl (sự đô thị hóa tràn lan)",
+          "green urbanism: vertical forest (rừng thẳng đứng), carbon footprint (dấu chân carbon), pedestrian zone (khu vực dành cho người đi bộ), livable (đáng sống)",
+          "word families: sustain (v) -> sustainable (adj) -> sustainability (n); live (v) -> livable (adj) -> livelihood (n); innovate (v) -> innovative (adj) -> innovation (n)",
+          "exam collocations & phrasal verbs: cope with overpopulation, cut carbon emissions, install smart sensors, transform into eco-districts"
+        ],
+        "pronunciationRule": "Quy tắc Nối âm Phụ âm với Nguyên âm (Consonant-to-Vowel Linking) chuẩn đề thi Ngữ âm THPT:\n- Khi một từ kết thúc bằng một PHỤ ÂM (trừ /h/, /w/, /j/) và từ liền sau bắt đầu bằng một NGUYÊN ÂM, người bản xứ nối phụ âm cuối sang đầu từ sau để câu nói trôi chảy:\n  + smart_infrastructure -> /smɑːt‿ˈɪnfrəstrʌktʃər/\n  + clean_energy -> /kliːn‿ˈenədʒi/\n  + live_in_a_green_area -> /lɪv‿ɪn‿ə ɡriːn‿ˈeəriə/\n  + look_at_this_urban_plan -> /lʊk‿ət ðɪs‿ˈɜːbən plæn/\n- Mẹo làm bài thi THPT: Dựa vào phiên âm cuối của từ trước (âm thanh chứ không phải mặt chữ cái—ví dụ 'hope' kết thúc bằng âm /p/ nên nối sang 'it' thành /həʊp‿ɪt/).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right B1+ noun phrase: 'Expanding ___ encourages residents to walk or cycle safely without worrying about heavy motor traffic.'",
+            "options": ["pedestrian zones", "urban sprawls", "traffic congestions"],
+            "answer": "pedestrian zones"
+          },
+          {
+            "question": "Choose the right word form: 'Architectural ___ such as rainwater-harvesting roofs helps modern cities adapt to climate shifts.'",
+            "options": ["innovation", "innovate", "innovatively"],
+            "answer": "innovation"
+          },
+          {
+            "question": "In which phrase does consonant-to-vowel linking naturally occur?",
+            "options": [
+              "build_eco-friendly_homes (/bɪld‿ˈiːkəʊ.../)",
+              "green_park (/ɡriːn pɑːk/)",
+              "smart_city (/smɑːt ˈsɪti/)"
+            ],
+            "answer": "build_eco-friendly_homes (/bɪld‿ˈiːkəʊ.../)"
+          }
+        ],
+        "pronunciationWords": ["sustainable", "infrastructure", "autonomous", "pedestrian"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Stative Verbs in Continuous Forms and Linking Verbs (+ Adjective) — two major THPT exam grammar traps.",
+        "grammarCards": [
+          "1. Động từ chỉ trạng thái (Stative Verbs) & Bẫy chia thì Tiếp diễn trong đề thi THPT:\n- Các động từ chỉ tri giác, suy nghĩ, sở hữu (know, believe, understand, belong, seem, consist) KHÔNG chia ở thì tiếp diễn.\n- Tuy nhiên, một số động từ mang HAI NGHĨA (trạng thái vs. hành động) có thể chia tiếp diễn khi diễn tả hành động đang diễn ra:\n  + THINK: I think smart cities are exciting (quan điểm -> chia đơn) vs. Linh is thinking about designing a rooftop garden (đang cân nhắc -> chia tiếp diễn).\n  + HAVE: The city has clean parks (sở hữu -> chia đơn) vs. We are having a seminar on green transit right now (đang tổ chức -> chia tiếp diễn).\n  + LOOK / TASTE / SMELL / FEEL: The skyline looks breathtaking (trông có vẻ -> linking verb) vs. Khoa is looking closely at the solar blueprint (đang nhìn -> hành động).",
+          "2. Động từ nối (Linking Verbs) + Tính từ (Adjective) — KHÔNG dùng Trạng từ:\n- Sau các động từ nối (be, become, seem, appear, look, sound, feel, taste, smell, remain, stay), ta dùng TÍNH TỪ để miêu tả chủ ngữ.\n  + Đúng: With electric buses, city streets remain remarkably QUIET and CLEAN.\n  + Sai: City streets remain quietly and cleanly."
+        ],
+        "verbQuiz": [
+          {
+            "question": "With zero-emission electric shuttles and expanded parks, future neighborhoods will remain remarkably ___ and ___.",
+            "options": [
+              "quiet / livable",
+              "quietly / livably",
+              "quietness / livability"
+            ],
+            "answer": "quiet / livable",
+            "hint": "Sau động từ nối 'remain' (vẫn giữ trạng thái) cần dùng TÍNH TỪ ('quiet', 'livable') để bổ nghĩa cho chủ ngữ 'neighborhoods'."
+          },
+          {
+            "question": "Maya ___ that vertical forests are one of the smartest ways to reduce urban heat islands.",
+            "options": ["believes", "is believing", "was believing"],
+            "answer": "believes",
+            "hint": "'Believe' (tin rằng/cho rằng) là động từ chỉ trạng thái nhận thức thuần túy -> luôn chia thì đơn ('believes'), không chia tiếp diễn."
+          },
+          {
+            "question": "Right now, our urban design team ___ about integrating solar-powered benches into the school courtyard.",
+            "options": ["is thinking", "thinks", "thought"],
+            "answer": "is thinking",
+            "hint": "'Think about' ở đây mang nghĩa hành động 'đang cân nhắc/suy tính' đi với dấu hiệu 'Right now' -> chia hiện tại tiếp diễn ('is thinking')."
+          },
+          {
+            "question": "Your proposal for an AI-controlled waste sorting system ___ highly practical for densely populated districts.",
+            "options": ["sounds", "soundly", "is sounding"],
+            "answer": "sounds",
+            "hint": "'Sound' (nghe có vẻ) là linking verb đi với tính từ 'practical' -> chia thì hiện tại đơn ('sounds')."
+          },
+          {
+            "question": "Which sentence is grammatically CORRECT according to THPT exam rules?",
+            "options": [
+              "The newly opened botanical skybridge looks stunning, and visitors feel relaxed walking across it.",
+              "The newly opened botanical skybridge looks stunningly, and visitors feel relaxedly walking across it.",
+              "The newly opened botanical skybridge is looking stunning, and visitors are feeling relaxedly."
+            ],
+            "answer": "The newly opened botanical skybridge looks stunning, and visitors feel relaxed walking across it.",
+            "hint": "Cả 'looks' (trông có vẻ) và 'feel' (cảm thấy) đều là động từ nối nên theo sau bắt buộc là tính từ ('stunning', 'relaxed')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Rooftop", "gardens", "and", "electric", "buses", "make", "modern", "cities", "more", "sustainable", "and", "livable"],
+            "correct": "Rooftop gardens and electric buses make modern cities more sustainable and livable"
+          },
+          {
+            "words": ["Smart", "sensors", "monitor", "energy", "consumption", "to", "reduce", "urban", "carbon", "emissions"],
+            "correct": "Smart sensors monitor energy consumption to reduce urban carbon emissions"
+          }
+        ]
+      },
+
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice expressing certainty and uncertainty about future smart city technologies and proposing eco-friendly urban solutions with Mr. Alex.",
+        "usefulExpressions": [
+          "There is little doubt that renewable microgrids will become standard in future eco-districts.",
+          "While autonomous shuttles sound promising, I'm not entirely sure how quickly older cities can upgrade narrow roads.",
+          "Expanding shaded pedestrian walkways seems far more practical than building wider highways in crowded city centers."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Future Cities Lab! Describe one smart or eco-friendly feature you think your hometown will have in 2040—try using a linking verb like 'look', 'become', or 'feel'!",
+            "expectedKeywords": ["become", "look", "feel", "clean", "green", "smart", "electric", "solar", "bus", "parks"]
+          },
+          {
+            "teacherPrompt": "Many megacities struggle with traffic congestion and air pollution. Propose two sustainable urban solutions and explain why they sound effective!",
+            "expectedKeywords": ["public", "transport", "electric", "bicycle", "pedestrian", "trees", "solar", "sustainable", "reduce", "emissions"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 urban sustainability passage on '15-Minute Cities & Biophilic Design' and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "As global urban populations continue to expand rapidly, city planners are rethinking traditional car-centric layouts in favor of two complementary concepts: the '15-minute city' and biophilic architecture. In a 15-minute city, neighborhoods are organized so that residents can reach workplaces, schools, clinics, grocery stores, and parks within a fifteen-minute walk or bicycle ride from their doorstep. By decentralizing essential services, municipalities dramatically curtail daily commuting times, traffic bottlenecks, and carbon emissions while revitalizing local community interaction. Simultaneously, biophilic design integrates living ecosystems directly into high-density buildings. Architects incorporate tree-covered balconies, living green walls, and permeable pavements that absorb rainwater, filter airborne pollutants, and cool down overheated concrete streets during summer months. Critics occasionally point out that retrofitting older districts requires substantial upfront investment and careful zoning reforms. Nevertheless, pilot projects across Europe and Asia demonstrate that green, walkable neighborhoods yield measurable economic returns through lower healthcare costs, reduced flood damage, and higher resident satisfaction. Ultimately, the smartest cities of tomorrow will not merely rely on high-speed algorithms; they will harmonize digital efficiency with human-scale comfort and ecological balance.",
+        "readingQuiz": [
+          {
+            "question": "In the third sentence ('...municipalities dramatically curtail daily commuting times, traffic bottlenecks, and carbon emissions...'), the word 'curtail' is closest in meaning to ___.",
+            "options": [
+              "reduce",
+              "prolong",
+              "ignore"
+            ],
+            "answer": "reduce"
+          },
+          {
+            "question": "In the final sentence ('...they will harmonize digital efficiency with human-scale comfort...'), what does the pronoun 'they' refer to?",
+            "options": [
+              "The smartest cities of tomorrow",
+              "High-speed algorithms",
+              "Critics of urban retrofitting"
+            ],
+            "answer": "The smartest cities of tomorrow"
+          },
+          {
+            "question": "What can be INFERRED from the passage about upgrading older urban districts with green infrastructure?",
+            "options": [
+              "Although initial costs are high, the long-term environmental and economic benefits outweigh them",
+              "Older neighborhoods cannot legally adopt pedestrian walkways or living green walls",
+              "High-speed computer algorithms alone can cool down concrete streets without trees"
+            ],
+            "answer": "Although initial costs are high, the long-term environmental and economic benefits outweigh them"
+          },
+          {
+            "question": "What is the core principle of a '15-minute city' described in the passage?",
+            "options": [
+              "Residents can access daily necessities within a 15-minute walk or bike ride from home",
+              "Every skyscraper must be constructed within fifteen minutes using prefabricated parts",
+              "High-speed trains connect distant suburbs to a single central business district in 15 minutes"
+            ],
+            "answer": "Residents can access daily necessities within a 15-minute walk or bike ride from home"
+          }
+        ],
+        "speakingPrompt": "Evaluate whether your current neighborhood resembles a '15-minute city'. Which daily facilities are already within walking distance, and what green upgrades would make your area more livable?"
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's interview with a smart-grid engineer, then write a 140–160 word essay on advantages and challenges of smart cities.",
+        "listeningScript": "Welcome back to Future Urban Horizons! Today, Mr. Alex interviews smart-grid engineer Marcus Le about how data-driven infrastructure transforms daily life in modern cities. According to Marcus, intelligent traffic signals and renewable microgrids already cut peak electricity waste by nearly twenty-five percent in pilot districts. When rooftop solar panels generate surplus power at noon, automated batteries store that clean energy for evening street lighting and electric bus charging stations. However, Marcus cautions that smart cities must also address two critical challenges: protecting citizens' digital privacy from cyber threats and ensuring affordable housing so low-income families are not pushed out of upgraded green neighborhoods.",
+        "listeningQuiz": [
+          {
+            "question": "According to engineer Marcus Le, by roughly how much do intelligent signals and microgrids cut peak electricity waste in pilot districts?",
+            "options": [
+              "Nearly twenty-five percent",
+              "Exactly fifty percent",
+              "Less than five percent"
+            ],
+            "answer": "Nearly twenty-five percent"
+          },
+          {
+            "question": "Which two challenges of smart cities does Marcus Le highlight in the interview?",
+            "options": [
+              "Protecting citizens' digital privacy and maintaining affordable housing for low-income families",
+              "Generating enough wind power at midnight and banning all private bicycles",
+              "Building taller highways and replacing solar panels with coal stations"
+            ],
+            "answer": "Protecting citizens' digital privacy and maintaining affordable housing for low-income families"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a balanced essay (140-160 words) discussing two major benefits of smart eco-cities alongside one challenge that urban planners must solve. Include a clear introduction, two body paragraphs, and a conclusion.",
+          "requiredKeywords": ["smart", "sustainable", "transport", "privacy"],
+          "minWords": 140
+        }
+      },
+
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your '2040 Smart 15-Minute Eco-District Masterplan' and complete the Topic 3 Exam Mastery Quiz.",
+        "projectTitle": "2040 Smart 15-Minute Eco-District Masterplan",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to design a sustainable neighborhood map featuring four pillars: zero-emission electric shuttles, solar microgrids, vertical forest apartments, and a 15-minute pedestrian service hub.",
+        "finalQuiz": [
+          {
+            "question": "With vertical gardens and electric shuttles, tomorrow's residential districts will feel remarkably ___ and ___.",
+            "options": [
+              "peaceful / eco-friendly",
+              "peacefully / eco-friendly",
+              "peacefulness / ecology"
+            ],
+            "answer": "peaceful / eco-friendly"
+          },
+          {
+            "question": "Right now, our engineering club ___ about entering a solar-powered smart streetlamp prototype into the national contest.",
+            "options": ["is thinking", "thinks", "thought"],
+            "answer": "is thinking"
+          },
+          {
+            "question": "Which phrase refers to the total amount of greenhouse gases generated by human activities or urban transport?",
+            "options": [
+              "carbon footprint",
+              "urban sprawl",
+              "pedestrian zone"
+            ],
+            "answer": "carbon footprint"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1+/B2 smart cities, green architecture, and exam collocation terms from Topic 3! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "infrastructure",
+            "type": "n",
+            "phonetic": "/ˈɪnfrəstrʌktʃər/",
+            "example": "Modernizing public transport infrastructure reduces both traffic congestion and air pollution."
+          },
+          {
+            "word": "sustainable",
+            "type": "adj",
+            "phonetic": "/səˈsteɪnəbl/",
+            "example": "Solar microgrids and rainwater recycling make future neighborhoods environmentally sustainable."
+          },
+          {
+            "word": "livable",
+            "type": "adj",
+            "phonetic": "/ˈlɪvəbl/",
+            "example": "Abundant green parks and safe cycle lanes make a city far more livable."
+          },
+          {
+            "word": "autonomous",
+            "type": "adj",
+            "phonetic": "/ɔːˈtɒnəməs/",
+            "example": "Autonomous electric shuttles can optimize routes using real-time traffic sensors."
+          },
+          {
+            "word": "skyline",
+            "type": "n",
+            "phonetic": "/ˈskaɪlaɪn/",
+            "example": "Tree-covered high-rises are reshaping the urban skyline across progressive Asian cities."
+          },
+          {
+            "word": "vertical forest",
+            "type": "n",
+            "phonetic": "/ˈvɜːtɪkl ˈfɒrɪst/",
+            "example": "A vertical forest absorbs carbon dioxide and cools down apartments naturally."
+          },
+          {
+            "word": "smart grid",
+            "type": "n",
+            "phonetic": "/smɑːt ɡrɪd/",
+            "example": "A smart grid balances renewable electricity supply and household demand automatically."
+          },
+          {
+            "word": "carbon footprint",
+            "type": "n",
+            "phonetic": "/ˌkɑːbən ˈfʊtprɪnt/",
+            "example": "Walking or cycling to school significantly lowers a student's carbon footprint."
+          },
+          {
+            "word": "pedestrian zone",
+            "type": "n",
+            "phonetic": "/pəˈdestriən zəʊn/",
+            "example": "Weekend pedestrian zones encourage outdoor socializing and support local shops."
+          },
+          {
+            "word": "urban sprawl",
+            "type": "n",
+            "phonetic": "/ˌɜːbən ˈsprɔːl/",
+            "example": "Compact 15-minute neighborhoods help prevent uncontrolled urban sprawl into farmland."
+          },
+          {
+            "word": "resilient",
+            "type": "adj",
+            "phonetic": "/rɪˈzɪliənt/",
+            "example": "Permeable pavements and flood barriers make coastal cities more resilient to storms."
+          },
+          {
+            "word": "sensor",
+            "type": "n",
+            "phonetic": "/ˈsensər/",
+            "example": "Underground water sensors detect pipeline leaks before major wastage occurs."
+          },
+          {
+            "word": "innovation",
+            "type": "n",
+            "phonetic": "/ˌɪnəˈveɪʃn/",
+            "example": "Technological innovation must go hand in hand with human-centered urban planning."
+          },
+          {
+            "word": "congestion",
+            "type": "n",
+            "phonetic": "/kənˈdʒestʃən/",
+            "example": "Frequent metro services ease rush-hour traffic congestion in metropolitan areas."
+          },
+          {
+            "word": "emission",
+            "type": "n",
+            "phonetic": "/ɪˈmɪʃn/",
+            "example": "Transitioning to zero-emission buses dramatically improves downtown air quality."
+          },
+          {
+            "word": "curtail",
+            "type": "v",
+            "phonetic": "/kɜːˈteɪl/",
+            "example": "Local clinics and schools within walking distance curtail daily commuting stress."
+          },
+          {
+            "word": "cope with",
+            "type": "phr v",
+            "phonetic": "/kəʊp wɪð/",
+            "example": "Smart waste management systems help growing cities cope with rising populations."
+          },
+          {
+            "word": "transform into",
+            "type": "phr v",
+            "phonetic": "/trænsˈfɔːm ˈɪntuː/",
+            "example": "Architects transformed an abandoned railway into an elevated botanical walkway."
+          },
+          {
+            "word": "hand in hand",
+            "type": "idiom",
+            "phonetic": "/hænd ɪn hænd/",
+            "example": "Digital efficiency and environmental protection should progress hand in hand."
+          },
+          {
+            "word": "dweller",
+            "type": "n",
+            "phonetic": "/ˈdwelər/",
+            "example": "Urban dwellers benefit physically and mentally from accessible neighborhood parks."
+          }
+        ]
+      }
     }
   ]
 }
+
 
 
