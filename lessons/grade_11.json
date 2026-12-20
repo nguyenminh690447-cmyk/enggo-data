@@ -4345,9 +4345,412 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 12,
+      "title": "Topic 12: Final Semester Mock Test & Level 11 Finale",
+      "background": "bg_u12.png",
+      "partImages": {
+        "2": ["u12_grand_phonetics.png", "u12_collocation_mastery.png"],
+        "3": ["u12_thpt_grammar_matrix.png"],
+        "4": ["u12_exam_arrangement.png"],
+        "5": ["u12_interdisciplinary_reading.png"],
+        "6": ["u12_finale_podcast.png"],
+        "7": ["u12_level11_graduation.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Congratulations on reaching the Level 11 Grand Finale! Join Mr. Alex, Linh, Khoa, Maya, and Ben for your Final Semester THPT Mock Exam covering all 11 units—from Healthy Longevity and Smart Cities to Cultural Heritage, Cleft Sentences, and Biodiversity Conservation.",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Welcome to the Level 11 Final Mock Exam! Having mastered eleven demanding units this year, you are ready to tackle a full-spectrum THPT National Exam simulation.",
+            "image": "u12_finale_opening.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "It is consistent practice with participle clauses, cleft sentences, and academic collocations that gives us real confidence walking into final exams!",
+            "image": "u12_confident_students.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Let's read every prompt carefully, check grammar and intonation clues systematically, and finish Grade 11 on a high note!",
+            "image": "u12_team_celebration.png"
+          }
+        ],
+        "keyWords": ["simulation", "full-spectrum", "collocations", "systematically", "milestone"],
+        "trueFalseQuestions": [
+          {
+            "question": "Topic 12 provides a comprehensive Final Semester Mock Exam reviewing grammar, phonetics, reading, and writing across Topics 1 to 11.",
+            "answer": true
+          },
+          {
+            "question": "Maya states that memorizing random words without practicing grammar structures is enough for THPT exams.",
+            "answer": false
+          },
+          {
+            "question": "Ben encourages classmates to read prompts carefully and apply systematic test-taking strategies.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Final Mock Section A — Comprehensive THPT Phonetics, Intonation & Academic Collocations! Test your mastery of word stress, compound nouns, connected speech, and B1+/B2 vocabulary across Units 1–11.",
+        "vocabGroups": [
+          "Units 1–3 High-Yield Collocations: lay the groundwork for longevity, cut down on refined sugar, bridge the generation gap, see eye to eye, shrink carbon footprints",
+          "Units 4–6 High-Yield Collocations: foster regional solidarity, be committed to promoting peace, sequester carbon dioxide, safeguard intangible heritage",
+          "Units 7–9 High-Yield Collocations: embark on a vocational apprenticeship, boost graduate employability, achieve financial literacy, stand on one's own feet",
+          "Units 10–11 High-Yield Collocations: practice bystander intervention, fall victim to misinformation, protect keystone species, restore wildlife corridors"
+        ],
+        "pronunciationRule": "Tổng duyệt 5 Quy tắc Ngữ âm & Ngữ điệu chuẩn đề thi THPT Quốc gia (Level 11):\n1) Trọng âm Danh từ ghép: Rơi vào âm tiết ĐẦU TIÊN (RAINforest, WILDlife, GREENhouse = nhà kính).\n2) Trọng âm hậu tố học thuật: Đuôi '-tion', '-sion', '-ic', '-ity' kéo trọng âm vào âm tiết NGAY TRƯỚC NÓ (so-li-DA-ri-ty, bio-di-VER-si-ty, res-to-RA-tion).\n3) Nuốt âm & Dạng rút gọn: 'mustn't' câm /t/ giữa (/ˈmʌsnt/); /t, d/ kẹp giữa hai phụ âm được nuốt nhẹ ('best_friends' -> /bes frendz/).\n4) Ngữ điệu Câu hỏi lựa chọn (Choice Questions with 'or'): Lên giọng ↗ ở lựa chọn đầu, Xuống giọng ↘ ở lựa chọn cuối.\n5) Ngữ điệu Câu hỏi đuôi (Question Tags): Xuống giọng ↘ khi chắc chắn mong đồng tình; Lên giọng ↗ khi thực sự hỏi xác minh.",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics & Stress] Choose the option in which the primary word stress falls on the FIRST syllable.",
+            "options": [
+              "RAINforest (compound noun)",
+              "solidarity (stress 3)",
+              "authenticity (stress 3)"
+            ],
+            "answer": "RAINforest (compound noun)"
+          },
+          {
+            "question": "[THPT Academic Collocation] Choose the best option: 'Because sea otters control sea urchin populations and allow underwater kelp beds to thrive, ecologists classify them as a ___.'",
+            "options": [
+              "keystone species",
+              "impulse purchase",
+              "bystander effect"
+            ],
+            "answer": "keystone species"
+          },
+          {
+            "question": "[THPT Intonation] Which intonation contour is used in a polite invitation or suggestion ('Would you like to join our heritage preservation club this weekend?')?",
+            "options": [
+              "Fall-rise intonation at the end of the utterance",
+              "Sharp downward drop like an urgent command",
+              "Completely flat pitch with no stress variation"
+            ],
+            "answer": "Fall-rise intonation at the end of the utterance"
+          }
+        ],
+        "pronunciationWords": ["biodiversity", "authenticity", "employability", "accountability"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Final Mock Section B — THPT National Exam Grammar Matrix! Solve 5 high-discrimination exam questions testing Participle Clauses, Perfect Participles, To-infinitives, Cleft Sentences, and Linking Words.",
+        "grammarCards": [
+          "Ma trận 5 chuyên đề Ngữ pháp 'sống còn' của Lớp 11 trong Đề thi THPT:\n1. Participle Clauses (Rút gọn cùng chủ ngữ): Chủ động -> V-ing (hiện tại/đồng thời) hoặc Having + V3/ed (xảy ra xong trước); Bị động -> V3/ed hoặc Having been + V3/ed.\n2. To-infinitive Clauses: Chỉ mục đích ('in order not to + V' / 'so as not to + V') và Rút gọn MĐQH sau 'the first / the last / the only / so sánh nhất' ('to + V' chủ động vs. 'to be + V3/ed' bị động).\n3. Cleft Sentences: 'It is / It was + [Thành phần nhấn mạnh] + THAT / WHO + ...' (Nhấn mạnh trạng ngữ thời gian/nơi chốn/cách thức luôn dùng 'that', KHÔNG dùng 'when/where').\n4. Gerunds sau giới từ 'to': 'look forward to + V-ing', 'be committed to + V-ing', 'contribute to + V-ing'.\n5. Linking Words: 'Because / Although + S + V' khác 'Because of / Despite / In spite of + Noun / V-ing'.",
+          "Mẹo rà soát lỗi sai trong 10 giây:\n- Kiểm tra hòa hợp Chủ ngữ – Động từ sau danh động từ đầu câu (V-ing đầu câu -> động từ chia số ít) và sau 'that/who' trong câu chẻ."
+        ],
+        "verbQuiz": [
+          {
+            "question": "[Exam Q1 - Perfect Participle] ___ hands-on experience through a six-month renewable energy apprenticeship, Khoa received two job offers before graduation.",
+            "options": [
+              "Having gained",
+              "Having been gained",
+              "Gain"
+            ],
+            "answer": "Having gained",
+            "hint": "Chủ ngữ 'Khoa' chủ động tích lũy kinh nghiệm xong trước khi nhận thư mời làm việc -> dùng Perfect Participle chủ động 'Having gained'."
+          },
+          {
+            "question": "[Exam Q2 - To-infinitive Reduction] Hoi An Ancient Town was among the earliest Vietnamese heritage sites ___ on the UNESCO World Heritage List.",
+            "options": [
+              "to be inscribed",
+              "inscribing",
+              "to inscribe"
+            ],
+            "answer": "to be inscribed",
+            "hint": "Sau cụm so sánh nhất 'the earliest...' với nghĩa BỊ ĐỘNG ('được ghi danh') -> dùng 'to be + V3/ed' ('to be inscribed')."
+          },
+          {
+            "question": "[Exam Q3 - Cleft Sentence] It was through practicing weekly time-blocking and 50-30-20 budgeting ___ Linh became genuinely self-reliant at university.",
+            "options": [
+              "that",
+              "where",
+              "which"
+            ],
+            "answer": "that",
+            "hint": "Trong câu chẻ nhấn mạnh trạng ngữ chỉ phương tiện/cách thức ('through practicing...'), bắt buộc dùng 'that'."
+          },
+          {
+            "question": "[Exam Q4 - Linking Words] ___ facing intense peer pressure to repost unverified rumors, Ben paused to fact-check the source and prevented online harm.",
+            "options": [
+              "Despite",
+              "Although",
+              "Because"
+            ],
+            "answer": "Despite",
+            "hint": "Theo sau chỗ trống là cụm V-ing 'facing intense peer pressure...' (không có S + V) -> chọn giới từ chỉ sự nhượng bộ 'Despite'."
+          },
+          {
+            "question": "[Exam Q5 - Tense & Gerund Synthesis] Ever since our school ___ rooftop solar panels last year, students have looked forward to ___ clean-energy physics lessons outdoors.",
+            "options": [
+              "installed / attending",
+              "has installed / attend",
+              "installed / attend"
+            ],
+            "answer": "installed / attending",
+            "hint": "Sau 'since' có mốc 'last year' chia Quá khứ đơn ('installed'); cụm 'look forward to' đi kèm Danh động từ ('attending')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["It", "is", "consistent", "discipline", "and", "lifelong", "curiosity", "that", "empower", "students", "to", "succeed"],
+            "correct": "It is consistent discipline and lifelong curiosity that empower students to succeed"
+          },
+          {
+            "words": ["Having", "completed", "Level", "11", "students", "are", "well", "prepared", "for", "national", "university", "exams"],
+            "correct": "Having completed Level 11 students are well prepared for national university exams"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Final Mock Section C — Logical Paragraph & Dialogue Arrangement (New THPT Format) + Oral Defense! Practice ordering coherent English texts and articulating complex opinions with Mr. Alex.",
+        "usefulExpressions": [
+          "[THPT Paragraph Arrangement Sample] Topic Sentence (b: Volunteering in local heritage and environmental projects offers teenagers transformative life skills.) -> Supporting Point 1 (a: First, collaborating with diverse teams builds accountability and cross-cultural empathy.) -> Supporting Point 2 (d: Furthermore, managing real community budgets strengthens financial literacy.) -> Conclusion (c: Consequently, young volunteers enter adulthood far more self-reliant.) -> Order: b - a - d - c.",
+          "From my perspective, combining digital innovation with respect for cultural traditions is the hallmark of a resilient modern society.",
+          "Having reviewed all eleven units, I feel confident applying academic vocabulary and varied sentence structures in both speaking and writing."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "[THPT Arrangement Challenge] Put these 4 sentences into a logical paragraph order (type the 4 letters, e.g., B - A - D - C): (A) First, replacing sugary sodas with water and sleeping eight hours sharpens daily concentration. (B) Adopting sustainable habits in adolescence lays the groundwork for lifelong vitality. (C) Ultimately, these small routines protect both physical stamina and academic performance. (D) In addition, cycling to school shrinks one's personal carbon footprint.",
+            "expectedKeywords": ["B", "A", "D", "C", "topic", "first", "in addition", "ultimately", "order"]
+          },
+          {
+            "teacherPrompt": "[Level 11 Finale Oral Reflection] Congratulations on reaching the end of Level 11! Which topic from Units 1 to 11 inspired you most, and what is one concrete goal you will carry into Grade 12? Try using a Cleft Sentence or Participle Clause!",
+            "expectedKeywords": ["having", "it is", "that", "learned", "topic", "heritage", "climate", "independent", "future", "university"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Final Mock Section D — Comprehensive THPT Reading Passage! Read a 235-word interdisciplinary synthesis passage linking Sustainable Cities, Cultural Heritage, Youth Independence, and Biodiversity, then solve 4 exam-grade questions.",
+        "readingPassage": "As twenty-first-century societies confront interconnected ecological, technological, and demographic shifts, preparing young people for adulthood requires far more than textbook memorization. Across forward-looking communities in Southeast Asia, educators and urban planners are increasingly recognizing that sustainable cities, cultural heritage conservation, and biodiversity protection are mutually reinforcing pillars of human well-being. When municipalities restore urban wetlands and plant native pollinator corridors alongside historic monuments, they simultaneously cool overheated neighborhoods, safeguard local flora and fauna, and preserve living cultural landmarks for future generations. Equally crucial is empowering adolescents to take active ownership of these transformations. Having acquired digital literacy, financial accountability, and cross-cultural empathy through hands-on school projects, today's teenagers are proving to be capable 'upstanders' both online and in their local districts. Whether designing 3D archival scans of ancient temples, advocating zero-plastic campuses, or mentoring younger peers against cyberbullying, young citizens bridge the gap between traditional wisdom and modern innovation. Critics occasionally contend that youth-led initiatives lack the scale of government policies; nevertheless, sociologists emphasize that grassroots habits cultivated during high school shape lifelong civic engagement. Ultimately, it is this synthesis of personal self-reliance, ecological stewardship, and regional solidarity that equips the next generation to build resilient, humane, and prosperous communities.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Best Title] Which title best captures the central message of the passage?",
+            "options": [
+              "Empowering Self-Reliant Youth to Bridge Heritage, Sustainability, and Civic Action",
+              "Why Traditional Textbook Memorization Outperforms Community Projects",
+              "The Decline of Urban Wetlands and Historic Monuments in Southeast Asia"
+            ],
+            "answer": "Empowering Self-Reliant Youth to Bridge Heritage, Sustainability, and Civic Action"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the seventh sentence ('Critics occasionally contend that youth-led initiatives lack the scale...'), the word 'contend' is closest in meaning to ___.",
+            "options": [
+              "argue",
+              "forget",
+              "celebrate"
+            ],
+            "answer": "argue"
+          },
+          {
+            "question": "[THPT Reference] In the third sentence ('...they simultaneously cool overheated neighborhoods...'), what does the pronoun 'they' refer to?",
+            "options": [
+              "Municipalities (through restoring urban wetlands and planting pollinator corridors)",
+              "Overheated neighborhoods",
+              "Historic monuments"
+            ],
+            "answer": "Municipalities (through restoring urban wetlands and planting pollinator corridors)"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED from the passage about high school projects involving heritage, ecology, or anti-bullying?",
+            "options": [
+              "They foster long-term civic habits and practical self-reliance that endure into adulthood",
+              "They are ineffective unless managed exclusively by international government agencies",
+              "They discourage teenagers from using digital tools such as 3D scanning"
+            ],
+            "answer": "They foster long-term civic habits and practical self-reliance that endure into adulthood"
+          }
+        ],
+        "speakingPrompt": "Summarize the three core qualities mentioned in the final sentence ('personal self-reliance, ecological stewardship, and regional solidarity') and explain how Grade 11 English has helped you discuss them."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Final Mock Section E — Capstone Listening & THPT Essay Writing! Listen to Mr. Alex's Level 11 Graduation Address, then write a 150-word capstone essay preparing for Grade 12 and adulthood.",
+        "listeningScript": "Welcome to your Level 11 Finale Listening Assessment! Today, Mr. Alex delivers a closing reflection on your remarkable growth across Grade 11. Over the past eleven units, you have explored how daily wellness sustains longevity, how empathetic listening bridges generational divides, and how smart cities and mangrove ecosystems protect our shared climate. You have also examined Vietnam's proactive leadership in ASEAN, digital citizenship against cyberbullying, and practical life skills such as budgeting and time-blocking. Remember that mastering English is never merely about memorizing isolated grammar rules; rather, it is a global key that empowers you to access knowledge, collaborate across cultures, and advocate for positive change in your community.",
+        "listeningQuiz": [
+          {
+            "question": "According to Mr. Alex's closing address, what is the true value of mastering English beyond memorizing grammar rules?",
+            "options": [
+              "It serves as a global key to access knowledge, collaborate across cultures, and advocate for positive change",
+              "It replaces the need to learn financial literacy or environmental science",
+              "It guarantees admission to university without practicing reading or writing"
+            ],
+            "answer": "It serves as a global key to access knowledge, collaborate across cultures, and advocate for positive change"
+          },
+          {
+            "question": "Which theme was explicitly reviewed by Mr. Alex as part of the Level 11 journey?",
+            "options": [
+              "Vietnam's proactive leadership in ASEAN, digital citizenship, and practical life skills",
+              "Ancient European space exploration and deep-sea mining",
+              "Professional culinary competitions in South America"
+            ],
+            "answer": "Vietnam's proactive leadership in ASEAN, digital citizenship, and practical life skills"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[Level 11 Final Exam Essay] Write a well-organized essay (150-170 words) discussing how developing self-reliance, digital responsibility, and environmental awareness during high school prepares teenagers to become active global citizens. Include at least one Cleft Sentence ('It is ... that ...') and one linking word ('Moreover', 'Therefore', or 'However').",
+          "requiredKeywords": ["independent", "sustainable", "digital", "therefore"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Level 11 Grand Finale & Certification! Present your 'Grade 11 Mastery Portfolio & Grade 12 Readiness Roadmap' and pass the Final Certification Quiz to complete Level 11!",
+        "projectTitle": "Level 11 Graduation Portfolio & Grade 12 Exam Readiness Roadmap",
+        "projectTask": "Celebrate completing Level 11 by compiling your personal 'THPT English Mastery Portfolio' featuring: (1) a 10-rule grammar quick-reference card covering Units 1–11, (2) your top 30 B1+/B2 collocations, and (3) a 3-month Grade 12 study schedule.",
+        "finalQuiz": [
+          {
+            "question": "[Finale Q1] ___ by rising temperatures and habitat fragmentation, many rare forest species depend on protected wildlife corridors for survival.",
+            "options": ["Threatened", "Threatening", "Threaten"],
+            "answer": "Threatened"
+          },
+          {
+            "question": "[Finale Q2] It was Vietnam ___ became one of the earliest Southeast Asian nations to ratify the UNESCO World Heritage Convention.",
+            "options": ["that", "where", "whom"],
+            "answer": "that"
+          },
+          {
+            "question": "[Finale Q3] Having ___ all twelve units of Level 11 with dedication, students are fully equipped for Grade 12 national exam preparation.",
+            "options": ["completed", "completing", "complete"],
+            "answer": "completed"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master the 20 ultimate High School B1+/B2 capstone vocabulary, academic verbs, and exam collocations summarizing all of Level 11! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "longevity",
+            "type": "n",
+            "phonetic": "/lɒnˈdʒevəti/",
+            "example": "Balanced nutrition, regular exercise, and low stress promote healthy longevity."
+          },
+          {
+            "word": "mutual respect",
+            "type": "n",
+            "phonetic": "/ˌmjuːtʃuəl rɪˈspekt/",
+            "example": "Open dialogue and mutual respect bridge the generation gap in families."
+          },
+          {
+            "word": "sustainable",
+            "type": "adj",
+            "phonetic": "/səˈsteɪnəbl/",
+            "example": "Smart grids and vertical forests make future cities more sustainable."
+          },
+          {
+            "word": "solidarity",
+            "type": "n",
+            "phonetic": "/ˌsɒlɪˈdærəti/",
+            "example": "Regional solidarity strengthens ASEAN cooperation on climate and education."
+          },
+          {
+            "word": "sequester",
+            "type": "v",
+            "phonetic": "/sɪˈkwestər/",
+            "example": "Coastal mangrove forests sequester vast amounts of atmospheric carbon dioxide."
+          },
+          {
+            "word": "authenticity",
+            "type": "n",
+            "phonetic": "/ˌɔːθenˈtɪsəti/",
+            "example": "Digital 3D archives help experts preserve the historical authenticity of monuments."
+          },
+          {
+            "word": "intangible",
+            "type": "adj",
+            "phonetic": "/ɪnˈtændʒəbl/",
+            "example": "Folk songs, oral storytelling, and traditional crafts form our intangible heritage."
+          },
+          {
+            "word": "apprenticeship",
+            "type": "n",
+            "phonetic": "/əˈprentɪʃɪp/",
+            "example": "A paid vocational apprenticeship combines classroom theory with workplace training."
+          },
+          {
+            "word": "employability",
+            "type": "n",
+            "phonetic": "/ɪmˌplɔɪəˈbɪləti/",
+            "example": "Bilingual communication and digital fluency boost a graduate's employability."
+          },
+          {
+            "word": "self-reliant",
+            "type": "adj",
+            "phonetic": "/ˌself rɪˈlaɪənt/",
+            "example": "Mastering budgeting and time-blocking helps teenagers become truly self-reliant."
+          },
+          {
+            "word": "financial literacy",
+            "type": "n",
+            "phonetic": "/faɪˌnænʃl ˈlɪtərəsi/",
+            "example": "Financial literacy empowers young adults to save wisely and avoid unnecessary debt."
+          },
+          {
+            "word": "accountability",
+            "type": "n",
+            "phonetic": "/əˌkaʊntəˈbɪləti/",
+            "example": "Personal accountability means owning your choices and learning from setbacks."
+          },
+          {
+            "word": "cyberbullying",
+            "type": "n",
+            "phonetic": "/ˈsaɪbəbʊliɪŋ/",
+            "example": "Digital empathy and active upstanders help schools eliminate cyberbullying."
+          },
+          {
+            "word": "upstander",
+            "type": "n",
+            "phonetic": "/ˈʌpstændər/",
+            "example": "An upstander supports targeted peers and reports harmful online content."
+          },
+          {
+            "word": "misinformation",
+            "type": "n",
+            "phonetic": "/ˌmɪsɪnfəˈmeɪʃn/",
+            "example": "Fact-checking credible sources stops the spread of viral misinformation."
+          },
+          {
+            "word": "biodiversity",
+            "type": "n",
+            "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+            "example": "Protecting tropical rainforests and wetlands safeguards global biodiversity."
+          },
+          {
+            "word": "keystone species",
+            "type": "n",
+            "phonetic": "/ˈkiːstəʊn ˈspiːʃiːz/",
+            "example": "Conserving a keystone species preserves the ecological balance of an entire habitat."
+          },
+          {
+            "word": "wildlife corridor",
+            "type": "n",
+            "phonetic": "/ˈwaɪldlaɪf ˈkɒrɪdɔːr/",
+            "example": "Green wildlife corridors allow endangered animals to migrate safely across roads."
+          },
+          {
+            "word": "stewardship",
+            "type": "n",
+            "phonetic": "/ˈstjuːədʃɪp/",
+            "example": "Environmental stewardship inspires young citizens to protect nature for future generations."
+          },
+          {
+            "word": "milestone",
+            "type": "n",
+            "phonetic": "/ˈmaɪlstəʊn/",
+            "example": "Completing Level 11 marks an exciting milestone on your journey toward university readiness."
+          }
+        ]
+      }
     }
   ]
 }
+
 
 
 
