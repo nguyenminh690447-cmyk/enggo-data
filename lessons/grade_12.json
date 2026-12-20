@@ -1,19 +1,411 @@
 {
   "grade": 12,
+  "level": "Secondary",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 1",
-        "vi": "Bài học lớp 1 đầu tiên"
+      "lessonNumber": 1,
+      "title": "Topic 1: Inspiring Life Stories & Resilience",
+      "background": "bg_u1.png",
+      "partImages": {
+        "2": ["u1_resilience_icons.png", "u1_diphthongs_chart.png"],
+        "3": ["u1_past_tenses_timeline.png"],
+        "4": ["u1_biography_seminar.png"],
+        "5": ["u1_marine_botanist_story.png"],
+        "6": ["u1_inspirational_podcast.png"],
+        "7": ["u1_hall_of_resilience.png"]
       },
-      "sentences": [
-        {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson one.",
-          "vi": "Bài học lớp 1 đầu tiên"
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 12 — your final high school milestone! Join Linh, Khoa, and Maya as they explore how perseverance, lifelong curiosity, and courage turn ordinary individuals into inspiring changemakers.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "I just finished reading a biography of Dr. Minh Tran, a Vietnamese oceanographer who pioneered coral reef restoration despite losing his research lab in a typhoon.",
+            "image": "u1_linh_biography.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "That's remarkable! While international teams were struggling to rebuild coastal nurseries, he was already testing heat-resistant coral fragments on bamboo frames.",
+            "image": "u1_coral_scientist.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "True resilience isn't the absence of adversity—it's refusing to give up when setbacks test our determination!",
+            "image": "u1_maya_reflection.png"
+          }
+        ],
+        "keyWords": ["biography", "pioneered", "resilience", "adversity", "determination"],
+        "trueFalseQuestions": [
+          {
+            "question": "Dr. Minh Tran gave up his oceanography research permanently after a typhoon destroyed his laboratory.",
+            "answer": false
+          },
+          {
+            "question": "Khoa notes that Dr. Tran tested heat-resistant coral fragments on bamboo frames while teams were rebuilding nurseries.",
+            "answer": true
+          },
+          {
+            "question": "Maya defines resilience as refusing to quit when facing difficult setbacks.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master high-level biographical and perseverance vocabulary, confusing words in THPT exams, and diphthongs /eɪ/ versus /əʊ/.",
+        "vocabGroups": [
+          "character & achievement: perseverance (sự kiên trì bền bỉ), resilience (bản lĩnh phục hồi), visionary (người có tầm nhìn xa), humanitarian (nhà hoạt động nhân đạo)",
+          "challenges & breakthroughs: adversity (nghịch cảnh), turning point (bước ngoặt), breakthrough (bước đột phá), acclaim (sự ca ngợi, tán dương)",
+          "word families: persevere (v) -> perseverance (n) -> persevering (adj); inspire (v) -> inspiration (n) -> inspirational (adj); dedicate (v) -> dedication (n) -> dedicated (adj)",
+          "THPT exam confusing words & collocations: devote oneself to + V-ing, overcome formidable obstacles, achieve international acclaim, pass away (qua đời - trang trọng)"
+        ],
+        "pronunciationRule": "Quy tắc Phân biệt Nguyên âm đôi /eɪ/ và /əʊ/ chuẩn đề thi Ngữ âm Tốt nghiệp THPT:\n1) Nguyên âm đôi /eɪ/ (mở miệng rộng hơn, lướt từ /e/ lên /ɪ/): thường gặp ở chữ cái 'a + phụ âm + e', 'ai', 'ay', 'ei':\n  + Ví dụ: dedicate (/ˈdedɪkeɪt/), acclaim (/əˈkleɪm/), perseverance (/ˌpɜːsɪˈvɪərəns/ - lưu ý âm /ɪə/), attainment (/əˈteɪnmənt/), age (/eɪdʒ/).\n2) Nguyên âm đôi /əʊ/ (tròn môi dần về sau, lướt từ /ə/ sang /ʊ/): thường gặp ở chữ cái 'o + phụ âm + e', 'oa', 'ow', 'o' cuối từ:\n  + Ví dụ: devote (/dɪˈvəʊt/), overcome (/ˌəʊvəˈkʌm/), milestone (/ˈmaɪlstəʊn/), approach (/əˈprəʊtʃ/), hero (/ˈhɪərəʊ/).",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] Choose the word whose underlined vowel sound is pronounced /əʊ/ instead of /eɪ/.",
+            "options": [
+              "devote (/dɪˈvəʊt/)",
+              "acclaim (/əˈkleɪm/)",
+              "dedicate (/ˈdedɪkeɪt/)"
+            ],
+            "answer": "devote (/dɪˈvəʊt/)"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best word: 'Despite years of financial hardship and skepticism, the young inventor's ___ finally paid off when her clean-water filter won global recognition.'",
+            "options": ["perseverance", "adversity", "complacency"],
+            "answer": "perseverance"
+          },
+          {
+            "question": "[THPT Confusing Words] Which phrase is a respectful, formal euphemism meaning 'to die' commonly used in biographies?",
+            "options": ["pass away", "pass out", "pass down"],
+            "answer": "pass away"
+          }
+        ],
+        "pronunciationWords": ["perseverance", "dedicate", "devote", "milestone"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Past Simple vs. Past Continuous (interrupted actions, parallel actions, and background descriptions) — a recurring Tốt nghiệp THPT exam question.",
+        "grammarCards": [
+          "1. Bốn quy tắc phối hợp Thì Quá khứ đơn (V2/ed) & Quá khứ tiếp diễn (was/were + V-ing) chuẩn đề thi THPT:\n- Quy tắc 1 (Hành động đang diễn ra thì hành động khác xen vào): While / When + S + was/were + V-ing, S + V2/ed.\n  + Ví dụ: While Dr. Tran was conducting field surveys off the coast, a severe tropical storm struck the island.\n- Quy tắc 2 (Hai hành động xảy ra SONG SONG cùng lúc trong quá khứ): While + S + was/were + V-ing, S + was/were + V-ing.\n  + Ví dụ: While Linh was summarizing the biography, Khoa was designing slides for their presentation.\n- Quy tắc 3 (Hành động đang diễn ra tại một MỐC GIỜ CỤ THỂ trong quá khứ): At 8 p.m. last night, Maya was drafting her scholarship essay.\n- Quy tắc 4 (Chuỗi hành động xảy ra LIÊN TIẾP nhau trong quá khứ -> Cả hai chia Quá khứ đơn): When she heard the news, she packed her bags and boarded the earliest flight.",
+          "2. Bẫy kinh điển thi Tốt nghiệp THPT:\n- Không dùng thì Quá khứ tiếp diễn với động từ chỉ trạng thái thuần túy (know, believe, realize, own, belong): When Khoa met the volunteer doctor, he immediately REALIZED (không dùng 'was realizing') the value of rural healthcare."
+        ],
+        "verbQuiz": [
+          {
+            "question": "While the young biochemist ___ early trials on plant-based antibiotics in her modest garage, a major medical journal ___ her preliminary findings.",
+            "options": [
+              "was running / published",
+              "ran / was publishing",
+              "was running / was publishing"
+            ],
+            "answer": "was running / published",
+            "hint": "Hành động thử nghiệm đang diễn ra liên tục ('was running') thì hành động xuất bản bài báo xen vào ('published')."
+          },
+          {
+            "question": "At 9 o'clock yesterday evening, Linh and Ben ___ documentary notes on inspiring Vietnamese educators for their Grade 12 seminar.",
+            "options": [
+              "were compiling",
+              "compiled",
+              "have compiled"
+            ],
+            "answer": "were compiling",
+            "hint": "Có giờ cụ thể trong quá khứ ('At 9 o'clock yesterday evening') -> chia Quá khứ tiếp diễn ('were compiling')."
+          },
+          {
+            "question": "While thousands of volunteers ___ sandbags along the riverbanks, local engineers ___ emergency drainage pumps.",
+            "options": [
+              "were stacking / were installing",
+              "stacked / were installing",
+              "were stacking / installed"
+            ],
+            "answer": "were stacking / were installing",
+            "hint": "Hai hành động diễn ra song song đồng thời trong cùng khoảng thời gian quá khứ -> cả hai chia Quá khứ tiếp diễn."
+          },
+          {
+            "question": "When Maya ___ the inspiring speech by the blind marathon runner, she immediately ___ to volunteer for the adaptive sports club.",
+            "options": [
+              "heard / decided",
+              "was hearing / was deciding",
+              "heard / was deciding"
+            ],
+            "answer": "heard / decided",
+            "hint": "Hai hành động xảy ra nối tiếp ngay sau nhau trong quá khứ (nghe xong rồi quyết định ngay) -> cả hai chia Quá khứ đơn."
+          },
+          {
+            "question": "Which sentence uses Past Simple and Past Continuous CORRECTLY?",
+            "options": [
+              "Although he was suffering from partial hearing loss, the composer continued writing symphonies until his final days.",
+              "Although he suffered from partial hearing loss, the composer was continuing writing symphonies until his final days.",
+              "While he was knowing the risks of the expedition, the explorer set sail at dawn."
+            ],
+            "answer": "Although he was suffering from partial hearing loss, the composer continued writing symphonies until his final days.",
+            "hint": "Trạng thái nền kéo dài ('was suffering') kết hợp hành động chính xuyên suốt quá khứ ('continued'); câu C sai vì 'know' là stative verb."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["While", "she", "was", "recovering", "from", "injury", "the", "athlete", "wrote", "an", "inspiring", "memoir"],
+            "correct": "While she was recovering from injury the athlete wrote an inspiring memoir"
+          },
+          {
+            "words": ["True", "resilience", "means", "turning", "painful", "setbacks", "into", "stepping", "stones", "for", "growth"],
+            "correct": "True resilience means turning painful setbacks into stepping stones for growth"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice expressing admiration, reacting empathetically to life stories, and delivering a compelling biographical tribute with Mr. Alex.",
+        "usefulExpressions": [
+          "What strikes me most about her journey is how she transformed personal adversity into community empowerment.",
+          "I deeply admire individuals who devote their expertise to underserved rural communities without seeking fame.",
+          "Having overcome repeated rejections early on, he proved that quiet perseverance outweighs overnight talent."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Grade 12 Inspirational Figures Forum! Share a brief story about a real or historical person (scientist, teacher, athlete, or family member) you admire—use Past Simple and Past Continuous together!",
+            "expectedKeywords": ["was", "were", "when", "while", "admire", "overcame", "worked", "helped", "inspiring", "resilience"]
+          },
+          {
+            "teacherPrompt": "Imagine a Grade 12 classmate feels discouraged after scoring poorly on a practice graduation test. Offer two encouraging, thoughtful remarks to help them bounce back!",
+            "expectedKeywords": ["give up", "setback", "learn", "mistake", "keep", "improve", "believe", "step", "perseverance", "together"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 245-word B2 biographical feature on 'Dr. Lan Pham: Bridging Traditional Herbal Medicine and Modern Clinical Science' and solve THPT-grade questions.",
+        "readingPassage": "In the remote mountainous districts of northern Vietnam, botanist and pharmacologist Dr. Lan Pham spent nearly four decades documenting indigenous medicinal plants before her work gained international acclaim. Growing up in a rural clinic where her grandmother treated villagers with forest herbs, Lan developed an early fascination with healing flora. While she was pursuing her doctoral studies in biochemistry during the 1990s, many skeptics dismissed traditional remedies as unscientific folklore. Undeterred by limited laboratory funding, Dr. Pham devoted her weekends to collecting specimens alongside local ethnic healers, carefully cataloging over six hundred plant species and testing their active compounds using rigorous clinical protocols. Her pivotal breakthrough arrived in 2012, when her research team isolated a potent anti-inflammatory molecule from a rare highland fern—a discovery that subsequently led to affordable, locally produced treatments for chronic joint disorders. Rather than patenting the formula exclusively for private profit, Dr. Pham established a cooperative enterprise that trained highland farmers in sustainable cultivation, ensuring both biodiversity protection and steady household incomes. Even after retiring from university teaching, she continued mentoring young female scientists until she passed away peacefully at eighty-two. Today, her legacy endures not only in medical journals, but also in thriving forest gardens that embody scientific rigor paired with humanitarian compassion.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] Which title best summarizes Dr. Lan Pham's life and achievements?",
+            "options": [
+              "Uniting Indigenous Botanical Wisdom with Modern Science for Community Benefit",
+              "Why Traditional Mountain Remedies Failed Modern Clinical Testing in the 1990s",
+              "The Commercial History of Foreign Pharmaceutical Corporations in Vietnam"
+            ],
+            "answer": "Uniting Indigenous Botanical Wisdom with Modern Science for Community Benefit"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the fourth sentence ('Undeterred by limited laboratory funding, Dr. Pham devoted her weekends...'), the word 'Undeterred' is closest in meaning to ___.",
+            "options": [
+              "not discouraged",
+              "heavily exhausted",
+              "easily distracted"
+            ],
+            "answer": "not discouraged"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the sixth sentence ('...establishing a cooperative enterprise that trained highland farmers...'), what does 'that' refer to?",
+            "options": [
+              "a cooperative enterprise",
+              "private profit",
+              "a rare highland fern"
+            ],
+            "answer": "a cooperative enterprise"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED about Dr. Lan Pham's character from her decision not to patent her discovery solely for private profit?",
+            "options": [
+              "She prioritized public health access and rural community livelihoods over personal wealth",
+              "She believed her anti-inflammatory molecule lacked commercial value in hospitals",
+              "She wanted to prevent highland farmers from cultivating native medicinal plants"
+            ],
+            "answer": "She prioritized public health access and rural community livelihoods over personal wealth"
+          }
+        ],
+        "speakingPrompt": "Discuss why stories of scientists, educators, or everyday heroes who serve their communities quietly are just as inspiring as famous global celebrities."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's biographical podcast on a blind marathoner and educator, then write a 150–170 word narrative biography.",
+        "listeningScript": "Welcome back to Profiles of Courage! Today, Mr. Alex shares the remarkable journey of runner and disability advocate Hoang Nam. Born with a degenerative eye condition, Nam lost his sight completely while he was attending secondary school. Initially overwhelmed by frustration, he regained purpose when a dedicated physical education teacher introduced him to tethered distance running. Training at dawn every day with a sighted guide, Nam developed extraordinary endurance and went on to complete twelve international marathons. Beyond athletics, he founded an audio-book library and assistive-technology training center that has equipped hundreds of visually impaired Vietnamese students to attend university.",
+        "listeningQuiz": [
+          {
+            "question": "When did Hoang Nam lose his sight completely according to the podcast?",
+            "options": [
+              "While he was attending secondary school",
+              "Right after completing his twelfth international marathon",
+              "During his final year teaching at university"
+            ],
+            "answer": "While he was attending secondary school"
+          },
+          {
+            "question": "How has Hoang Nam supported visually impaired students beyond his athletic achievements?",
+            "options": [
+              "By founding an audio-book library and assistive-technology training center",
+              "By designing specialized running shoes for mountain climbers",
+              "By banning printed textbooks from secondary school classrooms"
+            ],
+            "answer": "By founding an audio-book library and assistive-technology training center"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write a well-structured biography (150-170 words) of an inspiring person (real or fictional) who overcame significant obstacles to make a positive impact. Include their background, a key turning point using Past Simple and Past Continuous, their major achievements, and why you admire them.",
+          "requiredKeywords": ["adversity", "perseverance", "while", "inspiring"],
+          "minWords": 150
         }
-      ]
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Digital Hall of Resilience & Local Heroes Exhibition' and complete the Topic 1 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "Digital Hall of Resilience & Local Heroes Exhibition",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to research and present a multimedia profile of an unsung Vietnamese changemaker (educator, doctor, conservationist, or artisan), highlighting their turning points, core values, and community legacy.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Grammar] While the rescue team ___ through heavy fog to reach the stranded hikers, local villagers ___ warm shelter and medical supplies.",
+            "options": [
+              "was navigating / were preparing",
+              "navigated / were preparing",
+              "was navigating / prepared"
+            ],
+            "answer": "was navigating / were preparing"
+          },
+          {
+            "question": "[THPT Vocabulary] Which B2 noun describes steadfast persistence in doing something despite difficulty or delay in achieving success?",
+            "options": [
+              "perseverance",
+              "skepticism",
+              "complacency"
+            ],
+            "answer": "perseverance"
+          },
+          {
+            "question": "[THPT Phonetics] Identify the word in which the vowel sound is /eɪ/ rather than /əʊ/.",
+            "options": [
+              "attainment",
+              "milestone",
+              "devote"
+            ],
+            "answer": "attainment"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 biographical, resilience, and THPT exam collocation terms from Topic 1! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "perseverance",
+            "type": "n",
+            "phonetic": "/ˌpɜːsɪˈvɪərəns/",
+            "example": "Through years of quiet perseverance, the young researcher perfected her solar water purifier."
+          },
+          {
+            "word": "resilience",
+            "type": "n",
+            "phonetic": "/rɪˈzɪliəns/",
+            "example": "Emotional resilience enables students to recover quickly from academic disappointments."
+          },
+          {
+            "word": "adversity",
+            "type": "n",
+            "phonetic": "/ədˈvɜːsəti/",
+            "example": "Great leaders often discover their deepest strengths during periods of severe adversity."
+          },
+          {
+            "word": "biography",
+            "type": "n",
+            "phonetic": "/baɪˈɒɡrəfi/",
+            "example": "Reading an inspiring biography broadens teenagers' perspectives on purpose and courage."
+          },
+          {
+            "word": "pioneer",
+            "type": "v",
+            "phonetic": "/ˌpaɪəˈnɪər/",
+            "example": "Dr. Minh Tran helped pioneer heat-resistant coral restoration techniques in Vietnam."
+          },
+          {
+            "word": "acclaim",
+            "type": "n",
+            "phonetic": "/əˈkleɪm/",
+            "example": "Her documentary on rural teachers earned international acclaim at film festivals."
+          },
+          {
+            "word": "breakthrough",
+            "type": "n",
+            "phonetic": "/ˈbreɪkθruː/",
+            "example": "Isolating the medicinal plant compound marked a major scientific breakthrough."
+          },
+          {
+            "word": "turning point",
+            "type": "n",
+            "phonetic": "/ˈtɜːnɪŋ pɔɪnt/",
+            "example": "Meeting an encouraging mentor proved to be the decisive turning point in Nam's life."
+          },
+          {
+            "word": "visionary",
+            "type": "n",
+            "phonetic": "/ˈvɪʒənəri/",
+            "example": "A true visionary anticipates future community needs and builds sustainable solutions."
+          },
+          {
+            "word": "humanitarian",
+            "type": "adj",
+            "phonetic": "/hjuːˌmænɪˈteəriən/",
+            "example": "She received a national award for her lifelong humanitarian service in remote clinics."
+          },
+          {
+            "word": "undeterred",
+            "type": "adj",
+            "phonetic": "/ˌʌndɪˈtɜːd/",
+            "example": "Undeterred by early skepticism, the team continued validating their clinical data."
+          },
+          {
+            "word": "dedication",
+            "type": "n",
+            "phonetic": "/ˌdedɪˈkeɪʃn/",
+            "example": "Mr. Alex's dedication to his students inspires everyone in Grade 12 to aim higher."
+          },
+          {
+            "word": "legacy",
+            "type": "n",
+            "phonetic": "/ˈleɡəsi/",
+            "example": "Dr. Lan Pham left behind an enduring legacy of scientific integrity and compassion."
+          },
+          {
+            "word": "formidable",
+            "type": "adj",
+            "phonetic": "/ˈfɔːmɪdəbl/",
+            "example": "Overcoming formidable financial barriers made their academic success even sweeter."
+          },
+          {
+            "word": "indigenous",
+            "type": "adj",
+            "phonetic": "/ɪnˈdɪdʒənəs/",
+            "example": "Respecting indigenous ecological knowledge enriches modern conservation science."
+          },
+          {
+            "word": "rigorous",
+            "type": "adj",
+            "phonetic": "/ˈrɪɡərəs/",
+            "example": "Every herbal remedy underwent rigorous laboratory testing before clinical use."
+          },
+          {
+            "word": "devote oneself to",
+            "type": "phr",
+            "phonetic": "/dɪˈvəʊt wʌnˈself tuː/",
+            "example": "He devoted himself to expanding digital literacy for visually impaired learners."
+          },
+          {
+            "word": "pass away",
+            "type": "phr v",
+            "phonetic": "/pɑːs əˈweɪ/",
+            "example": "The beloved educator passed away peacefully at the age of eighty-two."
+          },
+          {
+            "word": "stepping stone",
+            "type": "n",
+            "phonetic": "/ˈstepɪŋ stəʊn/",
+            "example": "Resilient learners treat every constructive critique as a stepping stone to mastery."
+          },
+          {
+            "word": "compassion",
+            "type": "n",
+            "phonetic": "/kəmˈpæʃn/",
+            "example": "Combining intellectual excellence with genuine compassion defines a true role model."
+          }
+        ]
+      }
     }
   ]
 }
