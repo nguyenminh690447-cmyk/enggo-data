@@ -3940,9 +3940,415 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 11,
+      "title": "Topic 11: Ecosystems & Biodiversity Conservation",
+      "background": "bg_u11.png",
+      "partImages": {
+        "2": ["u11_ecosystem_web.png", "u11_tag_intonation.png"],
+        "3": ["u11_compound_nouns.png"],
+        "4": ["u11_national_park_chat.png"],
+        "5": ["u11_keystone_species.png"],
+        "6": ["u11_biodiversity_podcast.png"],
+        "7": ["u11_wildlife_corridor.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 11 of Level 11! Join Khoa, Linh, and Ben on a field study to Cat Tien National Park as they discover how delicate food webs, native flora, and wildlife corridors sustain biodiversity.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Look at that giant ancient tung tree tower above the forest canopy, Linh! Protecting intact rainforest ecosystems keeps thousands of interdependent species alive.",
+            "image": "u11_rainforest_canopy.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Yes, and our park ranger explained that even small pollinators like wild bees play an irreplaceable role in maintaining healthy food chains, don't they?",
+            "image": "u11_pollinator_bee.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Exactly! Combatting habitat fragmentation and illegal wildlife poaching is essential if we want future generations to witness such rich biodiversity!",
+            "image": "u11_wildlife_protection.png"
+          }
+        ],
+        "keyWords": ["canopy", "interdependent", "pollinators", "food chains", "habitat fragmentation"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa observes that intact rainforest ecosystems support thousands of interdependent species.",
+            "answer": true
+          },
+          {
+            "question": "Linh mentions that wild pollinators have no real impact on forest food chains.",
+            "answer": false
+          },
+          {
+            "question": "Ben emphasizes stopping habitat fragmentation and illegal poaching to protect biodiversity.",
+            "answer": true
+          }
+        ]
+      },
+
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 ecology and conservation vocabulary, word families, and falling vs. rising intonation in question tags.",
+        "vocabGroups": [
+          "ecological systems: biodiversity (đa dạng sinh học), ecosystem (hệ sinh thái), food chain (chuỗi thức ăn), keystone species (loài chủ chốt)",
+          "conservation threats & action: habitat loss (mất môi trường sống), poaching (săn bắt trộm), endangered species (loài có nguy cơ tuyệt chủng), wildlife corridor (hành lang động vật hoang dã)",
+          "word families: diverse (adj) -> biodiversity (n) -> diversify (v); conserve (v) -> conservation (n) -> conservationist (n); endanger (v) -> endangered (adj) -> endangerment (n)",
+          "exam collocations & phrasal verbs: restore degraded habitats, upset ecological balance, protect native flora and fauna, crack down on illegal logging"
+        ],
+        "pronunciationRule": "Quy tắc Ngữ điệu trong Câu hỏi đuôi (Intonation in Question Tags) chuẩn đề thi THPT:\n1) XUỐNG GIỌNG ở phần đuôi (Falling intonation ↘) -> Khi người nói CHẮC CHẮN về thông tin và chỉ mong người nghe đồng tình (mang tính khẳng định/bình luận):\n  + Tropical wetlands filter water and shelter migratory birds, don't they? ↘ (Người nói biết rõ sự thật này).\n2) LÊN GIỌNG ở phần đuôi (Rising intonation ↗) -> Khi người nói THỰC SỰ CHƯA CHẮC CHẮN và muốn hỏi để xác minh thông tin:\n  + Our biology field trip to the nature reserve starts at 6:30 a.m. tomorrow, doesn't it? ↗ (Người nói muốn kiểm tra lại giờ khởi hành).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right B1+ term: 'Building forested ___ across highways allows wild elephants and primates to migrate safely between divided habitats.'",
+            "options": ["wildlife corridors", "food chains", "carbon footprints"],
+            "answer": "wildlife corridors"
+          },
+          {
+            "question": "Choose the right word form: 'Dedicated ___ work alongside local villagers to monitor rare pangolins and protect national park boundaries.'",
+            "options": ["conservationists", "conserve", "conservation"],
+            "answer": "conservationists"
+          },
+          {
+            "question": "When a speaker uses FALLING intonation on a question tag ('Habitat loss threatens native species, doesn't it? ↘'), what does it convey?",
+            "options": [
+              "The speaker is confident about the statement and invites agreement",
+              "The speaker has no idea whether the statement is true or false",
+              "The speaker is expressing anger or giving a strict command"
+            ],
+            "answer": "The speaker is confident about the statement and invites agreement"
+          }
+        ],
+        "pronunciationWords": ["biodiversity", "ecosystem", "conservation", "endangered"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Compound Nouns (formation, spelling, and primary stress rules) — a staple THPT vocabulary and phonetics topic.",
+        "grammarCards": [
+          "1. Cấu tạo Danh từ ghép (Compound Nouns) trong chủ đề Sinh thái & Đời sống:\n- Danh từ + Danh từ (Noun + Noun): wildlife reserve (khu bảo tồn động vật hoang dã), rainforest (rừng mưa nhiệt đới), food web (lưới thức ăn), climate change (biến đổi khí hậu), nature conservation (bảo tồn thiên nhiên).\n- Tính từ + Danh từ (Adjective + Noun): greenhouse gas (khí nhà kính), wetland (vùng đất ngập nước), freshwater (nước ngọt), global warming (nóng lên toàn cầu).\n- Danh động từ + Danh từ (Gerund + Noun): logging ban (lệnh cấm khai thác gỗ), recycling bin (thùng tái chế), breeding program (chương trình nhân giống).",
+          "2. Quy tắc Trọng âm Danh từ ghép (Compound Noun Stress) — Bẫy kinh điển thi THPT:\n- Quy tắc vàng: Phần lớn Danh từ ghép nhận TRỌNG ÂM CHÍNH ở ÂM TIẾT ĐẦU TIÊN (từ thứ nhất) để phân biệt với cụm tính từ + danh từ tự do:\n  + RAINforest (/ˈreɪnfɒrɪst/ - trọng âm 1) | WILDlife (/ˈwaɪldlaɪf/ - trọng âm 1) | FOOD chain (/ˈfuːd tʃeɪn/ - trọng âm 1) | GREENhouse (/ˈɡriːnhaʊs/ - trọng âm 1: nhà kính trồng cây) vs. a green HOUSE (/ə ˌɡriːn ˈhaʊs/ - trọng âm 2: ngôi nhà sơn màu xanh lá!)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Which compound noun refers to a protected area designated to safeguard wild animals, native plants, and fragile habitats?",
+            "options": [
+              "nature reserve",
+              "greenhouse gas",
+              "water shortage"
+            ],
+            "answer": "nature reserve",
+            "hint": "'Nature reserve' (khu bảo tồn thiên nhiên) là danh từ ghép chỉ khu vực được bảo vệ nghiêm ngặt cho động thực vật hoang dã."
+          },
+          {
+            "question": "Where does the PRIMARY stress fall in the compound nouns 'rainforest', 'wildlife', and 'wetland'?",
+            "options": [
+              "On the first syllable (RAINforest, WILDlife, WETland)",
+              "On the second syllable (rainFORest, wildLIFE, wetLAND)",
+              "Equally on both syllables without any primary stress"
+            ],
+            "answer": "On the first syllable (RAINforest, WILDlife, WETland)",
+            "hint": "Danh từ ghép dạng Noun+Noun hoặc Adj+Noun viết liền luôn có trọng âm chính rơi vào âm tiết đầu tiên."
+          },
+          {
+            "question": "Clearing primary forests for commercial plantations destroys the natural ___ of rare hornbills and primates.",
+            "options": [
+              "wildlife habitat",
+              "habitat wildlife",
+              "wildly habitat"
+            ],
+            "answer": "wildlife habitat",
+            "hint": "Cấu trúc danh từ ghép chuẩn: Danh từ phụ đứng trước bổ nghĩa cho danh từ chính đứng sau -> 'wildlife habitat' (môi trường sống của động vật hoang dã)."
+          },
+          {
+            "question": "What is the difference in meaning and stress between 'a GREENhouse' and 'a green HOUSE'?",
+            "options": [
+              "'a GREENhouse' (stress 1) is a glass structure for growing plants; 'a green HOUSE' (stress 2) is a house painted green.",
+              "'a GREENhouse' is a house painted green; 'a green HOUSE' is a tropical forest.",
+              "Both phrases have identical stress on the second word and identical meaning."
+            ],
+            "answer": "'a GREENhouse' (stress 1) is a glass structure for growing plants; 'a green HOUSE' (stress 2) is a house painted green.",
+            "hint": "Quy tắc trọng âm danh từ ghép kinh điển trong đề thi Ngữ âm THPT!"
+          },
+          {
+            "question": "Zoologists launched a captive ___ to help critically endangered sea turtles recover their coastal populations.",
+            "options": [
+              "breeding program",
+              "program breeding",
+              "bred program"
+            ],
+            "answer": "breeding program",
+            "hint": "Danh từ ghép dạng Gerund + Noun: 'breeding program' (chương trình nhân giống bảo tồn)."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Protecting", "tropical", "rainforests", "preserves", "rich", "biodiversity", "and", "prevents", "soil", "erosion"],
+            "correct": "Protecting tropical rainforests preserves rich biodiversity and prevents soil erosion"
+          },
+          {
+            "words": ["Illegal", "wildlife", "poaching", "and", "habitat", "loss", "upset", "the", "natural", "ecological", "balance"],
+            "correct": "Illegal wildlife poaching and habitat loss upset the natural ecological balance"
+          }
+        ]
+      },
+
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice expressing likes, dislikes, and strong conservation priorities while defending biodiversity protection measures with Mr. Alex.",
+        "usefulExpressions": [
+          "I'm genuinely fascinated by marine biodiversity—coral reefs shelter nearly a quarter of all ocean species!",
+          "What concerns me most is illegal wildlife trafficking, which pushes rare mammals toward extinction.",
+          "Rather than buying souvenirs made from ivory or wild shells, responsible travelers support community eco-lodges."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Biodiversity Conservation Seminar! Name one ecosystem—such as a tropical rainforest, coral reef, or mangrove wetland—and explain why protecting it matters using at least two compound nouns (e.g., 'food chain', 'wildlife habitat', 'nature reserve')!",
+            "expectedKeywords": ["rainforest", "coral", "wetland", "food chain", "habitat", "reserve", "species", "biodiversity", "protect", "ecosystem"]
+          },
+          {
+            "teacherPrompt": "Suppose a tourist wants to buy an exotic wild bird or tortoise shell souvenir at a local market. Politely explain why they shouldn't buy it and suggest an eco-friendly alternative!",
+            "expectedKeywords": ["endangered", "poaching", "illegal", "protect", "biodiversity", "eco-friendly", "souvenir", "handicraft", "shouldn't", "nature"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 conservation biology passage on 'Keystone Species & Trophic Cascades' and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "In any thriving ecosystem, every organism occupies a distinct ecological niche, yet certain species exert an influence far greater than their population size alone would suggest. Ecologists refer to these pivotal organisms as 'keystone species.' Much like the central stone at the apex of a masonry arch, a keystone species holds an entire biological community together; if it disappears, the surrounding food web can unravel dramatically. A classic illustration involves sea otters along rocky Pacific coastlines. Sea otters feed voraciously on sea urchins, which in turn graze on giant underwater kelp forests. Where otters were hunted nearly to extinction in the nineteenth century, sea urchin populations exploded unchecked, devouring vast kelp beds and transforming vibrant marine nurseries into barren underwater deserts. Conversely, when conservation laws protected sea otters and allowed them to rebound, kelp forests regenerated rapidly, restoring habitats for hundreds of fish, seabirds, and invertebrates—a chain reaction known as a 'trophic cascade.' Similarly, in Asian tropical forests, hornbills and fruit bats disperse large seeds across wide distances, enabling hardwood trees to regenerate naturally. Recognizing keystone species helps conservationists prioritize limited funding: by safeguarding critical ecological engineers and reconnecting fragmented wildlife corridors, societies can revitalize entire ecosystems simultaneously.",
+        "readingQuiz": [
+          {
+            "question": "In the third sentence ('...if it disappears, the surrounding food web can unravel dramatically.'), the word 'unravel' is closest in meaning to ___.",
+            "options": [
+              "collapse and fall apart",
+              "expand and prosper",
+              "freeze permanently"
+            ],
+            "answer": "collapse and fall apart"
+          },
+          {
+            "question": "In the fifth sentence ('...which in turn graze on giant underwater kelp forests.'), what does the relative pronoun 'which' refer to?",
+            "options": [
+              "sea urchins",
+              "sea otters",
+              "rocky Pacific coastlines"
+            ],
+            "answer": "sea urchins"
+          },
+          {
+            "question": "What can be INFERRED from the passage about hornbills and fruit bats in Asian tropical forests?",
+            "options": [
+              "Their decline would slow down the natural regrowth of large forest trees",
+              "They damage hardwood trees by preventing seeds from reaching forest soil",
+              "They are invasive predators that destroy underwater kelp nurseries"
+            ],
+            "answer": "Their decline would slow down the natural regrowth of large forest trees"
+          },
+          {
+            "question": "How did protecting sea otters restore marine biodiversity along Pacific coastlines?",
+            "options": [
+              "Otters kept sea urchin numbers balanced, allowing underwater kelp forests to regrow and shelter marine life",
+              "Otters directly planted thousands of kelp seeds along sandy beaches",
+              "Otters drove all fish and seabirds away from shallow coastal waters"
+            ],
+            "answer": "Otters kept sea urchin numbers balanced, allowing underwater kelp forests to regrow and shelter marine life"
+          }
+        ],
+        "speakingPrompt": "Explain the concept of a 'keystone species' in your own words and discuss why protecting one critical species can save an entire ecosystem."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's interview with a national park ranger in Vietnam, then write a 140–160 word opinion essay on conserving local ecosystems.",
+        "listeningScript": "Welcome back to Living Planet Field Notes! Today, Mr. Alex interviews Senior Park Ranger Tuan Pham about community-based conservation in Vietnam's biospheres. According to Tuan, camera traps set up across national parks have recently captured encouraging images of rare native species, including red-shanked douc langurs and Siamese crocodiles, thriving in restored buffer zones. Tuan explains that long-term conservation succeeds only when local residents benefit economically from protecting forests rather than logging them. By training former hunters as eco-tour guides and forest patrol rangers, parks reduce poaching incidents by over seventy percent while fostering genuine pride in natural heritage.",
+        "listeningQuiz": [
+          {
+            "question": "What encouraging evidence did camera traps recently capture in Vietnam's national park buffer zones?",
+            "options": [
+              "Rare native species such as red-shanked douc langurs and Siamese crocodiles thriving",
+              "Large numbers of commercial logging trucks entering protected wetlands",
+              "Invasive sea urchins replacing tropical hardwood forests"
+            ],
+            "answer": "Rare native species such as red-shanked douc langurs and Siamese crocodiles thriving"
+          },
+          {
+            "question": "How did training local residents as eco-tour guides and patrol rangers impact poaching?",
+            "options": [
+              "It reduced poaching incidents by more than seventy percent",
+              "It caused local villagers to abandon conservation programs",
+              "It doubled the price of illegal wildlife souvenirs"
+            ],
+            "answer": "It reduced poaching incidents by more than seventy percent"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write an opinion essay (140-160 words) explaining why preserving biodiversity in national parks and wetlands is vital for human survival, and suggesting two practical actions governments and young citizens can take to protect endangered wildlife. Include a clear thesis, supporting examples, and a conclusion.",
+          "requiredKeywords": ["biodiversity", "ecosystem", "conservation", "species"],
+          "minWords": 140
+        }
+      },
+
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Biodiversity Corridor & School Native Garden Proposal' and complete the Topic 11 Exam Mastery Quiz.",
+        "projectTitle": "Biodiversity Corridor & School Native Garden Proposal",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to design a campus 'Pollinator & Native Flora Sanctuary' featuring native nectar plants, insect hotels, a zero-pesticide policy, and an educational wildlife QR trail.",
+        "finalQuiz": [
+          {
+            "question": "Which ecological term describes a species whose presence maintains the structure and balance of an entire biological community?",
+            "options": [
+              "keystone species",
+              "invasive weed",
+              "greenhouse gas"
+            ],
+            "answer": "keystone species"
+          },
+          {
+            "question": "In which compound noun does the primary word stress fall on the FIRST syllable?",
+            "options": [
+              "RAINforest",
+              "a green HOUSE (painted green)",
+              "endangered SPEcies"
+            ],
+            "answer": "RAINforest"
+          },
+          {
+            "question": "Protecting coastal wetlands helps prevent flooding and shelters migratory birds, ___? (spoken with falling intonation to invite agreement)",
+            "options": ["doesn't it", "does it", "isn't it"],
+            "answer": "doesn't it"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1+/B2 ecology, keystone species, and biodiversity conservation terms from Topic 11! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "biodiversity",
+            "type": "n",
+            "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+            "example": "Tropical rainforests harbor over half of the world's terrestrial biodiversity."
+          },
+          {
+            "word": "ecosystem",
+            "type": "n",
+            "phonetic": "/ˈiːkəʊsɪstəm/",
+            "example": "Every plant, insect, and predator plays a vital role within a balanced ecosystem."
+          },
+          {
+            "word": "keystone species",
+            "type": "n",
+            "phonetic": "/ˈkiːstəʊn ˈspiːʃiːz/",
+            "example": "Sea otters act as a keystone species by keeping kelp-eating sea urchins in check."
+          },
+          {
+            "word": "food chain",
+            "type": "n",
+            "phonetic": "/ˈfuːd tʃeɪn/",
+            "example": "Pesticide pollution can accumulate along the food chain and harm top predators."
+          },
+          {
+            "word": "wildlife corridor",
+            "type": "n",
+            "phonetic": "/ˈwaɪldlaɪf ˈkɒrɪdɔːr/",
+            "example": "Forested wildlife corridors reconnect isolated habitats split by highways."
+          },
+          {
+            "word": "nature reserve",
+            "type": "n",
+            "phonetic": "/ˈneɪtʃər rɪzɜːv/",
+            "example": "Strict regulations protect rare birds and orchids inside the coastal nature reserve."
+          },
+          {
+            "word": "habitat fragmentation",
+            "type": "n",
+            "phonetic": "/ˈhæbɪtæt ˌfræɡmenˈteɪʃn/",
+            "example": "Unplanned road building causes habitat fragmentation and threatens roaming mammals."
+          },
+          {
+            "word": "pollinator",
+            "type": "n",
+            "phonetic": "/ˈpɒlɪneɪtər/",
+            "example": "Wild bees, butterflies, and bats are essential pollinators for fruit crops and flora."
+          },
+          {
+            "word": "poaching",
+            "type": "n",
+            "phonetic": "/ˈpəʊtʃɪŋ/",
+            "example": "Ranger patrols and community eco-tourism have sharply reduced illegal poaching."
+          },
+          {
+            "word": "endangered species",
+            "type": "n",
+            "phonetic": "/ɪnˈdeɪndʒəd ˈspiːʃiːz/",
+            "example": "International treaties ban commercial trade in critically endangered species."
+          },
+          {
+            "word": "flora and fauna",
+            "type": "n",
+            "phonetic": "/ˈflɔːrər ənd ˈfɔːnə/",
+            "example": "Vietnam's national parks shelter extraordinary diversity of native flora and fauna."
+          },
+          {
+            "word": "canopy",
+            "type": "n",
+            "phonetic": "/ˈkænəpi/",
+            "example": "Rare hornbills nest high inside the dense upper canopy of ancient trees."
+          },
+          {
+            "word": "interdependent",
+            "type": "adj",
+            "phonetic": "/ˌɪntədɪˈpendənt/",
+            "example": "All organisms in a wetland are interdependent for food, shelter, and clean water."
+          },
+          {
+            "word": "ecological niche",
+            "type": "n",
+            "phonetic": "/ˌiːkəˈlɒdʒɪkl niːʃ/",
+            "example": "Each bird species occupies a specialized ecological niche in the forest."
+          },
+          {
+            "word": "trophic cascade",
+            "type": "n",
+            "phonetic": "/ˈtrɒfɪk kæˈskeɪd/",
+            "example": "Reintroducing top predators can trigger a positive trophic cascade across an ecosystem."
+          },
+          {
+            "word": "regenerate",
+            "type": "v",
+            "phonetic": "/rɪˈdʒenəreɪt/",
+            "example": "Protected from overgrazing, native grasslands can regenerate within a few seasons."
+          },
+          {
+            "word": "unravel",
+            "type": "v",
+            "phonetic": "/ʌnˈrævl/",
+            "example": "Losing key pollinators causes agricultural and wild ecosystems to unravel."
+          },
+          {
+            "word": "buffer zone",
+            "type": "n",
+            "phonetic": "/ˈbʌfər zəʊn/",
+            "example": "Sustainable farming in the buffer zone protects core forest areas from encroachment."
+          },
+          {
+            "word": "crack down on",
+            "type": "phr v",
+            "phonetic": "/kræk daʊn ɒn/",
+            "example": "Authorities pledged to crack down on illegal logging and wildlife smuggling."
+          },
+          {
+            "word": "ecological balance",
+            "type": "n",
+            "phonetic": "/ˌiːkəˈlɒdʒɪkl ˈbæləns/",
+            "example": "Conserving wetlands preserves natural flood control and ecological balance."
+          }
+        ]
+      }
     }
   ]
 }
+
 
 
 
