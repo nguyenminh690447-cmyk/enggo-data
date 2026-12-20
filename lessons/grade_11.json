@@ -390,6 +390,391 @@
           }
         ]
       }
+    },
+     {
+      "lessonNumber": 2,
+      "title": "Topic 2: The Generation Gap & Family Dynamics",
+      "background": "bg_u2.png",
+      "partImages": {
+        "2": ["u2_family_bridge.png", "u2_contracted_forms.png"],
+        "3": ["u2_modal_verbs_chart.png"],
+        "4": ["u2_family_dialogue.png"],
+        "5": ["u2_multigenerational_home.png"],
+        "6": ["u2_parenting_podcast.png"],
+        "7": ["u2_family_charter.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 2 of Level 11! Join Maya, Ben, and Linh as they share how open dialogue helps teenagers and parents bridge differences in career choices, screen habits, and personal values.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "You look thoughtful today, Ben. Did you have another debate with your parents about choosing graphic design for university?",
+            "image": "u2_career_discussion.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Yes, I did. My parents believe I must pursue a traditional degree in accounting for financial stability, whereas I want to follow my creative passion.",
+            "image": "u2_creative_vs_traditional.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Living in an extended family taught me that both generations should listen without judgment—parents don't have to control every choice, and teens ought to explain their plans calmly!",
+            "image": "u2_extended_family_dinner.png"
+          }
+        ],
+        "keyWords": ["debate", "stability", "extended family", "judgment", "ought to"],
+        "trueFalseQuestions": [
+          {
+            "question": "Ben's parents want him to study graphic design at university rather than accounting.",
+            "answer": false
+          },
+          {
+            "question": "Linh lives in an extended family and believes mutual listening reduces generational conflict.",
+            "answer": true
+          },
+          {
+            "question": "Linh suggests teenagers should explain their future plans calmly to their parents.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 family structure vocabulary, word families, and contracted forms in natural spoken English.",
+        "vocabGroups": [
+          "family structures: nuclear family (gia đình hạt nhân), extended family (đa thế hệ), generation gap (khoảng cách thế hệ), breadwinner (trụ cột gia đình)",
+          "values & behavior: mutual respect (sự tôn trọng lẫn nhau), curfew (giờ giới nghiêm), peer pressure (áp lực đồng trang lứa), digital native (người sinh ra trong thời đại số)",
+          "word families: respect (n/v) -> respectful (adj) -> respectable (adj); tolerate (v) -> tolerance (n) -> tolerant (adj); conflict (n/v) -> conflicting (adj)",
+          "exam collocations & phrasal verbs: bridge the generation gap, follow in someone's footsteps, see eye to eye, impose strict rules on"
+        ],
+        "pronunciationRule": "Quy tắc Dạng Rút Gọn (Contracted Forms) chuẩn đề thi Ngữ âm THPT:\n- Trong giao tiếp tự nhiên, trợ động từ và từ phủ định 'not' thường được rút gọn bằng dấu lược (') làm thay đổi số lượng âm tiết và nối âm:\n  + Khẳng định: I've (/aɪv/), She's (/ʃiːz/), We're (/wɪər/), They'd (/ðeɪd/), You'll (/juːl/).\n  + Phủ định: don't (/dəʊnt/), doesn't (/ˈdʌznt/), mustn't (/ˈmʌsnt/ - âm 't' ở giữa bị câm!), shouldn't (/ˈʃʊdnt/), haven't (/ˈhævnt/).\n- Lưu ý bẫy phát âm THPT: Từ 'mustn't' đọc là /ˈmʌsnt/ (tuyệt đối KHÔNG đọc âm /t/ ở giữa từ 'must').",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right B1+ phrase: 'Although Khoa and his grandfather hold different views on social media, they still maintain ___ for each other.'",
+            "options": ["mutual respect", "curfew hours", "nuclear households"],
+            "answer": "mutual respect"
+          },
+          {
+            "question": "Choose the right word form: 'Living under one roof requires high ___ and empathy from every family member.'",
+            "options": ["tolerance", "tolerate", "tolerantly"],
+            "answer": "tolerance"
+          },
+          {
+            "question": "Which statement about the pronunciation of the contracted form 'mustn't' is TRUE?",
+            "options": [
+              "The first 't' in 'mustn't' is silent, pronounced /ˈmʌsnt/.",
+              "Both 't' letters are pronounced strongly as /ˈmʌstənt/.",
+              "'Mustn't' has three full syllables in natural speech."
+            ],
+            "answer": "The first 't' in 'mustn't' is silent, pronounced /ˈmʌsnt/."
+          }
+        ],
+        "pronunciationWords": ["generation", "extended", "tolerance", "conflict"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Modal Verbs of Obligation, Necessity, and Advice (must, have to, mustn't, don't have to, should, ought to) for THPT exams.",
+        "grammarCards": [
+          "1. Phân biệt MUST vs. HAVE TO (Nghĩa vụ & Bắt buộc):\n- MUST + V(nguyên mẫu): Sự bắt buộc xuất phát từ cảm xúc/quyết định chủ quan của người nói hoặc nội quy nghiêm ngặt.\n  Ví dụ: I must talk honestly with my parents tonight so they understand my career goals.\n- HAVE TO + V(nguyên mẫu): Sự bắt buộc do hoàn cảnh khách quan, luật lệ hoặc quy định gia đình áp đặt.\n  Ví dụ: In Linh's household, everyone has to put away smartphones during family dinner.",
+          "2. Bẫy kinh điển đề thi THPT — MUSTN'T vs. DON'T HAVE TO:\n- MUSTN'T + V: CẤM ĐOÁN, tuyệt đối không được làm (= not allowed to).\n  Ví dụ: Teenagers mustn't speak disrespectfully to their grandparents.\n- DON'T / DOESN'T HAVE TO + V: KHÔNG CẦN THIẾT phải làm (= not necessary to).\n  Ví dụ: Children don't have to follow in their parents' footsteps if their strengths lie elsewhere.\n- SHOULD / OUGHT TO + V: Lời khuyên nên làm điều đúng đắn (phủ định: shouldn't / ought not to)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "In Maya's family, children ___ return home before 9:30 p.m. on weekdays because that is a strict household rule.",
+            "options": ["have to", "mustn't", "don't have to"],
+            "answer": "have to",
+            "hint": "Quy định bắt buộc từ bên ngoài ('strict household rule') -> dùng 'have to'."
+          },
+          {
+            "question": "You ___ interrupt your elders while they are sharing their life experiences; it is considered impolite.",
+            "options": ["mustn't", "don't have to", "ought to"],
+            "answer": "mustn't",
+            "hint": "Mang nghĩa cấm đoán/không được phép làm điều bất lịch sự -> dùng 'mustn't'."
+          },
+          {
+            "question": "Modern teenagers ___ choose the exact same profession as their parents to make them proud.",
+            "options": ["don't have to", "mustn't", "has to"],
+            "answer": "don't have to",
+            "hint": "Mang nghĩa 'không cần thiết phải' chọn cùng nghề với bố mẹ -> dùng 'don't have to'."
+          },
+          {
+            "question": "Both parents and adolescents ___ practice active listening to resolve misunderstandings peacefully.",
+            "options": ["ought to", "mustn't", "doesn't have to"],
+            "answer": "ought to",
+            "hint": "Lời khuyên tích cực nên làm để hóa giải hiểu lầm -> dùng 'ought to' (+ V nguyên mẫu)."
+          },
+          {
+            "question": "Which sentence has the CLOSEST meaning to: 'It is unnecessary for Khoa to ask permission before reading books in the family library.'?",
+            "options": [
+              "Khoa doesn't have to ask permission before reading books in the family library.",
+              "Khoa mustn't ask permission before reading books in the family library.",
+              "Khoa shouldn't read books in the family library without permission."
+            ],
+            "answer": "Khoa doesn't have to ask permission before reading books in the family library.",
+            "hint": "'It is unnecessary for sb to V' (không cần thiết làm gì) đồng nghĩa chuẩn với 'S + don't/doesn't have to + V'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Parents", "and", "teenagers", "should", "listen", "empathetically", "to", "bridge", "the", "generation", "gap"],
+            "correct": "Parents and teenagers should listen empathetically to bridge the generation gap"
+          },
+          {
+            "words": ["Young", "adults", "do", "not", "have", "to", "follow", "in", "their", "parents", "footsteps"],
+            "correct": "Young adults do not have to follow in their parents footsteps"
+          }
+        ]
+      },
+
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice expressing viewpoints respectfully, handling disagreements over screen time or career paths, and building family consensus with Mr. Alex.",
+        "usefulExpressions": [
+          "I completely understand why you prioritize financial security, Mom and Dad, yet I believe design offers strong digital career prospects.",
+          "In my opinion, parents shouldn't impose overly rigid curfews without discussing safety expectations together.",
+          "To see eye to eye across generations, both sides ought to reserve device-free time for honest conversation."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Family Dynamics Forum! What is one common source of disagreement between teenagers and parents today, and how should families resolve it?",
+            "expectedKeywords": ["screen", "phone", "career", "curfew", "clothes", "study", "listen", "talk", "respect", "should"]
+          },
+          {
+            "teacherPrompt": "Imagine your parents insist you follow in their footsteps, while you prefer a different field. Use 'have to', 'don't have to', or 'ought to' to explain your viewpoint politely!",
+            "expectedKeywords": ["have to", "don't have to", "ought to", "should", "passion", "career", "parents", "respect", "future", "understand"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 sociology passage on 'Digital Natives vs. Digital Immigrants' and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "In many contemporary households, the generation gap is no longer defined solely by music tastes or fashion trends; rather, it is increasingly shaped by contrasting relationships with digital technology. Sociologists often describe adolescents as 'digital natives' who have grown up immersed in smartphones, instant messaging, and online communities, whereas older generations are termed 'digital immigrants' who adapted to these tools later in adulthood. Consequently, parents frequently view prolonged screen time as a distraction from academic responsibilities and face-to-face family bonding. Teenagers, however, perceive social platforms as essential spaces for peer connection, creative expression, and collaborative learning. When neither side appreciates the other's perspective, minor misunderstandings can escalate into recurring domestic conflicts. Family therapists emphasize that rigid bans rarely succeed; instead, households must establish transparent, mutually agreed boundaries. For instance, designating device-free family dinners while allowing teenagers autonomy over weekend leisure fosters trust. Furthermore, reverse mentoring—where youths patiently guide grandparents through useful apps while elders share practical life wisdom—transforms technological differences from a source of friction into a bridge of mutual respect.",
+        "readingQuiz": [
+          {
+            "question": "In the fifth sentence ('...minor misunderstandings can escalate into recurring domestic conflicts.'), the word 'escalate' is closest in meaning to ___.",
+            "options": [
+              "intensify",
+              "disappear",
+              "apologize"
+            ],
+            "answer": "intensify"
+          },
+          {
+            "question": "In the sixth sentence ('When neither side appreciates the other's perspective...'), what does 'neither side' refer to?",
+            "options": [
+              "Parents (digital immigrants) and teenagers (digital natives)",
+              "Family therapists and sociologists",
+              "Online communities and academic schools"
+            ],
+            "answer": "Parents (digital immigrants) and teenagers (digital natives)"
+          },
+          {
+            "question": "What can be INFERRED from the passage about strict bans on smartphones at home?",
+            "options": [
+              "They are generally ineffective compared to negotiated, mutually agreed rules",
+              "They permanently eliminate all generational arguments in extended families",
+              "They are recommended by therapists as the best way to build teen autonomy"
+            ],
+            "answer": "They are generally ineffective compared to negotiated, mutually agreed rules"
+          },
+          {
+            "question": "How does 'reverse mentoring' benefit multigenerational households according to the passage?",
+            "options": [
+              "Youths teach elders digital skills while elders share life wisdom, fostering mutual respect",
+              "Grandparents replace parents in setting strict weekend curfews for teenagers",
+              "Teenagers stop using smartphones entirely during school holidays"
+            ],
+            "answer": "Youths teach elders digital skills while elders share life wisdom, fostering mutual respect"
+          }
+        ],
+        "speakingPrompt": "Discuss how 'reverse mentoring' can work in your own family. What digital skill could you teach an older relative, and what life skill would you like to learn from them?"
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's interview with a family counselor, then write a 140–160 word opinion essay on bridging the generation gap.",
+        "listeningScript": "Welcome back to Modern Family Insights! Today, Mr. Alex speaks with family counselor Dr. Elena Tran about why arguments erupt in extended and nuclear households—and how to calm them. According to Dr. Tran, most parent-teen conflicts stem from unexpressed expectations rather than a lack of affection. Parents worry about their children's future security and safety, so they sometimes impose strict rules without explaining the reasoning behind them. Meanwhile, teenagers crave independence and feel frustrated when treated like young children. Dr. Tran recommends holding a brief weekly family check-in where everyone speaks without interruption, negotiates fair responsibilities, and celebrates small achievements together.",
+        "listeningQuiz": [
+          {
+            "question": "According to Dr. Elena Tran, what is the primary root of most parent-teen conflicts?",
+            "options": [
+              "Unexpressed expectations rather than a lack of love or affection",
+              "Living in large extended families with grandparents",
+              "Teenagers refusing to attend university after high school"
+            ],
+            "answer": "Unexpressed expectations rather than a lack of love or affection"
+          },
+          {
+            "question": "What practical habit does Dr. Tran recommend to reduce household misunderstandings?",
+            "options": [
+              "Holding a brief weekly family check-in with uninterrupted listening and fair negotiation",
+              "Imposing stricter curfews without explaining the reasons to teenagers",
+              "Avoiding discussions about schoolwork and future careers at home"
+            ],
+            "answer": "Holding a brief weekly family check-in with uninterrupted listening and fair negotiation"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write an opinion essay (140-160 words) explaining whether teenagers should have the freedom to choose their own career paths, and how families can resolve disagreements peacefully. Include a clear thesis, two supporting paragraphs, and a conclusion.",
+          "requiredKeywords": ["generation", "respect", "career", "should"],
+          "minWords": 140
+        }
+      },
+
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Family Harmony & Digital Agreement Charter' and complete the Topic 2 Exam Mastery Quiz.",
+        "projectTitle": "Family Harmony & Digital Agreement Charter",
+        "projectTask": "Work in teams of four (Linh, Khoa, Maya, Ben style) to draft a 5-point 'Two-Way Family Charter' outlining fair commitments for both parents and teenagers regarding screen time, household chores, curfews, and career dialogue.",
+        "finalQuiz": [
+          {
+            "question": "Teenagers ___ speak rudely to their grandparents even when they disagree on household rules.",
+            "options": ["mustn't", "don't have to", "ought to"],
+            "answer": "mustn't"
+          },
+          {
+            "question": "Which idiom means 'to agree with each other or share the same viewpoint'?",
+            "options": [
+              "see eye to eye",
+              "follow in someone's footsteps",
+              "account for"
+            ],
+            "answer": "see eye to eye"
+          },
+          {
+            "question": "Khoa ___ wear a uniform on Saturdays because his high school does not hold weekend classes.",
+            "options": ["doesn't have to", "mustn't", "must"],
+            "answer": "doesn't have to"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1+/B2 family dynamics, sociology, and exam collocation terms from Topic 2! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "generation gap",
+            "type": "n",
+            "phonetic": "/ˌdʒenəˈreɪʃn ɡæp/",
+            "example": "Open communication helps parents and teenagers bridge the generation gap."
+          },
+          {
+            "word": "extended family",
+            "type": "n",
+            "phonetic": "/ɪkˌstendɪd ˈfæməli/",
+            "example": "Linh enjoys living in an extended family with her grandparents, parents, and younger brother."
+          },
+          {
+            "word": "nuclear family",
+            "type": "n",
+            "phonetic": "/ˌnjuːkliər ˈfæməli/",
+            "example": "A nuclear family typically consists of parents and their children living together."
+          },
+          {
+            "word": "breadwinner",
+            "type": "n",
+            "phonetic": "/ˈbredwɪnər/",
+            "example": "In modern households, both mothers and fathers often share the role of breadwinner."
+          },
+          {
+            "word": "mutual respect",
+            "type": "n",
+            "phonetic": "/ˌmjuːtʃuəl rɪˈspekt/",
+            "example": "Healthy family relationships thrive on empathy and mutual respect."
+          },
+          {
+            "word": "tolerance",
+            "type": "n",
+            "phonetic": "/ˈtɒlərəns/",
+            "example": "Living happily across three generations requires patience and tolerance."
+          },
+          {
+            "word": "curfew",
+            "type": "n",
+            "phonetic": "/ˈkɜːfjuː/",
+            "example": "Ben's parents set a reasonable 9:30 p.m. curfew on school nights."
+          },
+          {
+            "word": "peer pressure",
+            "type": "n",
+            "phonetic": "/ˈpɪər preʃər/",
+            "example": "Strong family support helps adolescents resist negative peer pressure."
+          },
+          {
+            "word": "digital native",
+            "type": "n",
+            "phonetic": "/ˌdɪdʒɪtl ˈneɪtɪv/",
+            "example": "As digital natives, high school students adapt effortlessly to new educational apps."
+          },
+          {
+            "word": "autonomy",
+            "type": "n",
+            "phonetic": "/ɔːˈtɒnəmi/",
+            "example": "Granting teenagers gradual autonomy teaches them personal responsibility."
+          },
+          {
+            "word": "conflict",
+            "type": "n",
+            "phonetic": "/ˈkɒnflɪkt/",
+            "example": "Calmly explaining your reasoning prevents minor disagreements from turning into conflict."
+          },
+          {
+            "word": "viewpoint",
+            "type": "n",
+            "phonetic": "/ˈvjuːpɔɪnt/",
+            "example": "Mr. Alex encouraged students to consider their parents' viewpoint during debates."
+          },
+          {
+            "word": "empathetically",
+            "type": "adv",
+            "phonetic": "/ˌempəˈθetɪkli/",
+            "example": "Listening empathetically helps resolve misunderstandings between elders and youths."
+          },
+          {
+            "word": "rigid",
+            "type": "adj",
+            "phonetic": "/ˈrɪdʒɪd/",
+            "example": "Overly rigid rules without explanation often cause frustration among teenagers."
+          },
+          {
+            "word": "stability",
+            "type": "n",
+            "phonetic": "/stəˈbɪləti/",
+            "example": "Many parents value financial stability when advising children on career choices."
+          },
+          {
+            "word": "see eye to eye",
+            "type": "idiom",
+            "phonetic": "/siː aɪ tuː aɪ/",
+            "example": "Maya and her mother do not always see eye to eye on fashion, yet they respect each other."
+          },
+          {
+            "word": "follow in someone's footsteps",
+            "type": "idiom",
+            "phonetic": "/ˈfɒləʊ ɪn ˈsʌmwʌnz ˈfʊtsteps/",
+            "example": "Ben prefers pursuing graphic design rather than following in his father's footsteps."
+          },
+          {
+            "word": "bridge the gap",
+            "type": "phr v",
+            "phonetic": "/brɪdʒ ðə ɡæp/",
+            "example": "Weekly family dinners are an effective way to bridge the gap between generations."
+          },
+          {
+            "word": "impose on",
+            "type": "phr v",
+            "phonetic": "/ɪmˈpəʊz ɒn/",
+            "example": "Counselors advise parents not to impose unrealistic career expectations on their teens."
+          },
+          {
+            "word": "escalate",
+            "type": "v",
+            "phonetic": "/ˈeskəleɪt/",
+            "example": "Taking a deep breath keeps small arguments from escalating into heated disputes."
+          }
+        ]
+      }
     }
   ]
 }
+
+
