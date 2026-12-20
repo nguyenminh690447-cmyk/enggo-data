@@ -1926,6 +1926,403 @@
           }
         ]
       }
+    },
+     {
+      "lessonNumber": 6,
+      "title": "Topic 6: Midterm Mock Test & Exam Mastery",
+      "background": "bg_u6.png",
+      "partImages": {
+        "2": ["u6_exam_strategy.png", "u6_phonetics_drill.png"],
+        "3": ["u6_grammar_review.png"],
+        "4": ["u6_dialogue_ordering.png"],
+        "5": ["u6_reading_comprehension.png"],
+        "6": ["u6_listening_essay_mock.png"],
+        "7": ["u6_mock_scorecard.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to your Level 11 Midterm Mock Test & Exam Mastery! Join Mr. Alex, Linh, Khoa, Maya, and Ben as they warm up with rapid-fire THPT National Exam diagnostics covering Topics 1 to 5.",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Welcome to your Midterm Mock Exam! Today's assessment tests every high-frequency grammar trap, phonetics rule, and reading skill from Topics 1 through 5.",
+            "image": "u6_teacher_briefing.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Remember to check whether a participle clause is active or passive, and watch out for prepositions like 'look forward to' followed by a gerund!",
+            "image": "u6_linh_checklist.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Let's read every question carefully, eliminate distractors systematically, and aim for a top score!",
+            "image": "u6_students_ready.png"
+          }
+        ],
+        "keyWords": ["assessment", "participle", "gerund", "distractors", "systematically"],
+        "trueFalseQuestions": [
+          {
+            "question": "Topic 6 serves as a comprehensive Midterm Mock Test reviewing key concepts from Topics 1 to 5.",
+            "answer": true
+          },
+          {
+            "question": "Linh reminds classmates that 'look forward to' should be followed by a bare infinitive verb.",
+            "answer": false
+          },
+          {
+            "question": "Khoa encourages students to eliminate wrong options systematically before choosing an answer.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Mock Test Section A — Phonetics, Word Stress & Academic Collocations! Tackle THPT-style questions on word stress, connected speech, and B1+/B2 vocabulary.",
+        "vocabGroups": [
+          "Review Topic 1 & 2 Collocations: cut down on refined sugar, lay the groundwork for longevity, bridge the generation gap, see eye to eye",
+          "Review Topic 3 Collocations: carbon footprint, pedestrian zone, vertical forest, cope with urban congestion",
+          "Review Topic 4 Collocations: foster regional solidarity, put forward proposals, be committed to promoting peace, qualify for scholarships",
+          "Review Topic 5 Collocations: sequester carbon dioxide, phase out fossil fuels, result in saltwater intrusion, coastal carbon sinks"
+        ],
+        "pronunciationRule": "Tổng ôn Ngữ âm Giữa kỳ (Topics 1–5) chuẩn cấu trúc đề thi THPT:\n1) Trọng âm từ 3–4 âm tiết: Các đuôi '-tion', '-sion', '-ic', '-ity' kéo trọng âm rơi vào âm tiết NGAY TRƯỚC NÓ: lon-GE-vi-ty (2), so-li-DA-ri-ty (3), de-fo-res-TA-tion (4), ca-ta-STRO-phic (3).\n2) Dạng mạnh/yếu & Rút gọn & Nuốt âm: Trợ động từ cuối câu trả lời ngắn đọc dạng mạnh ('Yes, I have.' /hæv/); 'mustn't' câm âm /t/ giữa (/ˈmʌsnt/); phụ âm /t, d/ kẹp giữa hai phụ âm khác được nuốt nhẹ ('best_friends' -> /bes frendz/).",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Word Stress] Choose the word whose primary stress is placed DIFFERENTLY from the others.",
+            "options": [
+              "longevity (stress 2)",
+              "tolerance (stress 1)",
+              "centenarian (stress 3)"
+            ],
+            "answer": "tolerance (stress 1)"
+          },
+          {
+            "question": "[THPT Collocation] Choose the best option: 'Expanding coastal mangrove forests helps ___ massive amounts of carbon dioxide while shielding delta villages from storms.'",
+            "options": ["sequester", "escalate", "impose"],
+            "answer": "sequester"
+          },
+          {
+            "question": "[THPT Connected Speech] In which phrase is the final consonant /d/ naturally elided (dropped) between two consonants?",
+            "options": [
+              "stand_together (/stæn təˈɡeðər/)",
+              "stand_up (/stænd‿ʌp/)",
+              "build_ASEAN (/bɪld‿ˈɑːsiæn/)"
+            ],
+            "answer": "stand_together (/stæn təˈɡeðər/)"
+          }
+        ],
+        "pronunciationWords": ["longevity", "solidarity", "infrastructure", "deforestation"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Mock Test Section B — High-Frequency THPT Grammar Diagnostics! Solve 5 exam-grade questions testing Tenses, Modals, Linking Verbs, Gerunds, and Participle Clauses.",
+        "grammarCards": [
+          "Bảng tổng hợp 5 bẫy ngữ pháp cốt lõi xuất hiện trong đề thi Giữa kỳ Lớp 11:\n1. Past Simple vs. Present Perfect: S + have/has + V3/ed + SINCE + S + V2/ed.\n2. Modal Verbs: MUSTN'T (cấm đoán) khác hoàn toàn DON'T HAVE TO (không cần thiết).\n3. Linking Verbs (look, sound, feel, remain, become) + ADJECTIVE (không dùng Adverb).\n4. Gerunds (V-ing): Làm chủ ngữ chia động từ số ít; đứng sau giới từ ('committed to + V-ing', 'look forward to + V-ing').\n5. Participle Clauses: Rút gọn mệnh đề cùng chủ ngữ — Chủ động dùng V-ing; Bị động dùng V3/ed.",
+          "Chiến thuật loại trừ đáp án trong 15 giây:\n- Bước 1: Gạch chân từ khóa dấu hiệu (since, ago, remain, look forward to, dấu phẩy sau cụm phân từ đầu câu).\n- Bước 2: Đối chiếu chủ ngữ đứng ngay sau dấu phẩy để quyết định V-ing (chủ động) hay V3/ed (bị động)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "[Q1 - Tenses] Since Linh ___ sugary drinks and started jogging six months ago, her physical stamina ___ remarkably.",
+            "options": [
+              "gave up / has improved",
+              "has given up / improved",
+              "gave up / improved"
+            ],
+            "answer": "gave up / has improved",
+            "hint": "Sau 'since' có mốc 'six months ago' chia Quá khứ đơn ('gave up'); mệnh đề chính kéo dài đến hiện tại chia Hiện tại hoàn thành ('has improved')."
+          },
+          {
+            "question": "[Q2 - Modals] High school students ___ follow in their parents' exact career footsteps if their genuine talents lie in another field.",
+            "options": [
+              "don't have to",
+              "mustn't",
+              "has to"
+            ],
+            "answer": "don't have to",
+            "hint": "Mang nghĩa 'không cần thiết phải' (not necessary) -> chọn 'don't have to'."
+          },
+          {
+            "question": "[Q3 - Linking Verbs] Powered by zero-emission electric shuttles, downtown pedestrian zones remain remarkably ___ and ___.",
+            "options": [
+              "peaceful / clean",
+              "peacefully / cleanly",
+              "peacefulness / cleanliness"
+            ],
+            "answer": "peaceful / clean",
+            "hint": "Sau động từ nối 'remain' bắt buộc dùng Tính từ ('peaceful', 'clean')."
+          },
+          {
+            "question": "[Q4 - Gerunds] ___ regional youth exchange forums ___ significantly to strengthening mutual trust across ASEAN.",
+            "options": [
+              "Hosting / contributes",
+              "Host / contribute",
+              "Hosted / contributing"
+            ],
+            "answer": "Hosting / contributes",
+            "hint": "Danh động từ 'Hosting' làm chủ ngữ số ít -> động từ chính chia số ít 'contributes'."
+          },
+          {
+            "question": "[Q5 - Participle Clauses] ___ at alarming rates for timber and farmland, tropical rainforests lose their ability to absorb greenhouse gases.",
+            "options": [
+              "Cleared",
+              "Clearing",
+              "Clear"
+            ],
+            "answer": "Cleared",
+            "hint": "Chủ ngữ chính 'tropical rainforests' bị đốn hạ (nghĩa BỊ ĐỘNG) -> dùng Past Participle 'Cleared'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Powered", "by", "rooftop", "solar", "panels", "the", "eco-library", "cuts", "electricity", "waste", "dramatically"],
+            "correct": "Powered by rooftop solar panels the eco-library cuts electricity waste dramatically"
+          },
+          {
+            "words": ["Bridging", "the", "generation", "gap", "requires", "active", "listening", "and", "mutual", "respect"],
+            "correct": "Bridging the generation gap requires active listening and mutual respect"
+          }
+        ]
+      },
+         "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Mock Test Section C — Utterance Arrangement & Exam Speaking! Practice logical dialogue ordering (a new THPT exam format) and defend a position in Mr. Alex's oral exam.",
+        "usefulExpressions": [
+          "[THPT Dialogue Order] a. Maya: I completely agree—reverse mentoring really helps elders and teens connect. -> b. Ben: Have you tried teaching your grandparents how to use video calls? -> c. Maya: Yes, and in return, my grandfather shared fascinating family stories! (Correct logical order: b - c - a)",
+          "[THPT Paragraph Order] Topic sentence first -> Supporting reason with linking word ('First', 'Furthermore') -> Concluding impact ('Consequently', 'Ultimately').",
+          "From a sustainability standpoint, investing in 15-minute walkable neighborhoods yields both health and climate dividends."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "[Oral Mock Q1] Look at these three mixed turns: (A) 'That sounds inspiring! What specific action will your club take?' (B) 'Realizing the urgency of global warming, we are launching a zero-plastic week.' (C) 'We will replace single-use bottles with bamboo flasks and set up composting bins.' Type the correct order of letters (e.g., B - A - C) and explain why!",
+            "expectedKeywords": ["B", "A", "C", "first", "question", "answer", "order", "plastic", "bamboo"]
+          },
+          {
+            "teacherPrompt": "[Oral Mock Q2] Choose ONE topic from Units 1–5 (Longevity, Generation Gap, Smart Cities, ASEAN, or Climate Action) and give a 2-sentence summary using at least one B1+ vocabulary word!",
+            "expectedKeywords": ["longevity", "vitality", "generation", "respect", "sustainable", "smart", "ASEAN", "solidarity", "climate", "emissions"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Mock Test Section D — Comprehensive THPT Reading Passage! Read a 225-word interdisciplinary passage linking Smart Cities, Youth Leadership, and Climate Action, then solve 4 exam-grade questions.",
+        "readingPassage": "Across Southeast Asia, a new generation of young urban innovators is proving that climate action, smart city design, and regional solidarity are deeply interconnected. Faced with rising summer temperatures and rapid urban expansion, high school and university teams from Vietnam, Singapore, Thailand, and Indonesia recently collaborated at the ASEAN Youth Eco-City Hackathon. Rather than relying solely on costly mega-projects, participants put forward practical, neighborhood-scale solutions tailored to tropical cities. One winning prototype combined permeable sidewalk tiles with solar-powered moisture sensors to prevent flash flooding while cooling overheated streets. Another student initiative introduced 'intergenerational green corridors,' where elderly residents and teenagers jointly tend rooftop vegetable gardens on apartment buildings. Sociologists observing the event noted that working side by side on tangible environmental goals bridges the generation gap far more effectively than abstract lectures. Furthermore, sharing open-source blueprints across borders fosters mutual trust among young citizens who will soon shape regional policy. Driven by youth creativity and cross-cultural cooperation, Southeast Asian cities are steadily transforming into resilient, low-carbon communities where both people and nature can thrive.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] Which title best summarizes the entire passage?",
+            "options": [
+              "Southeast Asian Youth Driving Smart, Intergenerational Climate Solutions",
+              "Why High-Tech Mega-Projects Fail in Tropical Coastal Cities",
+              "The History of Traditional Agriculture in Rural Southeast Asia"
+            ],
+            "answer": "Southeast Asian Youth Driving Smart, Intergenerational Climate Solutions"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the sixth sentence ('...working side by side on tangible environmental goals...'), the word 'tangible' is closest in meaning to ___.",
+            "options": [
+              "concrete and practical",
+              "invisible and theoretical",
+              "expensive and risky"
+            ],
+            "answer": "concrete and practical"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the seventh sentence ('...among young citizens who will soon shape regional policy.'), what does the relative pronoun 'who' refer to?",
+            "options": [
+              "young citizens",
+              "open-source blueprints",
+              "sociologists observing the event"
+            ],
+            "answer": "young citizens"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED about 'intergenerational green corridors' mentioned in the passage?",
+            "options": [
+              "They simultaneously improve urban cooling and strengthen cooperation between older and younger residents",
+              "They prohibit elderly residents from entering modern apartment rooftops",
+              "They require expensive imported sensors from outside Southeast Asia"
+            ],
+            "answer": "They simultaneously improve urban cooling and strengthen cooperation between older and younger residents"
+          }
+        ],
+        "speakingPrompt": "Summarize how the student initiatives in the reading passage combine ideas from Topic 2 (Generation Gap), Topic 3 (Smart Cities), Topic 4 (ASEAN), and Topic 5 (Climate Action)."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Mock Test Section E — Exam Listening & Timed Essay Synthesis! Listen to Mr. Alex's Midterm Briefing on holistic sustainability, then write a 150-word integrative essay.",
+        "listeningScript": "Welcome to your Midterm Listening Assessment! Today, Mr. Alex synthesizes three core lessons from the first half of Grade 11. First, personal health and planetary health are inseparable: walking or cycling to school reduces individual cardiovascular risk while cutting urban carbon emissions. Second, solving complex challenges—from household screen habits to regional climate resilience—requires open dialogue across both generations and national borders. Third, young people do not have to wait until adulthood to lead; small, consistent actions practiced today create measurable ripples across schools and neighborhoods.",
+        "listeningQuiz": [
+          {
+            "question": "According to Mr. Alex, how does cycling or walking to school benefit both individuals and cities?",
+            "options": [
+              "It lowers personal cardiovascular risk while reducing urban carbon emissions",
+              "It eliminates the need for balanced nutrition and eight hours of sleep",
+              "It replaces all international ASEAN climate summits"
+            ],
+            "answer": "It lowers personal cardiovascular risk while reducing urban carbon emissions"
+          },
+          {
+            "question": "What message does Mr. Alex emphasize about young people's role in society?",
+            "options": [
+              "Young people do not have to wait until adulthood because small consistent actions today create real impact",
+              "Teenagers must wait until university before proposing environmental ideas",
+              "Only government officials can bridge generational misunderstandings"
+            ],
+            "answer": "Young people do not have to wait until adulthood because small consistent actions today create real impact"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[Midterm Exam Essay] Write a cohesive essay (140-160 words) explaining how young people can contribute to building healthier, greener, and more united communities today. Connect at least two themes from Topics 1–5 (healthy habits, intergenerational respect, smart eco-cities, ASEAN solidarity, or climate action).",
+          "requiredKeywords": ["sustainable", "solidarity", "community", "habits"],
+          "minWords": 140
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Mock Test Final Section — Exam Readiness Audit! Complete the final 3-question THPT tie-breaker quiz and review your Midterm Readiness Checklist.",
+        "projectTitle": "Level 11 Midterm Exam Readiness & Study Portfolio",
+        "projectTask": "Compile a personal 1-page 'THPT Grammar & Collocation Cheat Sheet' summarizing the top 5 rules from Topics 1–5 (Tense contrast, Modals, Linking verbs, Gerunds, and Participle clauses) and quiz your study partner.",
+        "finalQuiz": [
+          {
+            "question": "[Tie-Breaker 1] ___ by rising sea levels and saltwater intrusion, Mekong Delta farmers are adopting climate-resilient crops.",
+            "options": ["Threatened", "Threatening", "Threaten"],
+            "answer": "Threatened"
+          },
+          {
+            "question": "[Tie-Breaker 2] Vietnamese youth delegates look forward to ___ innovative smart-city models at the ASEAN Summit.",
+            "options": ["showcasing", "showcase", "showcased"],
+            "answer": "showcasing"
+          },
+          {
+            "question": "[Tie-Breaker 3] You ___ use single-use plastic bottles during our school's Zero-Carbon Week; reusable flasks are mandatory.",
+            "options": ["mustn't", "don't have to", "ought to"],
+            "answer": "mustn't"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Review the 20 highest-yield THPT exam vocabulary, collocations, and academic connectors across Topics 1 to 5! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "longevity",
+            "type": "n",
+            "phonetic": "/lɒnˈdʒevəti/",
+            "example": "Consistent exercise and balanced nutrition lay the groundwork for longevity."
+          },
+          {
+            "word": "vitality",
+            "type": "n",
+            "phonetic": "/vaɪˈtæləti/",
+            "example": "Adequate sleep restores physical vitality and sharpens classroom focus."
+          },
+          {
+            "word": "cut down on",
+            "type": "phr v",
+            "phonetic": "/kʌt daʊn ɒn/",
+            "example": "Students should cut down on refined sugar and late-night screen exposure."
+          },
+          {
+            "word": "generation gap",
+            "type": "n",
+            "phonetic": "/ˌdʒenəˈreɪʃn ɡæp/",
+            "example": "Reverse mentoring helps bridge the generation gap in modern households."
+          },
+          {
+            "word": "mutual respect",
+            "type": "n",
+            "phonetic": "/ˌmjuːtʃuəl rɪˈspekt/",
+            "example": "Open dialogue fosters mutual respect between parents and adolescents."
+          },
+          {
+            "word": "see eye to eye",
+            "type": "idiom",
+            "phonetic": "/siː aɪ tuː aɪ/",
+            "example": "Family members can love each other even when they do not see eye to eye on every rule."
+          },
+          {
+            "word": "sustainable",
+            "type": "adj",
+            "phonetic": "/səˈsteɪnəbl/",
+            "example": "Renewable microgrids make future cities environmentally sustainable."
+          },
+          {
+            "word": "infrastructure",
+            "type": "n",
+            "phonetic": "/ˈɪnfrəstrʌktʃər/",
+            "example": "Upgrading public transit infrastructure cuts rush-hour traffic congestion."
+          },
+          {
+            "word": "carbon footprint",
+            "type": "n",
+            "phonetic": "/ˌkɑːbən ˈfʊtprɪnt/",
+            "example": "Cycling to school is a practical way to shrink your daily carbon footprint."
+          },
+          {
+            "word": "livable",
+            "type": "adj",
+            "phonetic": "/ˈlɪvəbl/",
+            "example": "Vertical forests and pedestrian zones make crowded cities far more livable."
+          },
+          {
+            "word": "solidarity",
+            "type": "n",
+            "phonetic": "/ˌsɒlɪˈdærəti/",
+            "example": "Regional solidarity strengthens ASEAN's collective response to global challenges."
+          },
+          {
+            "word": "prosperity",
+            "type": "n",
+            "phonetic": "/prɒˈsperəti/",
+            "example": "Educational integration supports shared prosperity across Southeast Asia."
+          },
+          {
+            "word": "put forward",
+            "type": "phr v",
+            "phonetic": "/pʊt ˈfɔːwəd/",
+            "example": "Youth delegates put forward creative blueprints for green urban districts."
+          },
+          {
+            "word": "be committed to",
+            "type": "phr",
+            "phonetic": "/bi kəˈmɪtɪd tuː/",
+            "example": "Vietnam is committed to promoting peace and sustainable growth in the region."
+          },
+          {
+            "word": "deforestation",
+            "type": "n",
+            "phonetic": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+            "example": "Halting deforestation protects biodiversity and preserves natural carbon sinks."
+          },
+          {
+            "word": "sequester",
+            "type": "v",
+            "phonetic": "/sɪˈkwestər/",
+            "example": "Coastal mangrove forests sequester carbon dioxide up to four times faster than inland woods."
+          },
+          {
+            "word": "fossil fuel",
+            "type": "n",
+            "phonetic": "/ˈfɒsl fjuːəl/",
+            "example": "Phasing out fossil fuels is critical to limiting global temperature rise."
+          },
+          {
+            "word": "tangible",
+            "type": "adj",
+            "phonetic": "/ˈtændʒəbl/",
+            "example": "Campus composting projects produce tangible environmental improvements."
+          },
+          {
+            "word": "resilient",
+            "type": "adj",
+            "phonetic": "/rɪˈzɪliənt/",
+            "example": "Restoring wetlands helps coastal communities become more resilient to storms."
+          },
+          {
+            "word": "intergenerational",
+            "type": "adj",
+            "phonetic": "/ˌɪntədʒenəˈreɪʃənl/",
+            "example": "Intergenerational cooperation unites elders' wisdom with young people's innovation."
+          }
+        ]
+      }
     }
   ]
 }
