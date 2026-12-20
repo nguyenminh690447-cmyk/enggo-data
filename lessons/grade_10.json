@@ -2992,6 +2992,384 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 9,
+      "title": "Topic 9: Protecting Our Environment & Sustainable Living",
+      "background": "bg_u9.png",
+      "partImages": {
+        "2": ["u9_eco_icons.png", "u9_sentence_rhythm.png"],
+        "3": ["u9_reported_speech.png"],
+        "4": ["u9_eco_apology_forum.png"],
+        "5": ["u9_mangrove_restoration.png"],
+        "6": ["u9_wildlife_podcast.png"],
+        "7": ["u9_green_campaign.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 10 Topic 9! Join Linh, Khoa, and Maya as they prepare an eco-awareness presentation after attending an environmental seminar with Mr. Alex.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Hey Khoa, did you take notes during Mr. Alex's seminar yesterday? He warned us that rapid deforestation was threatening thousands of forest species.",
+            "image": "u9_seminar_notes.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Yes! He also explained that coastal wetland ecosystems could absorb huge amounts of carbon if local communities protected them from plastic waste.",
+            "image": "u9_wetland_slides.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "And when Ben asked how high school students could help immediately, Mr. Alex suggested organizing a zero-waste campus week and planting native trees!",
+            "image": "u9_zero_waste_plan.png"
+          }
+        ],
+        "keyWords": ["deforestation", "ecosystem", "absorb", "plastic waste", "native"],
+        "trueFalseQuestions": [
+          {
+            "question": "Mr. Alex warned students that rapid deforestation was threatening thousands of forest species.",
+            "answer": true
+          },
+          {
+            "question": "Khoa noted that coastal wetlands release harmful carbon when protected from plastic waste.",
+            "answer": false
+          },
+          {
+            "question": "Mr. Alex suggested organizing a zero-waste campus week and planting native trees.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1/B1+ environmental conservation vocabulary, word families, and natural English sentence rhythm.",
+        "vocabGroups": [
+          "environmental threats: deforestation (nạn phá rừng), global warming (nóng lên toàn cầu), habitat loss (mất môi trường sống), toxic emissions (khí thải độc hại)",
+          "conservation & ecology: biodiversity (đa dạng sinh học), ecosystem (hệ sinh thái), endangered species (loài có nguy cơ tuyệt chủng), carbon footprint (dấu chân carbon)",
+          "word families: conserve (v) -> conservation (n) -> conservationist (n); pollute (v) -> pollution (n) -> pollutant (n) -> polluted (adj); sustain (v) -> sustainable (adj) -> sustainability (n)",
+          "collocations: combat climate change, preserve natural habitats, curb single-use plastics, restore coastal mangroves"
+        ],
+        "pronunciationRule": "Quy tắc Nhịp điệu Câu tiếng Anh (Sentence Rhythm) chuẩn đề thi THPT:\n- Tiếng Anh là ngôn ngữ nhịp trọng âm (stress-timed language): các âm tiết mang trọng âm (từ nội dung: danh từ, động từ chính, tính từ, trạng từ) xuất hiện theo khoảng thời gian đều đặn, trong khi các từ chức năng không nhấn được đọc rút gọn và nối âm mượt mà.\n- Ví dụ thực hành nhịp điệu:\n  'Clean 'rivers 'protect 'local 'wildlife. (5 nhịp chính)\n  'Students are 'planting 'native 'trees in the 'schoolyard. (5 nhịp chính xen kẽ các âm lướt 'are', 'in the').",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right term: 'Protecting coral reefs and tropical rainforests is essential for preserving Earth's rich ___.'",
+            "options": ["biodiversity", "urbanization", "industrialization"],
+            "answer": "biodiversity"
+          },
+          {
+            "question": "Choose the right word form: 'Marine biologists warned that chemical ___ from factories damage river ecosystems.'",
+            "options": ["pollutants", "pollute", "polluted"],
+            "answer": "pollutants"
+          },
+          {
+            "question": "In natural English sentence rhythm, which words are spoken quickly and unstressed between strong beats?",
+            "options": [
+              "Articles, prepositions, and pronouns (e.g., 'the', 'in', 'they')",
+              "Main action verbs and descriptive adjectives",
+              "Negative auxiliary verbs like 'mustn't' and 'can't'"
+            ],
+            "answer": "Articles, prepositions, and pronouns (e.g., 'the', 'in', 'they')"
+          }
+        ],
+        "pronunciationWords": ["biodiversity", "ecosystem", "deforestation", "conservation"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Reported Speech (Statements, Yes/No Questions, and Wh-Questions) with accurate tense backshifting and time-expression changes.",
+        "grammarCards": [
+          "1. Câu tường thuật trần thuật (Reported Statements: S + said / told + O + (that) + S + V-lùi thì):\n- Quy tắc lùi thì chuẩn: Present Simple -> Past Simple | Present Continuous -> Past Continuous | Will -> Would | Can -> Could | Present Perfect / Past Simple -> Past Perfect.\n- Đổi trạng từ: now -> then | today -> that day | yesterday -> the day before | tomorrow -> the next/following day | here -> there | this -> that.\n- Ví dụ: Maya said, 'We are planting saplings here today.' -> Maya said that they were planting saplings there that day.",
+          "2. Câu hỏi tường thuật (Reported Questions — KHÔNG đảo trợ động từ, KHÔNG dùng dấu chấm hỏi):\n- Câu hỏi Yes/No: S + asked (+ O) + IF / WHETHER + S + V-lùi thì.\n  Ví dụ: Linh asked Khoa, 'Will our club recycle plastic bottles tomorrow?' -> Linh asked Khoa whether their club would recycle plastic bottles the following day.\n- Câu hỏi Wh-: S + asked (+ O) + Wh-word + S + V-lùi thì.\n  Ví dụ: Mr. Alex asked, 'How can teenagers reduce their carbon footprint?' -> Mr. Alex asked how teenagers could reduce their carbon footprint."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Dr. Lan told our class that illegal logging ___ severe soil erosion in mountainous watersheds.",
+            "options": ["was causing", "is causing", "will cause"],
+            "answer": "was causing",
+            "hint": "Động từ tường thuật 'told' ở thì quá khứ nên thì Hiện tại tiếp diễn ('is causing') phải lùi về Quá khứ tiếp diễn ('was causing')."
+          },
+          {
+            "question": "Ben asked Maya ___ she had finished designing the posters for Earth Hour yet.",
+            "options": ["whether", "what", "which"],
+            "answer": "whether",
+            "hint": "Tường thuật câu hỏi Yes/No ('Have you finished...?') cần dùng liên từ 'if' hoặc 'whether' ngay sau động từ 'asked'."
+          },
+          {
+            "question": "Khoa said that his neighborhood eco-team ___ a river clean-up campaign the following weekend.",
+            "options": ["would launch", "will launch", "launches"],
+            "answer": "would launch",
+            "hint": "Trạng từ 'the following weekend' (chuyển từ 'next weekend') đi với động từ tường thuật 'said' -> lùi 'will' thành 'would launch'."
+          },
+          {
+            "question": "The park ranger asked the students what endangered birds ___ during their morning field trip.",
+            "options": ["they had spotted", "had they spotted", "did they spot"],
+            "answer": "they had spotted",
+            "hint": "Trong câu hỏi tường thuật, mệnh đề sau từ để hỏi 'what' giữ trật tự câu trần thuật (S + V-lùi thì: 'they had spotted'), không đảo trợ động từ."
+          },
+          {
+            "question": "Which sentence reports the direct quote CORRECTLY: Linh said to Ben, 'I donated my old textbooks yesterday.'?",
+            "options": [
+              "Linh told Ben that she had donated her old textbooks the day before.",
+              "Linh told Ben that she donated her old textbooks yesterday.",
+              "Linh said Ben that I had donated my old textbooks the day before."
+            ],
+            "answer": "Linh told Ben that she had donated her old textbooks the day before.",
+            "hint": "Chuyển 'said to Ben' -> 'told Ben', đổi ngôi 'I -> she', lùi Quá khứ đơn -> Quá khứ hoàn thành ('had donated'), và đổi 'yesterday -> the day before'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Mr. Alex", "explained", "that", "healthy", "forests", "absorbed", "huge", "amounts", "of", "carbon", "dioxide"],
+            "correct": "Mr. Alex explained that healthy forests absorbed huge amounts of carbon dioxide"
+          },
+          {
+            "words": ["Maya", "asked", "Khoa", "how", "their", "school", "could", "reduce", "single-use", "plastic", "waste"],
+            "correct": "Maya asked Khoa how their school could reduce single-use plastic waste"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice making sincere eco-apologies, acknowledging environmental mistakes, and proposing corrective actions with Mr. Alex.",
+        "usefulExpressions": [
+          "I sincerely apologize for forgetting my reusable water bottle today; I will keep a spare one in my backpack from now on.",
+          "Sorry about leaving the classroom projector on during break—I'll switch it off immediately to save electricity.",
+          "That's completely alright! Building consistent eco-friendly habits takes mindful practice every single day."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Sustainability & Climate Action Forum! What is one daily habit you have changed—or plan to change—to shrink your personal carbon footprint?",
+            "expectedKeywords": ["reusable", "bottle", "bag", "bicycle", "walk", "electricity", "recycle", "plastic", "trees", "save"]
+          },
+          {
+            "teacherPrompt": "Imagine a classmate accidentally threw recyclable aluminum cans into the general waste bin. How would you politely remind them and respond?",
+            "expectedKeywords": ["politely", "recycle", "bin", "sort", "separate", "help", "environment", "plastic", "cans", "together"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 10 environmental science passage on coastal mangrove restoration and answer inference and reference questions.",
+        "readingPassage": "Coastal mangrove forests are among the most productive and valuable ecosystems on Earth, yet they have suffered severe decline over recent decades due to unplanned coastal development and pollution. Growing along tropical shorelines where freshwater rivers meet the sea, mangrove trees possess intricate root systems that stabilize coastlines against storm surges and prevent soil erosion. Furthermore, marine biologists emphasize that healthy mangroves absorb up to four times more carbon per hectare than mature upland tropical forests, making them powerful natural allies against global warming. Beyond climate regulation, their submerged roots serve as vital nurseries for juvenile fish, crabs, and migratory shorebirds, sustaining both biodiversity and local fishing livelihoods. Recognizing these ecological benefits, environmental scientists and youth volunteers in southern Viet Nam have partnered to replant degraded tidal flats with native mangrove species. Local coordinators report that survival rates soar when community members monitor water salinity and remove entangled plastic debris regularly. Ultimately, restoring mangrove ecosystems demonstrates that protecting nature simultaneously safeguards coastal communities and strengthens long-term economic resilience.",
+        "readingQuiz": [
+          {
+            "question": "In the first sentence ('...yet they have suffered severe decline over recent decades...'), what does 'they' refer to?",
+            "options": [
+              "Coastal mangrove forests",
+              "Marine biologists",
+              "Migratory shorebirds"
+            ],
+            "answer": "Coastal mangrove forests"
+          },
+          {
+            "question": "Why are coastal mangroves considered powerful allies against global warming according to the passage?",
+            "options": [
+              "Healthy mangroves absorb up to four times more carbon per hectare than mature upland tropical forests",
+              "They block all sunlight from reaching tropical river deltas",
+              "They replace renewable solar power plants along coastlines"
+            ],
+            "answer": "Healthy mangroves absorb up to four times more carbon per hectare than mature upland tropical forests"
+          },
+          {
+            "question": "In the passage, the word 'intricate' is closest in meaning to ___.",
+            "options": [
+              "complex and tightly interwoven",
+              "fragile and temporary",
+              "completely invisible"
+            ],
+            "answer": "complex and tightly interwoven"
+          },
+          {
+            "question": "What can be INFERRED from the passage about mangrove restoration projects?",
+            "options": [
+              "Active community monitoring and plastic removal significantly improve the survival of newly planted mangroves",
+              "Mangroves grow best in dry desert regions far from saltwater",
+              "Protecting mangroves harms the livelihoods of local coastal fishermen"
+            ],
+            "answer": "Active community monitoring and plastic removal significantly improve the survival of newly planted mangroves"
+          }
+        ],
+        "speakingPrompt": "Explain two major ways that protecting forests and wetlands benefits both wildlife biodiversity and human communities."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Khoa's wildlife conservation report, then write a 120–140 word paragraph on practical ways to protect our environment.",
+        "listeningScript": "Welcome to Eco-Youth Radio! Today, Khoa reports on a student-led wildlife protection campaign near Cat Tien National Park. During their field visit, park rangers told the students that habitat fragmentation and illegal snares were the biggest threats to rare primates and hornbills. Inspired by the rangers' dedication, Khoa's school club raised funds for camera traps and launched a community pledge discouraging the purchase of wild-animal products.",
+        "listeningQuiz": [
+          {
+            "question": "What did park rangers identify as the biggest threats to rare primates and hornbills?",
+            "options": [
+              "Habitat fragmentation and illegal snares",
+              "Heavy snowfall and winter frost",
+              "Too many eco-tourists feeding birds"
+            ],
+            "answer": "Habitat fragmentation and illegal snares"
+          },
+          {
+            "question": "How did Khoa's school club support conservation after the field visit?",
+            "options": [
+              "They raised funds for camera traps and launched a community pledge against buying wild-animal products",
+              "They built a concrete highway inside the national park",
+              "They captured wild birds to keep in classroom cages"
+            ],
+            "answer": "They raised funds for camera traps and launched a community pledge against buying wild-animal products"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a well-structured paragraph (120-140 words) suggesting practical actions that high school students and communities can take to protect the local environment. Include a clear topic sentence, two or three actionable solutions with examples, and a concluding sentence.",
+          "requiredKeywords": ["environment", "reduce", "protect", "sustainable"],
+          "minWords": 120
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Zero-Waste Green Campus Action Plan' and complete the Topic 9 Mastery Quiz.",
+        "projectTitle": "Zero-Waste Green Campus Action Plan",
+        "projectTask": "Work in teams of four (Linh, Khoa, Maya, Ben style) to audit plastic and energy waste at school, interview classmates using reported speech summaries, and propose a 30-day sustainability challenge.",
+        "finalQuiz": [
+          {
+            "question": "The marine scientist told us that coastal wetlands ___ vital protection against tropical storms.",
+            "options": ["provided", "provide will", "are provide"],
+            "answer": "provided"
+          },
+          {
+            "question": "Linh asked Ben ___ he had brought his reusable bamboo cutlery set for the picnic.",
+            "options": ["if", "what", "where"],
+            "answer": "if"
+          },
+          {
+            "question": "Which term refers to the variety of plant and animal life living within a particular habitat or on Earth?",
+            "options": ["biodiversity", "deforestation", "erosion"],
+            "answer": "biodiversity"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1/B1+ environmental conservation, ecology, and sustainable living words from Topic 9! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "environment",
+            "type": "n",
+            "phonetic": "/ɪnˈvaɪrənmənt/",
+            "example": "Protecting our natural environment ensures clean air and water for future generations."
+          },
+          {
+            "word": "biodiversity",
+            "type": "n",
+            "phonetic": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+            "example": "National parks safeguard rich biodiversity across tropical forests and wetlands."
+          },
+          {
+            "word": "ecosystem",
+            "type": "n",
+            "phonetic": "/ˈiːkoʊsɪstəm/",
+            "example": "Every species plays a balanced role within its local wetland ecosystem."
+          },
+          {
+            "word": "deforestation",
+            "type": "n",
+            "phonetic": "/ˌdiːˌfɔːrɪˈsteɪʃn/",
+            "example": "Curbing illegal deforestation helps prevent landslides and carbon emissions."
+          },
+          {
+            "word": "conservation",
+            "type": "n",
+            "phonetic": "/ˌkɑːnsərˈveɪʃn/",
+            "example": "Youth volunteers joined a sea-turtle conservation program along the central coast."
+          },
+          {
+            "word": "endangered",
+            "type": "adj",
+            "phonetic": "/ɪnˈdeɪndʒərd/",
+            "example": "Strict wildlife laws protect endangered primates from poaching and habitat loss."
+          },
+          {
+            "word": "habitat",
+            "type": "n",
+            "phonetic": "/ˈhæbɪtæt/",
+            "example": "Coastal mangroves provide an essential nursery habitat for young marine fish."
+          },
+          {
+            "word": "global warming",
+            "type": "n",
+            "phonetic": "/ˌɡloʊbl ˈwɔːrmɪŋ/",
+            "example": "Transitioning to solar and wind energy slows down global warming."
+          },
+          {
+            "word": "carbon footprint",
+            "type": "n",
+            "phonetic": "/ˌkɑːrbən ˈfʊtprɪnt/",
+            "example": "Cycling to school and eating locally grown food shrink your carbon footprint."
+          },
+          {
+            "word": "emission",
+            "type": "n",
+            "phonetic": "/ɪˈmɪʃn/",
+            "example": "Electric public buses significantly reduce urban greenhouse gas emissions."
+          },
+          {
+            "word": "pollutant",
+            "type": "n",
+            "phonetic": "/pəˈluːtənt/",
+            "example": "Filtering industrial wastewater prevents toxic pollutants from entering rivers."
+          },
+          {
+            "word": "erosion",
+            "type": "n",
+            "phonetic": "/ɪˈroʊʒn/",
+            "example": "Deep mangrove tree roots anchor coastal soil and prevent wave erosion."
+          },
+          {
+            "word": "absorb",
+            "type": "v",
+            "phonetic": "/əbˈzɔːrb/",
+            "example": "Healthy forests absorb millions of tons of carbon dioxide every year."
+          },
+          {
+            "word": "restore",
+            "type": "v",
+            "phonetic": "/rɪˈstɔːr/",
+            "example": "Community volunteers worked together to restore degraded tidal wetlands."
+          },
+          {
+            "word": "preserve",
+            "type": "v",
+            "phonetic": "/prɪˈzɜːrv/",
+            "example": "Strict eco-guidelines preserve ancient cave formations and forest trails."
+          },
+          {
+            "word": "debris",
+            "type": "n",
+            "phonetic": "/dəˈbriː/",
+            "example": "Students cleared floating plastic debris from the canal after heavy rain."
+          },
+          {
+            "word": "reusable",
+            "type": "adj",
+            "phonetic": "/ˌriːˈjuːzəbl/",
+            "example": "Carrying a reusable stainless-steel bottle eliminates hundreds of plastic cups."
+          },
+          {
+            "word": "curb",
+            "type": "v",
+            "phonetic": "/kɜːrb/",
+            "example": "Campus refill stations help curb single-use plastic waste among students."
+          },
+          {
+            "word": "fragmentation",
+            "type": "n",
+            "phonetic": "/ˌfræɡmenˈteɪʃn/",
+            "example": "Wildlife corridors reconnect forests and reduce dangerous habitat fragmentation."
+          },
+          {
+            "word": "zero-waste",
+            "type": "adj",
+            "phonetic": "/ˌzɪroʊ ˈweɪst/",
+            "example": "Maya organized a zero-waste lunch challenge for the entire Grade 10 cohort."
+          }
+        ]
+      }
     }
   ]
 }
