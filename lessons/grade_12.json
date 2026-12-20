@@ -815,6 +815,413 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 3,
+      "title": "Topic 3: Green Living & Circular Economy",
+      "background": "bg_u3.png",
+      "partImages": {
+        "2": ["u3_circular_economy_icons.png", "u3_centering_diphthongs.png"],
+        "3": ["u3_which_clause_diagram.png"],
+        "4": ["u3_zero_waste_debate.png"],
+        "5": ["u3_circular_campus_hub.png"],
+        "6": ["u3_green_design_podcast.png"],
+        "7": ["u3_upcycling_showcase.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 3 of Level 12! Join Khoa, Maya, and Ben as they transform their school cafeteria from a linear 'take-make-dispose' model into a zero-waste circular hub.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Our student committee finally convinced the canteen to switch from single-use plastic trays to reusable stainless steelware, which cuts weekly landfill waste by eighty percent!",
+            "image": "u3_reusable_canteen.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "That's fantastic! We also rely on local urban farms to collect our coffee grounds and vegetable peels for organic compost instead of letting them rot in dumpsters.",
+            "image": "u3_compost_collection.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Moving toward a circular economy ensures that discarded materials continuously regenerate into valuable resources rather than polluting our rivers!",
+            "image": "u3_circular_loop_ben.png"
+          }
+        ],
+        "keyWords": ["landfill", "compost", "circular economy", "discarded", "regenerate"],
+        "trueFalseQuestions": [
+          {
+            "question": "Switching the school canteen to reusable steelware reduced weekly landfill waste by eighty percent.",
+            "answer": true
+          },
+          {
+            "question": "Maya explains that coffee grounds and vegetable peels are thrown into regular dumpsters.",
+            "answer": false
+          },
+          {
+            "question": "Ben notes that a circular economy turns discarded materials back into useful resources.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master circular economy and sustainability vocabulary, confusing exam terms, and centering diphthongs /ɪə/, /eə/, and /ʊə/.",
+        "vocabGroups": [
+          "circular systems: circular economy (kinh tế tuần hoàn), biodegradable (có khả năng phân hủy sinh học), upcycling (tái chế nâng cấp giá trị), closed-loop (vòng lặp khép kín)",
+          "waste & energy: landfill (bãi chôn lấp rác), carbon-neutral (trung hòa carbon), single-use plastic (nhựa dùng một lần), greenwashing (tẩy xanh / quảng cáo xanh giả tạo)",
+          "word families: degrade (v) -> biodegradable (adj) -> degradation (n); sustain (v) -> sustainability (n) -> sustainably (adv); dispose (v) -> disposal (n) -> disposable (adj)",
+          "THPT exam prepositional verbs: rely on / depend on, dispose of (vứt bỏ), opt for (lựa chọn), result in (dẫn đến), result from (bắt nguồn từ)"
+        ],
+        "pronunciationRule": "Quy tắc Phân biệt Ba Nguyên âm đôi Hướng tâm /ɪə/, /eə/ và /ʊə/ chuẩn đề thi Ngữ âm Tốt nghiệp THPT:\n1) Nguyên âm đôi /ɪə/ (lướt từ /ɪ/ về /ə/): thường gặp ở 'ear', 'eer', 'ere', 'ier':\n  + Ví dụ: pioneer (/ˌpaɪəˈnɪər/), atmosphere (/ˈætməsfɪər/), clear (/klɪər/), severe (/sɪˈvɪər/).\n2) Nguyên âm đôi /eə/ (lướt từ /e/ về /ə/): thường gặp ở 'air', 'are', 'ear', 'ere':\n  + Ví dụ: repair (/rɪˈpeər/), aware (/əˈweər/), scarce (/skeəs/), biosphere (/ˈbaɪəʊsfɪər/ -> lưu ý -sphere đọc /sfɪər/, còn where/there đọc /weər/, /ðeər/).\n3) Nguyên âm đôi /ʊə/ (lướt từ /ʊ/ về /ə/): thường gặp ở 'oor', 'our', 'ure':\n  + Ví dụ: tour (/tʊər/), ensure (/ɪnˈʃʊər/), pure (/pjʊər/), mature (/məˈtʃʊər/).",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] Choose the word whose underlined part is pronounced /eə/ rather than /ɪə/.",
+            "options": [
+              "repair (/rɪˈpeər/)",
+              "atmosphere (/ˈætməsfɪər/)",
+              "pioneer (/ˌpaɪəˈnɪər/)"
+            ],
+            "answer": "repair (/rɪˈpeər/)"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'Companies engage in ___ when they spend more money marketing themselves as eco-friendly than actually reducing their environmental footprint.'",
+            "options": ["greenwashing", "upcycling", "composting"],
+            "answer": "greenwashing"
+          },
+          {
+            "question": "[THPT Phrasal Verbs] Which verb + preposition phrase means 'to get rid of waste or unwanted items properly'?",
+            "options": ["dispose of", "rely on", "stem from"],
+            "answer": "dispose of"
+          }
+        ],
+        "pronunciationWords": ["biodegradable", "atmosphere", "repair", "ensure"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Verbs with Fixed Prepositions and Non-defining Relative Clauses with ', which' referring to an entire preceding clause — a classic THPT exam differentiator.",
+        "grammarCards": [
+          "1. Mệnh đề quan hệ không xác định ', WHICH + V(số ít)' quy chiếu CẢ MỆNH ĐỀ PHÍA TRƯỚC (Bẫy kinh điển thi Tốt nghiệp THPT):\n- Khi muốn bình luận hoặc nêu hệ quả của TOÀN BỘ sự việc ở vế trước, ta dùng dấu phẩy (,) + WHICH (tuyệt đối KHÔNG dùng 'that' hay 'what' sau dấu phẩy!).\n- Động từ đứng ngay sau ', which' LUÔN CHIA Ở NGÔI THỨ BA SỐ ÍT (V-s/es hoặc was/has):\n  + Ví dụ 1: Many supermarkets have banned free plastic bags, WHICH ENCOURAGES shoppers to bring reusable totes.\n  + Ví dụ 2: Linh sorted electronic waste properly, WHICH PREVENTED toxic heavy metals from leaking into groundwater.",
+          "2. Cụm Động từ + Giới từ cố định (Verbs with Prepositions) chuẩn đề thi THPT:\n- Phân biệt cặp bẫy RESULT IN vs. RESULT FROM:\n  + Cause + RESULT IN + Effect (Dẫn đến hệ quả): Overusing chemical fertilizers results IN severe soil degradation.\n  + Effect + RESULT FROM + Cause (Bắt nguồn từ nguyên nhân): Severe soil degradation results FROM overusing chemical fertilizers.\n- Nhóm động từ giới từ tần suất cao: dispose OF hazardous waste (xử lý/vứt bỏ), opt FOR renewable power (lựa chọn), refrain FROM littering (kiềm chế/tránh làm gì), invest IN green technology (đầu tư vào)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Our city recently introduced electric bike-sharing stations near every metro stop, ___ commuters to cut daily car emissions.",
+            "options": [
+              "which motivates",
+              "that motivates",
+              "which motivate"
+            ],
+            "answer": "which motivates",
+            "hint": "Quy chiếu toàn bộ hành động ở mệnh đề trước -> bắt buộc dùng ', which' (không dùng 'that' sau dấu phẩy) + động từ chia số ít ('motivates')."
+          },
+          {
+            "question": "Improperly disposing ___ lithium batteries in household trash bins can trigger landfill fires and contaminate groundwater.",
+            "options": [
+              "of",
+              "for",
+              "from"
+            ],
+            "answer": "of",
+            "hint": "Cụm động từ cố định chuẩn đề thi THPT: 'dispose of sth' (vứt bỏ, xử lý chất thải gì)."
+          },
+          {
+            "question": "Urban microplastic pollution largely results ___ synthetic clothing fibers washing out during routine laundry cycles.",
+            "options": [
+              "from",
+              "in",
+              "to"
+            ],
+            "answer": "from",
+            "hint": "Hệ quả đứng trước ('Urban microplastic pollution') + nguyên nhân đứng sau ('synthetic clothing fibers...') -> dùng 'result from' (bắt nguồn từ)."
+          },
+          {
+            "question": "More conscious consumers are opting ___ refillable glass containers and locally grown produce, ___ significantly shrinks packaging waste.",
+            "options": [
+              "for / which",
+              "to / that",
+              "in / what"
+            ],
+            "answer": "for / which",
+            "hint": "'Opt for sth' (lựa chọn cái gì); vế sau quy chiếu cả mệnh đề trước nên dùng ', which'."
+          },
+          {
+            "question": "Which sentence combines 'Khoa repaired his broken laptop instead of buying a new one. This saved both money and electronic waste.' CORRECTLY?",
+            "options": [
+              "Khoa repaired his broken laptop instead of buying a new one, which saved both money and electronic waste.",
+              "Khoa repaired his broken laptop instead of buying a new one, that saved both money and electronic waste.",
+              "Khoa repaired his broken laptop instead of buying a new one, which saving both money and electronic waste."
+            ],
+            "answer": "Khoa repaired his broken laptop instead of buying a new one, which saved both money and electronic waste.",
+            "hint": "Nối hai câu bằng ', which + V(chia thì)' để quy chiếu toàn bộ hành động sửa máy tính ở câu đầu."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Students", "brought", "reusable", "bottles", "to", "school", "which", "eliminated", "thousands", "of", "plastic", "cups"],
+            "correct": "Students brought reusable bottles to school which eliminated thousands of plastic cups"
+          },
+          {
+            "words": ["Circular", "product", "design", "focuses", "on", "repairing", "reusing", "and", "recycling", "valuable", "materials"],
+            "correct": "Circular product design focuses on repairing reusing and recycling valuable materials"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice making persuasive green proposals, spotting greenwashing claims, and defending circular lifestyle habits with Mr. Alex.",
+        "usefulExpressions": [
+          "Rather than discarding slightly worn electronics, we ought to support community repair cafes, which extends device lifespans.",
+          "Whenever a brand advertises vague 'eco-friendly' labels without verified data, critical consumers look closely for greenwashing.",
+          "Switching our class event to digital invitations and locally sourced snacks is a practical step toward carbon neutrality."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Circular Economy Workshop! Describe one eco-friendly habit you practice at home or school—connect its positive result using ', which + verb'!",
+            "expectedKeywords": ["which", "reusable", "recycle", "plastic", "water", "electricity", "bicycle", "waste", "reduces", "helps"]
+          },
+          {
+            "teacherPrompt": "How can teenagers tell the difference between genuine sustainable products and 'greenwashing' advertisements? Share two practical tips!",
+            "expectedKeywords": ["check", "label", "certification", "packaging", "data", "proof", "repair", "reusable", "honest", "claims"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 250-word B2 environmental economics passage on 'From Linear Waste to Circular Design: Rethinking How We Make and Use Things' and solve THPT-grade questions.",
+        "readingPassage": "For over a century, industrial manufacturing has operated predominantly on a linear 'take-make-dispose' model: raw minerals and fossil fuels are extracted, transformed into consumer goods, used briefly, and ultimately dumped into landfills or incinerators. While this approach fueled rapid material abundance, it has simultaneously depleted finite ecosystems and generated mounting plastic and electronic waste crises. To break this unsustainable cycle, economists and industrial designers are championing the 'circular economy'—a regenerative system inspired by natural ecosystems where nothing goes to waste. Unlike conventional recycling, which often downgrades materials into lower-quality products, circular design prioritizes durability, modularity, and effortless repair from the very beginning. For example, progressive electronics manufacturers now engineer smartphones with easily replaceable batteries and standardized screws, which empowers consumers to fix minor faults instead of replacing entire devices. Similarly, innovative textile startups convert agricultural byproducts—such as pineapple leaves and coffee husks—into biodegradable fabrics that safely enrich soil at the end of their lifecycle. Equally transformative is the shift from ownership to 'product-as-a-service' models, where companies retain ownership of appliances or lighting systems and maintain them indefinitely, aligning corporate profit with resource conservation. Ultimately, transitioning to a circular economy requires not only smarter engineering and extended producer responsibility laws, but also mindful citizens who value longevity and repair over disposable convenience.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the central theme of the passage?",
+            "options": [
+              "How circular design and regenerative business models replace wasteful linear production",
+              "Why conventional recycling completely solves global electronic waste without design changes",
+              "The history of fossil fuel extraction during the nineteenth century"
+            ],
+            "answer": "How circular design and regenerative business models replace wasteful linear production"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the third sentence ('...economists and industrial designers are championing the circular economy...'), the word 'championing' is closest in meaning to ___.",
+            "options": [
+              "actively supporting and promoting",
+              "secretly criticizing and banning",
+              "accidentally forgetting"
+            ],
+            "answer": "actively supporting and promoting"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the sixth sentence ('...biodegradable fabrics that safely enrich soil at the end of their lifecycle.'), what does 'their' refer to?",
+            "options": [
+              "biodegradable fabrics",
+              "progressive electronics manufacturers",
+              "standardized screws"
+            ],
+            "answer": "biodegradable fabrics"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED about 'product-as-a-service' business models described in the passage?",
+            "options": [
+              "Manufacturers earn more when appliances last longer and are easy to repair rather than breaking quickly",
+              "Consumers are forced to throw away broken lighting systems every six months",
+              "Companies avoid responsibility for maintaining the products they supply"
+            ],
+            "answer": "Manufacturers earn more when appliances last longer and are easy to repair rather than breaking quickly"
+          }
+        ],
+        "speakingPrompt": "Compare a 'linear' item you used recently (such as a disposable plastic cup) with a 'circular' alternative, and explain how repairability changes consumer habits."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with a sustainable fashion designer, then write a 150–170 word problem-and-solution essay on fast fashion and green living.",
+        "listeningScript": "Welcome back to Circular Futures Lab! Today, Mr. Alex interviews sustainable textile innovator Linh Vu about tackling fast-fashion waste among young shoppers. According to Linh, the global apparel industry generates millions of tons of textile waste annually because cheaply made garments are worn only a handful of times before being discarded. To counter this trend, Linh's studio partners with high schools to host 'Swap and Mend' pop-up events, where students trade outgrown jackets and learn basic visible-mending stitches to customize denim. She also urges teenagers to check garment care labels for natural or recycled fibers, noting that extending a garment's active life by just nine months reduces its carbon and water footprint by up to thirty percent.",
+        "listeningQuiz": [
+          {
+            "question": "What happens at the 'Swap and Mend' events organized by Linh Vu's studio in high schools?",
+            "options": [
+              "Students exchange outgrown clothes and learn basic stitching techniques to repair denim",
+              "Students burn old polyester jackets to generate electricity for classrooms",
+              "Students buy brand-new synthetic outfits every week at discounted prices"
+            ],
+            "answer": "Students exchange outgrown clothes and learn basic stitching techniques to repair denim"
+          },
+          {
+            "question": "By how much does extending a garment's active life by nine months cut its carbon and water footprint?",
+            "options": [
+              "By up to thirty percent",
+              "By exactly eighty percent",
+              "By less than two percent"
+            ],
+            "answer": "By up to thirty percent"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write a problem-and-solution essay (150-170 words) explaining two environmental problems caused by single-use plastics or fast fashion, and proposing two practical circular-living solutions for students and schools. Include at least one ', which' clause referring to a whole sentence.",
+          "requiredKeywords": ["circular", "waste", "reusable", "which"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Campus Circular Economy & Swap-and-Repair Fair Blueprint' and complete the Topic 3 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "Campus Circular Economy & Swap-and-Repair Fair Blueprint",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to organize a school-wide Circular Living Fair featuring a electronics/book repair station, a clothing swap rack, a canteen composting audit, and an anti-greenwashing consumer quiz.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Grammar] Our high school installed filtered water refill stations on every floor, ___ thousands of single-use plastic bottles each semester.",
+            "options": [
+              "which saves",
+              "that saves",
+              "which save"
+            ],
+            "answer": "which saves"
+          },
+          {
+            "question": "[THPT Prepositions] Severe soil and waterway contamination often results ___ improperly disposing ___ untreated industrial and electronic waste.",
+            "options": [
+              "from / of",
+              "in / for",
+              "to / with"
+            ],
+            "answer": "from / of"
+          },
+          {
+            "question": "[THPT Phonetics] Choose the word whose underlined vowel sound is pronounced /ɪə/.",
+            "options": [
+              "atmosphere (/ˈætməsfɪər/)",
+              "repair (/rɪˈpeər/)",
+              "ensure (/ɪnˈʃʊər/)"
+            ],
+            "answer": "atmosphere (/ˈætməsfɪər/)"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 green living, circular economy, and THPT exam collocation terms from Topic 3! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "circular economy",
+            "type": "n",
+            "phonetic": "/ˈsɜːkjələr ɪˈkɒnəmi/",
+            "example": "A circular economy keeps products and materials in use through repair, reuse, and regeneration."
+          },
+          {
+            "word": "biodegradable",
+            "type": "adj",
+            "phonetic": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+            "example": "Switching to biodegradable food packaging prevents long-term microplastic pollution."
+          },
+          {
+            "word": "upcycling",
+            "type": "n",
+            "phonetic": "/ˈʌpsaɪklɪŋ/",
+            "example": "Upcycling turns discarded glass jars and denim scraps into creative, higher-value items."
+          },
+          {
+            "word": "greenwashing",
+            "type": "n",
+            "phonetic": "/ˈɡriːnwɒʃɪŋ/",
+            "example": "Informed shoppers look beyond greenwashing slogans to verify genuine sustainability certifications."
+          },
+          {
+            "word": "landfill",
+            "type": "n",
+            "phonetic": "/ˈlændfɪl/",
+            "example": "Composting organic canteen leftovers drastically cuts the waste sent to municipal landfills."
+          },
+          {
+            "word": "carbon-neutral",
+            "type": "adj",
+            "phonetic": "/ˌkɑːbən ˈnjuːtrəl/",
+            "example": "The university aims to become carbon-neutral by pairing solar microgrids with reforestation."
+          },
+          {
+            "word": "regenerative",
+            "type": "adj",
+            "phonetic": "/rɪˈdʒenərətɪv/",
+            "example": "Regenerative agriculture restores depleted topsoil while capturing atmospheric carbon."
+          },
+          {
+            "word": "modularity",
+            "type": "n",
+            "phonetic": "/ˌmɒdjʊˈlærəti/",
+            "example": "Designing laptops with modularity lets users upgrade batteries or screens easily."
+          },
+          {
+            "word": "durability",
+            "type": "n",
+            "phonetic": "/ˌdjʊərəˈbɪləti/",
+            "example": "Prioritizing durability over disposable trends saves consumers money and natural resources."
+          },
+          {
+            "word": "byproduct",
+            "type": "n",
+            "phonetic": "/ˈbaɪprɒdʌkt/",
+            "example": "Innovative designers transform pineapple leaves—an agricultural byproduct—into vegan leather."
+          },
+          {
+            "word": "incinerator",
+            "type": "n",
+            "phonetic": "/ɪnˈsɪnəreɪtər/",
+            "example": "Reducing single-use plastics lowers toxic emissions from municipal waste incinerators."
+          },
+          {
+            "word": "finite",
+            "type": "adj",
+            "phonetic": "/ˈfaɪnaɪt/",
+            "example": "Earth's rare-earth minerals and freshwater reserves are finite and must be conserved wisely."
+          },
+          {
+            "word": "contaminate",
+            "type": "v",
+            "phonetic": "/kənˈtæmɪneɪt/",
+            "example": "Leaking batteries can contaminate soil and underground drinking water supplies."
+          },
+          {
+            "word": "discard",
+            "type": "v",
+            "phonetic": "/dɪˈskɑːd/",
+            "example": "Think twice before you discard a garment that only needs a simple button or seam repair."
+          },
+          {
+            "word": "deplete",
+            "type": "v",
+            "phonetic": "/dɪˈpliːt/",
+            "example": "Linear extraction models rapidly deplete forests, fisheries, and mineral deposits."
+          },
+          {
+            "word": "dispose of",
+            "type": "phr v",
+            "phonetic": "/dɪˈspəʊz ɒv/",
+            "example": "Always dispose of expired electronics at certified e-waste collection centers."
+          },
+          {
+            "word": "opt for",
+            "type": "phr v",
+            "phonetic": "/ɒpt fɔːr/",
+            "example": "More students now opt for refillable stainless-steel bottles instead of bottled water."
+          },
+          {
+            "word": "result from",
+            "type": "phr v",
+            "phonetic": "/rɪˈzʌlt frɒm/",
+            "example": "Much ocean plastic pollution results from poorly managed single-use packaging."
+          },
+          {
+            "word": "champion",
+            "type": "v",
+            "phonetic": "/ˈtʃæmpiən/",
+            "example": "Youth climate leaders champion repair laws that require manufacturers to supply spare parts."
+          },
+          {
+            "word": "lifecycle",
+            "type": "n",
+            "phonetic": "/ˈlaɪfsaɪkl/",
+            "example": "Assessing a product's entire lifecycle reveals its true environmental footprint."
+          }
+        ]
+      }
     }
   ]
 }
+
