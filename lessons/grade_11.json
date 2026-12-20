@@ -2727,9 +2727,418 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 8,
+      "title": "Topic 8: Post-Secondary Pathways & Career Readiness",
+      "background": "bg_u8.png",
+      "partImages": {
+        "2": ["u8_career_pathways.png", "u8_question_intonation.png"],
+        "3": ["u8_perfect_participle_chart.png"],
+        "4": ["u8_career_counseling.png"],
+        "5": ["u8_vocational_vs_uni.png"],
+        "6": ["u8_skills_podcast.png"],
+        "7": ["u8_career_fair_booth.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 8 of Level 11! Join Khoa, Maya, and Ben at their high school Career Pathways Fair as they weigh academic university degrees, hands-on vocational apprenticeships, and gap-year internships.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Having attended two career workshops this morning, I realize there are several rewarding routes after high school besides traditional academic degrees.",
+            "image": "u8_career_expo_hall.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "True! My cousin chose a vocational culinary and hospitality program—having completed a paid apprenticeship, she secured a management role right after graduation.",
+            "image": "u8_vocational_apprentice.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Whether we pursue higher education or technical training, aligning our strengths with real-world labor demand is the smartest investment!",
+            "image": "u8_university_vs_tech.png"
+          }
+        ],
+        "keyWords": ["pathways", "vocational", "apprenticeship", "higher education", "labor demand"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa believes a traditional four-year university degree is the only rewarding option after high school.",
+            "answer": false
+          },
+          {
+            "question": "Maya's cousin completed a vocational hospitality program with a paid apprenticeship and quickly found a management job.",
+            "answer": true
+          },
+          {
+            "question": "Ben emphasizes matching personal strengths with real-world job market demand.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 higher education and vocational training vocabulary, word families, and intonation in Yes/No versus Wh- questions.",
+        "vocabGroups": [
+          "post-secondary options: higher education (giáo dục đại học), vocational school (trường dạy nghề), apprenticeship (chương trình học nghề thực hành), bachelor's degree (bằng cử nhân)",
+          "qualifications & skills: qualification (bằng cấp, trình độ), soft skills (kỹ năng mềm), hands-on experience (kinh nghiệm thực tế), employability (khả năng có việc làm)",
+          "word families: qualify (v) -> qualification (n) -> qualified (adj); vocation (n) -> vocational (adj) -> vocationally (adv); employ (v) -> employability (n) -> employer (n)",
+          "exam collocations & phrasal verbs: pursue higher education, gain practical experience, meet entry requirements, embark on a career path"
+        ],
+        "pronunciationRule": "Quy tắc Ngữ điệu trong Câu hỏi Yes/No & Câu hỏi Wh- (Intonation in Yes/No and Wh- Questions) chuẩn đề thi THPT:\n1) Câu hỏi Yes/No (Bắt đầu bằng trợ động từ Do, Does, Did, Have, Can, Will, Are...) -> LÊN GIỌNG ở cuối câu (Rising intonation ↗):\n  + Have you chosen your university major yet? ↗\n  + Does that vocational college offer paid internships? ↗\n2) Câu hỏi Wh- (Bắt đầu bằng What, Which, Where, When, Why, How...) -> XUỐNG GIỌNG ở cuối câu (Falling intonation ↘):\n  + Which career pathway suits your practical strengths best? ↘\n  + How long does an engineering apprenticeship usually take? ↘",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right B1+ noun: 'Combining academic knowledge with a six-month ___ gives graduates valuable hands-on workplace experience.'",
+            "options": ["apprenticeship", "bachelor", "tuition"],
+            "answer": "apprenticeship"
+          },
+          {
+            "question": "Choose the right word form: 'Strong digital literacy and teamwork significantly boost a young graduate's ___ in competitive industries.'",
+            "options": ["employability", "employ", "employable"],
+            "answer": "employability"
+          },
+          {
+            "question": "Which intonation pattern is standard when asking 'What qualifications do you need for renewable energy engineering?'",
+            "options": [
+              "Falling intonation at the end of the Wh- question",
+              "Rising intonation at the end of the Wh- question",
+              "Flat monotone across every word without pitch change"
+            ],
+            "answer": "Falling intonation at the end of the Wh- question"
+          }
+        ],
+        "pronunciationWords": ["qualification", "apprenticeship", "vocational", "employability"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Perfect Gerunds (having + V3/ed) and Perfect Participles (having + V3/ed vs. having been + V3/ed) — a classic THPT exam differentiator.",
+        "grammarCards": [
+          "1. Danh động từ Hoàn thành (Perfect Gerund: HAVING + V3/ed):\n- Dùng thay cho Gerund thường (V-ing) sau các động từ/giới từ (admit, deny, regret, appreciate, recall, apologize for, be proud of) để nhấn mạnh hành động ĐÃ XẢY RA XONG TRƯỚC hành động của động từ chính:\n  + Ví dụ 1: Ben admitted HAVING PROCRASTINATED on his scholarship essay last week. (Việc trì hoãn xảy ra trước lúc thừa nhận).\n  + Ví dụ 2: Maya is proud of HAVING COMPLETED her coding certificate before finishing Grade 11.",
+          "2. Phân từ Hoàn thành (Perfect Participle Clause — Rút gọn 2 mệnh đề cùng chủ ngữ nhấn mạnh trình tự trước-sau):\n- Chủ động: HAVING + V3/ed, S + V -> HAVING RESEARCHED several colleges, Linh narrowed her choices down to three programs. (Nghiên cứu xong rồi mới thu hẹp lựa chọn).\n- Bị động: HAVING BEEN + V3/ed, S + V -> HAVING BEEN TRAINED in modern robotics labs, vocational graduates enter the workforce with confidence.\n- Bẫy kinh điển đề thi THPT: Kiểm tra trình tự thời gian 'xảy ra trước -> dùng Having + V3/ed' và phân biệt chủ động vs. bị động ('Having been + V3/ed')!"
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ three different technical institutes, Khoa finally decided to enroll in an industrial automation program.",
+            "options": [
+              "Having visited",
+              "Having been visited",
+              "Visited"
+            ],
+            "answer": "Having visited",
+            "hint": "Chủ ngữ 'Khoa' chủ động đi tham quan xong trước khi quyết định -> dùng Perfect Participle chủ động 'Having visited'."
+          },
+          {
+            "question": "___ with state-of-the-art diagnostic tools during their apprenticeship, the young technicians were hired immediately.",
+            "options": [
+              "Having been equipped",
+              "Having equipped",
+              "Equipping"
+            ],
+            "answer": "Having been equipped",
+            "hint": "Chủ ngữ 'the young technicians' ĐƯỢC trang bị kỹ năng trước khi được tuyển dụng (bị động + hoàn thành trước) -> dùng 'Having been equipped'."
+          },
+          {
+            "question": "Linh regretted not ___ enough time to volunteer at the local hospital before submitting her medical school application.",
+            "options": [
+              "having spent",
+              "spend",
+              "to have spent"
+            ],
+            "answer": "having spent",
+            "hint": "Sau 'regret + not' diễn tả sự nuối tiếc về việc đã không làm trong quá khứ -> dùng Perfect Gerund 'having spent'."
+          },
+          {
+            "question": "___ their final high school examinations, many students take a structured summer internship to test potential careers.",
+            "options": [
+              "Having finished",
+              "Having been finished",
+              "Finish"
+            ],
+            "answer": "Having finished",
+            "hint": "'Many students' chủ động hoàn thành kỳ thi trước khi đi thực tập hè -> chọn 'Having finished'."
+          },
+          {
+            "question": "Which sentence rewrites 'After Maya had won a national robotics medal, she received two university scholarship offers.' CORRECTLY?",
+            "options": [
+              "Having won a national robotics medal, Maya received two university scholarship offers.",
+              "Having been won a national robotics medal, Maya received two university scholarship offers.",
+              "Winning a national robotics medal, two university scholarship offers were sent to Maya."
+            ],
+            "answer": "Having won a national robotics medal, Maya received two university scholarship offers.",
+            "hint": "Hành động 'had won' xảy ra trước 'received' và cùng chủ ngữ chủ động 'Maya' -> rút gọn chuẩn thành 'Having won...'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Having", "completed", "a", "vocational", "apprenticeship", "Ben", "secured", "a", "full-time", "engineering", "job"],
+            "correct": "Having completed a vocational apprenticeship Ben secured a full-time engineering job"
+          },
+          {
+            "words": ["Students", "should", "align", "their", "personal", "strengths", "with", "future", "labor", "market", "needs"],
+            "correct": "Students should align their personal strengths with future labor market needs"
+          }
+        ]
+      },
+
+
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice making academic appointments with career advisors, comparing post-secondary routes, and justifying your study plan with Mr. Alex.",
+        "usefulExpressions": [
+          "Good afternoon, Mr. Alex. Could I schedule a brief advising session to discuss university versus vocational pathways?",
+          "Having weighed both tuition costs and practical training, I believe a dual-study program suits my learning style best.",
+          "While a bachelor's degree builds deep theoretical foundations, a technical diploma accelerates entry into skilled trades."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Career Readiness Advising Desk! Which post-secondary pathway interests you most—academic university, vocational college, or a gap-year internship—and why?",
+            "expectedKeywords": ["university", "vocational", "internship", "skills", "degree", "experience", "career", "because", "practical", "study"]
+          },
+          {
+            "teacherPrompt": "Tell me one achievement or preparation step you have completed in high school that makes you proud—start with 'I am proud of having...' or 'Having..., I...'!",
+            "expectedKeywords": ["having", "proud", "completed", "learned", "joined", "improved", "won", "prepared", "helped", "studied"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 education and labor-economics passage on 'Rethinking Post-Secondary Success: Academic Degrees vs. Vocational Mastery' and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "For decades, high school graduates across many countries were conditioned to view a four-year university degree as the sole gateway to middle-class prosperity. Today, however, rapid technological shifts and evolving labor markets are reshaping how educators and employers evaluate post-secondary pathways. While academic universities remain indispensable for professions requiring deep theoretical research—such as medicine, law, and fundamental science—modern vocational and technical institutes have emerged as equally respected routes to rewarding careers. Unlike traditional lecture-heavy programs, contemporary vocational curricula integrate classroom instruction directly with paid industry apprenticeships. By spending half their week in real workshops, hospitals, or renewable-energy labs, apprentices graduate debt-free with verifiable technical credentials and established professional networks. Labor economists note that industries facing acute skill shortages—including precision manufacturing, cybersecurity maintenance, healthcare technology, and green construction—frequently offer starting salaries that rival or surpass those of general university graduates. Nevertheless, career counselors emphasize that the choice is not strictly binary; modular education systems increasingly allow technical diploma holders to transfer credits toward bachelor's degrees later in life. Ultimately, young people thrive when they select pathways aligned with their aptitudes, curiosity, and lifelong adaptability rather than outdated social prestige.",
+        "readingQuiz": [
+          {
+            "question": "In the third sentence ('While academic universities remain indispensable for professions...'), the word 'indispensable' is closest in meaning to ___.",
+            "options": [
+              "essential",
+              "optional",
+              "outdated"
+            ],
+            "answer": "essential"
+          },
+          {
+            "question": "In the sixth sentence ('...starting salaries that rival or surpass those of general university graduates.'), what does the pronoun 'those' refer to?",
+            "options": [
+              "starting salaries",
+              "acute skill shortages",
+              "modern vocational institutes"
+            ],
+            "answer": "starting salaries"
+          },
+          {
+            "question": "What can be INFERRED from the passage about students who choose vocational education today?",
+            "options": [
+              "They can still pursue a university bachelor's degree later by transferring credits if they wish",
+              "They are permanently barred from entering high-paying technology or healthcare sectors",
+              "They must pay higher tuition fees than four-year academic university students"
+            ],
+            "answer": "They can still pursue a university bachelor's degree later by transferring credits if they wish"
+          },
+          {
+            "question": "How do contemporary vocational programs differ from traditional lecture-heavy courses according to the passage?",
+            "options": [
+              "They combine classroom lessons directly with paid hands-on industry apprenticeships",
+              "They focus exclusively on theoretical philosophy and ancient history",
+              "They forbid students from networking with employers until after graduation"
+            ],
+            "answer": "They combine classroom lessons directly with paid hands-on industry apprenticeships"
+          }
+        ],
+        "speakingPrompt": "Compare the advantages of entering a paid vocational apprenticeship right after Grade 12 versus pursuing a four-year academic bachelor's degree. Which factors matter most for your personal goals?"
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's interview with a university admissions and career strategist, then write a 140–160 word comparative essay.",
+        "listeningScript": "Welcome back to Future Career Compass! Today, Mr. Alex interviews career strategist Hannah Vu on how eleventh graders can prepare wisely for life after graduation. According to Hannah, the biggest mistake students make is waiting until the final month of Grade 12 to explore career options. Instead, having shadowed professionals or volunteered during summer breaks, confident applicants understand what a job actually entails day to day. Hannah also highlights the rising demand for 'T-shaped' graduates—individuals who combine deep expertise in one technical or academic field with broad transferable skills such as critical thinking, bilingual communication, and ethical digital literacy.",
+        "listeningQuiz": [
+          {
+            "question": "According to strategist Hannah Vu, what is the biggest mistake high school students make regarding career planning?",
+            "options": [
+              "Waiting until the final month of Grade 12 to start exploring career options",
+              "Volunteering or shadowing professionals during summer vacations",
+              "Developing bilingual communication alongside technical expertise"
+            ],
+            "answer": "Waiting until the final month of Grade 12 to start exploring career options"
+          },
+          {
+            "question": "What does Hannah Vu mean by 'T-shaped' graduates?",
+            "options": [
+              "Graduates who pair deep expertise in one field with broad transferable soft skills",
+              "Graduates who switch university majors every single semester",
+              "Graduates who only study theoretical mathematics without teamwork"
+            ],
+            "answer": "Graduates who pair deep expertise in one field with broad transferable soft skills"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a comparative essay (140-160 words) discussing the key advantages of academic university education versus vocational training for high school leavers, and explaining how students should choose the best path for themselves. Include a clear introduction, two body paragraphs, and a conclusion.",
+          "requiredKeywords": ["university", "vocational", "skills", "career"],
+          "minWords": 140
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Post-Secondary Pathway & Personal Action Roadmap' and complete the Topic 8 Exam Mastery Quiz.",
+        "projectTitle": "Post-Secondary Pathway & Personal Action Roadmap",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to create a comparative Career Pathways Guide profiling two academic majors and two high-demand vocational trades, including entry requirements, practical training ratio, and 5-year job outlook.",
+        "finalQuiz": [
+          {
+            "question": "___ two summer internships in renewable energy labs, Khoa felt confident applying for an electrical engineering scholarship.",
+            "options": [
+              "Having completed",
+              "Having been completed",
+              "Complete"
+            ],
+            "answer": "Having completed"
+          },
+          {
+            "question": "Maya appreciated ___ constructive feedback from her career counselor before finalizing her university choices.",
+            "options": [
+              "having received",
+              "receive",
+              "to be received"
+            ],
+            "answer": "having received"
+          },
+          {
+            "question": "Which term describes a structured training program where learners combine classroom study with paid on-the-job work under skilled mentors?",
+            "options": [
+              "apprenticeship",
+              "lecture",
+              "tuition"
+            ],
+            "answer": "apprenticeship"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1+/B2 higher education, vocational training, and career readiness terms from Topic 8! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "higher education",
+            "type": "n",
+            "phonetic": "/ˌhaɪər edʒuˈkeɪʃn/",
+            "example": "Higher education equips students with analytical research skills and academic credentials."
+          },
+          {
+            "word": "vocational",
+            "type": "adj",
+            "phonetic": "/vəʊˈkeɪʃənl/",
+            "example": "Vocational colleges emphasize practical workshops and industry-ready technical training."
+          },
+          {
+            "word": "apprenticeship",
+            "type": "n",
+            "phonetic": "/əˈprentɪʃɪp/",
+            "example": "Completing a paid apprenticeship lets young technicians earn income while learning a trade."
+          },
+          {
+            "word": "qualification",
+            "type": "n",
+            "phonetic": "/ˌkwɒlɪfɪˈkeɪʃn/",
+            "example": "Employers value both formal qualifications and verifiable hands-on project portfolios."
+          },
+          {
+            "word": "employability",
+            "type": "n",
+            "phonetic": "/ɪmˌplɔɪəˈbɪləti/",
+            "example": "Bilingual fluency and digital problem-solving greatly enhance a graduate's employability."
+          },
+          {
+            "word": "bachelor's degree",
+            "type": "n",
+            "phonetic": "/ˈbætʃələz dɪɡriː/",
+            "example": "Linh plans to pursue a bachelor's degree in environmental science after high school."
+          },
+          {
+            "word": "hands-on",
+            "type": "adj",
+            "phonetic": "/ˌhændz ˈɒn/",
+            "example": "Robotics clubs give high school students valuable hands-on engineering experience."
+          },
+          {
+            "word": "credential",
+            "type": "n",
+            "phonetic": "/krəˈdenʃl/",
+            "example": "Micro-credentials in data analysis can complement a traditional university diploma."
+          },
+          {
+            "word": "aptitude",
+            "type": "n",
+            "phonetic": "/ˈæptɪtjuːd/",
+            "example": "Career assessments help teenagers identify their natural aptitudes and work preferences."
+          },
+          {
+            "word": "indispensable",
+            "type": "adj",
+            "phonetic": "/ˌɪndɪˈspensəbl/",
+            "example": "Critical thinking and adaptability are indispensable in a rapidly automating economy."
+          },
+          {
+            "word": "internship",
+            "type": "n",
+            "phonetic": "/ˈɪntɜːnʃɪp/",
+            "example": "A summer internship allows students to experience daily workplace culture firsthand."
+          },
+          {
+            "word": "transferable skills",
+            "type": "n",
+            "phonetic": "/trænsˈfɜːrəbl skɪlz/",
+            "example": "Communication, teamwork, and time management are transferable skills valued in every career."
+          },
+          {
+            "word": "curricula",
+            "type": "n",
+            "phonetic": "/kəˈrɪkjələ/",
+            "example": "Modern technical curricula are updated regularly in partnership with local employers."
+          },
+          {
+            "word": "job shadowing",
+            "type": "n",
+            "phonetic": "/dʒɒb ˈʃædəʊɪŋ/",
+            "example": "Job shadowing an architect for a week helped Ben understand project deadlines."
+          },
+          {
+            "word": "shortage",
+            "type": "n",
+            "phonetic": "/ˈʃɔːtɪdʒ/",
+            "example": "There is a growing global shortage of skilled technicians in renewable energy installation."
+          },
+          {
+            "word": "pursue",
+            "type": "v",
+            "phonetic": "/pəˈsjuː/",
+            "example": "Maya intends to pursue a dual degree combining software design and sustainability."
+          },
+          {
+            "word": "enroll in",
+            "type": "phr v",
+            "phonetic": "/ɪnˈrəʊl ɪn/",
+            "example": "Over two hundred school leavers enrolled in the new mechatronics diploma program."
+          },
+          {
+            "word": "narrow down",
+            "type": "phr v",
+            "phonetic": "/ˈnærəʊ daʊn/",
+            "example": "Speaking with alumni helped Khoa narrow down his list of prospective universities."
+          },
+          {
+            "word": "embark on",
+            "type": "phr v",
+            "phonetic": "/ɪmˈbɑːk ɒn/",
+            "example": "Graduates feel excited to embark on meaningful careers that contribute to society."
+          },
+          {
+            "word": "adaptability",
+            "type": "n",
+            "phonetic": "/əˌdæptəˈbɪləti/",
+            "example": "Lifelong learning and adaptability enable workers to thrive amidst technological change."
+          }
+        ]
+      }
     }
   ]
 }
+
+
 
 
 
