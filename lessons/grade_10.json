@@ -743,8 +743,382 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 3,
+      "title": "Topic 3: Global Sounds & Cultural Rhythms",
+      "background": "bg_u3.png",
+      "partImages": {
+        "2": ["u3_music_icons.png", "u3_two_syllable_stress.png"],
+        "3": ["u3_infinitive_grammar.png"],
+        "4": ["u3_concert_invite.png"],
+        "5": ["u3_music_neuroscience.png"],
+        "6": ["u3_music_podcast.png"],
+        "7": ["u3_fusion_showcase.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 10 Topic 3! Join Linh, Khoa, and Ben backstage at the Youth Cultural Harmony Festival as they blend traditional folk instruments with contemporary rhythms.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Our folk-fusion ensemble decided to blend a traditional bamboo xylophone with acoustic guitar melodies, and the audience loved every note!",
+            "image": "u3_folk_fusion_band.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "I watched Ben adjust the stage microphones during soundcheck—his acoustic engineering skills really made the live vocals sound crystal clear.",
+            "image": "u3_sound_mixer.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Thanks, Khoa! Music transcends language barriers, so our charity concert hopes to raise funds for rural arts programs while celebrating global rhythms.",
+            "image": "u3_backstage_rehearsal.png"
+          }
+        ],
+        "keyWords": ["ensemble", "acoustic", "transcend", "vocals", "charity concert"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's ensemble combined a traditional bamboo xylophone with acoustic guitar melodies.",
+            "answer": true
+          },
+          {
+            "question": "Khoa noticed that poor microphone setup ruined the live vocals during soundcheck.",
+            "answer": false
+          },
+          {
+            "question": "Ben explains that their charity concert aims to fund rural arts programs and celebrate global rhythms.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1/B1+ music and performing arts vocabulary, word families, and two-syllable word stress rules.",
+        "vocabGroups": [
+          "performance & production: acoustic arrangement (bản phối mộc), live repertoire (tiết mục biểu diễn), spontaneous improvisation (ngẫu hứng trực tiếp), multi-instrumentalist (nghệ sĩ đa nhạc cụ)",
+          "musical qualities: uplifting melody (giai điệu nâng cao tinh thần), resonant harmony (hòa âm vang vọng), timeless masterpiece (kiệt tác vượt thời gian), thought-provoking lyrics (ca từ sâu sắc)",
+          "word families: compose (v) -> composer (n) -> composition (n); perform (v) -> performer (n) -> performance (n)",
+          "collocations: transcend linguistic boundaries, captivate a live audience, release a debut album, preserve indigenous folk tunes"
+        ],
+        "pronunciationRule": "Quy tắc trọng âm từ 2 âm tiết chuẩn đề thi THPT:\n1. Phần lớn DANH TỪ và TÍNH TỪ 2 âm tiết nhấn âm 1: 'concert, 'rhythm, 'melody (3 âm tiết: 'melody), 'famous, 'vivid, 'talent.\n2. Phần lớn ĐỘNG TỪ 2 âm tiết nhấn âm 2: per'form, com'pose, re'lease, in'spire, a'pplaud.\n3. Cặp từ vừa là Danh từ vừa là Động từ đổi trọng âm theo từ loại: 'record (n: bản thu âm) vs. re'cord (v: thu âm); 'present (n: món quà) vs. pre'sent (v: trình bày).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right verb: 'Great melodies have the power to ___ cultural and linguistic barriers, uniting listeners worldwide.'",
+            "options": ["transcend", "postpone", "restrict"],
+            "answer": "transcend"
+          },
+          {
+            "question": "Choose the right word form: 'The young ___ spent six months arranging traditional folk themes for a modern chamber orchestra.'",
+            "options": ["composer", "compose", "composed"],
+            "answer": "composer"
+          },
+          {
+            "question": "Choose the right word stress rule: In the sentence 'Our band will record a live acoustic record tomorrow', where does the stress fall on the SECOND 'record'?",
+            "options": ["First syllable ('record - noun)", "Second syllable (re'cord - verb)", "Equal stress on both syllables"],
+            "answer": "First syllable ('record - noun)"
+          }
+        ],
+        "pronunciationWords": ["concert", "compose", "rhythm", "perform"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Compound Sentences (FANBOYS) and 'To-infinitive' vs. 'Bare Infinitive' structures for Grade 10 exams.",
+        "grammarCards": [
+          "1. Câu ghép với liên từ kết hợp FANBOYS (For, And, Nor, But, Or, Yet, So):\n- Nối hai mệnh đề độc lập (Independent Clauses) bằng dấu phẩy ',' + liên từ phù hợp.\n- 'yet / but': tương phản (The stage lighting failed briefly, yet the acoustic band kept playing calmly).\n- 'so': kết quả (Maya practiced her violin solo daily, so she performed effortlessly).\n- 'for': giải thích nguyên nhân trang trọng (We arrived early, for front-row seats fill up quickly).",
+          "2. Động từ nguyên mẫu có 'to' (To-infinitive) vs. Không 'to' (Bare Infinitive) chuẩn đề thi THPT:\n- Dùng 'to-V' sau: decide, hope, plan, agree, promise, expect, manage, refuse, afford, learn (Linh agreed to lead the opening duet).\n- Dùng 'V nguyên mẫu không to' sau:\n  + Động từ sai khiến: 'let / make + O + V' (Mr. Alex let the students design their own stage banner; Uplifting music makes listeners feel energized — Lưu ý: ở thể bị động phải dùng 'be made to V'!).\n  + Động từ tri giác chứng kiến trọn vẹn hành động: 'hear / watch / see / notice + O + V' (We watched Khoa tune all six acoustic guitars before the show)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "The youth orchestra had limited rehearsal time, ___ they delivered a remarkably polished finale.",
+            "options": ["yet", "so", "for"],
+            "answer": "yet",
+            "hint": "Hai mệnh đề mang ý nghĩa tương phản ('thời gian tập ít' >< 'biểu diễn xuất sắc') nên dùng 'yet' (tương tự 'but')."
+          },
+          {
+            "question": "Our music teacher let every student group ___ an original song for the spring cultural showcase.",
+            "options": ["compose", "to compose", "composing"],
+            "answer": "compose",
+            "hint": "Cấu trúc 'let + O + V (nguyên mẫu không to)' -> dùng 'compose'."
+          },
+          {
+            "question": "Backstage, Linh watched the guest flutist ___ a delicate bamboo flute before stepping onto the stage.",
+            "options": ["assemble", "to assemble", "assembled"],
+            "answer": "assemble",
+            "hint": "Sau động từ tri giác 'watch + O' chỉ hành động trọn vẹn ta dùng động từ nguyên mẫu không 'to' ('assemble')."
+          },
+          {
+            "question": "Several local sponsors agreed ___ audio equipment for the student charity concert.",
+            "options": ["to donate", "donate", "donating"],
+            "answer": "to donate",
+            "hint": "Động từ 'agree' luôn đi với 'to-infinitive' ('to donate')."
+          },
+          {
+            "question": "Which sentence is grammatically CORRECT?",
+            "options": [
+              "Energetic folk rhythms often make the entire audience clap along.",
+              "Energetic folk rhythms often make the entire audience to clap along.",
+              "Energetic folk rhythms often make the entire audience clapping along."
+            ],
+            "answer": "Energetic folk rhythms often make the entire audience clap along.",
+            "hint": "Cấu trúc chủ động 'make + O + V (nguyên mẫu không to)' -> dùng 'clap'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Traditional", "folk", "melodies", "inspire", "young", "musicians", "to", "create", "fresh", "arrangements"],
+            "correct": "Traditional folk melodies inspire young musicians to create fresh arrangements"
+          },
+          {
+            "words": ["The", "choir", "rehearsed", "diligently", "so", "their", "harmony", "sounded", "remarkably", "balanced"],
+            "correct": "The choir rehearsed diligently so their harmony sounded remarkably balanced"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice making enthusiastic invitations to cultural events and accepting or declining gracefully with Mr. Alex.",
+        "usefulExpressions": [
+          "Would you like to join our acoustic folk-fusion showcase at the community theater this Friday evening?",
+          "I'd love to come! What time do the doors open, and can I bring a friend?",
+          "I'm really sorry I can't make it on Friday because of my robotics competition, yet I'd love to watch the livestream!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome back! Suppose your school band is hosting an unplugged charity concert this weekend. Write a warm, persuasive invitation to a classmate!",
+            "expectedKeywords": ["would you like", "join", "come", "concert", "music", "weekend", "saturday", "sunday", "charity", "invite"]
+          },
+          {
+            "teacherPrompt": "What genre of music helps you concentrate or unwind best, and how does it make you feel? Use a compound sentence ('...so...' or '...yet...')!",
+            "expectedKeywords": ["so", "yet", "but", "and", "make", "feel", "relax", "focus", "calm", "music", "acoustic", "classical"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 10 neuroscience and arts passage on how musical training shapes the adolescent brain.",
+        "readingPassage": "Beyond bringing joy to festivals and daily commutes, active engagement with music exerts a profound influence on human cognitive development. Neuroscientists using brain-imaging technology have discovered that learning to play a musical instrument engages visual, auditory, and motor cortices simultaneously—an exercise often described as a full-body workout for the brain. When teenagers practice reading sheet music while coordinating both hands in real time, they strengthen neural pathways that support working memory, emotional regulation, and creative problem-solving. Even passive listening produces measurable benefits: calming instrumental compositions lower stress hormones during intense exam preparation, whereas rhythmic group singing releases oxytocin, a hormone that fosters social trust and empathy. Furthermore, preserving traditional folk songs enables younger generations to connect with historical narratives in ways textbooks alone cannot replicate. Whether students compose digital tracks on laptops or master ancestral string instruments, musical literacy enriches both intellectual agility and cultural identity.",
+        "readingQuiz": [
+          {
+            "question": "In the passage, what does the pronoun 'they' in 'they strengthen neural pathways' refer to?",
+            "options": [
+              "Teenagers who practice reading sheet music while coordinating both hands",
+              "Stress hormones released during exam preparation",
+              "Textbooks used in history classrooms"
+            ],
+            "answer": "Teenagers who practice reading sheet music while coordinating both hands"
+          },
+          {
+            "question": "Why do neuroscientists compare playing a musical instrument to a 'full-body workout for the brain'?",
+            "options": [
+              "Because it activates visual, auditory, and motor brain regions at the exact same time",
+              "Because musicians must run marathons while carrying heavy instruments",
+              "Because it replaces the need for physical exercise in school"
+            ],
+            "answer": "Because it activates visual, auditory, and motor brain regions at the exact same time"
+          },
+          {
+            "question": "In the passage, the word 'replicate' is closest in meaning to ___.",
+            "options": [
+              "reproduce or match",
+              "erase completely",
+              "complicate unnecessarily"
+            ],
+            "answer": "reproduce or match"
+          },
+          {
+            "question": "What can be INFERRED about rhythmic group singing from the passage?",
+            "options": [
+              "It strengthens community bonding and interpersonal trust through biological responses",
+              "It increases stress hormones more than silent exam revision",
+              "It is only effective when performed alone in soundproof rooms"
+            ],
+            "answer": "It strengthens community bonding and interpersonal trust through biological responses"
+          }
+        ],
+        "speakingPrompt": "Discuss whether music and arts education should be given equal priority alongside science and math in high school, giving two clear reasons."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's arts podcast with Maya and Ben, then write a 120–140 word review or opinion paragraph.",
+        "listeningScript": "Welcome to Global Rhythms Podcast! Today, Mr. Alex interviews Maya and Ben about organizing their high school's 'Sounds Without Borders' charity showcase. Maya shares that her team invited students from different regions to perform both traditional folk ballads and modern acoustic covers, explaining that pairing elders' instruments with teenage beatboxing created an unforgettable bridge across generations. Ben adds that ticket proceeds helped purchase twenty guitars and percussion kits for a rural community center!",
+        "listeningQuiz": [
+          {
+            "question": "How did Maya's team bridge different generations during the 'Sounds Without Borders' showcase?",
+            "options": [
+              "By pairing traditional folk instruments with modern teenage beatboxing and acoustic covers",
+              "By banning all modern instruments from the theater stage",
+              "By playing silent recordings without live performers"
+            ],
+            "answer": "By pairing traditional folk instruments with modern teenage beatboxing and acoustic covers"
+          },
+          {
+            "question": "How were the ticket proceeds from the charity showcase used according to Ben?",
+            "options": [
+              "To buy twenty guitars and percussion kits for a rural community center",
+              "To fund a luxury vacation for the stage crew",
+              "To build a commercial recording studio downtown"
+            ],
+            "answer": "To buy twenty guitars and percussion kits for a rural community center"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a 120-140 word paragraph about the role of music in teenagers' lives or describe a memorable live concert/cultural performance you attended. Include at least one Compound Sentence (FANBOYS) and one 'to-infinitive' or 'bare infinitive' structure.",
+          "requiredKeywords": ["music", "melody", "audience", "inspire"],
+          "minWords": 120
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Cross-Cultural Youth Music Showcase Concept Board' and complete the Topic 3 Mastery Quiz.",
+        "projectTitle": "Cross-Cultural Youth Music Showcase Concept Board",
+        "projectTask": "Design a concept plan for a school cultural music festival that blends traditional heritage music with contemporary genres, outlining the lineup, community charity goal, and promotional strategy.",
+        "finalQuiz": [
+          {
+            "question": "Mr. Alex let the sound engineering team ___ the stage acoustics an hour before the audience arrived.",
+            "options": ["test", "to test", "testing"],
+            "answer": "test"
+          },
+          {
+            "question": "The folk-fusion song featured an ___ melody that lifted everyone's spirits immediately.",
+            "options": ["uplifting", "monotonous", "inaudible"],
+            "answer": "uplifting"
+          },
+          {
+            "question": "Which two-syllable word has its primary stress on the SECOND syllable?",
+            "options": ["compose", "concert", "rhythm"],
+            "answer": "compose"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1/B1+ academic words, word families, and performing arts collocations from Topic 3! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "ensemble",
+            "type": "n",
+            "phonetic": "/ɑːnˈsɑːmbl/",
+            "example": "Our school chamber ensemble blends bamboo flutes with classical strings."
+          },
+          {
+            "word": "acoustic",
+            "type": "adj",
+            "phonetic": "/əˈkuːstɪk/",
+            "example": "An unplugged acoustic performance highlights pure vocals and wooden instruments."
+          },
+          {
+            "word": "transcend",
+            "type": "v",
+            "phonetic": "/trænˈsend/",
+            "example": "Emotional melodies transcend language barriers across every continent."
+          },
+          {
+            "word": "repertoire",
+            "type": "n",
+            "phonetic": "/ˈrepərtwɑːr/",
+            "example": "The youth choir expanded its repertoire to include folk songs from five nations."
+          },
+          {
+            "word": "improvisation",
+            "type": "n",
+            "phonetic": "/ˌɪmprəvəˈzeɪʃn/",
+            "example": "Jazz and traditional folk musicians often shine through spontaneous improvisation."
+          },
+          {
+            "word": "uplifting",
+            "type": "adj",
+            "phonetic": "/ˌʌpˈlɪftɪŋ/",
+            "example": "Listening to uplifting rhythms boosts motivation during long study sessions."
+          },
+          {
+            "word": "resonant",
+            "type": "adj",
+            "phonetic": "/ˈrezənənt/",
+            "example": "The wooden concert hall gave the cello solo a warm, resonant tone."
+          },
+          {
+            "word": "masterpiece",
+            "type": "n",
+            "phonetic": "/ˈmæstərpiːs/",
+            "example": "That timeless symphony remains an enduring musical masterpiece."
+          },
+          {
+            "word": "composer",
+            "type": "n",
+            "phonetic": "/kəmˈpoʊzər/",
+            "example": "A skilled composer weaves emotion and rhythm into every musical phrase."
+          },
+          {
+            "word": "arrangement",
+            "type": "n",
+            "phonetic": "/əˈreɪndʒmənt/",
+            "example": "Khoa created a fresh modern arrangement of a classic harvest folk tune."
+          },
+          {
+            "word": "captivate",
+            "type": "v",
+            "phonetic": "/ˈkæptɪveɪt/",
+            "example": "Her expressive storytelling and clear vocals captivated the entire auditorium."
+          },
+          {
+            "word": "indigenous",
+            "type": "adj",
+            "phonetic": "/ɪnˈdɪdʒənəs/",
+            "example": "Cultural festivals help preserve indigenous instruments and oral ballads."
+          },
+          {
+            "word": "percussion",
+            "type": "n",
+            "phonetic": "/pərˈkʌʃn/",
+            "example": "Drums, gongs, and bamboo xylophones belong to the percussion family."
+          },
+          {
+            "word": "harmony",
+            "type": "n",
+            "phonetic": "/ˈhɑːrməni/",
+            "example": "Four-part vocal harmony requires careful listening among all singers."
+          },
+          {
+            "word": "lyrics",
+            "type": "n",
+            "phonetic": "/ˈlɪrɪks/",
+            "example": "Thought-provoking lyrics encourage listeners to reflect on community values."
+          },
+          {
+            "word": "auditory",
+            "type": "adj",
+            "phonetic": "/ˈɔːdətɔːri/",
+            "example": "Playing music stimulates auditory processing and memory retention."
+          },
+          {
+            "word": "debut",
+            "type": "n",
+            "phonetic": "/deɪˈbjuː/",
+            "example": "The student band received warm applause after their debut stage performance."
+          },
+          {
+            "word": "proceeds",
+            "type": "n",
+            "phonetic": "/ˈproʊsiːdz/",
+            "example": "All ticket proceeds from the showcase funded rural library music kits."
+          },
+          {
+            "word": "folk-fusion",
+            "type": "n",
+            "phonetic": "/foʊk ˈfjuːʒn/",
+            "example": "Folk-fusion artists combine ancestral melodies with contemporary beats."
+          },
+          {
+            "word": "musical literacy",
+            "type": "n",
+            "phonetic": "/ˈmjuːzɪkl ˈlɪtərəsi/",
+            "example": "Building musical literacy nurtures creativity, discipline, and cultural empathy."
+          }
+        ]
+      }
     }
   ]
 }
+
 
 
