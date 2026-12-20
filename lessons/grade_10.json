@@ -3370,6 +3370,383 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 10,
+      "title": "Topic 10: Ecotourism & Responsible Travel",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": ["u10_ecotourism_icons.png", "u10_intonation_curves.png"],
+        "3": ["u10_conditional_paths.png"],
+        "4": ["u10_eco_trip_planning.png"],
+        "5": ["u10_community_ecolodge.png"],
+        "6": ["u10_ecoguide_podcast.png"],
+        "7": ["u10_ecotour_brochure.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 10 Topic 10! Join Ben, Maya, and Linh as they plan an educational ecotourism field trip to a coastal biosphere reserve.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "Look at this brochure for the Tram Chim Wetland Reserve, Maya! If our class chooses an eco-certified tour, local boat guides will teach us about rare migratory cranes.",
+            "image": "u10_wetland_brochure.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "That sounds wonderful! Responsible ecotourism protects fragile wildlife habitats while creating fair income for local residents.",
+            "image": "u10_local_craft_village.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Definitely! If every traveler followed 'leave no trace' rules and avoided single-use plastics, natural wonders would stay pristine for generations.",
+            "image": "u10_leave_no_trace.png"
+          }
+        ],
+        "keyWords": ["ecotourism", "biosphere reserve", "migratory", "fragile", "pristine"],
+        "trueFalseQuestions": [
+          {
+            "question": "Ben notes that choosing an eco-certified tour allows local boat guides to teach students about migratory cranes.",
+            "answer": true
+          },
+          {
+            "question": "Maya believes ecotourism harms local residents' income while protecting wildlife.",
+            "answer": false
+          },
+          {
+            "question": "Linh emphasizes that following 'leave no trace' rules helps keep natural wonders pristine.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1/B1+ ecotourism, cultural heritage, and sustainable travel vocabulary alongside English intonation patterns.",
+        "vocabGroups": [
+          "nature & destinations: biosphere reserve (khu dự trữ sinh quyển), pristine (hoang sơ, nguyên vẹn), fragile ecosystem (hệ sinh thái mong manh), biodiversity hotspot (điểm nóng đa dạng sinh học)",
+          "responsible travel: ecotourism (du lịch sinh thái), mass tourism (du lịch đại trà), carbon-neutral (trung hòa carbon), cultural heritage (di sản văn hóa)",
+          "word families: ecology (n) -> ecological (adj) -> ecologically (adv) -> ecologist (n); sustain (v) -> sustainable (adj) -> sustainably (adv); profit (n/v) -> profitable (adj)",
+          "collocations: leave no trace, support local livelihoods, minimize environmental footprint, respect indigenous traditions"
+        ],
+        "pronunciationRule": "Quy tắc Ngữ điệu Câu tiếng Anh (Intonation Patterns) chuẩn đề thi THPT:\n- Xuống giọng ở cuối câu (Falling Intonation ↘): Dùng cho câu trần thuật (Statements), câu mệnh lệnh (Imperatives) và câu hỏi có từ để hỏi Wh- (Wh-questions).\n  Ví dụ: Ecotourism supports local communities. ↘ | Always stay on marked forest trails. ↘ | Where does the eco-tour start? ↘\n- Lên giọng ở cuối câu (Rising Intonation ↗): Dùng cho câu hỏi nghi vấn Yes/No (Yes/No questions) và câu hỏi thể hiện sự ngạc nhiên/xác nhận.\n  Ví dụ: Did you pack your reusable water bottle? ↗ | Is this lodge powered by solar energy? ↗",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right adjective: 'Because coral reefs are extremely ___ ecosystems, snorkelers must never touch or stand on them.'",
+            "options": ["fragile", "commercial", "crowded"],
+            "answer": "fragile"
+          },
+          {
+            "question": "Choose the right word form: 'Community-based homestays allow travelers to explore mountain villages ___ while funding school scholarships.'",
+            "options": ["sustainably", "sustain", "sustainability"],
+            "answer": "sustainably"
+          },
+          {
+            "question": "Which sentence normally ends with RISING intonation (↗) in spoken English?",
+            "options": [
+              "Does the eco-lodge use locally sourced organic ingredients?",
+              "How many bird species live in this coastal sanctuary?",
+              "Please carry all snack wrappers back to the recycling station."
+            ],
+            "answer": "Does the eco-lodge use locally sourced organic ingredients?"
+          }
+        ],
+        "pronunciationWords": ["ecotourism", "sustainable", "heritage", "pristine"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Conditional Sentences Type 1 (real future possibilities) and Type 2 (unreal or hypothetical present situations).",
+        "grammarCards": [
+          "1. Câu điều kiện Loại 1 (Conditional Type 1 — Có thật / có khả năng xảy ra ở hiện tại hoặc tương lai):\n- Công thức: If + S + V(s/es) (Hiện tại đơn), S + will / can / may / should + V-inf.\n- Ví dụ: If tourists buy handmade crafts directly from village artisans, local families will earn a fairer income.",
+          "2. Câu điều kiện Loại 2 (Conditional Type 2 — Không có thật / giả định trái với hiện tại):\n- Công thức: If + S + V2/ed (Quá khứ giả định; động từ 'to be' dùng 'were' cho tất cả các ngôi), S + would / could / might + V-inf.\n- Ví dụ: If I were a national park manager, I would limit daily visitor numbers to protect rare orchids."
+        ],
+        "verbQuiz": [
+          {
+            "question": "If visitors ___ strictly on designated wooden boardwalks, they will not trample rare wetland plants.",
+            "options": ["stay", "stayed", "would stay"],
+            "answer": "stay",
+            "hint": "Mệnh đề chính dùng 'will not trample' -> Câu điều kiện loại 1 diễn tả khả năng có thật, mệnh đề 'If' chia Hiện tại đơn ('stay')."
+          },
+          {
+            "question": "If mass tourism ___ unchecked in fragile coastal towns, coral reefs and marine life would suffer irreversible damage.",
+            "options": ["expanded", "expands", "will expand"],
+            "answer": "expanded",
+            "hint": "Mệnh đề chính dùng 'would suffer' -> Câu điều kiện loại 2 giả định tình huống, mệnh đề 'If' chia Quá khứ đơn ('expanded')."
+          },
+          {
+            "question": "If Khoa ___ fluent in ethnic minority dialects, he could volunteer as a cultural heritage interpreter during summer breaks.",
+            "options": ["were", "is", "will be"],
+            "answer": "were",
+            "hint": "Mệnh đề chính dùng 'could volunteer' -> Câu điều kiện loại 2 giả định trái hiện tại, động từ 'to be' luôn dùng 'were' cho mọi ngôi."
+          },
+          {
+            "question": "Local wildlife habitats ___ much cleaner if every hiker carries a reusable pouch for personal litter.",
+            "options": ["will remain", "would remain", "remained"],
+            "answer": "will remain",
+            "hint": "Mệnh đề 'If' chia Hiện tại đơn ('carries') -> Câu điều kiện loại 1, mệnh đề chính dùng 'will + V-inf' ('will remain')."
+          },
+          {
+            "question": "Which conditional sentence is grammatically CORRECT?",
+            "options": [
+              "If I were the tour organizer, I would replace plastic water bottles with bamboo flasks.",
+              "If I was the tour organizer, I will replace plastic water bottles with bamboo flasks.",
+              "If I were the tour organizer, I replaced plastic water bottles with bamboo flasks."
+            ],
+            "answer": "If I were the tour organizer, I would replace plastic water bottles with bamboo flasks.",
+            "hint": "Câu điều kiện loại 2 giả định ('If I were...') kết hợp với 'would + V-inf' ('would replace') ở mệnh đề chính."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["If", "travelers", "respect", "local", "customs", "cultural", "heritage", "will", "thrive", "sustainably"],
+            "correct": "If travelers respect local customs cultural heritage will thrive sustainably"
+          },
+          {
+            "words": ["If", "I", "were", "a", "park", "guide", "I", "would", "educate", "visitors", "about", "biodiversity"],
+            "correct": "If I were a park guide I would educate visitors about biodiversity"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice giving eco-travel advice, weighing tourism trade-offs, and responding constructively with Mr. Alex.",
+        "usefulExpressions": [
+          "If I were planning a weekend trip to a national park, I would book an eco-certified homestay run by local residents.",
+          "You should definitely pack biodegradable sunscreen and a refillable bottle so you don't pollute mountain streams.",
+          "While mass resorts bring quick construction jobs, low-impact ecotourism preserves nature and culture over the long run."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Responsible Travel Seminar! Imagine a friend is visiting a famous natural cave or beach for the first time. What two eco-friendly tips would you give them ('If you..., you will...')?",
+            "expectedKeywords": ["if", "will", "should", "plastic", "litter", "bottle", "respect", "nature", "trail", "local"]
+          },
+          {
+            "teacherPrompt": "Complete this hypothetical thought using Conditional Type 2 ('If I were...'): If you were in charge of ecotourism in your province, what rule would you introduce?",
+            "expectedKeywords": ["if", "were", "would", "could", "limit", "protect", "recycle", "local", "guides", "park"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 10 sustainable tourism passage on community-run ecolodges and answer inference and reference questions.",
+        "readingPassage": "Unlike conventional mass tourism, which often prioritizes large resorts and high visitor volume, genuine ecotourism centers on environmental conservation, cultural respect, and community well-being. Across mountainous and coastal regions of Viet Nam, community-based ecolodges demonstrate how responsible travel can protect fragile ecosystems while alleviating rural poverty. Built from renewable bamboo and recycled timber, these small-scale lodges rely on solar heating, rainwater harvesting, and organic farm-to-table produce. Rather than hiring outside corporations, local villagers manage guided forest treks, traditional weaving workshops, and wildlife observation tours. Because residents directly receive the financial benefits of tourism, they become the fiercest guardians of surrounding forests and rivers against illegal logging or overfishing. However, conservationists caution that poorly regulated 'greenwashing'—where commercial hotels claim to be eco-friendly without reducing waste—can mislead well-meaning travelers. True sustainability requires strict visitor limits, transparent environmental audits, and educational briefings before every excursion. If travelers choose certified community initiatives and honor local traditions, tourism transforms from an ecological burden into a powerful catalyst for conservation.",
+        "readingQuiz": [
+          {
+            "question": "In the fifth sentence ('Because residents directly receive the financial benefits of tourism, they become the fiercest guardians...'), what does 'they' refer to?",
+            "options": [
+              "Local villagers / residents",
+              "Outside corporations",
+              "Commercial hotels"
+            ],
+            "answer": "Local villagers / residents"
+          },
+          {
+            "question": "How do community-based ecolodges minimize their environmental impact according to the passage?",
+            "options": [
+              "They use renewable building materials, solar heating, rainwater harvesting, and organic local produce",
+              "They construct high-rise concrete hotels with private golf courses",
+              "They import bottled water and packaged snacks from distant cities"
+            ],
+            "answer": "They use renewable building materials, solar heating, rainwater harvesting, and organic local produce"
+          },
+          {
+            "question": "In the passage, the term 'greenwashing' refers to ___.",
+            "options": [
+              "false or exaggerated claims of being eco-friendly without genuine waste reduction",
+              "cleaning riverbanks with biodegradable soap",
+              "painting wooden homestays bright green"
+            ],
+            "answer": "false or exaggerated claims of being eco-friendly without genuine waste reduction"
+          },
+          {
+            "question": "What can be INFERRED from the passage about why villagers protect nearby forests?",
+            "options": [
+              "When local communities earn fair income from healthy ecosystems, they have a strong incentive to preserve nature",
+              "Villagers only protect forests when foreign tourists pay them to cut down old trees",
+              "Ecolodges eliminate the need for any environmental regulations or visitor limits"
+            ],
+            "answer": "When local communities earn fair income from healthy ecosystems, they have a strong incentive to preserve nature"
+          }
+        ],
+        "speakingPrompt": "Explain the key differences between mass tourism and ecotourism, and discuss how students can practice responsible travel during school field trips."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's interview with a biosphere reserve eco-guide, then write a 120–140 word paragraph on the benefits of ecotourism.",
+        "listeningScript": "Welcome to Green Horizons Podcast! Today, Mr. Alex interviews Minh Chau, a certified eco-guide at Can Gio Mangrove Biosphere Reserve. Chau explains that if visitors arrive early in the morning in quiet rowing boats, they can observe dozens of shorebirds without disturbing nesting habitats. She also highlights how ticket fees fund mangrove replanting and train local fishermen as nature educators. Chau reminds students that bringing refillable flasks and respecting quiet zones keeps the reserve thriving.",
+        "listeningQuiz": [
+          {
+            "question": "How can visitors observe shorebirds at the reserve without disturbing nesting habitats?",
+            "options": [
+              "By arriving early in the morning in quiet rowing boats",
+              "By using loud motorboats and drone cameras near nests",
+              "By feeding the birds bread from wooden bridges"
+            ],
+            "answer": "By arriving early in the morning in quiet rowing boats"
+          },
+          {
+            "question": "How are visitor ticket fees used at the mangrove biosphere reserve?",
+            "options": [
+              "They fund mangrove replanting and train local fishermen as nature educators",
+              "They are spent on building noisy amusement parks",
+              "They pay for importing exotic animals from abroad"
+            ],
+            "answer": "They fund mangrove replanting and train local fishermen as nature educators"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a well-structured paragraph (120-140 words) about the benefits of ecotourism for both the environment and local communities. Include a clear topic sentence, two supporting arguments with examples, and a concluding sentence.",
+          "requiredKeywords": ["ecotourism", "local", "protect", "if"],
+          "minWords": 120
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Responsible Eco-Tour Itinerary & Traveler Pledge' and complete the Topic 10 Mastery Quiz.",
+        "projectTitle": "Responsible Eco-Tour Itinerary & Traveler Pledge",
+        "projectTask": "Collaborate in teams of four (Linh, Khoa, Maya, Ben style) to design a 2-day school eco-tour to a Vietnamese national park or wetland reserve, specifying low-carbon transport, community-run homestays, educational activities, and a 5-point 'Leave No Trace' pledge.",
+        "finalQuiz": [
+          {
+            "question": "If tourists ___ local handicrafts directly from artisans, village traditions will remain vibrant.",
+            "options": ["purchase", "purchased", "would purchase"],
+            "answer": "purchase"
+          },
+          {
+            "question": "If I ___ a resort designer, I would install solar panels and rainwater tanks on every roof.",
+            "options": ["were", "am", "will be"],
+            "answer": "were"
+          },
+          {
+            "question": "Which term describes tourism directed toward exotic, often threatened natural environments to support conservation and observe wildlife?",
+            "options": ["ecotourism", "mass tourism", "urbanization"],
+            "answer": "ecotourism"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1/B1+ ecotourism, conservation travel, and cultural heritage words from Topic 10! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "ecotourism",
+            "type": "n",
+            "phonetic": "/ˈiːkoʊtʊrɪzəm/",
+            "example": "Responsible ecotourism protects wildlife habitats while benefiting local villagers."
+          },
+          {
+            "word": "sustainable",
+            "type": "adj",
+            "phonetic": "/səˈsteɪnəbl/",
+            "example": "Choosing trains over short-haul flights makes holiday travel more sustainable."
+          },
+          {
+            "word": "pristine",
+            "type": "adj",
+            "phonetic": "/ˈprɪstiːn/",
+            "example": "Strict visitor rules keep the island's coral lagoons clean and pristine."
+          },
+          {
+            "word": "fragile",
+            "type": "adj",
+            "phonetic": "/ˈfrædʒl/",
+            "example": "Alpine meadows are fragile ecosystems easily damaged by off-trail hiking."
+          },
+          {
+            "word": "biosphere reserve",
+            "type": "n",
+            "phonetic": "/ˈbaɪoʊsfɪr rɪˈzɜːrv/",
+            "example": "Can Gio is a UNESCO-recognized coastal mangrove biosphere reserve."
+          },
+          {
+            "word": "migratory",
+            "type": "adj",
+            "phonetic": "/ˈmaɪɡrətɔːri/",
+            "example": "Thousands of migratory waterbirds rest in the wetland delta each winter."
+          },
+          {
+            "word": "mass tourism",
+            "type": "n",
+            "phonetic": "/ˌmæs ˈtʊrɪzəm/",
+            "example": "Unplanned mass tourism often causes overcrowding and plastic pollution."
+          },
+          {
+            "word": "heritage",
+            "type": "n",
+            "phonetic": "/ˈherɪtɪdʒ/",
+            "example": "Preserving architectural and intangible cultural heritage enriches community pride."
+          },
+          {
+            "word": "livelihood",
+            "type": "n",
+            "phonetic": "/ˈlaɪvlihʊd/",
+            "example": "Guided boat tours provide a steady, eco-friendly livelihood for former fishermen."
+          },
+          {
+            "word": "artisan",
+            "type": "n",
+            "phonetic": "/ˈɑːrtɪzn/",
+            "example": "Visitors admired bamboo baskets woven by skilled village artisans."
+          },
+          {
+            "word": "indigenous",
+            "type": "adj",
+            "phonetic": "/ɪnˈdɪdʒənəs/",
+            "example": "Respectful travelers learn about indigenous customs and forest stewardship."
+          },
+          {
+            "word": "ecolodge",
+            "type": "n",
+            "phonetic": "/ˈiːkoʊlɑːdʒ/",
+            "example": "The riverside ecolodge uses solar water heaters and organic garden vegetables."
+          },
+          {
+            "word": "biodegradable",
+            "type": "adj",
+            "phonetic": "/ˌbaɪoʊdɪˈɡreɪdəbl/",
+            "example": "Swimmers should wear biodegradable sunscreen to protect marine corals."
+          },
+          {
+            "word": "trample",
+            "type": "v",
+            "phonetic": "/ˈtræmpl/",
+            "example": "Staying on marked trails ensures hikers do not trample delicate wildflowers."
+          },
+          {
+            "word": "greenwashing",
+            "type": "n",
+            "phonetic": "/ˈɡriːnwɑːʃɪŋ/",
+            "example": "Eco-certifications help travelers distinguish genuine lodges from greenwashing."
+          },
+          {
+            "word": "excursion",
+            "type": "n",
+            "phonetic": "/ɪkˈskɜːrʒn/",
+            "example": "Our biology class joined a half-day kayaking excursion through the mangrove creek."
+          },
+          {
+            "word": "alleviate",
+            "type": "v",
+            "phonetic": "/əˈliːvieɪt/",
+            "example": "Community homestays help alleviate poverty in remote highland districts."
+          },
+          {
+            "word": "sanctuary",
+            "type": "n",
+            "phonetic": "/ˈsæŋktʃueri/",
+            "example": "The wetland sanctuary offers a safe haven for rare cranes and storks."
+          },
+          {
+            "word": "leave no trace",
+            "type": "v",
+            "phonetic": "/liːv noʊ treɪs/",
+            "example": "Responsible campers follow 'leave no trace' ethics by packing out all waste."
+          },
+          {
+            "word": "catalyst",
+            "type": "n",
+            "phonetic": "/ˈkætəlɪst/",
+            "example": "Well-managed ecotourism acts as a catalyst for forest protection and education."
+          }
+        ]
+      }
     }
   ]
 }
