@@ -2613,9 +2613,390 @@
           }
         ]
       }
+    },
+     {
+      "lessonNumber": 8,
+      "title": "Topic 8: Digital Learning & Modern Study Strategies",
+      "background": "bg_u8.png",
+      "partImages": {
+        "2": ["u8_study_tools.png", "u8_sentence_stress.png"],
+        "3": ["u8_relative_clauses.png"],
+        "4": ["u8_blended_seminar.png"],
+        "5": ["u8_flipped_classroom.png"],
+        "6": ["u8_study_habits_audio.png"],
+        "7": ["u8_study_blueprint.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 10 Topic 8! Join Maya, Khoa, and Ben in the school digital media room as they organize a blended study group for upcoming exams.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Hey Khoa, I just uploaded our interactive biology flashcards to the cloud folder that Mr. Alex created yesterday!",
+            "image": "u8_cloud_flashcards.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Awesome! Blended learning—which combines face-to-face classroom discussions with self-paced online quizzes—really helps me retain complex formulas.",
+            "image": "u8_blended_notes.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Agreed! Students whose study routines include digital mind-maps and peer video reviews can manage their revision time much more effectively.",
+            "image": "u8_digital_mindmap.png"
+          }
+        ],
+        "keyWords": ["blended learning", "face-to-face", "self-paced", "retain", "revision"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya uploaded interactive biology flashcards to the cloud folder created by Mr. Alex.",
+            "answer": true
+          },
+          {
+            "question": "Khoa thinks blended learning completely replaces face-to-face classroom discussions.",
+            "answer": false
+          },
+          {
+            "question": "Ben notes that digital mind-maps and peer video reviews help students manage revision time effectively.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1/B1+ digital education and study strategy vocabulary alongside English sentence stress rules.",
+        "vocabGroups": [
+          "learning modes: blended learning (học tập kết hợp), face-to-face (trực tiếp), self-paced (tự điều chỉnh tốc độ), flipped classroom (lớp học đảo ngược)",
+          "study tools & habits: interactive simulation (mô phỏng tương tác), distraction-free (không xao nhãng), digital literacy (năng lực số), peer feedback (phản hồi từ bạn học)",
+          "word families: instruct (v) -> instruction (n) -> instructive (adj) -> instructor (n); collaborate (v) -> collaboration (n) -> collaborative (adj); focus (v/n) -> focused (adj)",
+          "collocations: take control of learning, upload digital assignments, minimize screen distractions, reinforce core concepts"
+        ],
+        "pronunciationRule": "Quy tắc Trọng âm Câu (Sentence Stress) chuẩn đề thi THPT:\n- Trong một câu tiếng Anh tự nhiên, trọng âm rơi vào các TỪ NỘI DUNG (Content Words) mang thông tin chính: Danh từ (students, tablets), Động từ chính (upload, review), Tính từ (interactive, focused), Trạng từ (effectively, quickly) và Trợ động từ phủ định (don't, can't).\n- Các TỪ CHỨC NĂNG (Function Words) như mạo từ (a, the), giới từ (in, on, to), đại từ (she, we) và trợ động từ khẳng định (is, have, can) được đọc nhẹ và lướt nhanh.\n- Ví dụ: 'Maya 'uploads 'digital 'notes to the 'cloud 'folder.",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right term: 'In a ___ model, learners watch short concept videos at home so classroom hours can focus on hands-on problem solving.'",
+            "options": ["flipped classroom", "monotonous lecture", "printed encyclopedia"],
+            "answer": "flipped classroom"
+          },
+          {
+            "question": "Choose the right adjective: 'Online courses allow working students to follow a ___ schedule without falling behind.'",
+            "options": ["self-paced", "outdated", "distracted"],
+            "answer": "self-paced"
+          },
+          {
+            "question": "Which group of words normally receives STRESS in a natural English sentence?",
+            "options": [
+              "Main verbs, nouns, adjectives, and adverbs",
+              "Articles, prepositions, and affirmative auxiliary verbs",
+              "Only the very first word of every sentence"
+            ],
+            "answer": "Main verbs, nouns, adjectives, and adverbs"
+          }
+        ],
+        "pronunciationWords": ["blended", "interactive", "strategy", "literacy"]
+      },
+
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Defining and Non-defining Relative Clauses using 'who', 'whom', 'which', 'that', and 'whose'.",
+        "grammarCards": [
+          "1. Mệnh đề quan hệ xác định (Defining Relative Clauses — KHÔNG có dấu phẩy):\n- Cung cấp thông tin thiết yếu để xác định danh từ đứng trước; có thể dùng 'that' thay cho 'who/which'.\n- Đại từ quan hệ: 'who' (chỉ người làm chủ ngữ), 'whom' (chỉ người làm tân ngữ), 'which' (chỉ vật/sự việc), 'whose' (chỉ sở hữu: whose + N).\n- Ví dụ: Students who review notes within twenty-four hours remember far more details.",
+          "2. Mệnh đề quan hệ không xác định (Non-defining Relative Clauses — BẮT BUỘC có dấu phẩy):\n- Bổ sung thông tin thêm cho danh từ riêng hoặc danh từ đã xác định rõ (this, that, my, tên riêng); TUYỆT ĐỐI KHÔNG dùng 'that' sau dấu phẩy.\n- Ví dụ: Mr. Alex, who coordinates our digital media lab, shared an audio pronunciation tool."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Teenagers ___ organize their weekly goals on digital planners rarely miss assignment deadlines.",
+            "options": ["who", "which", "whose"],
+            "answer": "who",
+            "hint": "Danh từ đứng trước là chỉ người ('Teenagers') và đóng vai trò chủ ngữ cho động từ 'organize' -> dùng 'who'."
+          },
+          {
+            "question": "Our school's online learning portal, ___ includes interactive science simulations, works smoothly on both tablets and phones.",
+            "options": ["which", "that", "who"],
+            "answer": "which",
+            "hint": "Mệnh đề quan hệ không xác định có dấu phẩy đứng sau danh từ chỉ vật ('portal') -> bắt buộc dùng 'which' (không dùng 'that')."
+          },
+          {
+            "question": "Linh is the Grade 10 team leader ___ presentation on spaced-repetition apps won first prize at the study fair.",
+            "options": ["whose", "who", "whom"],
+            "answer": "whose",
+            "hint": "Trước danh từ 'presentation' cần đại từ quan hệ chỉ sự sở hữu ('bài thuyết trình của Linh') -> dùng 'whose'."
+          },
+          {
+            "question": "The guest lecturer ___ our class invited to speak about cybersecurity shared practical tips for protecting student accounts.",
+            "options": ["whom", "which", "whose"],
+            "answer": "whom",
+            "hint": "Danh từ chỉ người ('The guest lecturer') đóng vai trò tân ngữ của động từ 'invited' ('our class invited him/her') -> dùng 'whom'."
+          },
+          {
+            "question": "Which sentence uses a relative clause CORRECTLY?",
+            "options": [
+              "Ben, who enjoys designing educational podcasts, recorded a vocabulary summary for Topic 8.",
+              "Ben, that enjoys designing educational podcasts, recorded a vocabulary summary for Topic 8.",
+              "Ben, whose enjoys designing educational podcasts, recorded a vocabulary summary for Topic 8."
+            ],
+            "answer": "Ben, who enjoys designing educational podcasts, recorded a vocabulary summary for Topic 8.",
+            "hint": "Sau tên riêng 'Ben' có dấu phẩy (mệnh đề quan hệ không xác định) chỉ dùng 'who' làm chủ ngữ, tuyệt đối không dùng 'that'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Students", "who", "practice", "active", "recall", "understand", "complex", "lessons", "much", "better"],
+            "correct": "Students who practice active recall understand complex lessons much better"
+          },
+          {
+            "words": ["Blended", "learning", "which", "combines", "online", "and", "classroom", "study", "supports", "flexibility"],
+            "correct": "Blended learning which combines online and classroom study supports flexibility"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice giving step-by-step study instructions, sharing digital habits, and troubleshooting distractions with Mr. Alex.",
+        "usefulExpressions": [
+          "First, mute non-essential phone notifications so you can stay focused during a forty-five-minute study block.",
+          "Next, summarize each paragraph in your own words rather than simply highlighting every sentence.",
+          "Could you walk me through how to share editing access on our group's cloud mind-map?"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Digital Study Lab! What digital tool or online resource do you find most helpful for learning English, and how do you use it?",
+            "expectedKeywords": ["app", "video", "dictionary", "flashcard", "podcast", "practice", "listening", "vocabulary", "help", "because"]
+          },
+          {
+            "teacherPrompt": "Many students get distracted by social media while studying on a laptop or phone. What practical rule would you recommend to stay focused?",
+            "expectedKeywords": ["turn off", "mute", "notifications", "timer", "break", "focus", "schedule", "close", "tabs", "study"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 10 educational psychology passage on blended learning and student autonomy, then answer inference and reference questions.",
+        "readingPassage": "Over the past decade, digital technology has reshaped secondary education by introducing blended learning, an approach that integrates face-to-face classroom instruction with structured online activities. Rather than relying solely on passive lectures, students can access video tutorials, interactive quizzes, and digital forums from home at their own pace. Research in educational psychology indicates that this flexibility promotes learner autonomy, empowering teenagers to identify difficult concepts and review them before class. Consequently, valuable classroom hours can be dedicated to collaborative projects, critical debates, and personalized guidance from teachers. However, educators warn that digital tools alone do not guarantee academic success. Learners who switch constantly between homework tabs and social media notifications often experience cognitive overload and weaker comprehension. To thrive in a blended environment, students must cultivate self-discipline, set clear time blocks, and actively test their understanding through practice retrieval rather than mere re-reading. When paired with strong study habits and supportive mentorship, digital resources unlock deeper, more engaging learning experiences for every student.",
+        "readingQuiz": [
+          {
+            "question": "In the third sentence ('...empowering teenagers to identify difficult concepts and review them before class.'), what does 'them' refer to?",
+            "options": [
+              "Difficult concepts",
+              "Social media notifications",
+              "Classroom hours"
+            ],
+            "answer": "Difficult concepts"
+          },
+          {
+            "question": "How does blended learning improve the use of face-to-face classroom hours according to the passage?",
+            "options": [
+              "It frees up class time for collaborative projects, critical debates, and personalized teacher guidance",
+              "It replaces all classroom teachers with automated video tutorials",
+              "It eliminates homework and practice quizzes completely"
+            ],
+            "answer": "It frees up class time for collaborative projects, critical debates, and personalized teacher guidance"
+          },
+          {
+            "question": "In the passage, the phrase 'learner autonomy' is closest in meaning to ___.",
+            "options": [
+              "a student's ability to take independent responsibility for their own learning",
+              "studying without ever asking teachers or classmates for advice",
+              "memorizing textbooks word for word without digital devices"
+            ],
+            "answer": "a student's ability to take independent responsibility for their own learning"
+          },
+          {
+            "question": "What can be INFERRED from the passage about multitasking between homework and social media?",
+            "options": [
+              "Frequent tab-switching reduces comprehension and weakens the benefits of digital learning tools",
+              "Checking notifications helps teenagers finish online quizzes faster",
+              "Digital tools automatically block all distractions without any self-discipline"
+            ],
+            "answer": "Frequent tab-switching reduces comprehension and weakens the benefits of digital learning tools"
+          }
+        ],
+        "speakingPrompt": "Compare traditional face-to-face learning with blended learning, explaining why combining both methods works best for high school students."
+      },
+
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's study-skills talk on digital focus habits, then write a 120–140 word paragraph on blended learning.",
+        "listeningScript": "Welcome to Smart Study Radio! Today, Mr. Alex shares three science-backed habits for students who study online. First, use a thirty-five-minute focus timer followed by a five-minute screen-free stretch to keep your brain refreshed. Second, keep a physical notebook beside your keyboard so you can sketch quick diagrams and summarize key rules in your own words. Finally, join a weekly peer study call where teammates quiz each other on difficult vocabulary and grammar.",
+        "listeningQuiz": [
+          {
+            "question": "What does Mr. Alex recommend doing immediately after a thirty-five-minute focus session?",
+            "options": [
+              "Taking a five-minute screen-free stretch",
+              "Checking social media messages for twenty minutes",
+              "Starting a three-hour video marathon"
+            ],
+            "answer": "Taking a five-minute screen-free stretch"
+          },
+          {
+            "question": "Why does Mr. Alex suggest keeping a physical notebook next to the keyboard?",
+            "options": [
+              "To sketch quick diagrams and summarize key rules in your own words",
+              "To hide your smartphone during online exams",
+              "To replace all digital folders and cloud quizzes"
+            ],
+            "answer": "To sketch quick diagrams and summarize key rules in your own words"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a well-structured paragraph (120-140 words) about the benefits of blended learning for high school students. Include a clear topic sentence, two supporting benefits with concrete examples, and a concluding sentence.",
+          "requiredKeywords": ["blended", "online", "classroom", "students"],
+          "minWords": 120
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Smart Study & Digital Focus Blueprint' and complete the Topic 8 Mastery Quiz.",
+        "projectTitle": "Smart Study & Digital Focus Blueprint",
+        "projectTask": "Collaborate in teams of four (Linh, Khoa, Maya, Ben style) to design a weekly blended revision plan for an upcoming subject exam, specifying online tools, offline active-recall routines, and distraction-control rules.",
+        "finalQuiz": [
+          {
+            "question": "Students ___ review lesson summaries regularly feel far more confident before final exams.",
+            "options": ["who", "which", "whose"],
+            "answer": "who"
+          },
+          {
+            "question": "Our new vocabulary app, ___ includes native audio playback, helps learners master pronunciation.",
+            "options": ["which", "that", "whom"],
+            "answer": "which"
+          },
+          {
+            "question": "Which learning approach combines face-to-face classroom interaction with online digital resources?",
+            "options": ["blended learning", "rote memorization", "silent reading"],
+            "answer": "blended learning"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1/B1+ digital education, study strategy, and learner autonomy words from Topic 8! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "blended learning",
+            "type": "n",
+            "phonetic": "/ˌblendɪd ˈlɜːrnɪŋ/",
+            "example": "Blended learning combines classroom teamwork with flexible online practice."
+          },
+          {
+            "word": "face-to-face",
+            "type": "adj/adv",
+            "phonetic": "/ˌfeɪs tə ˈfeɪs/",
+            "example": "Face-to-face discussions allow students to debate complex ideas directly."
+          },
+          {
+            "word": "self-paced",
+            "type": "adj",
+            "phonetic": "/ˌself ˈpeɪst/",
+            "example": "Self-paced video lessons let learners pause and replay challenging explanations."
+          },
+          {
+            "word": "flipped classroom",
+            "type": "n",
+            "phonetic": "/ˌflɪpt ˈklæsruːm/",
+            "example": "In a flipped classroom, students preview lectures at home and solve problems in class."
+          },
+          {
+            "word": "autonomy",
+            "type": "n",
+            "phonetic": "/ɔːˈtɑːnəmi/",
+            "example": "Digital study planners foster learner autonomy and personal accountability."
+          },
+          {
+            "word": "interactive",
+            "type": "adj",
+            "phonetic": "/ˌɪntərˈæktɪv/",
+            "example": "Interactive grammar quizzes provide instant feedback after every question."
+          },
+          {
+            "word": "simulation",
+            "type": "n",
+            "phonetic": "/ˌsɪmjʊˈleɪʃn/",
+            "example": "Physics simulations help students visualize electric circuits safely on screen."
+          },
+          {
+            "word": "retain",
+            "type": "v",
+            "phonetic": "/rɪˈteɪn/",
+            "example": "Testing yourself with flashcards helps you retain new vocabulary much longer."
+          },
+          {
+            "word": "revision",
+            "type": "n",
+            "phonetic": "/rɪˈvɪʒn/",
+            "example": "Khoa organized a structured two-week revision schedule before midterm exams."
+          },
+          {
+            "word": "distraction",
+            "type": "n",
+            "phonetic": "/dɪˈstrækʃn/",
+            "example": "Turning off pop-up alerts removes the biggest distraction during online study."
+          },
+          {
+            "word": "self-discipline",
+            "type": "n",
+            "phonetic": "/ˌself ˈdɪsəplɪn/",
+            "example": "Successful remote learners rely on consistent self-discipline and clear goals."
+          },
+          {
+            "word": "comprehension",
+            "type": "n",
+            "phonetic": "/ˌkɑːmprɪˈhenʃn/",
+            "example": "Summarizing articles in your own words deepens reading comprehension."
+          },
+          {
+            "word": "active recall",
+            "type": "n",
+            "phonetic": "/ˈæktɪv rɪˈkɔːl/",
+            "example": "Active recall strengthens memory far more effectively than passive re-reading."
+          },
+          {
+            "word": "digital literacy",
+            "type": "n",
+            "phonetic": "/ˈdɪdʒɪtl ˈlɪtərəsi/",
+            "example": "Strong digital literacy helps teenagers evaluate online sources critically."
+          },
+          {
+            "word": "peer feedback",
+            "type": "n",
+            "phonetic": "/pɪr ˈfiːdbæk/",
+            "example": "Constructive peer feedback helped Maya polish her essay's thesis statement."
+          },
+          {
+            "word": "collaborative",
+            "type": "adj",
+            "phonetic": "/kəˈlæbəreɪtɪv/",
+            "example": "Cloud documents enable seamless collaborative writing across study groups."
+          },
+          {
+            "word": "tutorial",
+            "type": "n",
+            "phonetic": "/tuːˈtɔːriəl/",
+            "example": "Ben watched a short coding tutorial to learn how to build clean charts."
+          },
+          {
+            "word": "reinforce",
+            "type": "v",
+            "phonetic": "/ˌriːɪnˈfɔːrs/",
+            "example": "Evening review exercises reinforce concepts introduced during morning lessons."
+          },
+          {
+            "word": "multitasking",
+            "type": "n",
+            "phonetic": "/ˌmʌltiˈtæskɪŋ/",
+            "example": "Heavy multitasking between chat apps and textbooks slows down concentration."
+          },
+          {
+            "word": "mind-map",
+            "type": "n/v",
+            "phonetic": "/ˈmaɪnd mæp/",
+            "example": "Creating a colorful mind-map connects key ideas visually before an exam."
+          }
+        ]
+      }
     }
   ]
 }
+
+   
 
 
 
