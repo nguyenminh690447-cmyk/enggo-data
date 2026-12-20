@@ -2238,6 +2238,381 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 7,
+      "title": "Topic 7: Viet Nam & Global Cooperation",
+      "background": "bg_u7.png",
+      "partImages": {
+        "2": ["u7_global_icons.png", "u7_multisyllable_stress.png"],
+        "3": ["u7_comparative_charts.png"],
+        "4": ["u7_youth_summit.png"],
+        "5": ["u7_green_trade_port.png"],
+        "6": ["u7_asean_podcast.png"],
+        "7": ["u7_diplomacy_expo.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 10 Topic 7! Join Linh, Ben, and Khoa at the High School Model Global Forum as they explore how international partnerships create new opportunities for Viet Nam.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Look at the exhibition map, Ben! Viet Nam has become a much more active partner in regional and international organizations over the past two decades.",
+            "image": "u7_global_exhibition.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Definitely! Through global cooperation, Vietnamese agricultural exports reach wider markets, and student exchange programs are far more accessible than before.",
+            "image": "u7_trade_exchange.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "And joint environmental projects help coastal provinces build the most resilient climate-adaptation systems in the region!",
+            "image": "u7_climate_partnership.png"
+          }
+        ],
+        "keyWords": ["international", "cooperation", "export", "exchange program", "resilient"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh notes that Viet Nam has become a much more active partner in regional and international organizations.",
+            "answer": true
+          },
+          {
+            "question": "Ben states that student exchange programs are harder to access now than in the past.",
+            "answer": false
+          },
+          {
+            "question": "Khoa highlights how joint environmental projects strengthen climate resilience in coastal provinces.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1/B1+ diplomacy, global trade, and cultural exchange vocabulary alongside multisyllabic stress rules.",
+        "vocabGroups": [
+          "global relations: cooperation (sự hợp tác), integration (sự hội nhập), diplomacy (ngoại giao), bilateral / multilateral (song phương / đa phương)",
+          "economic & social impact: peacekeeping (gìn giữ hòa bình), foreign investment (đầu tư nước ngoài), cultural exchange (giao lưu văn hóa), humanitarian aid (viện trợ nhân đạo)",
+          "word families: cooperate (v) -> cooperation (n) -> cooperative (adj); economy (n) -> economic (adj) -> economical (adj); develop (v) -> development (n) -> developing (adj)",
+          "collocations: foster international partnerships, expand export markets, promote sustainable growth, participate in peacekeeping missions"
+        ],
+        "pronunciationRule": "Quy tắc trọng âm từ có hơn 3 âm tiết (Words with More Than Three Syllables) chuẩn đề thi THPT:\n- Các từ kết thúc bằng đuôi -tion, -sion, -ic, -ical, -ial thường nhận trọng âm rơi vào ÂM TIẾT NGAY TRƯỚC HẬU TỐ ĐÓ:\n  + co-o-pe-'ra-tion (/kəʊˌɒp.əˈreɪ.ʃən/ - âm 4)\n  + or-ga-ni-'za-tion (/ˌɔː.ɡən.aɪˈzeɪ.ʃən/ - âm 4)\n  + e-co-'no-mic (/ˌiː.kəˈnɒm.ɪk/ - âm 3)\n  + e-du-'ca-tion-al (/ˌedʒ.uˈkeɪ.ʃən.əl/ - âm 3)\n  + in-ter-'na-tion-al (/ˌɪn.təˈnæʃ.ən.əl/ - âm 3)",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right noun: 'Deepening regional ___ enables neighboring nations to tackle cross-border pollution and boost clean energy trade.'",
+            "options": ["cooperation", "isolation", "hesitation"],
+            "answer": "cooperation"
+          },
+          {
+            "question": "Choose the right adjective: 'Joining multilateral trade agreements has accelerated Viet Nam's ___ growth and job creation.'",
+            "options": ["economic", "economize", "economist"],
+            "answer": "economic"
+          },
+          {
+            "question": "Choose the word whose primary stress falls on the FOURTH syllable:",
+            "options": ["organization", "international", "educational"],
+            "answer": "organization"
+          }
+        ],
+        "pronunciationWords": ["international", "organization", "cooperation", "economic"]
+      },
+
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Comparative and Superlative Adjectives (including intensifiers like 'much', 'far', 'by far') to compare global development trends.",
+        "grammarCards": [
+          "1. So sánh hơn (Comparative Adjectives):\n- Tính từ ngắn (1 âm tiết, hoặc 2 âm tiết tận cùng bằng -y, -er, -le, -ow): adj-er + than -> Local supply chains are faster and steadier than before.\n- Tính từ dài (từ 2 âm tiết trở lên): more / less + adj + than -> Renewable energy partnerships are much more sustainable than fossil-fuel imports.\n- Nhấn mạnh mức độ so sánh hơn: thêm 'much / far / significantly' trước hình thức so sánh hơn (far more competitive).",
+          "2. So sánh nhất (Superlative Adjectives) & Bất quy tắc:\n- Tính từ ngắn: the + adj-est -> Ha Long Bay is one of the finest natural wonders recognized globally.\n- Tính từ dài: the most / the least + adj -> Youth digital literacy is among the most vital priorities in ASEAN education.\n- Bất quy tắc chuẩn: good -> better -> the best | bad -> worse -> the worst | far -> farther/further -> the farthest/furthest."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Thanks to international scholarship networks, studying abroad has become ___ for high school graduates than it was twenty years ago.",
+            "options": ["much more accessible", "most accessible", "more accessible as"],
+            "answer": "much more accessible",
+            "hint": "Có 'than' ở vế sau và tính từ dài 'accessible' -> dùng so sánh hơn có từ nhấn mạnh: 'much more accessible'."
+          },
+          {
+            "question": "Among all the youth diplomacy proposals presented at the forum, Maya's green-campus exchange plan was ___ practical.",
+            "options": ["by far the most", "the more", "much more than"],
+            "answer": "by far the most",
+            "hint": "So sánh trong nhóm nhiều đề xuất ('Among all...') với tính từ dài 'practical' -> dùng so sánh nhất nhấn mạnh: 'by far the most'."
+          },
+          {
+            "question": "Cross-border logistics have grown significantly ___ since digital customs clearance was introduced at major seaports.",
+            "options": ["smoother", "more smooth", "smoothest"],
+            "answer": "smoother",
+            "hint": "Tính từ ngắn 'smooth' dùng ở dạng so sánh hơn sau từ nhấn mạnh 'significantly' -> 'smoother'."
+          },
+          {
+            "question": "Environmental experts warn that delaying global climate action will lead to ___ consequences for coastal deltas.",
+            "options": ["worse", "badder", "the worst than"],
+            "answer": "worse",
+            "hint": "Dạng so sánh hơn bất quy tắc của 'bad' là 'worse' (hậu quả nghiêm trọng hơn)."
+          },
+          {
+            "question": "Which sentence uses comparative or superlative structures CORRECTLY?",
+            "options": [
+              "Viet Nam is one of the fastest-growing digital economies in Southeast Asia.",
+              "Viet Nam is one of the more fastest-growing digital economies in Southeast Asia.",
+              "Viet Nam is one of the most fast-growing digital economies than Southeast Asia."
+            ],
+            "answer": "Viet Nam is one of the fastest-growing digital economies in Southeast Asia.",
+            "hint": "Cấu trúc 'one of the + superlative + danh từ số nhiều' yêu cầu tính từ kép 'fastest-growing' (không dùng 'more' đi kèm '-est')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Global", "partnerships", "make", "clean", "technology", "much", "more", "affordable", "for", "developing", "nations"],
+            "correct": "Global partnerships make clean technology much more affordable for developing nations"
+          },
+          {
+            "words": ["Cultural", "exchange", "is", "the", "most", "effective", "way", "to", "build", "mutual", "trust"],
+            "correct": "Cultural exchange is the most effective way to build mutual trust"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice making international event invitations, proposing cross-cultural exchanges, and responding diplomatically with Mr. Alex.",
+        "usefulExpressions": [
+          "Would your youth club like to join our online ASEAN Eco-Innovation Symposium this Saturday morning?",
+          "We would be delighted to participate! Sharing sustainable school projects with regional peers sounds inspiring.",
+          "Compared to traditional lectures, interactive youth forums foster far deeper cross-cultural understanding."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Global Youth Diplomacy Seminar! If your school hosted exchange students from neighboring countries, what cultural activity or local dish would you introduce first and why?",
+            "expectedKeywords": ["introduce", "culture", "food", "traditional", "music", "history", "welcome", "because", "friends", "vietnam"]
+          },
+          {
+            "teacherPrompt": "Using a comparative adjective ('more... than' or 'better than'), explain how international cooperation helps solve global challenges like climate change or medical research!",
+            "expectedKeywords": ["more", "better", "faster", "than", "countries", "together", "share", "knowledge", "climate", "solve"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 10 international relations passage on Viet Nam's green trade and youth integration, then answer inference and reference questions.",
+        "readingPassage": "Over the past twenty years, Viet Nam's active participation in global and regional organizations has transformed both its economy and its international standing. By joining multilateral trade frameworks and sustainable development initiatives, the nation has gained broader access to international markets while attracting high-tech foreign investment. Beyond economic figures, global cooperation plays a vital role in environmental protection and scientific advancement. For example, joint research programs in the Mekong Delta connect Vietnamese hydrologists with international climate specialists to develop salt-tolerant crops and smarter water management systems. Equally significant is the expansion of educational and youth exchange networks across Southeast Asia and beyond. Through regional student forums and scholarship partnerships, young Vietnamese learners collaborate with peers from diverse cultures to address shared challenges such as plastic pollution and renewable energy transition. While rapid global integration demands higher English proficiency and stronger digital skills, it also empowers the younger generation to become confident global citizens. Ultimately, constructive international partnerships allow nations to achieve far more together than any single country could accomplish in isolation.",
+        "readingQuiz": [
+          {
+            "question": "In the third sentence ('...the nation has gained broader access to international markets...'), what does 'the nation' refer to?",
+            "options": [
+              "Viet Nam",
+              "The Mekong Delta",
+              "Southeast Asia"
+            ],
+            "answer": "Viet Nam"
+          },
+          {
+            "question": "How do joint research programs in the Mekong Delta support local agriculture?",
+            "options": [
+              "They connect Vietnamese hydrologists with international specialists to create salt-tolerant crops and smarter water systems",
+              "They replace all traditional farming with imported canned food",
+              "They relocate coastal farmers to mountainous cities"
+            ],
+            "answer": "They connect Vietnamese hydrologists with international specialists to create salt-tolerant crops and smarter water systems"
+          },
+          {
+            "question": "In the passage, the word 'isolation' is closest in meaning to ___.",
+            "options": [
+              "standing completely alone without outside cooperation",
+              "rapid international expansion",
+              "multilingual communication"
+            ],
+            "answer": "standing completely alone without outside cooperation"
+          },
+          {
+            "question": "What can be INFERRED from the passage about young Vietnamese learners in an era of global integration?",
+            "options": [
+              "Developing strong English and digital skills helps students seize exchange opportunities and act as global citizens",
+              "Youth exchange forums are only open to university professors",
+              "Global integration reduces the importance of learning foreign languages"
+            ],
+            "answer": "Developing strong English and digital skills helps students seize exchange opportunities and act as global citizens"
+          }
+        ],
+        "speakingPrompt": "Explain two major benefits that international educational and environmental organizations bring to Vietnamese students and communities."
+      },
+
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Linh's report on the ASEAN Youth Innovation Exchange, then write a 120–140 word paragraph on Viet Nam's international cooperation.",
+        "listeningScript": "Welcome to Global Campus News! Today, Linh shares highlights from the annual ASEAN Youth Innovation Exchange hosted in Ho Chi Minh City. Over two hundred high school delegates from ten countries collaborated on clean-water filters and solar micro-grids. Linh notes that working in multicultural teams was far more inspiring than studying theory alone. Participants communicated in English, respected diverse perspectives, and formed lasting friendships that continue through monthly online project check-ins.",
+        "listeningQuiz": [
+          {
+            "question": "What technical solutions did the student delegates collaborate on during the ASEAN Youth Innovation Exchange?",
+            "options": [
+              "Clean-water filters and solar micro-grids",
+              "Traditional pottery and silk weaving",
+              "High-speed railway tunnels"
+            ],
+            "answer": "Clean-water filters and solar micro-grids"
+          },
+          {
+            "question": "How do the delegates maintain their collaboration after the event ends?",
+            "options": [
+              "Through monthly online project check-ins",
+              "By sending handwritten letters once a year",
+              "They stop communicating after leaving the city"
+            ],
+            "answer": "Through monthly online project check-ins"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a well-structured paragraph (120-140 words) about the benefits of Viet Nam participating in international organizations (such as ASEAN, the UN, or educational exchange networks). Include a clear topic sentence, two supporting points with examples, and a concluding sentence.",
+          "requiredKeywords": ["international", "cooperation", "more", "opportunities"],
+          "minWords": 120
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Youth Global Partnership Proposal' and complete the Topic 7 Mastery Quiz.",
+        "projectTitle": "Youth Global Partnership Proposal",
+        "projectTask": "Work in teams of four (Linh, Khoa, Maya, Ben style) to design a bilateral school-twinning program between your high school and a partner school abroad, outlining cultural exchange activities, joint eco-projects, and shared digital learning goals.",
+        "finalQuiz": [
+          {
+            "question": "Cross-cultural student forums make regional teamwork ___ than ever before.",
+            "options": ["much more dynamic", "most dynamic", "more dynamic as"],
+            "answer": "much more dynamic"
+          },
+          {
+            "question": "Viet Nam actively contributes to United Nations ___ missions by sending medical and engineering teams.",
+            "options": ["peacekeeping", "isolation", "monopoly"],
+            "answer": "peacekeeping"
+          },
+          {
+            "question": "Which multisyllabic word has primary stress on the THIRD syllable?",
+            "options": ["international", "organization", "cooperation"],
+            "answer": "international"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1/B1+ diplomacy, global trade, and international cooperation words from Topic 7! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "cooperation",
+            "type": "n",
+            "phonetic": "/kəʊˌɑːpəˈreɪʃn/",
+            "example": "Regional cooperation helps neighboring countries protect shared river ecosystems."
+          },
+          {
+            "word": "international",
+            "type": "adj",
+            "phonetic": "/ˌɪntərˈnæʃnəl/",
+            "example": "Hanoi and Ho Chi Minh City regularly host international youth science conferences."
+          },
+          {
+            "word": "organization",
+            "type": "n",
+            "phonetic": "/ˌɔːrɡənəˈzeɪʃn/",
+            "example": "UNESCO is an international organization that promotes education, science, and culture."
+          },
+          {
+            "word": "integration",
+            "type": "n",
+            "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+            "example": "Global economic integration creates new career paths for bilingual graduates."
+          },
+          {
+            "word": "diplomacy",
+            "type": "n",
+            "phonetic": "/dɪˈploʊməsi/",
+            "example": "Youth cultural diplomacy builds mutual respect and lasting peace among nations."
+          },
+          {
+            "word": "multilateral",
+            "type": "adj",
+            "phonetic": "/ˌmʌltiˈlætərəl/",
+            "example": "Multilateral trade agreements reduce tariffs and expand export opportunities."
+          },
+          {
+            "word": "bilateral",
+            "type": "adj",
+            "phonetic": "/ˌbaɪˈlætərəl/",
+            "example": "The two universities signed a bilateral student and faculty exchange pact."
+          },
+          {
+            "word": "peacekeeping",
+            "type": "n/adj",
+            "phonetic": "/ˈpiːskiːpɪŋ/",
+            "example": "Vietnamese medical officers serve proudly in international peacekeeping missions."
+          },
+          {
+            "word": "humanitarian",
+            "type": "adj",
+            "phonetic": "/hjuːˌmænɪˈteriən/",
+            "example": "Global relief agencies deliver humanitarian aid quickly after natural disasters."
+          },
+          {
+            "word": "investment",
+            "type": "n",
+            "phonetic": "/ɪnˈvestmənt/",
+            "example": "Foreign direct investment accelerates green technology transfer and infrastructure."
+          },
+          {
+            "word": "export",
+            "type": "n/v",
+            "phonetic": "/ˈekspɔːrt/",
+            "example": "Viet Nam continues to export high-quality coffee, seafood, and electronics globally."
+          },
+          {
+            "word": "economic",
+            "type": "adj",
+            "phonetic": "/ˌiːkəˈnɑːmɪk/",
+            "example": "Sustainable tourism contributes significantly to regional economic development."
+          },
+          {
+            "word": "resilient",
+            "type": "adj",
+            "phonetic": "/rɪˈzɪliənt/",
+            "example": "International climate funds help coastal cities build resilient infrastructure."
+          },
+          {
+            "word": "accessible",
+            "type": "adj",
+            "phonetic": "/əkˈsesəbl/",
+            "example": "Online exchange forums make cross-cultural learning accessible to all students."
+          },
+          {
+            "word": "delegate",
+            "type": "n",
+            "phonetic": "/ˈdelɪɡət/",
+            "example": "Linh was selected as a student delegate to the ASEAN Youth Forum."
+          },
+          {
+            "word": "mutual",
+            "type": "adj",
+            "phonetic": "/ˈmjuːtʃuəl/",
+            "example": "Successful partnerships depend on mutual trust and transparent communication."
+          },
+          {
+            "word": "foster",
+            "type": "v",
+            "phonetic": "/ˈfɑːstər/",
+            "example": "Sister-city programs foster long-term friendship between schools worldwide."
+          },
+          {
+            "word": "cultural exchange",
+            "type": "n",
+            "phonetic": "/ˈkʌltʃərəl ɪksˈtʃeɪndʒ/",
+            "example": "Cultural exchange festivals allow teenagers to share traditional music and cuisine."
+          },
+          {
+            "word": "global citizen",
+            "type": "n",
+            "phonetic": "/ˈɡloʊbl ˈsɪtɪzn/",
+            "example": "A responsible global citizen respects diversity and protects the planet."
+          },
+          {
+            "word": "bridge cultures",
+            "type": "v",
+            "phonetic": "/brɪdʒ ˈkʌltʃərz/",
+            "example": "Learning English empowers young people to bridge cultures across continents."
+          }
+        ]
+      }
     }
   ]
 }
