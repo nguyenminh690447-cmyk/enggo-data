@@ -1,19 +1,379 @@
 {
   "grade": 10,
+  "level": "Secondary",
   "lessons": [
     {
-      "id": "g1_l1",
-      "title": {
-        "en": "Lesson 1",
-        "vi": "Bài học lớp 1 đầu tiên"
+      "lessonNumber": 1,
+      "title": "Topic 1: Modern Family Dynamics & Shared Responsibilities",
+      "background": "bg_u1.png",
+      "partImages": {
+        "2": ["u1_family_icons.png", "u1_consonant_clusters.png"],
+        "3": ["u1_tense_contrast.png"],
+        "4": ["u1_opinion_debate.png"],
+        "5": ["u1_dual_career_home.png"],
+        "6": ["u1_family_podcast.png"],
+        "7": ["u1_harmony_charter.png"]
       },
-      "sentences": [
-        {
-          "id": "g1_l1_s1",
-          "en": "First grade lesson one.",
-          "vi": "Bài học lớp 1 đầu tiên"
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 10 High School English! Let's join Linh, Khoa, and Maya as they discuss how modern families share household responsibilities and strengthen emotional bonds.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Since both of my parents work full-time as dual-income earners, our family rotates household chores every week so nobody feels overburdened.",
+            "image": "u1_family_chore_board.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Same here! Normally my mom prepares weekday dinners, but this month she is attending an evening management course, so my dad and I are handling the groceries and cooking.",
+            "image": "u1_weekend_cooking.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Sharing domestic duties truly nurtures mutual respect. Every Sunday evening, we put away our phones and take a family walk to talk openly about our week.",
+            "image": "u1_evening_walk.png"
+          }
+        ],
+        "keyWords": ["dual-income", "overburdened", "domestic duties", "mutual respect", "family bond"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's family rotates household chores weekly because both parents work full-time.",
+            "answer": true
+          },
+          {
+            "question": "Khoa's mother is cooking every evening this month while Khoa avoids kitchen chores.",
+            "answer": false
+          },
+          {
+            "question": "Maya's family sets aside smartphones every Sunday evening to walk and talk together.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1/B1+ family sociology vocabulary, word families, and initial consonant clusters /br/, /kr/, and /tr/.",
+        "vocabGroups": [
+          "family roles: breadwinner (trụ cột tài chính), homemaker (người nội trợ), dual-income household (gia đình hai nguồn thu nhập), dependent (người phụ thuộc)",
+          "character & values: empathetic (thấu cảm), conscientious (tận tâm/chu đáo), gratitude (lòng biết ơn), upbringing (sự nuôi dạy)",
+          "word families: support (v/n) -> supportive (adj) -> supportively (adv); responsible (adj) -> responsibility (n) -> responsibly (adv)",
+          "collocations: shoulder domestic responsibilities, nurture family solidarity, foster emotional resilience, set healthy boundaries"
+        ],
+        "pronunciationRule": "Phân biệt 3 cụm phụ âm đầu /br/, /kr/, /tr/ chuẩn đề thi THPT:\n- Cụm /br/: mím nhẹ hai môi bật âm /b/ rồi uốn lưỡi sang /r/ (breadwinner, breakfast, bring, broad).\n- Cụm /kr/: bật âm cuống lưỡi /k/ rồi nối mượt sang /r/ (create, critical, groceries, crucial).\n- Cụm /tr/: đặt đầu lưỡi chạm lợi trên bật /t/ kết hợp uốn lưỡi /r/ (tradition, trust, transition, tremendously).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right noun: 'In many modern families, both spouses act as co-___ who contribute equally to household finances.'",
+            "options": ["breadwinners", "dependents", "spectators"],
+            "answer": "breadwinners"
+          },
+          {
+            "question": "Choose the right word form: 'Growing up in a warm, ___ environment gives teenagers confidence to overcome academic challenges.'",
+            "options": ["supportive", "support", "supportively"],
+            "answer": "supportive"
+          },
+          {
+            "question": "Choose the right collocation: 'Teaching children to tidy their rooms early helps them ___ personal responsibility.'",
+            "options": ["shoulder", "postpone", "neglect"],
+            "answer": "shoulder"
+          }
+        ],
+        "pronunciationWords": ["breadwinner", "groceries", "tradition", "crucial"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Present Simple vs. Present Continuous for permanent family routines, temporary shifts, and stative verbs.",
+        "grammarCards": [
+          "1. Hiện tại đơn (Present Simple) vs. Hiện tại tiếp diễn (Present Continuous):\n- Hiện tại đơn: Diễn tả thói quen lặp lại, lịch trình cố định hoặc sự thật hiển nhiên (Our family gathers for dinner at 7 p.m. every evening).\n- Hiện tại tiếp diễn: Diễn tả hành động đang diễn ra lúc nói HOẶC một sự thay đổi tạm thời quanh thời điểm hiện tại (Usually Linh takes the bus, but this week her older brother is driving her to school).",
+          "2. Quy tắc Động từ chỉ trạng thái (Stative Verbs) chuẩn đề thi THPT:\n- Các động từ chỉ cảm xúc, nhận thức, sở hữu (believe, understand, appreciate, belong, consist, matter, seem) KHÔNG chia ở thì tiếp diễn, kể cả khi có 'now / at present' (Teenagers appreciate parents who listen without judging — KHÔNG dùng 'are appreciating').\n- Ngoại lệ đổi nghĩa: 'think' (cho rằng -> đơn) vs. 'be thinking about' (đang cân nhắc -> tiếp diễn); 'have' (sở hữu -> đơn) vs. 'be having dinner/a chat' (đang ăn/trò chuyện -> tiếp diễn)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Normally, Khoa's father ___ the heavy gardening, but this month he is recovering from a sprained ankle, so Khoa is doing it.",
+            "options": ["handles", "is handling", "handled"],
+            "answer": "handles",
+            "hint": "Trạng từ 'Normally' chỉ thói quen cố định nên vế đầu chia Hiện tại đơn ('handles')."
+          },
+          {
+            "question": "Look! Ben and his younger sister ___ together in the kitchen to surprise their parents on their wedding anniversary.",
+            "options": ["are baking", "bake", "baked"],
+            "answer": "are baking",
+            "hint": "Từ cảm thán 'Look!' báo hiệu hành động đang diễn ra ngay lúc nói nên dùng Hiện tại tiếp diễn ('are baking')."
+          },
+          {
+            "question": "Modern psychologists ___ that sharing daily chores teaches adolescents empathy and practical life skills.",
+            "options": ["believe", "are believing", "were believing"],
+            "answer": "believe",
+            "hint": "'Believe' là động từ chỉ quan điểm/nhận thức (stative verb) nên luôn chia ở thì Hiện tại đơn."
+          },
+          {
+            "question": "At present, more fathers in urban areas ___ active roles in early childcare and school meetings.",
+            "options": ["are taking", "take", "took"],
+            "answer": "are taking",
+            "hint": "'At present' diễn tả một xu hướng đang biến đổi ở hiện tại nên dùng Hiện tại tiếp diễn ('are taking')."
+          },
+          {
+            "question": "Which sentence uses stative and action verbs CORRECTLY?",
+            "options": [
+              "Maya is thinking about joining a culinary workshop because she thinks cooking brings families closer.",
+              "Maya thinks about joining a culinary workshop because she is thinking cooking brings families closer.",
+              "Maya is thinking cooking brings families closer every day."
+            ],
+            "answer": "Maya is thinking about joining a culinary workshop because she thinks cooking brings families closer.",
+            "hint": "'is thinking about' (đang cân nhắc hành động) dùng tiếp diễn; 'thinks' (nêu quan điểm) dùng hiện tại đơn."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Equitable", "chore", "sharing", "strengthens", "mutual", "respect", "within", "modern", "households"],
+            "correct": "Equitable chore sharing strengthens mutual respect within modern households"
+          },
+          {
+            "words": ["This", "semester", "Linh", "is", "helping", "her", "grandmother", "digitize", "family", "recipes"],
+            "correct": "This semester Linh is helping her grandmother digitize family recipes"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice expressing nuanced opinions, agreeing respectfully, and disagreeing politely on family topics with Mr. Alex.",
+        "usefulExpressions": [
+          "From my perspective, dividing housework based on each member's schedule is far fairer than rigid gender roles.",
+          "I couldn't agree more—when teenagers contribute at home, they develop genuine independence.",
+          "I see your point, though I believe exam-year students should negotiate lighter chores during peak test weeks."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Grade 10 Seminar! Some people argue that high school students should focus 100% on academics and do zero housework. Do you agree or disagree? Express your opinion clearly!",
+            "expectedKeywords": ["perspective", "opinion", "agree", "disagree", "chores", "skills", "independence", "balance", "responsibility"]
+          },
+          {
+            "teacherPrompt": "Describe one regular habit your family practices ('Present Simple') and one new change happening in your household this month ('Present Continuous')!",
+            "expectedKeywords": ["usually", "every", "this week", "this month", "currently", "is", "are", "family", "dinner", "helping"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 10 sociology passage on shifting family structures and answer inference and reference questions.",
+        "readingPassage": "Over the past three decades, rapid economic transformation and expanding career opportunities for women have reshaped traditional family dynamics worldwide. In the past, a rigid division of labor often assigned men the sole role of financial breadwinner while women shouldered all domestic and caregiving duties. Today, however, dual-income households have become the norm in many urban communities, prompting families to renegotiate how daily responsibilities are distributed. Sociological studies reveal that when couples share childcare and housework equitably, both partners report higher relationship satisfaction and lower burnout. Equally significant is the impact on adolescents: teenagers who routinely participate in meal preparation, budgeting, and home maintenance develop stronger self-efficacy and collaborative habits than peers shielded from chores. Critics occasionally claim that busy work schedules weaken family closeness, yet researchers counter that intentional quality time—such as device-free dinners and shared weekend projects—matters far more than the sheer number of hours spent under one roof.",
+        "readingQuiz": [
+          {
+            "question": "What does the pronoun 'they' in 'renegotiate how daily responsibilities are distributed' or 'peers shielded from chores' imply about teenagers who do housework?",
+            "options": [
+              "They gain stronger self-efficacy and teamwork skills compared to teens who do no chores",
+              "They always earn lower grades in high school subjects",
+              "They prefer living completely apart from their parents"
+            ],
+            "answer": "They gain stronger self-efficacy and teamwork skills compared to teens who do no chores"
+          },
+          {
+            "question": "What can be INFERRED from the final sentence of the passage?",
+            "options": [
+              "Focused, screen-free interaction builds stronger family bonds than simply being in the same house while distracted",
+              "Working parents can never maintain close relationships with their children",
+              "Families must spend 24 hours together every day to feel connected"
+            ],
+            "answer": "Focused, screen-free interaction builds stronger family bonds than simply being in the same house while distracted"
+          },
+          {
+            "question": "In the passage, the word 'equitably' is closest in meaning to ___.",
+            "options": [
+              "fairly and reasonably",
+              "reluctantly and slowly",
+              "secretly and rarely"
+            ],
+            "answer": "fairly and reasonably"
+          },
+          {
+            "question": "According to sociological studies, what happens when couples share domestic and childcare duties fairly?",
+            "options": [
+              "Both partners experience greater relationship satisfaction and reduced burnout",
+              "One partner ends up doing twice as much office work",
+              "Teenagers refuse to help with meal preparation"
+            ],
+            "answer": "Both partners experience greater relationship satisfaction and reduced burnout"
+          }
+        ],
+        "speakingPrompt": "Analyze how smartphone use affects family communication today and propose two practical rules to keep home life warm and connected."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's sociology podcast with Linh and Ben, then write a 120–140 word argumentative paragraph.",
+        "listeningScript": "Welcome to Modern Society Podcast! Today, Mr. Alex interviews Linh and Ben about balancing high school academics with family responsibilities. Linh explains that her family holds a ten-minute Sunday planning huddle to divide grocery shopping, dishwashing, and balcony gardening fairly around everyone's exam timetable. Ben adds that learning to cook nutritious meals and manage laundry during Grade 10 has boosted his confidence, noting that domestic skills are essential life competencies rather than optional chores!",
+        "listeningQuiz": [
+          {
+            "question": "How does Linh's family organize household tasks around everyone's exam schedule?",
+            "options": [
+              "By holding a ten-minute Sunday planning huddle to divide chores fairly",
+              "By hiring a full-time professional chef every weekday",
+              "By skipping all household chores until summer vacation"
+            ],
+            "answer": "By holding a ten-minute Sunday planning huddle to divide chores fairly"
+          },
+          {
+            "question": "How does Ben view cooking and laundry skills for Grade 10 students?",
+            "options": [
+              "As essential life competencies that build real confidence",
+              "As distractions that waste valuable study hours",
+              "As tasks only adults should ever perform"
+            ],
+            "answer": "As essential life competencies that build real confidence"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write an argumentative paragraph (120-140 words) explaining why teenagers should share household responsibilities with their parents. Provide at least two clear reasons supported by specific examples.",
+          "requiredKeywords": ["responsibilities", "independence", "family", "skills"],
+          "minWords": 120
         }
-      ]
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Modern Household Equity & Digital-Free Bonding Charter' and complete the Topic 1 Mastery Quiz.",
+        "projectTitle": "Modern Household Equity & Digital-Free Bonding Charter",
+        "projectTask": "Design a practical 1-week family cooperation plan combining fair chore rotation, exam-week flexibility, and two screen-free family bonding activities, then present its benefits.",
+        "finalQuiz": [
+          {
+            "question": "At the moment, Khoa ___ a weekly meal plan with his dad while his mom prepares for her presentation.",
+            "options": ["is organizing", "organizes", "organized"],
+            "answer": "is organizing"
+          },
+          {
+            "question": "Mutual trust and ___ communication form the foundation of every resilient family.",
+            "options": ["empathetic", "overburdened", "rigid"],
+            "answer": "empathetic"
+          },
+          {
+            "question": "Which word begins with the /kr/ consonant cluster as in 'crucial'?",
+            "options": ["groceries", "breadwinner", "tradition"],
+            "answer": "groceries"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1/B1+ academic words, word families, and sociology collocations from Topic 1! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "breadwinner",
+            "type": "n",
+            "phonetic": "/ˈbredwɪnər/",
+            "example": "In dual-income families, both parents share the role of breadwinner."
+          },
+          {
+            "word": "homemaker",
+            "type": "n",
+            "phonetic": "/ˈhoʊmmeɪkər/",
+            "example": "Managing household finances and meals makes a homemaker's work demanding."
+          },
+          {
+            "word": "dual-income",
+            "type": "adj",
+            "phonetic": "/ˌduːəl ˈɪnkʌm/",
+            "example": "Dual-income households rely on teamwork to balance careers and parenting."
+          },
+          {
+            "word": "overburdened",
+            "type": "adj",
+            "phonetic": "/ˌoʊvərˈbɜːrdnd/",
+            "example": "Rotating chores prevents any single family member from feeling overburdened."
+          },
+          {
+            "word": "equitable",
+            "type": "adj",
+            "phonetic": "/ˈekwɪtəbl/",
+            "example": "An equitable division of housework promotes harmony at home."
+          },
+          {
+            "word": "empathetic",
+            "type": "adj",
+            "phonetic": "/ˌempəˈθetɪk/",
+            "example": "Empathetic listening helps parents understand the pressures teenagers face."
+          },
+          {
+            "word": "conscientious",
+            "type": "adj",
+            "phonetic": "/ˌkɑːnʃiˈenʃəs/",
+            "example": "Linh is a conscientious daughter who always completes her tasks reliably."
+          },
+          {
+            "word": "supportive",
+            "type": "adj",
+            "phonetic": "/səˈpɔːrtɪv/",
+            "example": "A supportive family environment encourages teenagers to pursue ambitious goals."
+          },
+          {
+            "word": "gratitude",
+            "type": "n",
+            "phonetic": "/ˈɡrætɪtuːd/",
+            "example": "Expressing daily gratitude strengthens emotional warmth between parents and teens."
+          },
+          {
+            "word": "upbringing",
+            "type": "n",
+            "phonetic": "/ˈʌpbrɪŋɪŋ/",
+            "example": "A balanced upbringing combines clear guidance with room for independence."
+          },
+          {
+            "word": "solidarity",
+            "type": "n",
+            "phonetic": "/ˌsɑːlɪˈdærəti/",
+            "example": "Facing challenges together builds lasting solidarity among siblings."
+          },
+          {
+            "word": "self-efficacy",
+            "type": "n",
+            "phonetic": "/ˌself ˈefɪkəsi/",
+            "example": "Mastering practical household skills boosts a teenager's sense of self-efficacy."
+          },
+          {
+            "word": "nurture",
+            "type": "v",
+            "phonetic": "/ˈnɜːrtʃər/",
+            "example": "Shared weekend hobbies nurture close connections across generations."
+          },
+          {
+            "word": "renegotiate",
+            "type": "v",
+            "phonetic": "/ˌriːnɪˈɡoʊʃieɪt/",
+            "example": "Families often renegotiate chore schedules when exam season begins."
+          },
+          {
+            "word": "shoulder",
+            "type": "v",
+            "phonetic": "/ˈʃoʊldər/",
+            "example": "Older siblings often shoulder extra responsibilities when parents travel for work."
+          },
+          {
+            "word": "domestic duties",
+            "type": "n",
+            "phonetic": "/dəˈmestɪk ˈduːtiz/",
+            "example": "Sharing domestic duties teaches young people accountability and cooperation."
+          },
+          {
+            "word": "mutual respect",
+            "type": "n",
+            "phonetic": "/ˈmjuːtʃuəl rɪˈspekt/",
+            "example": "Open dialogue fosters mutual respect between parents and adolescents."
+          },
+          {
+            "word": "quality time",
+            "type": "n",
+            "phonetic": "/ˈkwɑːləti taɪm/",
+            "example": "Device-free dinners protect valuable quality time for busy families."
+          },
+          {
+            "word": "division of labor",
+            "type": "n",
+            "phonetic": "/dɪˈvɪʒn əv ˈleɪbər/",
+            "example": "A fair division of labor keeps household routines running smoothly."
+          },
+          {
+            "word": "life competency",
+            "type": "n",
+            "phonetic": "/laɪf ˈkɑːmpətənsi/",
+            "example": "Cooking and budgeting are essential life competencies for future university students."
+          }
+        ]
+      }
     }
   ]
 }
