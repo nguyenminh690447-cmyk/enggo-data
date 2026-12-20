@@ -406,6 +406,415 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 2,
+      "title": "Topic 2: A Multicultural World & Global Identity",
+      "background": "bg_u2.png",
+      "partImages": {
+        "2": ["u2_multicultural_icons.png", "u2_diphthongs_trio.png"],
+        "3": ["u2_articles_rules_chart.png"],
+        "4": ["u2_cultural_etiquette_chat.png"],
+        "5": ["u2_culinary_fusion_street.png"],
+        "6": ["u2_culture_shock_podcast.png"],
+        "7": ["u2_global_village_expo.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 2 of Level 12! Join Ben, Linh, and Maya at the International Cultural Panorama Festival as they explore cultural diversity, culinary fusion, and preserving authentic identity in a globalized world.",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "english": "The International Cultural Panorama on campus is bustling today! You can sample traditional Vietnamese pho right next to Mexican tacos and Japanese matcha.",
+            "image": "u2_campus_food_booths.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Globalization certainly enriches daily life through music and cuisine, yet preserving our unique mother tongue and folk heritage remains essential.",
+            "image": "u2_linh_traditional_ao_dai.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "True cultural integration means appreciating diverse traditions with curiosity while staying proud of the roots that shape our identity!",
+            "image": "u2_maya_globe_harmony.png"
+          }
+        ],
+        "keyWords": ["bustling", "culinary fusion", "globalization", "integration", "roots"],
+        "trueFalseQuestions": [
+          {
+            "question": "Students at the campus festival can taste dishes from different countries such as Vietnam, Mexico, and Japan.",
+            "answer": true
+          },
+          {
+            "question": "Linh believes globalization makes preserving local languages and folk heritage unnecessary.",
+            "answer": false
+          },
+          {
+            "question": "Maya emphasizes appreciating other cultures while taking pride in one's own cultural roots.",
+            "answer": true
+          }
+        ]
+      },
+
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master high-level multiculturalism and globalization vocabulary, confusing exam words, and diphthongs /ɔɪ/, /aɪ/, and /aʊ/.",
+        "vocabGroups": [
+          "diversity & integration: cultural diversity (đa dạng văn hóa), assimilation (sự đồng hóa), cultural identity (bản sắc văn hóa), cosmopolitan (mang tính quốc tế, đa văn hóa)",
+          "cross-cultural dynamics: culture shock (sốc văn hóa), stereotype (định kiến rập khuôn), culinary fusion (sự giao thoa ẩm thực), linguistic heritage (di sản ngôn ngữ)",
+          "word families: diverse (adj) -> diversity (n) -> diversify (v); globe (n) -> globalize (v) -> globalization (n); assimilate (v) -> assimilation (n) -> assimilated (adj)",
+          "THPT exam confusing words & collocations: preserve cultural heritage, bridge cultural divides, overcome language barriers, embrace diversity"
+        ],
+        "pronunciationRule": "Quy tắc Phân biệt Ba Nguyên âm đôi /ɔɪ/, /aɪ/ và /aʊ/ chuẩn đề thi Ngữ âm Tốt nghiệp THPT:\n1) Nguyên âm đôi /ɔɪ/ (lướt từ /ɔː/ sang /ɪ/): thường gặp ở 'oi', 'oy':\n  + Ví dụ: rejoice (/rɪˈdʒɔɪs/), exploit (/ɪkˈsplɔɪt/), point (/pɔɪnt/), voyage (/ˈvɔɪɪdʒ/).\n2) Nguyên âm đôi /aɪ/ (lướt từ /ɑː/ lên /ɪ/): thường gặp ở 'i + phụ âm + e', 'igh', 'y':\n  + Ví dụ: identity (/aɪˈdentəti/), diversify (/daɪˈvɜːsɪfaɪ/), shrine (/ʃraɪn/), milestone (/ˈmaɪlstəʊn/).\n3) Nguyên âm đôi /aʊ/ (lướt từ /ɑː/ sang /ʊ/): thường gặp ở 'ou', 'ow':\n  + Ví dụ: profound (/prəˈfaʊnd/), renown (/rɪˈnaʊn/), encounter (/ɪnˈkaʊntər/), boundary (/ˈbaʊndri/).",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] Choose the word whose underlined vowel sound is pronounced /aʊ/ rather than /aɪ/.",
+            "options": [
+              "profound (/prəˈfaʊnd/)",
+              "identity (/aɪˈdentəti/)",
+              "diversify (/daɪˈvɜːsɪfaɪ/)"
+            ],
+            "answer": "profound (/prəˈfaʊnd/)"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'Unlike complete ___, which erases minority customs, healthy integration encourages newcomers to retain their heritage while participating in society.'",
+            "options": ["assimilation", "globalization", "cuisine"],
+            "answer": "assimilation"
+          },
+          {
+            "question": "[THPT Confusing Words] Which noun refers to an oversimplified, fixed, and often unfair generalized belief about a particular group or nationality?",
+            "options": ["stereotype", "custom", "souvenir"],
+            "answer": "stereotype"
+          }
+        ],
+        "pronunciationWords": ["identity", "diversify", "profound", "boundary"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Articles (a, an, the, and zero article Ø) — including sound-based 'a/an' traps, musical instruments, geographical names, and abstract nouns.",
+        "grammarCards": [
+          "1. Bẫy kinh điển Mạo từ bất định A / AN (Dựa vào ÂM ĐẦU TIÊN khi phát âm, KHÔNG dựa vào mặt chữ cái):\n- Dùng AN trước âm nguyên âm: an honest diplomat (/ˈɒnɪst/ - âm 'h' câm), an MBA graduate (/ˌem biː ˈeɪ/), an heir (/eər/).\n- Dùng A trước âm phụ âm: a unique tradition (/juːˈniːk/ - bắt đầu bằng phụ âm /j/), a European capital (/ˌjʊərəˈpiːən/), a one-day festival (/wʌn/ - bắt đầu bằng phụ âm /w/).",
+          "2. Quy tắc Mạo từ xác định THE vs. Mạo từ rỗng (Zero Article Ø) chuẩn đề thi THPT:\n- Dùng THE: Nhạc cụ (play THE bamboo flute / THE piano), dãy núi/quần đảo/sông/đại dương (THE Himalayas, THE Mekong River, THE Pacific Ocean), quốc gia có từ chỉ thể chế/số nhiều (THE United Kingdom, THE Philippines), vật duy nhất/so sánh nhất (THE sun, THE most diverse).\n- Dùng ZERO ARTICLE (Ø): Môn thể thao (play Ø badminton), bữa ăn hàng ngày (have Ø breakfast), ngôn ngữ & môn học (speak Ø Vietnamese, study Ø sociology), danh từ không đếm được/số nhiều nói chung (Ø Cultural diversity enriches Ø society), núi đơn/hồ đơn/châu lục (Ø Mount Fansipan, Ø Hoan Kiem Lake, Ø Asia)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Attending ___ international exchange program in ___ European metropolis gives students ___ unique opportunity to broaden their worldview.",
+            "options": [
+              "an / a / a",
+              "a / an / an",
+              "an / an / a"
+            ],
+            "answer": "an / a / a",
+            "hint": "'International' bắt đầu bằng nguyên âm /ɪ/ -> 'an'; 'European' (/ˌjʊərə.../) và 'unique' (/juː.../) đều bắt đầu bằng phụ âm /j/ -> dùng 'a'."
+          },
+          {
+            "question": "During the cultural showcase, Linh played ___ traditional dan tranh zither while Ben accompanied her on ___ acoustic guitar.",
+            "options": [
+              "the / the",
+              "Ø / Ø",
+              "a / Ø"
+            ],
+            "answer": "the / the",
+            "hint": "Cấu trúc 'play + THE + tên nhạc cụ' (chơi nhạc cụ gì) luôn dùng mạo từ 'the' trong đề thi THPT."
+          },
+          {
+            "question": "___ cultural diversity plays ___ indispensable role in fostering innovation across modern cosmopolitan cities.",
+            "options": [
+              "Ø / an",
+              "The / a",
+              "A / an"
+            ],
+            "answer": "Ø / an",
+            "hint": "'Cultural diversity' là danh từ trừu tượng nói chung -> không dùng mạo từ (Ø); 'indispensable' bắt đầu bằng nguyên âm /ɪ/ -> dùng 'an'."
+          },
+          {
+            "question": "Located in ___ Southeast Asia, ___ Philippines is an archipelago famous for its vibrant blend of indigenous and maritime traditions.",
+            "options": [
+              "Ø / the",
+              "the / Ø",
+              "the / the"
+            ],
+            "answer": "Ø / the",
+            "hint": "Tên khu vực/châu lục ('Southeast Asia') dùng Ø; tên quốc gia dạng quần đảo số nhiều ('the Philippines') bắt buộc dùng 'the'."
+          },
+          {
+            "question": "Which sentence uses articles CORRECTLY according to Tốt nghiệp THPT exam standards?",
+            "options": [
+              "It is an honor for our school choir to perform folk songs at the National Opera House tonight.",
+              "It is a honor for our school choir to perform the folk songs at National Opera House tonight.",
+              "It is an honor for our school choir to perform folk songs at a National Opera House tonight."
+            ],
+            "answer": "It is an honor for our school choir to perform folk songs at the National Opera House tonight.",
+            "hint": "'Honor' (/ˈɒnər/) câm âm 'h' nên dùng 'an honor'; 'folk songs' số nhiều nói chung dùng Ø; địa danh văn hóa nổi tiếng cụ thể dùng 'the National Opera House'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Cultural", "diversity", "enriches", "modern", "societies", "through", "art", "music", "and", "shared", "wisdom"],
+            "correct": "Cultural diversity enriches modern societies through art music and shared wisdom"
+          },
+          {
+            "words": ["Maya", "played", "the", "traditional", "bamboo", "flute", "at", "the", "international", "youth", "festival"],
+            "correct": "Maya played the traditional bamboo flute at the international youth festival"
+          }
+        ]
+      },
+
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice making polite introductions in cross-cultural settings, avoiding stereotypes, and discussing globalization's impact on local traditions with Mr. Alex.",
+        "usefulExpressions": [
+          "Allow me to introduce Kenji, an exchange student from Kyoto who is researching Vietnamese folk architecture.",
+          "Whenever we encounter unfamiliar customs abroad, approaching them with open-minded curiosity prevents unnecessary culture shock.",
+          "While global pop culture connects teenagers worldwide, celebrating local festivals keeps our distinct identity rooted."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Cross-Cultural Dialogue Lab! Imagine introducing a foreign exchange student to your class and highlighting one Vietnamese cultural tradition they should experience. Watch your use of 'a', 'an', 'the', and zero article!",
+            "expectedKeywords": ["introduce", "meet", "Vietnam", "traditional", "festival", "food", "culture", "the", "an", "a"]
+          },
+          {
+            "teacherPrompt": "Some people worry that globalization makes cities around the world look identical. Do you agree or disagree? Give two balanced reasons!",
+            "expectedKeywords": ["globalization", "identity", "traditions", "language", "local", "culture", "agree", "disagree", "however", "preserve"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 250-word B2 cultural anthropology passage on 'Cosmopolitanism Without Homogenization: How Cities Safeguard Cultural Roots' and solve THPT-grade questions.",
+        "readingPassage": "Walk down the bustling avenues of Melbourne, Toronto, or Ho Chi Minh City today, and you will witness a vivid tapestry of languages, architectural styles, and culinary traditions coexisting side by side. Critics of globalization frequently warn that accelerating cross-border trade and digital media could trigger cultural homogenization—a process in which dominant global brands gradually erode local languages, artisanal crafts, and community rituals. However, cultural anthropologists observing contemporary multicultural cities report a far more dynamic reality. Rather than passively abandoning their heritage, migrant communities and younger generations actively engage in creative adaptation. In neighborhood kitchens, chefs blend ancestral spices with locally sourced ingredients to invent acclaimed culinary fusion, while young musicians weave traditional pentatonic folk melodies into modern jazz and electronic arrangements. Simultaneously, progressive municipal councils are investing in bilingual signage, community heritage museums, and annual multicultural street festivals to counter harmful stereotypes and foster mutual respect. Sociologists distinguish sharply between forced assimilation, which pressures minorities to erase their distinct backgrounds, and genuine integration, which treats cultural diversity as a catalyst for civic innovation. Ultimately, thriving in an interconnected century does not require choosing between global citizenship and local pride; instead, individuals who remain anchored in their own cultural roots are often the most empathetic and confident participants on the world stage.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the primary argument of the passage?",
+            "options": [
+              "Multicultural societies can embrace global exchange while creatively preserving and adapting local heritage",
+              "Globalization inevitably erases all traditional music, cuisine, and minority languages",
+              "Forced assimilation is more effective than integration for building harmonious cities"
+            ],
+            "answer": "Multicultural societies can embrace global exchange while creatively preserving and adapting local heritage"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the seventh sentence ('...treats cultural diversity as a catalyst for civic innovation.'), the word 'catalyst' is closest in meaning to ___.",
+            "options": [
+              "a stimulus that sparks positive change",
+              "a barrier that blocks communication",
+              "a substitute for local traditions"
+            ],
+            "answer": "a stimulus that sparks positive change"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the fourth sentence ('Rather than passively abandoning their heritage, migrant communities...'), what does 'their' refer to?",
+            "options": [
+              "migrant communities and younger generations",
+              "critics of globalization",
+              "dominant global brands"
+            ],
+            "answer": "migrant communities and younger generations"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED from the final sentence about people who maintain strong ties to their own cultural heritage?",
+            "options": [
+              "They tend to engage more empathetically and confidently with diverse cultures globally",
+              "They refuse to collaborate with neighbors from different linguistic backgrounds",
+              "They prefer isolating themselves from international travel and digital media"
+            ],
+            "answer": "They tend to engage more empathetically and confidently with diverse cultures globally"
+          }
+        ],
+        "speakingPrompt": "Give an example of 'creative cultural adaptation' in Vietnam today (in food, music, fashion, or festivals) where modern global trends blend harmoniously with traditional identity."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with a cross-cultural psychologist on navigating culture shock, then write a 150–170 word argumentative essay.",
+        "listeningScript": "Welcome back to Global Voices Forum! Today, Mr. Alex interviews cross-cultural psychologist Dr. Naomi Tran on how international students overcome culture shock when studying abroad. According to Dr. Tran, culture shock typically unfolds in four stages: initial excitement during the honeymoon phase, temporary frustration when everyday routines feel unfamiliar, gradual adjustment as language fluency grows, and finally bicultural confidence. Rather than retreating exclusively into familiar social bubbles, Dr. Tran advises exchange students to join campus clubs, ask respectful questions about local etiquette, and share dishes or stories from home—turning cross-cultural discomfort into lifelong empathy.",
+        "listeningQuiz": [
+          {
+            "question": "How many stages of culture shock does Dr. Naomi Tran describe in the interview?",
+            "options": [
+              "Four stages: excitement, frustration, gradual adjustment, and bicultural confidence",
+              "Two stages: immediate fluency and permanent homesickness",
+              "Five stages focused solely on academic exam scores"
+            ],
+            "answer": "Four stages: excitement, frustration, gradual adjustment, and bicultural confidence"
+          },
+          {
+            "question": "What practical advice does Dr. Tran give international students to adapt smoothly?",
+            "options": [
+              "Join campus clubs, ask respectful questions about local etiquette, and share stories from home",
+              "Avoid interacting with local classmates until their final semester",
+              "Stop speaking their native language completely while studying overseas"
+            ],
+            "answer": "Join campus clubs, ask respectful questions about local etiquette, and share stories from home"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write an argumentative essay (150-170 words) discussing both the benefits of cultural diversity in modern schools/cities and the importance of preserving national cultural identity in an era of globalization. Include clear examples and accurate article usage.",
+          "requiredKeywords": ["diversity", "identity", "globalization", "traditions"],
+          "minWords": 150
+        }
+      },
+
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Global Village & Vietnamese Heritage Showcase Booth' and complete the Topic 2 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "Global Village & Vietnamese Heritage Showcase Booth",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to curate an interactive cultural exchange booth comparing Vietnamese traditions (cuisine, folk instruments, greeting etiquette) with another ASEAN or global partner country.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Articles] Learning to play ___ traditional monochord instrument (dan bau) requires ___ high degree of patience and musical sensitivity.",
+            "options": [
+              "the / a",
+              "Ø / an",
+              "a / the"
+            ],
+            "answer": "the / a"
+          },
+          {
+            "question": "[THPT Vocabulary] Which B2 term refers to the gradual absorption of a minority group into a dominant culture, often at the cost of losing original traditions?",
+            "options": [
+              "assimilation",
+              "integration",
+              "hospitality"
+            ],
+            "answer": "assimilation"
+          },
+          {
+            "question": "[THPT Phonetics] Choose the word whose underlined vowel sound is pronounced /ɔɪ/.",
+            "options": [
+              "exploit (/ɪkˈsplɔɪt/)",
+              "boundary (/ˈbaʊndri/)",
+              "shrine (/ʃraɪn/)"
+            ],
+            "answer": "exploit (/ɪkˈsplɔɪt/)"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 multicultural world, anthropology, and THPT exam collocation terms from Topic 2! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "multicultural",
+            "type": "adj",
+            "phonetic": "/ˌmʌltiˈkʌltʃərəl/",
+            "example": "Studying in a multicultural university prepares graduates for global teamwork."
+          },
+          {
+            "word": "cultural identity",
+            "type": "n",
+            "phonetic": "/ˈkʌltʃərəl aɪˈdentəti/",
+            "example": "Speaking our native language and celebrating traditional festivals preserve cultural identity."
+          },
+          {
+            "word": "globalization",
+            "type": "n",
+            "phonetic": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+            "example": "Globalization accelerates the exchange of ideas, technologies, and cuisines worldwide."
+          },
+          {
+            "word": "assimilation",
+            "type": "n",
+            "phonetic": "/əˌsɪmɪˈleɪʃn/",
+            "example": "Unlike forced assimilation, healthy integration respects minority customs and languages."
+          },
+          {
+            "word": "cosmopolitan",
+            "type": "adj",
+            "phonetic": "/ˌkɒzməˈpɒlɪtən/",
+            "example": "Ho Chi Minh City is a vibrant, cosmopolitan hub welcoming visitors from every continent."
+          },
+          {
+            "word": "culture shock",
+            "type": "n",
+            "phonetic": "/ˈkʌltʃər ʃɒk/",
+            "example": "Open-minded curiosity helps international students overcome initial culture shock."
+          },
+          {
+            "word": "stereotype",
+            "type": "n",
+            "phonetic": "/ˈsteriətaɪp/",
+            "example": "Meaningful cross-cultural friendships dismantle unfair national stereotypes."
+          },
+          {
+            "word": "culinary",
+            "type": "adj",
+            "phonetic": "/ˈkʌlɪnəri/",
+            "example": "Vietnamese culinary traditions balance fresh herbs, regional spices, and visual artistry."
+          },
+          {
+            "word": "homogenization",
+            "type": "n",
+            "phonetic": "/həˌmɒdʒənaɪˈzeɪʃn/",
+            "example": "Protecting local artisans prevents cultural homogenization in commercial districts."
+          },
+          {
+            "word": "catalyst",
+            "type": "n",
+            "phonetic": "/ˈkætəlɪst/",
+            "example": "Cultural diversity frequently acts as a powerful catalyst for artistic innovation."
+          },
+          {
+            "word": "etiquette",
+            "type": "n",
+            "phonetic": "/ˈetɪket/",
+            "example": "Learning basic dining and greeting etiquette shows respect when traveling abroad."
+          },
+          {
+            "word": "tapestry",
+            "type": "n",
+            "phonetic": "/ˈtæpəstri/",
+            "example": "Fifty-four ethnic groups weave a rich tapestry of traditions across Vietnam."
+          },
+          {
+            "word": "coexist",
+            "type": "v",
+            "phonetic": "/ˌkəʊɪɡˈzɪst/",
+            "example": "Ancient temples and modern glass skyscrapers coexist harmoniously in Hanoi."
+          },
+          {
+            "word": "bicultural",
+            "type": "adj",
+            "phonetic": "/ˌbaɪˈkʌltʃərəl/",
+            "example": "Young people raised across two cultures often develop strong bicultural adaptability."
+          },
+          {
+            "word": "linguistic",
+            "type": "adj",
+            "phonetic": "/lɪŋˈɡwɪstɪk/",
+            "example": "Preserving indigenous dialects protects invaluable linguistic and historical knowledge."
+          },
+          {
+            "word": "ancestral",
+            "type": "adj",
+            "phonetic": "/ænˈsestrəl/",
+            "example": "Families gather during Tet to honor ancestral traditions and share festive meals."
+          },
+          {
+            "word": "embrace",
+            "type": "v",
+            "phonetic": "/ɪmˈbreɪs/",
+            "example": "Forward-looking schools encourage students to embrace diversity with empathy."
+          },
+          {
+            "word": "rooted in",
+            "type": "phr",
+            "phonetic": "/ˈruːtɪd ɪn/",
+            "example": "Confident global citizens remain deeply rooted in their community's core values."
+          },
+          {
+            "word": "bridge the divide",
+            "type": "phr",
+            "phonetic": "/brɪdʒ ðə dɪˈvaɪd/",
+            "example": "Student exchange programs help bridge the divide between different worldviews."
+          },
+          {
+            "word": "profound",
+            "type": "adj",
+            "phonetic": "/prəˈfaʊnd/",
+            "example": "Living abroad for a semester had a profound impact on Maya's global perspective."
+          }
+        ]
+      }
     }
   ]
 }
