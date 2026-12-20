@@ -2323,6 +2323,410 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 7,
+      "title": "Topic 7: Preserving World Heritage & Cultural Identity",
+      "background": "bg_u7.png",
+      "partImages": {
+        "2": ["u7_heritage_types.png", "u7_intonation_curves.png"],
+        "3": ["u7_to_infinitive_grammar.png"],
+        "4": ["u7_heritage_directions.png"],
+        "5": ["u7_digital_museum.png"],
+        "6": ["u7_folk_music_podcast.png"],
+        "7": ["u7_heritage_campaign.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 7 of Level 11! Join Linh, Ben, and Maya as they design an interactive heritage trail to safeguard ancient citadels, folk music, and traditional crafts for future generations.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Look at these 3D scans of the Imperial Citadel, Ben! Our heritage club created them to help students explore historic architecture virtually.",
+            "image": "u7_citadel_3d_scan.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "That's brilliant! Vietnam was among the earliest Southeast Asian nations to ratify the UNESCO World Heritage Convention.",
+            "image": "u7_unesco_emblem_map.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Preserving both tangible monuments and intangible folk traditions like Quan Ho singing keeps our cultural identity vibrant in a globalized era!",
+            "image": "u7_folk_art_festival.png"
+          }
+        ],
+        "keyWords": ["citadel", "virtually", "ratify", "intangible", "cultural identity"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's heritage club created 3D scans of the Imperial Citadel to let students explore historic architecture virtually.",
+            "answer": true
+          },
+          {
+            "question": "Ben notes that Vietnam was one of the last countries in the world to join the UNESCO World Heritage Convention.",
+            "answer": false
+          },
+          {
+            "question": "Maya emphasizes safeguarding both physical monuments and intangible folk traditions to keep cultural identity alive.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 heritage conservation vocabulary, word families, and rising-falling intonation patterns in statements, commands, and lists.",
+        "vocabGroups": [
+          "types of heritage: tangible heritage (di sản vật thể), intangible heritage (di sản phi vật thể), archaeological site (di chỉ khảo cổ), imperial citadel (hoàng thành)",
+          "conservation & tourism: restoration (sự trùng tu), authenticity (tính nguyên bản), folk performing arts (nghệ thuật trình diễn dân gian), overcrowding (tình trạng quá tải du khách)",
+          "word families: preserve (v) -> preservation (n) -> preservative (adj/n); restore (v) -> restoration (n) -> restorative (adj); authenticate (v) -> authentic (adj) -> authenticity (n)",
+          "exam collocations & phrasal verbs: safeguard cultural heritage, pass down traditional crafts, raise public awareness, suffer from mass tourism"
+        ],
+        "pronunciationRule": "Quy tắc Ngữ điệu trong Câu trần thuật, Câu mệnh lệnh & Liệt kê (Intonation in Statements, Commands, and Lists) chuẩn đề thi THPT:\n1) Câu trần thuật & Câu mệnh lệnh (Statements & Commands) -> Xuống giọng ở cuối câu (Falling intonation ↘):\n  + We must protect ancient monuments for future generations. ↘\n  + Please stay behind the protective barrier inside the temple. ↘\n2) Câu liệt kê (Lists) -> Lên giọng ở các mục đầu (Rising ↗) và Xuống giọng ở mục cuối cùng (Falling ↘):\n  + Our heritage tour covers ancient temples ↗, royal palaces ↗, folk villages ↗, and limestone caves ↘.",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right B1+ term: 'Traditional oral storytelling, ceremonial dances, and folk songs are cherished forms of ___ heritage.'",
+            "options": ["intangible", "archaeological", "architectural"],
+            "answer": "intangible"
+          },
+          {
+            "question": "Choose the right word form: 'Careful historical ___ ensures that damaged wooden pagodas retain their original craftsmanship.'",
+            "options": ["restoration", "restore", "restorative"],
+            "answer": "restoration"
+          },
+          {
+            "question": "Which intonation pattern is used when listing four heritage sites in a single sentence?",
+            "options": [
+              "Rising intonation on the first three items, and falling intonation on the final item",
+              "Falling intonation on every single item in the list",
+              "Rising intonation on the final item to show the list is finished"
+            ],
+            "answer": "Rising intonation on the first three items, and falling intonation on the final item"
+          }
+        ],
+        "pronunciationWords": ["heritage", "archaeological", "authenticity", "restoration"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master To-infinitive Clauses expressing purpose and reducing relative clauses after ordinal numbers and superlatives — a key THPT exam target.",
+        "grammarCards": [
+          "1. Mệnh đề To-infinitive chỉ MỤC ĐÍCH (To-infinitive Clauses of Purpose):\n- Dùng 'to + V(nguyên mẫu)' (hoặc trang trọng hơn: 'in order to + V' / 'so as to + V'; phủ định: 'in order not to + V' / 'so as not to + V') để diễn tả mục đích thực hiện hành động.\n  + Ví dụ 1: Local artisans host weekend workshops TO PASS DOWN lacquerware techniques to teenagers.\n  + Ví dụ 2: Visitors must follow marked pathways IN ORDER NOT TO DAMAGE fragile ancient carvings.",
+          "2. Mệnh đề To-infinitive RÚT GỌN MỆNH ĐỀ QUAN HỆ (Bẫy kinh điển đề thi THPT):\n- Khi danh từ đứng trước có chứa SỐ THỨ TỰ (the first, the second, the next, the last), SO SÁNH NHẤT (the oldest, the most famous) hoặc 'the only', ta rút gọn mệnh đề quan hệ bằng 'TO + V' (chủ động) hoặc 'TO BE + V3/ed' (bị động):\n  + Chủ động: Linh was the first student in our class TO CREATE a digital map of Hoi An Ancient Town.\n  + Bị động: Complex of Hue Monuments was the first Vietnamese site TO BE INSCRIBED on the UNESCO World Heritage List in 1993."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Complex of Hue Monuments was the first Vietnamese cultural site ___ on the UNESCO World Heritage List in 1993.",
+            "options": [
+              "to be inscribed",
+              "inscribing",
+              "to inscribe"
+            ],
+            "answer": "to be inscribed",
+            "hint": "Có số thứ tự 'the first' + nghĩa BỊ ĐỘNG ('được ghi danh') -> rút gọn mệnh đề quan hệ bằng 'to be + V3/ed' ('to be inscribed')."
+          },
+          {
+            "question": "Museums around the world are adopting virtual reality tours ___ fragile artifacts from excessive physical handling.",
+            "options": [
+              "in order to protect",
+              "so that protect",
+              "for protect"
+            ],
+            "answer": "in order to protect",
+            "hint": "Chỉ mục đích + động từ nguyên mẫu ('protect') -> dùng 'in order to protect' (hoặc 'to protect')."
+          },
+          {
+            "question": "Khoa became the youngest volunteer ___ a bilingual audio guide for our provincial history museum.",
+            "options": [
+              "to record",
+              "recording",
+              "recorded"
+            ],
+            "answer": "to record",
+            "hint": "Có so sánh nhất 'the youngest' + nghĩa CHỦ ĐỘNG ('người thu âm') -> dùng 'to record'."
+          },
+          {
+            "question": "Tourists are advised to book timed entry tickets in advance ___ overcrowding at delicate cave ecosystems.",
+            "options": [
+              "so as not to cause",
+              "in order to not cause",
+              "not to causing"
+            ],
+            "answer": "so as not to cause",
+            "hint": "Cấu trúc phủ định chỉ mục đích chuẩn ngữ pháp THPT là 'so as not to + V' hoặc 'in order not to + V' ('not' luôn đứng trước 'to')."
+          },
+          {
+            "question": "Which sentence rewrites 'Maya is the only member who knows how to play the traditional stone xylophone.' CORRECTLY?",
+            "options": [
+              "Maya is the only member to know how to play the traditional stone xylophone.",
+              "Maya is the only member knowing how to play the traditional stone xylophone.",
+              "Maya is the only member to be known how to play the traditional stone xylophone."
+            ],
+            "answer": "Maya is the only member to know how to play the traditional stone xylophone.",
+            "hint": "Sau 'the only + danh từ' với nghĩa chủ động, mệnh đề quan hệ rút gọn chuẩn xác nhất là 'to + V' ('to know')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Linh", "was", "the", "first", "student", "to", "design", "a", "virtual", "heritage", "guide"],
+            "correct": "Linh was the first student to design a virtual heritage guide"
+          },
+          {
+            "words": ["Communities", "organize", "folk", "festivals", "to", "keep", "traditional", "music", "alive", "for", "youth"],
+            "correct": "Communities organize folk festivals to keep traditional music alive for youth"
+          }
+        ]
+      },
+
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice asking for and giving clear directions around heritage landmarks and pitching youth-friendly cultural preservation ideas with Mr. Alex.",
+        "usefulExpressions": [
+          "Excuse me, could you tell me the quickest way to reach the Royal Antiquities Pavilion from the main stone gate?",
+          "Walk straight past the lotus courtyard, turn left at the bell tower, and you'll see the pavilion right ahead.",
+          "To attract Generation Z visitors without damaging fragile monuments, museums ought to integrate interactive AR storytelling."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Cultural Heritage Workshop! Suggest one creative way teenagers can help preserve local traditions—try using a To-infinitive clause of purpose ('to promote...', 'in order to safeguard...')!",
+            "expectedKeywords": ["to", "in order to", "so as to", "preserve", "promote", "video", "social media", "folk", "heritage", "craft"]
+          },
+          {
+            "teacherPrompt": "Imagine a foreign exchange student asks you for directions from your school gate to the nearest cultural museum or historic park. Give clear, polite step-by-step directions!",
+            "expectedKeywords": ["go straight", "turn left", "turn right", "walk", "past", "opposite", "next to", "meters", "block", "see"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 cultural conservation passage on 'Digital Preservation & Sustainable Heritage Tourism' and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "World heritage sites serve as irreplaceable windows into human history and artistic ingenuity, yet many face growing threats from climate extremes, urban encroachment, and unregulated mass tourism. When millions of visitors crowd narrow ancient streets or fragile limestone caverns each year, physical wear and humidity fluctuations can irreversibly erode centuries-old carvings. To strike a balance between public education and conservation, heritage specialists are increasingly turning to high-precision digital preservation. Using laser scanning and photogrammetry, engineers construct millimeter-accurate 3D replicas of historic temples, royal tombs, and archaeological artifacts. These digital archives fulfill two vital missions: first, they provide exact structural blueprints in order to guide authentic restoration if a monument suffers damage from storms or earthquakes; second, they allow students and global audiences to explore restricted chambers virtually without adding foot traffic to vulnerable sites. Simultaneously, progressive destinations are introducing strict daily visitor quotas and training local youths as cultural ambassadors. By redirecting tourism revenue toward community artisans and environmental upkeep, sustainable heritage management ensures that living traditions remain economically viable rather than being reduced to static museum displays.",
+        "readingQuiz": [
+          {
+            "question": "In the first sentence ('...windows into human history and artistic ingenuity...'), the word 'ingenuity' is closest in meaning to ___.",
+            "options": [
+              "creativity and skill",
+              "wealth and luxury",
+              "speed and noise"
+            ],
+            "answer": "creativity and skill"
+          },
+          {
+            "question": "In the fifth sentence ('These digital archives fulfill two vital missions...'), what does 'These digital archives' refer to?",
+            "options": [
+              "Millimeter-accurate 3D replicas created via laser scanning and photogrammetry",
+              "Fragile limestone caverns and narrow ancient streets",
+              "Strict daily visitor quotas in progressive destinations"
+            ],
+            "answer": "Millimeter-accurate 3D replicas created via laser scanning and photogrammetry"
+          },
+          {
+            "question": "What can be INFERRED from the passage about unregulated mass tourism at heritage sites?",
+            "options": [
+              "Excessive visitor numbers can alter indoor humidity and accelerate physical damage to ancient structures",
+              "Mass tourism automatically funds authentic restoration without needing visitor quotas",
+              "High foot traffic strengthens fragile limestone carvings against earthquakes"
+            ],
+            "answer": "Excessive visitor numbers can alter indoor humidity and accelerate physical damage to ancient structures"
+          },
+          {
+            "question": "How does sustainable heritage management keep living traditions vibrant according to the final sentence?",
+            "options": [
+              "By channeling tourism income to support local artisans and site maintenance",
+              "By locking all historic buildings permanently so nobody can view them",
+              "By replacing traditional crafts with imported industrial souvenirs"
+            ],
+            "answer": "By channeling tourism income to support local artisans and site maintenance"
+          }
+        ],
+        "speakingPrompt": "Debate whether virtual 3D museum tours can ever completely replace visiting a real historical monument in person, or how the two approaches work best together."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's interview with a folk music archivist, then write a 140–160 word problem-and-solution essay on safeguarding intangible heritage.",
+        "listeningScript": "Welcome back to Living Heritage Chronicles! Today, Mr. Alex speaks with ethnomusicologist Dr. Minh Chau about safeguarding traditional folk performing arts in the digital age. According to Dr. Chau, genres such as Ca Tru ceremonial singing and Gong cultural performances risk losing young audiences when confined solely to formal theater stages. To bridge this gap, several Vietnamese high schools have invited master artisans to lead hands-on afternoon clubs where teenagers learn traditional instruments and blend folk melodies with contemporary acoustic arrangements. Furthermore, student media teams film short, engaging documentary reels with English subtitles to share these art forms globally, proving that cultural preservation thrives when young people become active creators rather than passive spectators.",
+        "listeningQuiz": [
+          {
+            "question": "According to Dr. Minh Chau, when do traditional folk performing arts risk losing young audiences?",
+            "options": [
+              "When they are confined exclusively to formal theater stages",
+              "When master artisans teach high school students how to play instruments",
+              "When documentary videos include English subtitles"
+            ],
+            "answer": "When they are confined exclusively to formal theater stages"
+          },
+          {
+            "question": "How are high school student media teams helping promote folk performing arts globally?",
+            "options": [
+              "By filming short documentary reels with English subtitles",
+              "By banning modern acoustic instruments from school concerts",
+              "By charging international tourists expensive entrance fees"
+            ],
+            "answer": "By filming short documentary reels with English subtitles"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a problem-and-solution essay (140-160 words) explaining why some traditional crafts or folk arts are fading among modern youth, and proposing two practical ways schools and social media can revitalize them. Include a clear introduction, two body paragraphs, and a conclusion.",
+          "requiredKeywords": ["heritage", "traditions", "preserve", "youth"],
+          "minWords": 140
+        }
+      },
+
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Youth Heritage Ambassador & AR Trail Campaign' and complete the Topic 7 Exam Mastery Quiz.",
+        "projectTitle": "Youth Heritage Ambassador & AR Trail Campaign",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to design a bilingual heritage preservation campaign featuring a 3D landmark map, a folk artisan interview reel, and an eco-friendly visitor code of conduct.",
+        "finalQuiz": [
+          {
+            "question": "Hoi An Ancient Town was one of the first Vietnamese trading ports ___ international recognition for its well-preserved wooden architecture.",
+            "options": ["to gain", "gaining", "gained"],
+            "answer": "to gain"
+          },
+          {
+            "question": "Local authorities introduced strict visitor quotas ___ fragile limestone caves from humidity damage.",
+            "options": [
+              "in order to protect",
+              "so as to not protect",
+              "for protecting to"
+            ],
+            "answer": "in order to protect"
+          },
+          {
+            "question": "Which term refers to non-physical cultural traditions such as oral folklore, folk music, and festive rituals?",
+            "options": [
+              "intangible heritage",
+              "tangible monument",
+              "archaeological excavation"
+            ],
+            "answer": "intangible heritage"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1+/B2 world heritage, conservation science, and exam collocation terms from Topic 7! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "heritage",
+            "type": "n",
+            "phonetic": "/ˈherɪtɪdʒ/",
+            "example": "Safeguarding national heritage strengthens historical pride and cultural continuity."
+          },
+          {
+            "word": "intangible",
+            "type": "adj",
+            "phonetic": "/ɪnˈtændʒəbl/",
+            "example": "Quan Ho duet singing is a celebrated masterpiece of intangible cultural heritage."
+          },
+          {
+            "word": "tangible",
+            "type": "adj",
+            "phonetic": "/ˈtændʒəbl/",
+            "example": "Ancient stone temples and royal citadels are examples of tangible heritage."
+          },
+          {
+            "word": "citadel",
+            "type": "n",
+            "phonetic": "/ˈsɪtədəl/",
+            "example": "The Imperial Citadel of Thang Long reflects over a millennium of Vietnamese history."
+          },
+          {
+            "word": "archaeological",
+            "type": "adj",
+            "phonetic": "/ˌɑːkiəˈlɒdʒɪkl/",
+            "example": "Careful archaeological excavations uncovered centuries-old ceramic artifacts."
+          },
+          {
+            "word": "restoration",
+            "type": "n",
+            "phonetic": "/ˌrestəˈreɪʃn/",
+            "example": "Historical restoration requires skilled artisans and traditional building materials."
+          },
+          {
+            "word": "authenticity",
+            "type": "n",
+            "phonetic": "/ˌɔːθenˈtɪsəti/",
+            "example": "Conservationists use archival records to preserve the architectural authenticity of old towns."
+          },
+          {
+            "word": "monument",
+            "type": "n",
+            "phonetic": "/ˈmɒnjumənt/",
+            "example": "Visitors must respect signage so that historic monuments remain undamaged."
+          },
+          {
+            "word": "artisan",
+            "type": "n",
+            "phonetic": "/ˌɑːtɪˈzæn/",
+            "example": "Master artisans in Bat Trang village teach pottery techniques to young apprentices."
+          },
+          {
+            "word": "ingenuity",
+            "type": "n",
+            "phonetic": "/ˌɪndʒəˈnjuːəti/",
+            "example": "Ancient terraced rice fields showcase remarkable agricultural ingenuity."
+          },
+          {
+            "word": "inscribe",
+            "type": "v",
+            "phonetic": "/ɪnˈskraɪb/",
+            "example": "UNESCO voted to inscribe the scenic landscape complex on the World Heritage List."
+          },
+          {
+            "word": "ratify",
+            "type": "v",
+            "phonetic": "/ˈrætɪfaɪ/",
+            "example": "Over 190 nations have ratified the international treaty to protect cultural and natural sites."
+          },
+          {
+            "word": "encroachment",
+            "type": "n",
+            "phonetic": "/ɪnˈkrəʊtʃmənt/",
+            "example": "Strict zoning laws protect buffer zones from unplanned urban encroachment."
+          },
+          {
+            "word": "photogrammetry",
+            "type": "n",
+            "phonetic": "/ˌfəʊtəˈɡræmətri/",
+            "example": "Engineers use laser scanning and photogrammetry to build 3D digital twins of temples."
+          },
+          {
+            "word": "quota",
+            "type": "n",
+            "phonetic": "/ˈkwəʊtə/",
+            "example": "Setting a daily visitor quota prevents overcrowding inside delicate limestone caves."
+          },
+          {
+            "word": "pass down",
+            "type": "phr v",
+            "phonetic": "/pɑːs daʊn/",
+            "example": "Grandparents pass down folk tales and traditional recipes to younger generations."
+          },
+          {
+            "word": "safeguard",
+            "type": "v",
+            "phonetic": "/ˈseɪfɡɑːd/",
+            "example": "Education empowers teenagers to safeguard both natural wonders and local customs."
+          },
+          {
+            "word": "cultural identity",
+            "type": "n",
+            "phonetic": "/ˈkʌltʃərəl aɪˈdentəti/",
+            "example": "Celebrating regional festivals keeps our unique cultural identity vibrant."
+          },
+          {
+            "word": "mass tourism",
+            "type": "n",
+            "phonetic": "/mæs ˈtʊərɪzəm/",
+            "example": "Unregulated mass tourism can strain waste systems and erode historic pathways."
+          },
+          {
+            "word": "viable",
+            "type": "adj",
+            "phonetic": "/ˈvaɪəbl/",
+            "example": "Community eco-tourism makes traditional craft villages economically viable."
+          }
+        ]
+      }
     }
   ]
 }
