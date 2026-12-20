@@ -1117,433 +1117,377 @@
         ]
       }
     },
-    
-    {
+        {
       "lessonNumber": 4,
       "title": "Topic 4: Youth Volunteering & Community Impact",
-      "subtitle": "Philanthropy, Civic Engagement & Past Tenses (when / while)",
-      "background": "bg_t4_youth_volunteering.png",
+      "background": "bg_u4.png",
       "partImages": {
-        "2": "t4_p2_pronunciation_stress.png",
-        "3": "t4_p3_grammar_past_tenses.png",
-        "4": "t4_p4_reading_community_hub.png",
-        "5": "t4_p5_listening_charity_drive.png",
-        "6": "t4_p6_writing_application_letter.png",
-        "7": "t4_p7_project_volunteer_fair.png"
+        "2": ["u4_volunteer_icons.png", "u4_homograph_stress.png"],
+        "3": ["u4_past_tense_timeline.png"],
+        "4": ["u4_community_pitch.png"],
+        "5": ["u4_micro_library.png"],
+        "6": ["u4_volunteer_radio.png"],
+        "7": ["u4_impact_blueprint.png"]
       },
-      "part1": {
-        "title": "Part 1: Getting Started — Weekend Charity Drive",
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 10 Topic 4! Join Linh, Khoa, and Maya at the neighborhood community center as they organize a weekend charity drive for rural mountain schools.",
         "dialogue": [
           {
             "speaker": "Linh",
-            "text": "Hey Khoa, I saw you carrying boxes near the community center yesterday afternoon. What were you doing?",
-            "image": "t4_s1_community_boxes.png"
+            "english": "Hey Khoa, I saw you carrying cardboard boxes near the community center yesterday afternoon. What were you doing?",
+            "image": "u4_community_boxes.png"
           },
           {
             "speaker": "Khoa",
-            "text": "Oh, I was sorting donated textbooks and winter coats with Maya when the delivery truck arrived! We are organizing a charity drive for remote mountain schools.",
-            "image": "t4_s2_sorting_donations.png"
+            "english": "Oh, I was sorting donated textbooks and winter coats with Maya when the delivery truck arrived! We are organizing a charity drive for underserved highland schools.",
+            "image": "u4_sorting_donations.png"
           },
           {
             "speaker": "Maya",
-            "text": "It is truly rewarding! While Ben was designing digital posters to raise public awareness, local residents brought over fifty bags of essential supplies.",
-            "image": "t4_s3_digital_campaign.png"
-          },
-          {
-            "speaker": "Mr. Alex",
-            "text": "Your civic commitment is inspiring. Meaningful volunteering does not just assist disadvantaged groups—it also cultivates empathy and leadership among young people.",
-            "image": "t4_s4_mentor_praise.png"
+            "english": "It is truly rewarding! While Ben was designing digital posters to raise public awareness, local residents brought over fifty bags of essential supplies.",
+            "image": "u4_digital_campaign.png"
           }
         ],
-        "comprehensionQuestions": [
+        "keyWords": ["charity drive", "underserved", "rewarding", "raise awareness", "civic commitment"],
+        "trueFalseQuestions": [
           {
-            "question": "What was Khoa doing when the delivery truck arrived yesterday?",
-            "options": [
-              "He was designing digital posters online.",
-              "He was sorting donated textbooks and winter coats with Maya.",
-              "He was delivering supplies to mountain schools."
-            ],
-            "correctIndex": 1,
-            "explanation": "Khoa states: 'I was sorting donated textbooks and winter coats with Maya when the delivery truck arrived!'"
+            "question": "Khoa and Maya were sorting donated textbooks and winter coats when the delivery truck arrived yesterday.",
+            "answer": true
           },
           {
-            "question": "According to Mr. Alex, how does volunteering benefit young people?",
-            "options": [
-              "It helps them earn extra pocket money.",
-              "It replaces their regular school coursework.",
-              "It cultivates empathy and leadership skills."
-            ],
-            "correctIndex": 2,
-            "explanation": "Mr. Alex says meaningful volunteering 'cultivates empathy and leadership among young people.'"
+            "question": "Ben was driving the delivery truck while local residents designed digital posters.",
+            "answer": false
+          },
+          {
+            "question": "Local residents contributed more than fifty bags of essential supplies for highland schools.",
+            "answer": true
           }
         ]
       },
-      "part2": {
-        "title": "Part 2: Language — Two-Syllable Homographs & Civic Vocabulary",
-        "pronunciationRule": "Many two-syllable words with identical spelling shift stress depending on their part of speech: NOUNS and ADJECTIVES usually take stress on the FIRST syllable (e.g., PREsent, CONduct, REcord, INcrease, PROject), while VERBS take stress on the SECOND syllable (e.g., preSENT, conDUCT, reCORD, inCREASE, proJECT).",
-        "pronunciationExamples": [
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1/B1+ philanthropy and civic engagement vocabulary, word families, and two-syllable homograph stress.",
+        "vocabGroups": [
+          "community action: grassroots initiative (sáng kiến từ cơ sở), philanthropy (hoạt động thiện nguyện), civic engagement (sự tham gia cộng đồng), beneficiary (người thụ hưởng)",
+          "qualities & impact: empathetic (thấu cảm), rewarding (bổ ích/xứng đáng), disadvantaged (thiệt thòi/kém may mắn), sustainable (bền vững)",
+          "word families: volunteer (n/v) -> voluntary (adj) -> voluntarily (adv); donate (v) -> donation (n) -> donor (n); collaborate (v) -> collaboration (n) -> collaborative (adj)",
+          "collocations: raise public awareness, mobilize student volunteers, bridge educational gaps, make a meaningful difference"
+        ],
+        "pronunciationRule": "Quy tắc trọng âm từ 2 âm tiết có cùng cách viết (Two-Syllable Homographs) chuẩn đề thi THPT:\n- Khi đóng vai trò là DANH TỪ hoặc TÍNH TỪ, trọng âm rơi vào ÂM TIẾT THỨ NHẤT: 'present (món quà / hiện tại), 'record (bản ghi chép), 'increase (sự gia tăng), 'project (dự án), 'conduct (hạnh kiểm).\n- Khi đóng vai trò là ĐỘNG TỪ, trọng âm rơi vào ÂM TIẾT THỨ HAI: pre'sent (trình bày), re'cord (ghi lại), in'crease (tăng lên), pro'ject (dự tính/trình chiếu), con'duct (tiến hành).",
+        "matchingQuiz": [
           {
-            "word": "PREsent (n/adj) vs. preSENT (v)",
-            "phonetic": "/ˈprez.ənt/ vs. /prɪˈzent/",
-            "example": "Maya wrapped a birthday PREsent before she went to preSENT our charity plan."
+            "question": "Choose the right adjective: 'Mentoring younger children in reading is challenging yet deeply ___ for high school volunteers.'",
+            "options": ["rewarding", "disadvantaged", "monotonous"],
+            "answer": "rewarding"
           },
           {
-            "word": "INcrease (n) vs. inCREASE (v)",
-            "phonetic": "/ˈɪn.kriːs/ vs. /ɪnˈkriːs/",
-            "example": "There was a sharp INcrease in donations after Ben helped inCREASE online outreach."
+            "question": "Choose the right word form: 'Over two hundred rural pupils are the direct ___ of our mobile micro-library project.'",
+            "options": ["beneficiaries", "beneficial", "benefit"],
+            "answer": "beneficiaries"
           },
           {
-            "word": "REcord (n) vs. reCORD (v)",
-            "phonetic": "/ˈrek.ɔːd/ vs. /rɪˈkɔːd/",
-            "example": "Linh kept a written REcord while Khoa used his phone to reCORD volunteer hours."
+            "question": "Choose the right stress rule: In the sentence 'We need to conduct a neighborhood survey before launching the project', where does the stress fall on 'conduct'?",
+            "options": ["Second syllable (con'duct - verb)", "First syllable ('conduct - noun)", "Equal stress on both syllables"],
+            "answer": "Second syllable (con'duct - verb)"
           }
         ],
-        "exercises": [
+        "pronunciationWords": ["volunteer", "donate", "present", "record"]
+      },
+
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Past Simple vs. Past Continuous with 'when' and 'while' for narrating past volunteer experiences.",
+        "grammarCards": [
+          "1. Thì Quá khứ tiếp diễn (Past Continuous: was/were + V-ing) vs. Quá khứ đơn (Past Simple: V2/ed):\n- Hành động đang diễn ra (Past Continuous) thì một hành động khác bất ngờ xen vào (Past Simple): Linh and Maya were packing hygiene kits when a sudden rainstorm started.\n- Hai hành động cùng song song diễn ra tại một thời điểm trong quá khứ (cùng chia Past Continuous): While Ben was updating the charity website, Khoa was calling local bookstores.",
+          "2. Cách dùng liên từ 'when' và 'while' chuẩn đề thi THPT:\n- 'While' thường đứng trước mệnh đề chỉ hành động kéo dài (Past Continuous): While we were cleaning up the riverside trail, we discovered an old stone bridge.\n- 'When' có thể đứng trước hành động ngắn xen vào (When Mr. Alex arrived at the park, the students were already planting saplings) hoặc đứng trước mệnh đề nền kéo dài."
+        ],
+        "verbQuiz": [
           {
-            "question": "Choose the word whose underlined/capitalized stress pattern differs from the others based on its grammatical role in the sentence.",
-            "options": [
-              "Ben led a local youth PROject last summer.",
-              "We need to conDUCT a survey in the neighborhood.",
-              "Maya gave a thoughtful PREsent to the shelter.",
-              "There is a steady INcrease in student volunteers."
-            ],
-            "correctIndex": 1,
-            "explanation": "'conDUCT' is used as a verb after 'need to', so stress falls on the second syllable (/kənˈdʌkt/), whereas PROject, PREsent, and INcrease are nouns stressed on the first syllable."
+            "question": "Linh and Maya ___ hygiene kits for elderly residents when a sudden rainstorm hit the community yard.",
+            "options": ["were packing", "packed", "pack"],
+            "answer": "were packing",
+            "hint": "Hành động đang diễn ra ('đang đóng gói') thì có cơn mưa bất ngờ ập tới ('hit') -> chia Quá khứ tiếp diễn ('were packing')."
           },
           {
-            "question": "Which word best describes a person who freely offers to take part in an enterprise or undertake a community task without being paid?",
-            "options": [
-              "Beneficiary",
-              "Volunteer",
-              "Spectator",
-              "Sponsor"
-            ],
-            "correctIndex": 1,
-            "explanation": "A 'volunteer' willingly offers time and effort for community or charitable work without financial compensation."
+            "question": "While Ben ___ the charity campaign website, Khoa was making phone calls to local bookstores.",
+            "options": ["was updating", "updated", "updates"],
+            "answer": "was updating",
+            "hint": "Hai hành động song song cùng đang diễn ra trong quá khứ nối với nhau bằng 'While' -> chia Quá khứ tiếp diễn ('was updating')."
           },
           {
-            "question": "Select the correct word form: 'Giving back to underserved neighborhoods is one of the most ______ experiences for high school students.'",
-            "options": [
-              "reward",
-              "rewardingly",
-              "rewarding",
-              "rewarded"
-            ],
-            "correctIndex": 2,
-            "explanation": "We need the participial adjective 'rewarding' (meaning 'providing satisfaction and fulfillment') to describe 'experiences'."
+            "question": "When Mr. Alex ___ at the botanical park, the Grade 10 volunteers were already watering the young trees.",
+            "options": ["arrived", "was arriving", "arrives"],
+            "answer": "arrived",
+            "hint": "Hành động ngắn xen vào tại một mốc thời gian trong quá khứ sau 'When' -> chia Quá khứ đơn ('arrived')."
           },
           {
-            "question": "What does 'raise awareness' mean in community service?",
+            "question": "Three months ago, Ben ___ near the canal when he noticed plastic bottles blocking the water flow.",
+            "options": ["was jogging", "jogged", "is jogging"],
+            "answer": "was jogging",
+            "hint": "Hành động nền đang diễn ra ('was jogging') bị cắt ngang bởi sự việc nhìn thấy rác thải ('noticed')."
+          },
+          {
+            "question": "Which sentence uses Past Simple and Past Continuous CORRECTLY?",
             "options": [
-              "To collect taxes from local businesses",
-              "To increase public knowledge and understanding of an issue",
-              "To build physical shelters for stray animals",
-              "To criticize people who do not donate money"
+              "While we were cleaning up the riverside trail, we found an antique stone milestone.",
+              "While we cleaned up the riverside trail, we were finding an antique stone milestone.",
+              "When we were finding an antique stone milestone, we cleaned up the riverside trail."
             ],
-            "correctIndex": 1,
-            "explanation": "'Raise awareness' means educating the public and drawing attention to an important social or environmental cause."
+            "answer": "While we were cleaning up the riverside trail, we found an antique stone milestone.",
+            "hint": "Sau 'While' dùng Quá khứ tiếp diễn ('were cleaning up') cho hành động nền, và Quá khứ đơn ('found') cho sự việc phát hiện bất ngờ."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Maya", "was", "sorting", "donated", "textbooks", "when", "the", "delivery", "truck", "arrived"],
+            "correct": "Maya was sorting donated textbooks when the delivery truck arrived"
+          },
+          {
+            "words": ["While", "Ben", "was", "designing", "posters", "local", "neighbors", "brought", "essential", "supplies"],
+            "correct": "While Ben was designing posters local neighbors brought essential supplies"
           }
         ]
       },
-      "part3": {
-        "title": "Part 3: Grammar — Past Simple vs. Past Continuous (when / while)",
-        "grammarNote": "Use PAST CONTINUOUS (was/were + V-ing) for an ongoing action in progress at a specific past time, and PAST SIMPLE (V2/ed) for a shorter action that interrupted it or happened sequentially. Use 'while' mainly before a continuous background action, and 'when' before either a sudden interrupting action or a background clause.",
-        "exercises": [
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice pitching community project ideas, expressing enthusiasm, and responding constructively with Mr. Alex.",
+        "usefulExpressions": [
+          "What if our class sets up a weekend peer-tutoring corner at the community library for younger pupils?",
+          "That sounds like a fantastic initiative! I can handle the English flashcards while Khoa prepares math puzzles.",
+          "I love the goal, though we should survey local parents first so our schedule matches their availability."
+        ],
+        "aiChatQuestions": [
           {
-            "question": "Linh and Maya ______ hygiene kits for elderly residents when a sudden rainstorm ______.",
-            "options": [
-              "packed / was starting",
-              "were packing / started",
-              "were packing / was starting",
-              "packed / started"
-            ],
-            "correctIndex": 1,
-            "explanation": "The ongoing background action ('were packing') is in Past Continuous, interrupted by the sudden Past Simple event ('started')."
+            "teacherPrompt": "Welcome to our Civic Action Seminar! Tell me one time you helped a classmate, neighbor, or community group using 'when' or 'while' ('I was ... when ...')!",
+            "expectedKeywords": ["was", "were", "when", "while", "helped", "helping", "cleaning", "teaching", "donating", "community"]
           },
           {
-            "question": "While Ben ______ the charity website, Khoa ______ phone calls to local bookstores.",
-            "options": [
-              "updated / made",
-              "was updating / was making",
-              "updated / was making",
-              "has updated / made"
-            ],
-            "correctIndex": 1,
-            "explanation": "Two parallel ongoing actions happening simultaneously in the past take Past Continuous with 'while'."
-          },
-          {
-            "question": "Identify the sentence that uses past tenses accurately:",
-            "options": [
-              "When Mr. Alex arrived at the park, the students were already planting saplings.",
-              "While Mr. Alex was arriving, the students planted saplings every weekend.",
-              "The students planted saplings when the rain was pouring suddenly.",
-              "Maya was dropping the donation box while she walked up the stairs."
-            ],
-            "correctIndex": 0,
-            "explanation": "'When Mr. Alex arrived' (Past Simple) marks the point in time during which the ongoing action 'were already planting' (Past Continuous) was in progress."
-          },
-          {
-            "question": "Sentence transformation: 'During our cleanup of the riverside trail, we discovered an old stone bridge.' -> 'While ______.'",
-            "options": [
-              "we cleaned up the riverside trail, we were discovering an old stone bridge",
-              "we were cleaning up the riverside trail, we discovered an old stone bridge",
-              "we were discovering an old stone bridge, we cleaned up the trail",
-              "we had cleaned up the trail, we were discovering an old stone bridge"
-            ],
-            "correctIndex": 1,
-            "explanation": "'During our cleanup' becomes the continuous clause 'While we were cleaning up the riverside trail', paired with the completed Past Simple discovery 'we discovered'."
+            "teacherPrompt": "If your school gave your team a small grant to improve your neighborhood, what volunteer project would you launch and why?",
+            "expectedKeywords": ["project", "volunteer", "help", "community", "children", "environment", "books", "clean", "because", "impact"]
           }
         ]
       },
-      "part4": {
-        "title": "Part 4: Reading — Youth-Led Micro-Libraries in Rural Areas",
-        "passage": "Over the past few years, youth volunteering has evolved far beyond occasional charity drives into sustainable, grassroots initiatives. A prime example is the 'Books Beyond Borders' network, founded by teenagers who noticed that rural primary schools often lacked engaging reading materials. Rather than simply sending random secondhand books, student volunteers first surveyed local teachers to identify which subjects and age levels needed the most support. While one team was cataloging donated storybooks and science encyclopedias, another group collaborated with local carpenters to build weather-resistant wooden bookcases. When the volunteers finally delivered the first mobile micro-library to a remote highland village, dozens of children gathered eagerly around the shelves. Beyond providing physical resources, the teenagers organized monthly storytelling workshops to nurture a lifelong reading habit. Critics sometimes argue that high school students lack the experience to manage long-term social projects. However, these young changemakers proved that careful planning, genuine empathy, and consistent teamwork can bridge educational gaps. Ultimately, they discovered that uplifting underserved communities also transformed their own sense of civic responsibility.",
-        "questions": [
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 10 civic engagement passage on youth-led micro-libraries and answer inference and reference questions.",
+        "readingPassage": "Over the past few years, youth volunteering has evolved far beyond occasional charity drives into sustainable, grassroots initiatives. A prime example is the 'Books Beyond Borders' network, founded by teenagers who noticed that rural primary schools often lacked engaging reading materials. Rather than simply sending random secondhand books, student volunteers first surveyed local teachers to identify which subjects and age levels needed the most support. While one team was cataloging donated storybooks and science encyclopedias, another group collaborated with local carpenters to build weather-resistant wooden bookcases. When the volunteers finally delivered the first mobile micro-library to a remote highland village, dozens of children gathered eagerly around the shelves. Beyond providing physical resources, the teenagers organized monthly storytelling workshops to nurture a lifelong reading habit. Critics sometimes argue that high school students lack the experience to manage long-term social projects. However, these young changemakers proved that careful planning, genuine empathy, and consistent teamwork can bridge educational gaps. Ultimately, they discovered that uplifting underserved communities also transformed their own sense of civic responsibility.",
+        "readingQuiz": [
           {
-            "question": "What is the main idea of the passage?",
+            "question": "In the final sentence ('Ultimately, they discovered that uplifting underserved communities...'), what does the pronoun 'they' refer to?",
             "options": [
-              "Rural schools no longer need printed books because of digital tablets.",
-              "Thoughtful, youth-led volunteer initiatives can create lasting educational impact while shaping young leaders.",
-              "Carpenters are solely responsible for building libraries in highland villages.",
-              "High school students should avoid managing long-term community projects."
+              "The young changemakers / student volunteers",
+              "Local highland carpenters",
+              "Critics of youth volunteering"
             ],
-            "correctIndex": 1,
-            "explanation": "The passage highlights how structured teenage volunteering ('Books Beyond Borders') sustainably bridges educational gaps and develops civic responsibility."
+            "answer": "The young changemakers / student volunteers"
           },
           {
-            "question": "What does the pronoun 'they' in the final sentence ('Ultimately, they discovered that uplifting underserved communities...') refer to?",
+            "question": "How did the teenage volunteers ensure their book donations matched local needs?",
             "options": [
-              "Local carpenters",
-              "Highland children",
-              "Young changemakers / student volunteers",
-              "Critics of youth projects"
+              "They surveyed local teachers beforehand to identify needed subjects and reading levels",
+              "They sent random boxes of university textbooks without asking",
+              "They sold the books at discounted prices to village parents"
             ],
-            "correctIndex": 2,
-            "explanation": "'They' refers back to 'these young changemakers' (the teenage student volunteers) in the preceding sentence."
+            "answer": "They surveyed local teachers beforehand to identify needed subjects and reading levels"
           },
           {
-            "question": "How did the volunteers ensure their book donations were genuinely useful?",
+            "question": "In the passage, the word 'grassroots' is closest in meaning to ___.",
             "options": [
-              "They only sent expensive university textbooks.",
-              "They consulted local teachers beforehand to identify specific subject and age needs.",
-              "They asked critics to select the books for each village.",
-              "They sold the books at discounted prices to parents."
+              "community-led from the ground up",
+              "funded exclusively by foreign corporations",
+              "temporary and unorganized"
             ],
-            "correctIndex": 1,
-            "explanation": "The text notes they 'first surveyed local teachers to identify which subjects and age levels needed the most support.'"
+            "answer": "community-led from the ground up"
           },
           {
-            "question": "Which of the following can be inferred from the passage?",
+            "question": "What can be INFERRED from the passage about high school volunteers?",
             "options": [
-              "One-off donations without follow-up are more effective than monthly workshops.",
-              "Youth volunteers can overcome skepticism about their age through organized, collaborative execution.",
-              "The 'Books Beyond Borders' network receives full funding from international banks.",
-              "Rural teachers refused to participate in the storytelling workshops."
+              "Careful planning and teamwork enable teenagers to disprove doubts about their age and create lasting impact",
+              "High school students should avoid long-term community projects until after college",
+              "Rural children preferred digital tablets over storytelling workshops"
             ],
-            "correctIndex": 1,
-            "explanation": "Although critics doubt teenagers' experience, the volunteers 'proved that careful planning, genuine empathy, and consistent teamwork can bridge educational gaps.'"
+            "answer": "Careful planning and teamwork enable teenagers to disprove doubts about their age and create lasting impact"
           }
-        ]
+        ],
+        "speakingPrompt": "Explain why consistent, skill-based volunteering (such as tutoring or building micro-libraries) creates deeper long-term impact than one-day charity donations."
       },
-      "part5": {
-        "title": "Part 5: Listening — Ben's Volunteer Radio Interview",
-        "audioScript": "Interviewer: Welcome back to Youth Voice Radio! Today we're talking with Ben, a Grade 10 student who coordinates the Green Neighborhood Clean-Up. Ben, what inspired you to launch this initiative? Ben: Thanks for having me! Three months ago, I was jogging near the canal when I saw plastic waste blocking the water flow after a heavy storm. Instead of just feeling frustrated, I pitched a weekend clean-up idea to my classmates Linh, Khoa, and Maya. During our very first event, thirty students showed up with reusable gloves and sorting bags. While half of us were collecting recyclable bottles, the other half talked to shopkeepers about reducing single-use plastic bags. Seeing residents join in spontaneously showed us how contagious positive action can be!",
-        "questions": [
+
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Application Workshop! Listen to Mr. Alex's radio interview with Ben, then write a 120–140 word formal volunteer application letter.",
+        "listeningScript": "Welcome to Youth Voice Radio! Today, Mr. Alex interviews Ben about launching the Green Neighborhood Clean-Up. Ben explains that three months ago, he was jogging near the canal when he saw plastic waste blocking the water flow after a storm. Instead of feeling helpless, he pitched a weekend clean-up to Linh, Khoa, and Maya. During their first event, thirty students arrived with reusable gloves: while half were collecting recyclable bottles, the other half spoke with shopkeepers about reducing single-use plastic bags!",
+        "listeningQuiz": [
           {
-            "question": "What was Ben doing when he first noticed the plastic waste problem?",
+            "question": "What was Ben doing when he first noticed plastic waste blocking the canal?",
             "options": [
-              "He was riding a bicycle to school.",
-              "He was jogging near the canal.",
-              "He was interviewing local shopkeepers."
+              "He was jogging near the canal after a storm",
+              "He was interviewing local shopkeepers for a school newspaper",
+              "He was riding a ferry across the river"
             ],
-            "correctIndex": 1,
-            "explanation": "Ben says: 'I was jogging near the canal when I saw plastic waste blocking the water flow.'"
+            "answer": "He was jogging near the canal after a storm"
           },
           {
-            "question": "What did the second half of the student volunteers do during the first event?",
+            "question": "What did the second group of student volunteers do during the clean-up event?",
             "options": [
-              "They painted murals on canal walls.",
-              "They spoke with shopkeepers about cutting down on single-use plastic bags.",
-              "They recorded a documentary for television."
+              "They talked with shopkeepers about reducing single-use plastic bags",
+              "They painted murals along the canal bridge",
+              "They sold bottled water to passing pedestrians"
             ],
-            "correctIndex": 1,
-            "explanation": "Ben explains: 'the other half talked to shopkeepers about reducing single-use plastic bags.'"
+            "answer": "They talked with shopkeepers about reducing single-use plastic bags"
           }
-        ]
+        ],
+        "writingGuide": {
+          "prompt": "Write a formal letter of application (120-140 words) to the coordinator of 'Bright Future Youth Hub' applying for a weekend peer-tutoring volunteer role. Mention your motivation, relevant skills or past experience, and weekend availability.",
+          "requiredKeywords": ["volunteer", "experience", "skills", "available"],
+          "minWords": 120
+        }
       },
-      "part6": {
-        "title": "Part 6: Writing — Formal Application Letter for a Volunteer Role",
-        "prompt": "Write a formal letter of application (120–140 words) to the coordinator of the 'Bright Future Youth Hub' applying for a weekend peer-tutoring volunteer position. Include: (1) your reason for writing and interest in the role, (2) relevant skills or past volunteering experience, and (3) your availability for an interview.",
-        "minWords": 120,
-        "sampleAnswer": "Dear Volunteer Coordinator,\n\nI am writing to express my keen interest in joining the Bright Future Youth Hub as a weekend peer-tutoring volunteer, as advertised on our school community board. As a Grade 10 student passionate about educational equity, I would love to assist disadvantaged children with English and basic mathematics.\n\nLast semester, I volunteered at a neighborhood reading club where I organized interactive vocabulary games for primary pupils. While I was mentoring younger learners, I developed strong patience, clear communication, and teamwork skills. Furthermore, I am reliable, adaptable, and committed to creating an encouraging learning environment.\n\nI am available every Saturday and Sunday morning, and I would welcome the opportunity to discuss my application in an interview at your convenience. Thank you for considering my request.\n\nYours faithfully,\nLinh Nguyen",
-        "rubric": [
-          "Formal letter structure (salutation, clear purpose, body paragraphs, formal sign-off)",
-          "Relevant skills and concrete past volunteering experience included",
-          "Accurate grammar, cohesive devices, and word count between 120 and 140 words"
-        ]
-      },
-      "part7": {
-        "title": "Part 7: Project & Mini-Test — Designing a Local Impact Proposal",
-        "projectTitle": "Community Action Blueprint: Solving One Local Need",
-        "projectTask": "In teams of four (like Linh, Khoa, Maya, and Ben), identify one genuine social or environmental need in your ward or school. Draft a 1-page action blueprint detailing your target beneficiaries, resource mobilization plan, volunteer roles, and measurable impact indicators.",
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Local Community Impact Blueprint' and complete the Topic 4 Mastery Quiz.",
+        "projectTitle": "Local Community Impact Blueprint",
+        "projectTask": "Identify one genuine educational, social, or environmental need in your school or ward, then present a 4-step volunteer action plan covering target beneficiaries, resources, team roles, and measurable outcomes.",
         "finalQuiz": [
           {
-            "question": "While Maya ______ donor thank-you cards, Khoa ______ the final budget spreadsheet.",
-            "options": [
-              "wrote / was checking",
-              "was writing / was checking",
-              "was writing / checked",
-              "has written / checked"
-            ],
-            "correctIndex": 1,
-            "explanation": "Two simultaneous continuous actions in the past connected by 'while' both use Past Continuous."
+            "question": "While Maya ___ donor thank-you notes, Khoa was checking the final supply inventory.",
+            "options": ["was writing", "wrote", "writes"],
+            "answer": "was writing"
           },
           {
-            "question": "Which word is closest in meaning to 'underserved' in the phrase 'underserved communities'?",
-            "options": [
-              "Wealthy and privileged",
-              "Disadvantaged and lacking adequate resources",
-              "Overcrowded and industrial",
-              "Famous and tourist-friendly"
-            ],
-            "correctIndex": 1,
-            "explanation": "'Underserved' refers to communities that do not receive sufficient social, educational, or healthcare services."
+            "question": "Mobile literacy programs bring vital books to ___ rural communities with limited library access.",
+            "options": ["underserved", "privileged", "commercial"],
+            "answer": "underserved"
           },
           {
-            "question": "Choose the noun form that completes the sentence: 'Active civic ______ strengthens trust among neighbors.'",
-            "options": [
-              "engage",
-              "engaging",
-              "engagement",
-              "engaged"
-            ],
-            "correctIndex": 2,
-            "explanation": "After the adjective 'civic', we need the noun 'engagement' (participation and involvement)."
+            "question": "Which two-syllable word is stressed on the FIRST syllable when used as a noun?",
+            "options": ["present", "volunteer", "donate"],
+            "answer": "present"
           }
         ]
       },
-      "part8": {
-        "title": "Part 8: Academic Vocabulary & Word Families (20 Core Items)",
-        "vocabulary": [
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1/B1+ academic words, word families, and civic engagement collocations from Topic 4! Tap the speaker to listen and repeat.",
+        "words": [
           {
             "word": "volunteer",
-            "phonetic": "/ˌvɒl.ənˈtɪər/",
-            "meaning": "tình nguyện viên; xung phong làm việc cộng đồng (n/v) | Word family: voluntary (adj), voluntarily (adv)",
-            "example": "Linh decided to volunteer at the community library every Saturday morning."
+            "type": "n/v",
+            "phonetic": "/ˌvɑːlənˈtɪr/",
+            "example": "Linh decided to volunteer at the neighborhood reading hub every Saturday."
           },
           {
             "word": "charity",
-            "phonetic": "/ˈtʃær.ə.ti/",
-            "meaning": "tổ chức từ thiện; lòng nhân ái (n) | Word family: charitable (adj), charitably (adv)",
-            "example": "Our class organized a book fair to raise funds for a local children's charity."
+            "type": "n",
+            "phonetic": "/ˈtʃærəti/",
+            "example": "Our class organized a book fair to support a local children's charity."
           },
           {
             "word": "donate",
-            "phonetic": "/dəʊˈneɪt/",
-            "meaning": "quyên góp, hiến tặng (v) | Word family: donation (n), donor (n)",
-            "example": "Many families agreed to donate warm blankets and winter clothes before December."
-          },
-          {
-            "word": "community",
-            "phonetic": "/kəˈmjuː.nə.ti/",
-            "meaning": "cộng đồng (n) | Word family: communal (adj), commune (v)",
-            "example": "Clean public parks bring tremendous pride to the entire local community."
+            "type": "v",
+            "phonetic": "/ˈdoʊneɪt/",
+            "example": "Generous residents agreed to donate warm coats and storybooks."
           },
           {
             "word": "disadvantaged",
-            "phonetic": "/ˌdɪs.ədˈvɑːn.tɪdʒd/",
-            "meaning": "thiệt thòi, kém may mắn (adj) | Word family: disadvantage (n), disadvantageous (adj)",
-            "example": "The scholarship program provides free laptops for disadvantaged high school students."
+            "type": "adj",
+            "phonetic": "/ˌdɪsədˈvæntɪdʒd/",
+            "example": "Peer tutoring provides free academic support for disadvantaged pupils."
           },
           {
             "word": "underserved",
-            "phonetic": "/ˌʌn.dəˈsɜːvd/",
-            "meaning": "thiếu thốn dịch vụ thiết yếu (adj) | Word family: serve (v), service (n)",
-            "example": "Mobile medical teams regularly visit underserved villages in mountainous regions."
+            "type": "adj",
+            "phonetic": "/ˌʌndərˈsɜːrvd/",
+            "example": "Mobile micro-libraries deliver science books to underserved mountain villages."
           },
           {
             "word": "initiative",
-            "phonetic": "/ɪˈnɪʃ.ə.tɪv/",
-            "meaning": "sáng kiến, dự án khởi xướng (n) | Word family: initiate (v), initial (adj)",
-            "example": "Ben's canal clean-up initiative quickly attracted dozens of enthusiastic teenagers."
+            "type": "n",
+            "phonetic": "/ɪˈnɪʃətɪv/",
+            "example": "Ben's canal clean-up initiative inspired thirty classmates to join."
           },
           {
             "word": "grassroots",
-            "phonetic": "/ˌɡrɑːsˈruːts/",
-            "meaning": "từ cơ sở, do người dân/cộng đồng tự khởi xướng (adj/n)",
-            "example": "Grassroots environmental campaigns often succeed because neighbors directly support them."
+            "type": "adj",
+            "phonetic": "/ˈɡræsruːts/",
+            "example": "Grassroots youth projects thrive when local residents collaborate directly."
           },
           {
             "word": "philanthropy",
-            "phonetic": "/fɪˈlæn.θrə.pi/",
-            "meaning": "hoạt động thiện nguyện, lòng bác ái (n) | Word family: philanthropic (adj), philanthropist (n)",
-            "example": "Youth philanthropy teaches students that small actions can solve real social problems."
+            "type": "n",
+            "phonetic": "/fɪˈlænθrəpi/",
+            "example": "Youth philanthropy nurtures empathy and lifelong social responsibility."
           },
           {
             "word": "empathy",
-            "phonetic": "/ˈem.pə.θi/",
-            "meaning": "sự thấu cảm, đồng cảm (n) | Word family: empathetic (adj), empathize (v)",
-            "example": "Listening to elderly residents helped Maya develop deeper empathy and patience."
-          },
-          {
-            "word": "civic engagement",
-            "phonetic": "/ˈsɪv.ɪk ɪnˈɡeɪdʒ.mənt/",
-            "meaning": "sự tham gia tích cực vào các hoạt động xã hội/cộng đồng (n phrase)",
-            "example": "Schools encourage civic engagement by awarding service certificates to active volunteers."
-          },
-          {
-            "word": "raise awareness",
-            "phonetic": "/reɪz əˈweə.nəs/",
-            "meaning": "nâng cao nhận thức cộng đồng (v phrase)",
-            "example": "Khoa created short educational videos to raise awareness about plastic pollution."
+            "type": "n",
+            "phonetic": "/ˈempəθi/",
+            "example": "Listening to elderly neighbors helped Maya develop genuine empathy."
           },
           {
             "word": "rewarding",
-            "phonetic": "/rɪˈwɔː.dɪŋ/",
-            "meaning": "bổ ích, xứng đáng, mang lại niềm vui tinh thần (adj) | Word family: reward (n/v)",
-            "example": "Tutoring younger children in English is challenging yet deeply rewarding."
+            "type": "adj",
+            "phonetic": "/rɪˈwɔːrdɪŋ/",
+            "example": "Seeing children enjoy reading makes weekend volunteering deeply rewarding."
           },
           {
             "word": "beneficiary",
-            "phonetic": "/ˌben.ɪˈfɪʃ.ər.i/",
-            "meaning": "người thụ hưởng lợi ích (n) | Word family: benefit (n/v), beneficial (adj)",
-            "example": "Over two hundred rural pupils are direct beneficiaries of the micro-library project."
+            "type": "n",
+            "phonetic": "/ˌbenɪˈfɪʃieri/",
+            "example": "Over two hundred primary pupils are direct beneficiaries of the library drive."
           },
           {
             "word": "collaborate",
-            "phonetic": "/kəˈlæb.ə.reɪt/",
-            "meaning": "hợp tác, cộng tác (v) | Word family: collaboration (n), collaborative (adj)",
-            "example": "Student clubs collaborate with local artisans to build durable wooden bookshelves."
-          },
-          {
-            "word": "sustainable",
-            "phonetic": "/səˈsteɪ.nə.bəl/",
-            "meaning": "bền vững, lâu dài (adj) | Word family: sustain (v), sustainability (n)",
-            "example": "Monthly mentoring workshops ensure that our literacy program remains sustainable."
+            "type": "v",
+            "phonetic": "/kəˈlæbəreɪt/",
+            "example": "Student volunteers collaborate with local carpenters to build sturdy shelves."
           },
           {
             "word": "mobilize",
-            "phonetic": "/ˈməʊ.bɪ.laɪz/",
-            "meaning": "huy động (nguồn lực, tình nguyện viên) (v) | Word family: mobilization (n), mobile (adj)",
-            "example": "Social media enabled the youth team to mobilize fifty volunteers in just two days."
+            "type": "v",
+            "phonetic": "/ˈmoʊbəlaɪz/",
+            "example": "Digital posters helped the student team mobilize volunteers within two days."
           },
           {
             "word": "mentor",
-            "phonetic": "/ˈmen.tɔːr/",
-            "meaning": "cố vấn, hướng dẫn, dìu dắt (v/n) | Word family: mentorship (n), mentee (n)",
-            "example": "Mr. Alex volunteered to mentor Grade 10 students as they drafted their project proposals."
+            "type": "v/n",
+            "phonetic": "/ˈmentɔːr/",
+            "example": "Mr. Alex volunteered to mentor Grade 10 teams drafting community proposals."
           },
           {
             "word": "commitment",
-            "phonetic": "/kəˈmɪt.mənt/",
-            "meaning": "sự tận tâm, cam kết gắn bó (n) | Word family: commit (v), committed (adj)",
-            "example": "Consistent weekend attendance demonstrates genuine commitment to community service."
+            "type": "n",
+            "phonetic": "/kəˈmɪtmənt/",
+            "example": "Consistent weekly attendance shows true commitment to public service."
+          },
+          {
+            "word": "catalog",
+            "type": "v",
+            "phonetic": "/ˈkætəlɔːɡ/",
+            "example": "Khoa helped catalog donated encyclopedias by subject and reading level."
+          },
+          {
+            "word": "uplift",
+            "type": "v",
+            "phonetic": "/ˌʌpˈlɪft/",
+            "example": "Educational workshops uplift rural communities and empower young learners."
+          },
+          {
+            "word": "civic engagement",
+            "type": "n",
+            "phonetic": "/ˈsɪvɪk ɪnˈɡeɪdʒmənt/",
+            "example": "High schools foster civic engagement through student-led service clubs."
+          },
+          {
+            "word": "raise awareness",
+            "type": "v",
+            "phonetic": "/reɪz əˈwernəs/",
+            "example": "Short videos helped raise awareness about cutting single-use plastics."
           },
           {
             "word": "make a difference",
-            "phonetic": "/meɪk ə ˈdɪf.ər.əns/",
-            "meaning": "tạo ra sự thay đổi tích cực, mang lại ý nghĩa (v phrase)",
-            "example": "Even two hours of volunteering each week can make a meaningful difference."
+            "type": "v",
+            "phonetic": "/meɪk ə ˈdɪfrəns/",
+            "example": "Even two hours of volunteering each week can make a lasting difference."
           }
         ]
       }
@@ -1551,3 +1495,4 @@
   ]
 }
 
+    
