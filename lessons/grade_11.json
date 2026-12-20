@@ -1549,6 +1549,383 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Topic 5: Global Warming & Climate Action",
+      "background": "bg_u5.png",
+      "partImages": {
+        "2": ["u5_climate_causes.png", "u5_sentence_stress.png"],
+        "3": ["u5_participle_clauses.png"],
+        "4": ["u5_climate_debate.png"],
+        "5": ["u5_mangrove_wetland.png"],
+        "6": ["u5_climate_podcast.png"],
+        "7": ["u5_zero_carbon_campus.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 5 of Level 11! Join Khoa, Maya, and Ben as they analyze the root causes of global warming—from fossil fuel combustion to deforestation—and launch a campus decarbonization drive.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Look at these satellite graphs, Maya. Burned in massive quantities since the Industrial Revolution, fossil fuels have trapped unprecedented heat in Earth's atmosphere.",
+            "image": "u5_satellite_warming.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Yes, and cutting down tropical rainforests removes vital carbon sinks, accelerating extreme heatwaves and coastal flooding across low-lying deltas.",
+            "image": "u5_deforestation_impact.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Realizing the urgency of climate change, our youth club is launching a solar-powered composting and tree-planting campaign this weekend!",
+            "image": "u5_campus_tree_planting.png"
+          }
+        ],
+        "keyWords": ["fossil fuels", "carbon sinks", "accelerating", "deltas", "decarbonization"],
+        "trueFalseQuestions": [
+          {
+            "question": "According to Khoa, burning fossil fuels has trapped excessive heat in the atmosphere.",
+            "answer": true
+          },
+          {
+            "question": "Maya states that cutting down rainforests helps stabilize coastal weather patterns.",
+            "answer": false
+          },
+          {
+            "question": "Ben's youth club is organizing a composting and tree-planting campaign to fight climate change.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 climate science vocabulary, word families, and sentence stress on content words versus function words.",
+        "vocabGroups": [
+          "greenhouse gases & causes: fossil fuel (nhiên liệu hóa thạch), greenhouse gas emission (khí thải nhà kính), deforestation (nạn phá rừng), methane (khí mê-tan)",
+          "climate impacts: global warming (nóng lên toàn cầu), polar ice cap (chỏm băng địa cực), sea-level rise (nước biển dâng), extreme weather event (hiện tượng thời tiết cực đoan)",
+          "word families: emit (v) -> emission (n) -> emissive (adj); forest (n) -> deforestation (n) -> reforestation (n); consequence (n) -> consequent (adj) -> consequently (adv)",
+          "exam collocations & phrasal verbs: trap heat in the atmosphere, absorb carbon dioxide, switch to renewable energy, result in severe droughts"
+        ],
+        "pronunciationRule": "Quy tắc Trọng âm câu & Nhịp điệu (Sentence Stress & Rhythm) chuẩn đề thi THPT:\n- Trong một câu tiếng Anh tự nhiên, trọng âm rơi vào các TỪ MANG NỘI DUNG (Content Words: Danh từ, Động từ chính, Tính từ, Trạng từ, Từ để hỏi, Từ phủ định), còn các TỪ CHỨC NĂNG (Function Words: Mạo từ, Giới từ, Trợ động từ, Đại từ, Liên từ) được đọc nhanh, nhẹ và lướt:\n  + Ví dụ 1: 'BURNING FOSSIL FUELS TRAPS HEAT in the ATMOSPHERE.' (Nhấn mạnh: BURNING, FOSSIL, FUELS, TRAPS, HEAT, ATMOSPHERE).\n  + Ví dụ 2: 'WE MUST PROTECT COASTAL MANGROVE FORESTS.' (Nhấn mạnh: PROTECT, COASTAL, MANGROVE, FORESTS).\n- Mẹo làm bài thi: Khi người nói muốn nhấn mạnh sự tương phản hoặc cảnh báo khẩn cấp, trợ động từ phủ định ('don't', 'mustn't', 'cannot') cũng nhận trọng âm mạnh.",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right B1+ term: 'Tropical rainforests and coastal mangroves act as natural ___ that absorb vast quantities of carbon dioxide.'",
+            "options": ["carbon sinks", "fossil fuels", "heatwaves"],
+            "answer": "carbon sinks"
+          },
+          {
+            "question": "Choose the right word form: 'Large-scale ___ in watershed regions increases both soil erosion and greenhouse gas concentrations.'",
+            "options": ["deforestation", "forest", "reforest"],
+            "answer": "deforestation"
+          },
+          {
+            "question": "In the sentence 'Coal plants release harmful gases into the air', which group of words carries the PRIMARY sentence stress?",
+            "options": [
+              "Coal, plants, release, harmful, gases, air",
+              "into, the, release, air",
+              "plants, into, the, gases"
+            ],
+            "answer": "Coal, plants, release, harmful, gases, air"
+          }
+        ],
+        "pronunciationWords": ["atmosphere", "deforestation", "emission", "catastrophic"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Present Participle Clauses (V-ing) and Past Participle Clauses (V3/ed) — one of the most heavily tested grammar topics in the THPT National Exam.",
+        "grammarCards": [
+          "1. Mệnh đề Phân từ Hiện tại (Present Participle Clause: V-ing — Nghĩa CHỦ ĐỘNG):\n- Rút gọn hai mệnh đề CÙNG CHỦ NGỮ khi chủ ngữ trực tiếp thực hiện hành động (diễn tả nguyên nhân hoặc hành động đồng thời):\n  + Đầy đủ: Because factories burn coal daily, they release tons of carbon dioxide.\n  + Rút gọn: BURNING coal daily, factories release tons of carbon dioxide.\n  + Ví dụ 2: Realizing the danger of plastic waste, Linh switched to a bamboo flask.",
+          "2. Mệnh đề Phân từ Quá khứ (Past Participle Clause: V3/ed — Nghĩa BỊ ĐỘNG):\n- Rút gọn hai mệnh đề CÙNG CHỦ NGỮ khi chủ ngữ chịu tác động của hành động (diễn tả nguyên nhân bị động hoặc điều kiện):\n  + Đầy đủ: Because mangrove forests are damaged by storms, they need urgent restoration.\n  + Rút gọn: DAMAGED by severe storms, mangrove forests need urgent restoration.\n  + Ví dụ 2: Powered entirely by rooftop solar panels, the new school library cuts electricity bills by sixty percent.\n- Bẫy kinh điển đề thi THPT: Kiểm tra xem chủ ngữ ở mệnh đề chính 'làm hành động' (chọn V-ing) hay 'bị tác động' (chọn V3/ed)!"
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ largely by coal-fired power stations, industrial emissions remain the leading driver of global warming.",
+            "options": ["Generated", "Generating", "Generate"],
+            "answer": "Generated",
+            "hint": "Chủ ngữ chính 'industrial emissions' (khí thải công nghiệp) mang nghĩa BỊ ĐỘNG ('được tạo ra bởi các nhà máy nhiệt điện than') -> dùng Past Participle 'Generated'."
+          },
+          {
+            "question": "___ the urgent threat of rising sea levels, coastal provinces are planting thousands of hectares of protective mangroves.",
+            "options": ["Recognizing", "Recognized", "Recognize"],
+            "answer": "Recognizing",
+            "hint": "Chủ ngữ chính 'coastal provinces' trực tiếp thực hiện hành động nhận thức (nghĩa CHỦ ĐỘNG) -> dùng Present Participle 'Recognizing'."
+          },
+          {
+            "question": "___ in permafrost layers for millennia, vast amounts of methane could escape if Arctic temperatures keep climbing.",
+            "options": ["Trapped", "Trapping", "Trap"],
+            "answer": "Trapped",
+            "hint": "Chủ ngữ 'vast amounts of methane' bị giữ lại (nghĩa BỊ ĐỘNG) trong lớp băng vĩnh cửu -> chọn Past Participle 'Trapped'."
+          },
+          {
+            "question": "___ solar panels on every classroom roof, our high school has lowered its annual carbon footprint dramatically.",
+            "options": ["Installing", "Installed", "Install"],
+            "answer": "Installing",
+            "hint": "Chủ ngữ 'our high school' chủ động lắp đặt pin mặt trời -> dùng Present Participle 'Installing'."
+          },
+          {
+            "question": "Which sentence rewrites 'Because the coral reefs were bleached by warm ocean currents, they lost much of their marine biodiversity.' CORRECTLY?",
+            "options": [
+              "Bleached by warm ocean currents, the coral reefs lost much of their marine biodiversity.",
+              "Bleaching by warm ocean currents, the coral reefs lost much of their marine biodiversity.",
+              "Bleached by warm ocean currents, warm ocean currents damaged the coral reefs."
+            ],
+            "answer": "Bleached by warm ocean currents, the coral reefs lost much of their marine biodiversity.",
+            "hint": "'The coral reefs' bị tẩy trắng (bị động -> 'Bleached') và giữ nguyên làm chủ ngữ của mệnh đề chính."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Trapped", "in", "the", "atmosphere", "greenhouse", "gases", "cause", "average", "global", "temperatures", "to", "rise"],
+            "correct": "Trapped in the atmosphere greenhouse gases cause average global temperatures to rise"
+          },
+          {
+            "words": ["Switching", "to", "renewable", "energy", "helps", "countries", "reduce", "harmful", "carbon", "emissions"],
+            "correct": "Switching to renewable energy helps countries reduce harmful carbon emissions"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice expressing warnings, highlighting environmental consequences, and pitching practical climate solutions with Mr. Alex.",
+        "usefulExpressions": [
+          "Unless nations phase out unabated fossil fuels rapidly, coastal deltas will face severe saltwater intrusion.",
+          "Cut down at alarming rates, primary forests lose their capacity to absorb atmospheric carbon dioxide.",
+          "I strongly recommend adopting reusable containers and cycling to school to shrink our daily carbon footprint."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Climate Action Forum! Explain one major cause or consequence of global warming—try starting your sentence with a Participle Clause (e.g., 'Burning...', 'Cut down...', or 'Melting...')!",
+            "expectedKeywords": ["burning", "cutting", "melting", "trapped", "emissions", "temperature", "sea", "forests", "warming", "carbon"]
+          },
+          {
+            "teacherPrompt": "What practical steps can high school students take this month to reduce greenhouse gas emissions in their community?",
+            "expectedKeywords": ["bicycle", "walk", "electric", "plastic", "recycle", "trees", "plant", "electricity", "solar", "save"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 environmental science passage on 'Blue Carbon Ecosystems & Coastal Resilience' and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "While tropical rainforests frequently dominate headlines about climate mitigation, marine scientists emphasize that coastal 'blue carbon' ecosystems—specifically mangrove forests, tidal marshes, and seagrass meadows—sequester carbon dioxide up to four times faster per hectare than terrestrial woodlands. Anchored along tropical and subtropical shorelines, mangroves capture carbon not only in their dense wooden trunks and tangled roots, but also deep within waterlogged, oxygen-poor coastal sediments where organic matter remains locked away for centuries. Beyond acting as powerhouse carbon sinks, these habitats shield vulnerable delta communities from storm surges, cyclones, and coastal erosion. Unfortunately, driven by rapid coastal urbanization and unsustainable aquaculture expansion, nearly a third of the world's mangrove cover has vanished over the past fifty years. Destroyed or drained, degraded wetlands release vast reserves of stored carbon back into the atmosphere, turning vital climate allies into potent emission sources. Recognizing their irreplaceable ecological value, Vietnam and neighboring nations have launched ambitious mangrove reforestation initiatives that combine scientific monitoring with community-led eco-tourism, proving that restoring coastal nature strengthens both climate resilience and local livelihoods.",
+        "readingQuiz": [
+          {
+            "question": "In the first sentence ('...coastal blue carbon ecosystems... sequester carbon dioxide up to four times faster...'), the word 'sequester' is closest in meaning to ___.",
+            "options": [
+              "capture and store",
+              "release and scatter",
+              "measure and count"
+            ],
+            "answer": "capture and store"
+          },
+          {
+            "question": "In the third sentence ('Beyond acting as powerhouse carbon sinks, these habitats shield vulnerable delta communities...'), what does 'these habitats' refer to?",
+            "options": [
+              "Mangrove forests, tidal marshes, and seagrass meadows",
+              "Terrestrial tropical rainforests",
+              "Unsustainable aquaculture farms"
+            ],
+            "answer": "Mangrove forests, tidal marshes, and seagrass meadows"
+          },
+          {
+            "question": "What can be INFERRED from the passage about destroyed or drained coastal wetlands?",
+            "options": [
+              "They shift from absorbing carbon to emitting centuries-old stored greenhouse gases",
+              "They automatically regrow within two years without human restoration efforts",
+              "They become completely immune to storm surges and coastal erosion"
+            ],
+            "answer": "They shift from absorbing carbon to emitting centuries-old stored greenhouse gases"
+          },
+          {
+            "question": "According to the passage, how are Vietnam and neighboring countries restoring mangrove ecosystems?",
+            "options": [
+              "By combining scientific monitoring with community-led eco-tourism projects",
+              "By banning all local residents from living near coastal river deltas",
+              "By replacing seagrass meadows with concrete sea barriers"
+            ],
+            "answer": "By combining scientific monitoring with community-led eco-tourism projects"
+          }
+        ],
+        "speakingPrompt": "Explain why protecting coastal mangrove forests is doubly beneficial for countries like Vietnam—both for slowing global warming and for protecting delta residents."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's report on methane reduction and clean agricultural practices, then write a 140–160 word cause-and-solution essay.",
+        "listeningScript": "Welcome back to Climate Science Briefing! Today, Mr. Alex examines a critical yet often overlooked greenhouse gas: methane. Although carbon dioxide stays in the atmosphere longer, methane traps over twenty-eight times more heat during its first twenty years after release. Major sources include decomposing organic waste in open landfills, fossil fuel leaks, and traditional flooded rice paddies. Encouragingly, agronomic researchers in the Mekong Delta have demonstrated that alternating wetting and drying irrigation techniques can cut methane emissions from rice farming by nearly forty percent while saving precious freshwater. Meanwhile, composting food scraps instead of dumping them into landfills prevents methane buildup and produces nutrient-rich soil fertilizer.",
+        "listeningQuiz": [
+          {
+            "question": "According to Mr. Alex, how much more heat does methane trap compared to carbon dioxide over its first twenty years?",
+            "options": [
+              "Over twenty-eight times more heat",
+              "Roughly four times more heat",
+              "Half as much heat"
+            ],
+            "answer": "Over twenty-eight times more heat"
+          },
+          {
+            "question": "What two benefits does the alternating wetting and drying irrigation technique achieve in Mekong Delta rice farming?",
+            "options": [
+              "It cuts methane emissions by nearly forty percent and saves freshwater",
+              "It eliminates the need for sunlight and doubles landfill capacity",
+              "It replaces rice crops with coastal mangrove trees"
+            ],
+            "answer": "It cuts methane emissions by nearly forty percent and saves freshwater"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a cause-and-solution essay (140-160 words) explaining two major human activities driving global warming and proposing two actionable solutions for schools and local communities. Include a clear introduction, two body paragraphs, and a conclusion.",
+          "requiredKeywords": ["warming", "emissions", "renewable", "forests"],
+          "minWords": 140
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Zero-Carbon High School & Delta Resilience Action Plan' and complete the Topic 5 Exam Mastery Quiz.",
+        "projectTitle": "Zero-Carbon High School & Delta Resilience Action Plan",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to design a campus decarbonization roadmap covering four pillars: classroom solar energy audits, organic canteen composting, zero single-use plastics, and local mangrove or urban tree planting.",
+        "finalQuiz": [
+          {
+            "question": "___ into the atmosphere by burning coal and oil, greenhouse gases trap solar heat and warm the planet.",
+            "options": ["Released", "Releasing", "Release"],
+            "answer": "Released"
+          },
+          {
+            "question": "___ the urgent need for climate action, students organized a campus-wide bicycle-to-school week.",
+            "options": ["Understanding", "Understood", "Understand"],
+            "answer": "Understanding"
+          },
+          {
+            "question": "Which term describes natural environments like forests and oceans that absorb more carbon than they emit?",
+            "options": ["carbon sinks", "fossil fuels", "heatwaves"],
+            "answer": "carbon sinks"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1+/B2 climate science, blue carbon, and exam collocation terms from Topic 5! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "global warming",
+            "type": "n",
+            "phonetic": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+            "example": "Curbing global warming requires rapid reductions in industrial and agricultural emissions."
+          },
+          {
+            "word": "fossil fuel",
+            "type": "n",
+            "phonetic": "/ˈfɒsl fjuːəl/",
+            "example": "Transitioning away from coal and other fossil fuels is essential for a cleaner atmosphere."
+          },
+          {
+            "word": "deforestation",
+            "type": "n",
+            "phonetic": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+            "example": "Halting tropical deforestation preserves biodiversity and prevents massive carbon release."
+          },
+          {
+            "word": "carbon sink",
+            "type": "n",
+            "phonetic": "/ˈkɑːbən sɪŋk/",
+            "example": "Healthy mangrove forests serve as powerful coastal carbon sinks."
+          },
+          {
+            "word": "atmosphere",
+            "type": "n",
+            "phonetic": "/ˈætməsfɪər/",
+            "example": "Excessive greenhouse gases trap outgoing heat within Earth's lower atmosphere."
+          },
+          {
+            "word": "methane",
+            "type": "n",
+            "phonetic": "/ˈmiːθeɪn/",
+            "example": "Composting organic food scraps prevents landfills from emitting potent methane gas."
+          },
+          {
+            "word": "sea-level rise",
+            "type": "n",
+            "phonetic": "/ˈsiː levl raɪz/",
+            "example": "Melting polar ice sheets accelerate sea-level rise along vulnerable coastlines."
+          },
+          {
+            "word": "heatwave",
+            "type": "n",
+            "phonetic": "/ˈhiːtweɪv/",
+            "example": "Prolonged summer heatwaves threaten public health, water supplies, and crop yields."
+          },
+          {
+            "word": "sequester",
+            "type": "v",
+            "phonetic": "/sɪˈkwestər/",
+            "example": "Seagrass meadows sequester carbon dioxide deep beneath coastal sediments."
+          },
+          {
+            "word": "mitigation",
+            "type": "n",
+            "phonetic": "/ˌmɪtɪˈɡeɪʃn/",
+            "example": "Climate mitigation involves both cutting emissions and expanding clean energy."
+          },
+          {
+            "word": "permafrost",
+            "type": "n",
+            "phonetic": "/ˈpɜːməfrɒst/",
+            "example": "Thawing Arctic permafrost risks releasing ancient trapped greenhouse gases."
+          },
+          {
+            "word": "erosion",
+            "type": "n",
+            "phonetic": "/ɪˈrəʊʒn/",
+            "example": "Dense mangrove roots protect riverbanks and shorelines against severe erosion."
+          },
+          {
+            "word": "catastrophic",
+            "type": "adj",
+            "phonetic": "/ˌkætəˈstrɒfɪk/",
+            "example": "Scientists warn that unchecked warming could trigger catastrophic weather extremes."
+          },
+          {
+            "word": "unprecedented",
+            "type": "adj",
+            "phonetic": "/ʌnˈpresɪdentɪd/",
+            "example": "Global ocean temperatures reached unprecedented highs over the past decade."
+          },
+          {
+            "word": "decarbonization",
+            "type": "n",
+            "phonetic": "/diːˌkɑːbənaɪˈzeɪʃn/",
+            "example": "Electrifying public transit is a cornerstone of urban decarbonization."
+          },
+          {
+            "word": "accelerate",
+            "type": "v",
+            "phonetic": "/əkˈseləreɪt/",
+            "example": "Burning coal and clearing woodlands accelerate the pace of climate change."
+          },
+          {
+            "word": "phase out",
+            "type": "phr v",
+            "phonetic": "/feɪz aʊt/",
+            "example": "Many countries have pledged to phase out single-use plastics and coal power."
+          },
+          {
+            "word": "result in",
+            "type": "phr v",
+            "phonetic": "/rɪˈzʌlt ɪn/",
+            "example": "Rising ocean temperatures frequently result in widespread coral bleaching."
+          },
+          {
+            "word": "saltwater intrusion",
+            "type": "n",
+            "phonetic": "/ˈsɔːltwɔːtər ɪnˈtruːʒn/",
+            "example": "Sea-level rise worsens saltwater intrusion in low-lying agricultural deltas."
+          },
+          {
+            "word": "composting",
+            "type": "n",
+            "phonetic": "/ˈkɒmpɒstɪŋ/",
+            "example": "School canteen composting turns fruit peels and leftovers into organic garden soil."
+          }
+        ]
+      }
     }
   ]
 }
