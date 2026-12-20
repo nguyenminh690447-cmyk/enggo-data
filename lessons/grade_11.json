@@ -1164,6 +1164,391 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Topic 4: ASEAN & Vietnam's Regional Leadership",
+      "background": "bg_u4.png",
+      "partImages": {
+        "2": ["u4_asean_pillars.png", "u4_elision_diagram.png"],
+        "3": ["u4_gerund_grammar.png"],
+        "4": ["u4_youth_forum_debate.png"],
+        "5": ["u4_asean_cultural_festival.png"],
+        "6": ["u4_diplomacy_podcast.png"],
+        "7": ["u4_asean_summit_project.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 4 of Level 11! Join Linh, Khoa, and Maya as they prepare proposals for the ASEAN Youth Leadership Summit and explore how regional solidarity empowers Southeast Asian students.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Guess what, everyone? Our school club succeeded in qualifying for the regional ASEAN Youth Leadership Forum next month!",
+            "image": "u4_youth_application.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "That's incredible news! Representing Vietnam and exchanging climate solutions with peers from ten member states sounds inspiring.",
+            "image": "u4_asean_map_flags.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "I look forward to strengthening cross-cultural understanding—building lasting solidarity among young citizens is the backbone of ASEAN's shared prosperity!",
+            "image": "u4_cultural_exchange.png"
+          }
+        ],
+        "keyWords": ["qualifying", "solidarity", "cross-cultural", "prosperity", "member states"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's school club qualified to participate in the regional ASEAN Youth Leadership Forum.",
+            "answer": true
+          },
+          {
+            "question": "Khoa thinks exchanging climate solutions with regional peers is a waste of study time.",
+            "answer": false
+          },
+          {
+            "question": "Maya highlights that youth solidarity supports ASEAN's shared prosperity.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 regional diplomacy and cultural integration vocabulary, word families, and consonant elision in connected speech.",
+        "vocabGroups": [
+          "regional cooperation: solidarity (tình đoàn kết), bloc (khối liên minh), summit (hội nghị thượng đỉnh), charter (hiến chương)",
+          "integration & exchange: cultural diversity (đa dạng văn hóa), scholarship (học bổng), bilateral (song phương), multilateral (đa phương)",
+          "word families: prosper (v) -> prosperity (n) -> prosperous (adj); integrate (v) -> integration (n) -> integrated (adj); represent (v) -> representative (n/adj) -> representation (n)",
+          "exam collocations & phrasal verbs: promote regional stability, foster mutual understanding, put forward proposals, apply for youth scholarships"
+        ],
+        "pronunciationRule": "Quy tắc Nuốt âm phụ âm cuối /t/ và /d/ (Elision of /t/ and /d/) chuẩn đề thi Ngữ âm THPT:\n- Khi âm /t/ hoặc /d/ đứng kẹp giữa HAI phụ âm khác (đặc biệt ở cuối từ thứ nhất và đầu từ thứ hai là phụ âm), người bản xứ thường nuốt âm /t/ hoặc /d/ để phát âm trôi chảy hơn:\n  + best_friends -> /bes frendz/ (nuốt âm /t/ giữa /s/ và /f/)\n  + must_be -> /mʌs biː/ (nuốt âm /t/ giữa /s/ và /b/)\n  + stand_together -> /stæn təˈɡeðər/ (nuốt âm /d/ giữa /n/ và /t/)\n  + world_peace -> /wɜːl piːs/ (nuốt âm /d/ giữa /l/ và /p/)\n- Lưu ý: KHÔNG nuốt /t/ hoặc /d/ nếu từ liền sau bắt đầu bằng một nguyên âm (ví dụ: 'stand_up' nối âm thành /stænd‿ʌp/).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right B1+ noun: 'Strengthening regional ___ enables ASEAN nations to respond unitedly to economic and environmental challenges.'",
+            "options": ["solidarity", "charter", "scholarship"],
+            "answer": "solidarity"
+          },
+          {
+            "question": "Choose the right word form: 'Deepening economic ___ across Southeast Asia creates wider job and study opportunities for young graduates.'",
+            "options": ["integration", "integrate", "integrated"],
+            "answer": "integration"
+          },
+          {
+            "question": "In which phrase is the final consonant /d/ or /t/ naturally ELIDED (dropped) in rapid speech?",
+            "options": [
+              "hold_meetings (/həʊl ˈmiːtɪŋz/)",
+              "hold_a_summit (/həʊld‿ə ˈsʌmɪt/)",
+              "build_ASEAN (/bɪld‿ˈɑːsiæn/)"
+            ],
+            "answer": "hold_meetings (/həʊl ˈmiːtɪŋz/)"
+          }
+        ],
+        "pronunciationWords": ["solidarity", "prosperity", "diplomacy", "leadership"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Gerunds (V-ing) as Subjects and Objects, plus high-frequency THPT exam structures ('look forward to + V-ing', 'succeed in + V-ing').",
+        "grammarCards": [
+          "1. Danh động từ (Gerund: V-ing) làm Chủ ngữ & Tân ngữ:\n- Làm Chủ ngữ (Subject): Đứng đầu câu như một danh từ, động từ chính theo sau luôn chia ở NGÔI THỨ BA SỐ ÍT.\n  Ví dụ: Volunteering at international conferences BROADENS students' global perspective.\n- Làm Tân ngữ trực tiếp sau nhóm động từ đặc trưng: enjoy, avoid, consider, suggest, recommend, mind, practice, postpone, deny, involve.\n  Ví dụ: Regional leaders discussed expanding digital trade networks across member states.",
+          "2. Bẫy giới từ 'TO' trong đề thi THPT (V-ing chứ KHÔNG phải V nguyên mẫu):\n- Một số cụm từ kết thúc bằng giới từ 'to' bắt buộc theo sau là Danh động từ (V-ing) hoặc Danh từ:\n  + look forward to + V-ing (mong đợi làm gì)\n  + be committed to / be dedicated to + V-ing (cam kết, cống hiến cho)\n  + contribute to + V-ing (đóng góp vào việc)\n  + object to + V-ing (phản đối việc)\n  + be accustomed to / get used to + V-ing (quen với việc)"
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ cultural heritage exhibitions across ASEAN capitals ___ young citizens appreciate their shared regional roots.",
+            "options": [
+              "Organizing / helps",
+              "Organize / help",
+              "Organized / helping"
+            ],
+            "answer": "Organizing / helps",
+            "hint": "Danh động từ 'Organizing' làm chủ ngữ số ít -> động từ chính chia số ít 'helps'."
+          },
+          {
+            "question": "Vietnamese youth delegates are eagerly looking forward to ___ innovative green-tech solutions at the upcoming summit.",
+            "options": ["presenting", "present", "presented"],
+            "answer": "presenting",
+            "hint": "Cụm 'look forward to' kết thúc bằng giới từ 'to' -> theo sau bắt buộc dùng V-ing ('presenting')."
+          },
+          {
+            "question": "Vietnam has remained deeply committed to ___ peace, maritime security, and sustainable growth in Southeast Asia.",
+            "options": ["promoting", "promote", "promoted"],
+            "answer": "promoting",
+            "hint": "Cấu trúc 'be committed to + V-ing' (cam kết thực hiện điều gì) -> chọn 'promoting'."
+          },
+          {
+            "question": "Would you mind ___ our group's policy brief on plastic waste reduction before we submit it to the ASEAN committee?",
+            "options": ["reviewing", "to review", "review"],
+            "answer": "reviewing",
+            "hint": "Động từ 'mind' (phiền làm gì) luôn đi kèm với V-ing ('reviewing')."
+          },
+          {
+            "question": "Which sentence uses a Gerund CORRECTLY according to THPT exam grammar rules?",
+            "options": [
+              "Expanding student exchange scholarships contributes significantly to strengthening regional solidarity.",
+              "Expand student exchange scholarships contribute significantly to strengthen regional solidarity.",
+              "Expanding student exchange scholarships contribute significantly to strengthen regional solidarity."
+            ],
+            "answer": "Expanding student exchange scholarships contributes significantly to strengthening regional solidarity.",
+            "hint": "Chủ ngữ V-ing ('Expanding...') chia động từ số ít ('contributes'), và cụm 'contribute to' đi với V-ing ('strengthening')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Promoting", "cultural", "exchange", "helps", "ASEAN", "students", "build", "lasting", "friendships"],
+            "correct": "Promoting cultural exchange helps ASEAN students build lasting friendships"
+          },
+          {
+            "words": ["Ben", "looks", "forward", "to", "representing", "his", "school", "at", "the", "youth", "forum"],
+            "correct": "Ben looks forward to representing his school at the youth forum"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice giving diplomatic compliments, responding modestly, and pitching youth cooperation initiatives with Mr. Alex.",
+        "usefulExpressions": [
+          "Congratulations on qualifying for the ASEAN Youth Forum—your research on coastal mangrove restoration was truly impressive!",
+          "Thank you for the kind words; collaborating closely with our teammates made all the difference.",
+          "Launching a bilingual digital magazine for Southeast Asian high schoolers could foster genuine cross-cultural empathy."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our ASEAN Youth Diplomacy Lab! Suppose your classmate just won a regional ASEAN essay competition. Give them a warm compliment and ask one follow-up question!",
+            "expectedKeywords": ["congratulations", "impressive", "great", "well done", "proud", "essay", "topic", "how", "what", "inspire"]
+          },
+          {
+            "teacherPrompt": "If Vietnam hosted an ASEAN High School Student Exchange Week, what activity would you propose? Start your sentence with a Gerund (e.g., 'Hosting...', 'Organizing...', 'Sharing...')!",
+            "expectedKeywords": ["hosting", "organizing", "sharing", "visiting", "learning", "culture", "food", "students", "environment", "solidarity"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 international relations passage on 'Vietnam's Proactive Contributions to ASEAN' and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "Since officially joining the Association of Southeast Asian Nations in 1995, Vietnam has evolved from a cautious newcomer into one of the bloc's most proactive and constructive members. Over the past three decades, fostering regional stability, economic connectivity, and people-to-people solidarity has stood at the heart of Vietnam's diplomatic agenda. During its ASEAN Chairmanship terms in 2010 and 2020, Vietnam demonstrated decisive leadership by steering member states through global financial recovery and coordinating collective public-health responses during unprecedented crises. Beyond high-level summits, Vietnam actively champions youth empowerment and educational integration. Thousands of Vietnamese university and high school students participate annually in exchange programs, volunteer corps, and digital innovation hackathons alongside peers from neighboring nations. These initiatives cultivate mutual trust while equipping young citizens with multilingual and cross-cultural competencies essential for the modern workforce. Analysts emphasize that navigating emerging challenges—such as climate resilience in the Mekong Delta, sustainable supply chains, and cybersecurity—requires deepened multilateral cooperation. By consistently advocating dialogue and consensus-building, Vietnam continues to bolster ASEAN's centrality and shared prosperity across the Indo-Pacific region.",
+        "readingQuiz": [
+          {
+            "question": "In the final sentence ('...Vietnam continues to bolster ASEAN's centrality and shared prosperity...'), the word 'bolster' is closest in meaning to ___.",
+            "options": [
+              "strengthen",
+              "weaken",
+              "delay"
+            ],
+            "answer": "strengthen"
+          },
+          {
+            "question": "In the sixth sentence ('These initiatives cultivate mutual trust while equipping young citizens...'), what does 'These initiatives' refer to?",
+            "options": [
+              "Exchange programs, volunteer corps, and digital innovation hackathons for students",
+              "Global financial recovery packages in 2010",
+              "Cybersecurity regulations in the Mekong Delta"
+            ],
+            "answer": "Exchange programs, volunteer corps, and digital innovation hackathons for students"
+          },
+          {
+            "question": "What can be INFERRED from the passage about Vietnam's role in ASEAN since 1995?",
+            "options": [
+              "Its influence has grown substantially from cautious participation to active regional leadership",
+              "It focuses exclusively on high-level economic summits while neglecting youth programs",
+              "It joined ASEAN primarily to avoid multilateral dialogue with neighboring countries"
+            ],
+            "answer": "Its influence has grown substantially from cautious participation to active regional leadership"
+          },
+          {
+            "question": "Which challenge is specifically mentioned in the passage as requiring deepened multilateral cooperation?",
+            "options": [
+              "Climate resilience in the Mekong Delta, sustainable supply chains, and cybersecurity",
+              "Constructing high-speed railways across every island nation by next year",
+              "Replacing local languages with a single official regional dialect"
+            ],
+            "answer": "Climate resilience in the Mekong Delta, sustainable supply chains, and cybersecurity"
+          }
+        ],
+        "speakingPrompt": "Discuss why youth exchange programs and digital hackathons are just as important as official government summits in strengthening ASEAN unity."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's feature on the ASEAN School Tour & Youth Volunteer Corps, then write a 140–160 word proposal essay.",
+        "listeningScript": "Welcome back to Southeast Asian Horizons! Today, Mr. Alex highlights how the ASEAN Youth Volunteer Program empowers teenagers to turn regional solidarity into tangible community action. Last summer, sixty high school and university delegates from all ten member states gathered in central Vietnam for a three-week coastal conservation project. Working side by side, participants planted over five thousand mangrove saplings, conducted interactive English and digital literacy workshops for rural schoolchildren, and documented traditional folk crafts. According to program coordinators, overcoming initial language barriers taught delegates patience, adaptability, and genuine empathy—proving that lasting regional unity begins with young people collaborating on shared goals.",
+        "listeningQuiz": [
+          {
+            "question": "How many youth delegates participated in last summer's coastal conservation project in central Vietnam?",
+            "options": [
+              "Sixty delegates from all ten ASEAN member states",
+              "Twenty delegates from two neighboring countries",
+              "Five thousand high school volunteers"
+            ],
+            "answer": "Sixty delegates from all ten ASEAN member states"
+          },
+          {
+            "question": "Which activity was NOT part of the delegates' three-week project?",
+            "options": [
+              "Building commercial concrete seawalls along urban beaches",
+              "Planting over five thousand mangrove saplings",
+              "Running English and digital literacy workshops for rural schoolchildren"
+            ],
+            "answer": "Building commercial concrete seawalls along urban beaches"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a formal proposal essay (140-160 words) suggesting an 'ASEAN Green Youth Exchange Week' hosted by your high school. Explain its main objectives, two key activities, and expected benefits for regional solidarity.",
+          "requiredKeywords": ["ASEAN", "cultural", "cooperation", "solidarity"],
+          "minWords": 140
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'ASEAN High School Cultural & Climate Summit Pitch' and complete the Topic 4 Exam Mastery Quiz.",
+        "projectTitle": "ASEAN High School Cultural & Climate Summit Pitch",
+        "projectTask": "Work in teams of four (Linh, Khoa, Maya, Ben style) to design a 3-day ASEAN Student Exchange itinerary combining cultural heritage showcases, Mekong climate action workshops, and bilingual peer networking.",
+        "finalQuiz": [
+          {
+            "question": "___ cross-cultural workshops at school ___ students develop global citizenship skills.",
+            "options": [
+              "Hosting / helps",
+              "Host / help",
+              "Hosted / helping"
+            ],
+            "answer": "Hosting / helps"
+          },
+          {
+            "question": "Vietnamese student ambassadors look forward to ___ ideas on renewable energy with peers from Singapore and Thailand.",
+            "options": ["exchanging", "exchange", "exchanged"],
+            "answer": "exchanging"
+          },
+          {
+            "question": "Which word refers to unity and mutual support among members of a group or regional community?",
+            "options": ["solidarity", "charter", "hackathon"],
+            "answer": "solidarity"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1+/B2 ASEAN diplomacy, regional integration, and exam collocation terms from Topic 4! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "solidarity",
+            "type": "n",
+            "phonetic": "/ˌsɒlɪˈdærəti/",
+            "example": "Regional solidarity enables ASEAN nations to overcome shared economic and climate challenges."
+          },
+          {
+            "word": "prosperity",
+            "type": "n",
+            "phonetic": "/prɒˈsperəti/",
+            "example": "Deepening trade and educational ties promotes long-term prosperity across Southeast Asia."
+          },
+          {
+            "word": "integration",
+            "type": "n",
+            "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+            "example": "Economic and cultural integration creates wider scholarship opportunities for students."
+          },
+          {
+            "word": "bloc",
+            "type": "n",
+            "phonetic": "/blɒk/",
+            "example": "Vietnam has become one of the most dynamic and constructive members of the regional bloc."
+          },
+          {
+            "word": "charter",
+            "type": "n",
+            "phonetic": "/ˈtʃɑːtər/",
+            "example": "The ASEAN Charter establishes shared legal principles and institutional frameworks."
+          },
+          {
+            "word": "summit",
+            "type": "n",
+            "phonetic": "/ˈsʌmɪt/",
+            "example": "Leaders gather annually at the ASEAN Summit to coordinate regional policies."
+          },
+          {
+            "word": "multilateral",
+            "type": "adj",
+            "phonetic": "/ˌmʌltiˈlætərəl/",
+            "example": "Addressing transboundary river pollution requires strong multilateral cooperation."
+          },
+          {
+            "word": "bilateral",
+            "type": "adj",
+            "phonetic": "/ˌbaɪˈlætərəl/",
+            "example": "Vietnam maintains close bilateral educational exchanges with neighboring ASEAN countries."
+          },
+          {
+            "word": "delegate",
+            "type": "n",
+            "phonetic": "/ˈdelɪɡət/",
+            "example": "Linh and Khoa were selected as youth delegates to represent their province."
+          },
+          {
+            "word": "consensus",
+            "type": "n",
+            "phonetic": "/kənˈsensəs/",
+            "example": "Consultation and consensus-building remain core traditions of ASEAN decision-making."
+          },
+          {
+            "word": "cross-cultural",
+            "type": "adj",
+            "phonetic": "/ˌkrɒs ˈkʌltʃərəl/",
+            "example": "Participating in international debates sharpens students' cross-cultural communication."
+          },
+          {
+            "word": "proactive",
+            "type": "adj",
+            "phonetic": "/ˌprəʊˈæktɪv/",
+            "example": "Vietnam plays a proactive role in advancing sustainable development goals in the region."
+          },
+          {
+            "word": "empowerment",
+            "type": "n",
+            "phonetic": "/ɪmˈpaʊəmənt/",
+            "example": "Youth empowerment programs equip teenagers with leadership and problem-solving skills."
+          },
+          {
+            "word": "diplomacy",
+            "type": "n",
+            "phonetic": "/dɪˈpləʊməsi/",
+            "example": "Cultural festivals serve as an inspiring form of people-to-people diplomacy."
+          },
+          {
+            "word": "competency",
+            "type": "n",
+            "phonetic": "/ˈkɒmpɪtənsi/",
+            "example": "Digital literacy and English fluency are vital competencies in an integrated job market."
+          },
+          {
+            "word": "bolster",
+            "type": "v",
+            "phonetic": "/ˈbəʊlstər/",
+            "example": "Youth volunteer projects bolster trust and friendship among neighboring communities."
+          },
+          {
+            "word": "qualify for",
+            "type": "phr v",
+            "phonetic": "/ˈkwɒlɪfaɪ fɔːr/",
+            "example": "Our debate team worked hard to qualify for the regional championship in Hanoi."
+          },
+          {
+            "word": "put forward",
+            "type": "phr v",
+            "phonetic": "/pʊt ˈfɔːwəd/",
+            "example": "Maya put forward a practical proposal for a student-led mangrove restoration campaign."
+          },
+          {
+            "word": "look forward to",
+            "type": "phr v",
+            "phonetic": "/lʊk ˈfɔːwəd tuː/",
+            "example": "All participants look forward to welcoming international exchange students next semester."
+          },
+          {
+            "word": "be committed to",
+            "type": "phr",
+            "phonetic": "/bi kəˈmɪtɪd tuː/",
+            "example": "Member states are committed to preserving peace, stability, and shared prosperity."
+          }
+        ]
+      }
     }
   ]
 }
