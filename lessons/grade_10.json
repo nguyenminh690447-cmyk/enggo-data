@@ -3747,9 +3747,383 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 11,
+      "title": "Topic 11: Grand Level 10 Finale & Semester Mock Test",
+      "background": "bg_u11.png",
+      "partImages": {
+        "2": ["u11_finale_badges.png", "u11_phonetics_compass.png"],
+        "3": ["u11_grammar_matrix.png"],
+        "4": ["u11_capstone_symposium.png"],
+        "5": ["u11_sustainable_future.png"],
+        "6": ["u11_graduation_podcast.png"],
+        "7": ["u11_level10_showcase.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to the Grand Level 10 Finale! Join Mr. Alex, Linh, Khoa, Maya, and Ben at the High School Academic Showcase as they reflect on their Grade 10 milestones and prepare for the comprehensive semester mock test.",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Congratulations, everyone! Over ten topics, you have explored community volunteering, clean inventions, gender equality, global cooperation, and sustainable ecotourism.",
+            "image": "u11_mentor_congrats.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Thank you, Mr. Alex! Combining blended study strategies with real-world teamwork has made our English communication far more confident than at the start of the year.",
+            "image": "u11_linh_reflection.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "And if we review all key grammar structures—from relative clauses and modal passives to reported speech and conditionals—we will ace the Level 10 mock exam!",
+            "image": "u11_khoa_roadmap.png"
+          }
+        ],
+        "keyWords": ["milestone", "comprehensive", "blended", "sustainable", "confident"],
+        "trueFalseQuestions": [
+          {
+            "question": "Mr. Alex congratulates the students on completing ten topics covering volunteering, inventions, equality, cooperation, and ecotourism.",
+            "answer": true
+          },
+          {
+            "question": "Linh feels her English communication is less confident now than at the beginning of Grade 10.",
+            "answer": false
+          },
+          {
+            "question": "Khoa highlights reviewing relative clauses, modal passives, reported speech, and conditionals for the Level 10 mock exam.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to the Grand Level 10 Word & Sound Review! Consolidate high-frequency B1/B1+ academic vocabulary and master all Grade 10 word stress, rhythm, and intonation rules.",
+        "vocabGroups": [
+          "society & leadership: civic engagement (sự tham gia cộng đồng), empowerment (sự trao quyền), stereotype (định kiến), diplomacy (ngoại giao)",
+          "innovation & study: breakthrough (bước đột phá), blended learning (học tập kết hợp), autonomy (tính tự chủ), versatile (đa năng)",
+          "planet & travel: biodiversity (đa dạng sinh học), deforestation (nạn phá rừng), ecotourism (du lịch sinh thái), pristine (hoang sơ nguyên vẹn)",
+          "exam word families: cooperate -> cooperation -> cooperative; sustain -> sustainable -> sustainability; equal -> equality -> equally; innovate -> innovation -> innovative"
+        ],
+        "pronunciationRule": "Tổng hợp Quy tắc Ngữ âm Trọng điểm Level 10 chuẩn đề thi THPT:\n1. Trọng âm từ 2 âm tiết đồng tự (Homographs): Danh từ/Tính từ nhấn âm 1 ('PREsent, 'REcord, 'INcrease); Động từ nhấn âm 2 (pre'SENT, re'CORD, in'CREASE).\n2. Danh từ ghép 3 âm tiết (Compound Nouns): Nhấn âm tiết đầu tiên ('so-lar panel, 'lap-top stand).\n3. Từ có hơn 3 âm tiết đuôi -tion / -ic / -al: Nhấn âm tiết ngay trước hậu tố (or-ga-ni-'ZA-tion, e-co-'NO-mic, in-ter-'NA-tion-al).\n4. Ngữ điệu câu (Intonation): Xuống giọng (↘) ở câu trần thuật & câu hỏi Wh-; Lên giọng (↗) ở câu hỏi nghi vấn Yes/No.",
+        "matchingQuiz": [
+          {
+            "question": "Choose the word whose primary stress falls on the SECOND syllable when functioning as a verb:",
+            "options": ["present", "educate", "celebrate"],
+            "answer": "present"
+          },
+          {
+            "question": "Choose the right B1+ academic noun: 'Preserving coral reefs and tropical forests protects global ___ from irreversible collapse.'",
+            "options": ["biodiversity", "greenwashing", "multitasking"],
+            "answer": "biodiversity"
+          },
+          {
+            "question": "Which question naturally ends with RISING intonation (↗)?",
+            "options": [
+              "Have the student delegates submitted their eco-project proposals yet?",
+              "How can renewable energy reduce urban greenhouse emissions?",
+              "Which country hosted the regional youth innovation symposium?"
+            ],
+            "answer": "Have the student delegates submitted their eco-project proposals yet?"
+          }
+        ],
+        "pronunciationWords": ["sustainability", "breakthrough", "equality", "ecotourism"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to the Grand Level 10 Grammar Mock Exam! Test your mastery across Past Tenses, Present Perfect, Modal Passives, Comparatives, Relative Clauses, Reported Speech, and Conditionals.",
+        "grammarCards": [
+          "1. Bảng đối chiếu Thì & Cấu trúc Trọng tâm (Topics 1–5):\n- Past Simple vs. Past Continuous: Hành động đang diễn ra (was/were + V-ing) bị hành động ngắn xen vào (V2/ed) với 'when/while'.\n- Present Perfect & Device Purpose: 'have/has + V3/ed' (since, for, yet, already) và 'be used for + V-ing / be used to + V-inf'.",
+          "2. Bảng đối chiếu Câu phức & Biến đổi Câu (Topics 6–10):\n- Modal Passive: 'can/must/should/will + be + V3/ed'.\n- Relative Clauses: 'who/whom/which/whose' (không dùng 'that' sau dấu phẩy).\n- Reported Speech: Lùi một bậc thì & đổi trạng từ thời gian; câu hỏi tường thuật không đảo ngữ.\n- Conditionals: Loại 1 ('If + V(s/es), will + V-inf') vs. Loại 2 ('If + V2/ed (were), would + V-inf')."
+        ],
+        "verbQuiz": [
+          {
+            "question": "[Past Tenses] While Maya and Ben ___ donated storybooks at the community hub, a local reporter arrived to interview them.",
+            "options": ["were sorting", "sorted", "have sorted"],
+            "answer": "were sorting",
+            "hint": "Hành động nền đang diễn ra sau 'While' bị hành động ngắn ('arrived') xen vào -> dùng Past Continuous ('were sorting')."
+          },
+          {
+            "question": "[Modal Passive] Equal access to advanced robotics labs and STEM scholarships ___ to both male and female students.",
+            "options": ["must be guaranteed", "must guarantee", "must be guaranteeing"],
+            "answer": "must be guaranteed",
+            "hint": "Chủ ngữ chỉ vật ('Equal access...') chịu tác động -> dùng câu bị động với động từ khuyết thiếu: 'must be guaranteed'."
+          },
+          {
+            "question": "[Relative Clauses] Our school's digital library portal, ___ offers thousands of interactive e-books, supports self-paced revision.",
+            "options": ["which", "that", "whose"],
+            "answer": "which",
+            "hint": "Mệnh đề quan hệ không xác định có dấu phẩy chỉ vật -> bắt buộc dùng 'which' (tuyệt đối không dùng 'that')."
+          },
+          {
+            "question": "[Reported Speech] The conservationist told our class that coastal mangroves ___ up to four times more carbon than upland forests.",
+            "options": ["absorbed", "absorb will", "are absorb"],
+            "answer": "absorbed",
+            "hint": "Động từ tường thuật 'told' ở thì quá khứ nên động từ trong mệnh đề tường thuật lùi thì về Quá khứ đơn ('absorbed')."
+          },
+          {
+            "question": "[Conditionals] If every traveler ___ reusable flasks and stayed on marked trails, fragile national parks would remain pristine.",
+            "options": ["carried", "carries", "will carry"],
+            "answer": "carried",
+            "hint": "Mệnh đề chính dùng 'would remain' -> Câu điều kiện loại 2 giả định, mệnh đề 'If' chia Quá khứ đơn ('carried')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Global", "cooperation", "and", "green", "innovation", "are", "essential", "for", "building", "a", "sustainable", "future"],
+            "correct": "Global cooperation and green innovation are essential for building a sustainable future"
+          },
+          {
+            "words": ["If", "young", "citizens", "protect", "biodiversity", "today", "future", "generations", "will", "inherit", "a", "healthier", "planet"],
+            "correct": "If young citizens protect biodiversity today future generations will inherit a healthier planet"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to the Grand Level 10 Capstone Seminar! Synthesize ideas across technology, equality, global citizenship, and sustainability with Mr. Alex.",
+        "usefulExpressions": [
+          "Looking back on Grade 10, I believe combining digital innovation with civic empathy is the key to solving local challenges.",
+          "If schools continue promoting equal STEM opportunities and eco-friendly habits, young people will become true global leaders.",
+          "Thank you, Mr. Alex, for mentoring our team through every project, debate, and collaborative research task this year!"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Congratulations on reaching the Level 10 Finale! Which topic from Grade 10 inspired you the most—volunteering, clean inventions, gender equality, global cooperation, digital learning, or ecotourism—and why?",
+            "expectedKeywords": ["topic", "inspired", "because", "learn", "help", "community", "environment", "technology", "equal", "future"]
+          },
+          {
+            "teacherPrompt": "Give one piece of advice to incoming Grade 10 students using a conditional sentence ('If you..., you will...') on how to succeed in English and school projects!",
+            "expectedKeywords": ["if", "you", "will", "practice", "review", "teamwork", "english", "study", "confident", "succeed"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to the Semester Mock Reading Exam! Read a 195-word synthesis passage connecting youth innovation, global cooperation, and environmental stewardship, then answer comprehension, reference, and inference questions.",
+        "readingPassage": "As global challenges such as climate change and educational inequality grow increasingly interconnected, young people are stepping forward not merely as passive learners, but as active problem-solvers. Across high schools today, digital learning tools and international youth networks allow teenagers to collaborate across borders on practical sustainability projects. For instance, student teams in coastal cities share water-quality data with peers abroad, combining low-cost solar sensors with community awareness campaigns. Equally vital is the commitment to gender-inclusive STEM education, which ensures that both girls and boys contribute diverse perspectives to scientific breakthroughs. When schools encourage hands-on civic engagement—whether through neighborhood micro-libraries, zero-waste campus initiatives, or responsible ecotourism—students discover how classroom knowledge translates into real social impact. Educators note that teenagers who participate in collaborative community projects develop stronger critical thinking, cross-cultural empathy, and adaptability than those who rely solely on textbook memorization. Ultimately, empowering youth with modern technological skills alongside strong ethical values prepares a generation capable of building fairer, greener, and more resilient societies worldwide.",
+        "readingQuiz": [
+          {
+            "question": "In the third sentence ('...student teams in coastal cities share water-quality data with peers abroad...'), what does 'peers' mean?",
+            "options": [
+              "Fellow students of a similar age and educational level",
+              "Senior government ministers",
+              "Automated laboratory machines"
+            ],
+            "answer": "Fellow students of a similar age and educational level"
+          },
+          {
+            "question": "In the penultimate sentence ('...than those who rely solely on textbook memorization.'), what does 'those' refer to?",
+            "options": [
+              "Teenagers / students",
+              "Collaborative community projects",
+              "Modern technological skills"
+            ],
+            "answer": "Teenagers / students"
+          },
+          {
+            "question": "Why does the passage highlight gender-inclusive STEM education?",
+            "options": [
+              "It ensures that both girls and boys bring diverse perspectives to scientific breakthroughs",
+              "It replaces all humanities and language subjects with coding",
+              "It limits scientific research to coastal cities only"
+            ],
+            "answer": "It ensures that both girls and boys bring diverse perspectives to scientific breakthroughs"
+          },
+          {
+            "question": "What is the overarching main idea of the passage?",
+            "options": [
+              "Equipping diverse young people with digital skills, global networks, and civic values empowers them to solve real-world challenges",
+              "Textbook memorization is more effective than hands-on community engagement",
+              "International youth networks only focus on tourism rather than environmental protection"
+            ],
+            "answer": "Equipping diverse young people with digital skills, global networks, and civic values empowers them to solve real-world challenges"
+          }
+        ],
+        "speakingPrompt": "Summarize how young people today can combine technology, teamwork, and environmental responsibility to make a positive impact on their community."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to the Semester Mock Listening & Essay Exam! Listen to Mr. Alex's end-of-year wrap-up broadcast, then write a 120–140 word synthesis essay on your personal action plan for a better community and greener planet.",
+        "listeningScript": "Welcome to the Level 10 Finale Broadcast on EngGo Radio! Today, Mr. Alex reviews highlights from our Grade 10 Capstone Expo. Linh and Maya presented a solar-powered community book kiosk that serves underserved neighborhoods, while Khoa and Ben demonstrated an app tracking school recycling milestones and carbon savings. Mr. Alex praised all four students for proving that when curiosity, equality, and environmental stewardship unite, high school learners can inspire lasting positive change.",
+        "listeningQuiz": [
+          {
+            "question": "What project did Linh and Maya present at the Grade 10 Capstone Expo?",
+            "options": [
+              "A solar-powered community book kiosk serving underserved neighborhoods",
+              "A commercial airline flight simulator",
+              "A traditional cooking competition"
+            ],
+            "answer": "A solar-powered community book kiosk serving underserved neighborhoods"
+          },
+          {
+            "question": "What did Khoa and Ben's app track during the showcase?",
+            "options": [
+              "School recycling milestones and carbon savings",
+              "International flight ticket prices",
+              "Daily sports tournament scores"
+            ],
+            "answer": "School recycling milestones and carbon savings"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a well-structured synthesis paragraph (120-140 words) explaining how high school students can contribute to a fairer, smarter, and more sustainable society. Include a clear topic sentence, at least two concrete actions (such as volunteering, green habits, or lifelong digital learning), and a memorable concluding sentence.",
+          "requiredKeywords": ["students", "sustainable", "community", "future"],
+          "minWords": 120
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to the Level 10 Graduation Showcase! Present your 'Grade 10 Global Citizen Portfolio' and conquer the Final Mastery Quiz to unlock Level 11!",
+        "projectTitle": "Grade 10 Global Citizen Capstone Portfolio",
+        "projectTask": "Synthesize your best work across Level 10 (a community volunteer pledge, an eco-innovation sketch, an equality charter rule, and a responsible travel tip) into a 4-panel digital showcase presented with your team.",
+        "finalQuiz": [
+          {
+            "question": "Renewable energy breakthroughs ___ over the past decade have made solar power much more affordable.",
+            "options": ["which have occurred", "who have occurred", "whose have occurred"],
+            "answer": "which have occurred"
+          },
+          {
+            "question": "Inclusive leadership opportunities ___ equally to every talented candidate regardless of gender.",
+            "options": ["should be offered", "should offer", "should offering"],
+            "answer": "should be offered"
+          },
+          {
+            "question": "If more travelers chose certified community ecolodges, fragile wildlife sanctuaries ___ much better protected.",
+            "options": ["would be", "will be", "are"],
+            "answer": "would be"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Review the Top 20 High-Frequency B1/B1+ Academic Capstone Words spanning all of Level 10! Tap the speaker to listen and repeat before advancing to Level 11.",
+        "words": [
+          {
+            "word": "milestone",
+            "type": "n",
+            "phonetic": "/ˈmaɪlstoʊn/",
+            "example": "Completing all eleven topics of Level 10 is an impressive academic milestone."
+          },
+          {
+            "word": "comprehensive",
+            "type": "adj",
+            "phonetic": "/ˌkɑːmprɪˈhensɪv/",
+            "example": "A comprehensive review strengthens both grammar accuracy and reading speed."
+          },
+          {
+            "word": "stewardship",
+            "type": "n",
+            "phonetic": "/ˈstuːərdʃɪp/",
+            "example": "Environmental stewardship means caring responsibly for shared natural resources."
+          },
+          {
+            "word": "interconnected",
+            "type": "adj",
+            "phonetic": "/ˌɪntərkəˈnektɪd/",
+            "example": "Climate resilience, clean energy, and global trade are deeply interconnected."
+          },
+          {
+            "word": "civic engagement",
+            "type": "n",
+            "phonetic": "/ˈsɪvɪk ɪnˈɡeɪdʒmənt/",
+            "example": "Youth civic engagement builds stronger, more compassionate local neighborhoods."
+          },
+          {
+            "word": "breakthrough",
+            "type": "n",
+            "phonetic": "/ˈbreɪkθruː/",
+            "example": "Every major scientific breakthrough begins with curiosity and careful testing."
+          },
+          {
+            "word": "empowerment",
+            "type": "n",
+            "phonetic": "/ɪmˈpaʊərmənt/",
+            "example": "Equal access to STEM education drives student empowerment across communities."
+          },
+          {
+            "word": "cooperation",
+            "type": "n",
+            "phonetic": "/kəʊˌɑːpəˈreɪʃn/",
+            "example": "International cooperation accelerates clean technology transfer and cultural trust."
+          },
+          {
+            "word": "blended learning",
+            "type": "n",
+            "phonetic": "/ˌblendɪd ˈlɜːrnɪŋ/",
+            "example": "Blended learning pairs interactive online tools with collaborative class debates."
+          },
+          {
+            "word": "autonomy",
+            "type": "n",
+            "phonetic": "/ɔːˈtɑːnəmi/",
+            "example": "Effective study habits cultivate learner autonomy and lifelong curiosity."
+          },
+          {
+            "word": "biodiversity",
+            "type": "n",
+            "phonetic": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+            "example": "Protecting coastal wetlands safeguards rich marine and avian biodiversity."
+          },
+          {
+            "word": "ecotourism",
+            "type": "n",
+            "phonetic": "/ˈiːkoʊtʊrɪzəm/",
+            "example": "Community-led ecotourism funds conservation while respecting local heritage."
+          },
+          {
+            "word": "sustainable",
+            "type": "adj",
+            "phonetic": "/səˈsteɪnəbl/",
+            "example": "Small daily zero-waste habits contribute to a truly sustainable lifestyle."
+          },
+          {
+            "word": "resilient",
+            "type": "adj",
+            "phonetic": "/rɪˈzɪliənt/",
+            "example": "Educated, cooperative communities are far more resilient in the face of change."
+          },
+          {
+            "word": "adaptability",
+            "type": "n",
+            "phonetic": "/əˌdæptəˈbɪləti/",
+            "example": "Team projects nurture adaptability, empathy, and creative problem-solving."
+          },
+          {
+            "word": "synthesise",
+            "type": "v",
+            "phonetic": "/ˈsɪnθəsaɪz/",
+            "example": "Capstone essays challenge learners to synthesize ideas from multiple disciplines."
+          },
+          {
+            "word": "inclusive",
+            "type": "adj",
+            "phonetic": "/ɪnˈkluːsɪv/",
+            "example": "An inclusive society values every individual's talent regardless of gender."
+          },
+          {
+            "word": "pristine",
+            "type": "adj",
+            "phonetic": "/ˈprɪstiːn/",
+            "example": "Responsible hikers follow 'leave no trace' rules to keep forest trails pristine."
+          },
+          {
+            "word": "global citizen",
+            "type": "n",
+            "phonetic": "/ˈɡloʊbl ˈsɪtɪzn/",
+            "example": "Linh, Khoa, Maya, and Ben strive to act as thoughtful global citizens."
+          },
+          {
+            "word": "lifelong",
+            "type": "adj",
+            "phonetic": "/ˈlaɪflɔːŋ/",
+            "example": "Mastering English opens doors to lifelong learning and global friendship."
+          }
+        ]
+      }
     }
   ]
 }
+    
 
    
 
