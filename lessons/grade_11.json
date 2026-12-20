@@ -1,483 +1,395 @@
 {
   "grade": 11,
-  "level": "HighSchool",
+  "level": "Secondary",
   "lessons": [
     {
       "lessonNumber": 1,
       "title": "Topic 1: Healthy Lifestyle & Longevity",
       "background": "bg_u1.png",
+      "partImages": {
+        "2": ["u1_wellness_icons.png", "u1_auxiliary_forms.png"],
+        "3": ["u1_tense_timeline.png"],
+        "4": ["u1_routine_debate.png"],
+        "5": ["u1_blue_zone_village.png"],
+        "6": ["u1_nutrition_podcast.png"],
+        "7": ["u1_longevity_tracker.png"]
+      },
       "part1_getting_started": {
-        "title": "Part 1: Getting Started — Morning Fitness & Vitality",
-        "images": ["u1_s1.png", "u1_s2.png", "u1_s3.png", "u1_s4.png"],
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 11 High School English! Join Linh, Khoa, and Maya as they discuss how replacing late-night screen habits with morning exercise and balanced nutrition boosts lifelong vitality.",
         "dialogue": [
           {
             "speaker": "Linh",
-            "english": "Morning, Khoa! You look remarkably energetic today. Have you revamped your daily schedule recently?",
-            "vietnamese": "Chào buổi sáng, Khoa! Hôm nay trông cậu tràn đầy năng lượng một cách đáng ngạc nhiên đấy. Gần đây cậu mới cải tổ lịch sinh hoạt hằng ngày à?"
+            "english": "Morning, Khoa! You look remarkably energetic today. Have you revamped your daily routine recently?",
+            "image": "u1_morning_cycling.png"
           },
           {
             "speaker": "Khoa",
-            "english": "Yes, I have! Four months ago, I suffered from constant fatigue because I stayed up past midnight staring at screens.",
-            "vietnamese": "Đúng vậy! Bốn tháng trước, tớ bị mệt mỏi triền miên vì thức quá nửa đêm nhìn chằm chằm vào màn hình điện thoại."
+            "english": "Yes, I have! Four months ago, I suffered from constant fatigue because I stayed up past midnight staring at screens, so I started cycling every morning.",
+            "image": "u1_midnight_screen.png"
           },
           {
             "speaker": "Maya",
-            "english": "I remember how sluggish you looked back then. What habits have you adopted since that turning point?",
-            "vietnamese": "Tớ nhớ hồi đó trông cậu uể oải thế nào. Từ bước ngoặt đó đến nay cậu đã áp dụng những thói quen gì?"
-          },
-          {
-            "speaker": "Khoa",
-            "english": "I started cycling every morning before school and cut down on processed snacks and carbonated drinks.",
-            "vietnamese": "Tớ bắt đầu đạp xe mỗi sáng trước giờ học và cắt giảm đồ ăn vặt chế biến sẵn cùng nước ngọt có ga."
-          },
-          {
-            "speaker": "Ben",
-            "english": "That takes real discipline. Has your concentration improved during afternoon classes?",
-            "vietnamese": "Điều đó đòi hỏi tính kỷ luật thật sự đấy. Khả năng tập trung của cậu trong các tiết buổi chiều có cải thiện không?"
-          },
-          {
-            "speaker": "Khoa",
-            "english": "Immensely! My sleep quality has stabilized, and I rarely feel drowsy after lunch anymore.",
-            "vietnamese": "Cải thiện vượt bậc luôn! Chất lượng giấc ngủ của tớ đã ổn định và tớ hầu như không còn buồn ngủ sau bữa trưa nữa."
-          },
-          {
-            "speaker": "Mr. Alex",
-            "english": "Sustainable daily habits built in adolescence lay the groundwork for lifelong vitality and longevity.",
-            "vietnamese": "Những thói quen hằng ngày bền vững được xây dựng từ tuổi thiếu niên sẽ đặt nền móng cho sinh lực dồi dào và tuổi thọ suốt đời."
+            "english": "Cutting down on sugary drinks and sleeping eight hours a night has clearly boosted your stamina—consistent habits in youth lay the groundwork for longevity!",
+            "image": "u1_healthy_breakfast.png"
           }
         ],
-        "comprehensionQuestions": [
+        "keyWords": ["revamped", "fatigue", "stamina", "cut down on", "longevity"],
+        "trueFalseQuestions": [
           {
-            "question": "What caused Khoa's constant fatigue four months ago?",
-            "options": [
-              "Staying up past midnight looking at screens",
-              "Cycling long distances before morning classes",
-              "Following a strict vegetarian meal plan"
-            ],
-            "correctIndex": 0,
-            "explanation": "Khoa explains: 'Four months ago, I suffered from constant fatigue because I stayed up past midnight staring at screens.'"
+            "question": "Khoa suffered from constant fatigue four months ago because he stayed up past midnight staring at screens.",
+            "answer": true
           },
           {
-            "question": "Which dietary adjustment has Khoa made since changing his routine?",
-            "options": [
-              "He eliminated all carbohydrates from breakfast.",
-              "He reduced processed snacks and fizzy drinks.",
-              "He started drinking sweetened iced tea daily."
-            ],
-            "correctIndex": 1,
-            "explanation": "Khoa says he 'cut down on processed snacks and carbonated drinks.'"
+            "question": "Khoa has started drinking more carbonated sugary drinks to stay awake in afternoon classes.",
+            "answer": false
           },
           {
-            "question": "What does Mr. Alex emphasize about habits formed during adolescence?",
-            "options": [
-              "They guarantee instant athletic championships.",
-              "They replace the need for regular medical checkups.",
-              "They form the foundation for long-term health and longevity."
-            ],
-            "correctIndex": 2,
-            "explanation": "Mr. Alex notes that sustainable habits in adolescence 'lay the groundwork for lifelong vitality and longevity.'"
+            "question": "Maya points out that consistent healthy habits in youth lay the foundation for longevity.",
+            "answer": true
           }
         ]
       },
-      "part2_language": {
-        "title": "Part 2: Language — Auxiliary Forms & Exam Grammar",
-        "images": ["u1_p2_pronunciation.png", "u1_p2_grammar.png"],
-        "pronunciation": {
-          "focus": "Strong and Weak Forms of Auxiliary Verbs (have / has / do / does / can)",
-          "explanation": "Trong giao tiếp tự nhiên và bài thi Ngữ âm THPT, trợ động từ thường đọc lướt ở dạng yếu (/həv/, /həz/, /də/, /dəz/, /kən/) khi đứng giữa hoặc đầu câu, nhưng chuyển sang dạng mạnh (/hæv/, /hæz/, /duː/, /dʌz/, /kæn/) khi đứng cuối câu trả lời ngắn hoặc dùng để nhấn mạnh sự tương phản.",
-          "examples": [
-            {
-              "word": "Have you jogged today? — Yes, I have.",
-              "ipa": "/həv ju dʒɒɡd təˈdeɪ/ — /jes aɪ hæv/",
-              "meaning": "Dạng yếu /həv/ trong câu hỏi; dạng mạnh /hæv/ cuối câu trả lời ngắn."
-            },
-            {
-              "word": "Linh has adopted a balanced diet.",
-              "ipa": "/lɪn həz əˈdɒptɪd ə ˈbælənst ˈdaɪət/",
-              "meaning": "Trợ động từ 'has' giảm âm thành /həz/ trong câu trần thuật."
-            },
-            {
-              "word": "Does Khoa eat fast food? — No, he doesn't, though he did before.",
-              "ipa": "/dəz kwɑː iːt fɑːst fuːd/ — /nəʊ hi ˈdʌznt/",
-              "meaning": "Dạng yếu /dəz/ trong câu hỏi và dạng mạnh khi nhấn mạnh."
-            },
-            {
-              "word": "Regular sleep can strengthen our immune system.",
-              "ipa": "/ˈreɡjələ sliːp kən ˈstreŋθn aʊər ɪˈmjuːn ˈsɪstəm/",
-              "meaning": "Động từ khuyết thiếu 'can' phát âm nhẹ /kən/ trước động từ chính."
-            }
-          ]
-        },
-        "grammar": {
-          "topic": "Past Simple vs. Present Perfect (Exam Focus)",
-          "explanation": "1) Quá khứ đơn (Past Simple): diễn tả hành động đã chấm dứt hoàn toàn tại mốc thời gian xác định trong quá khứ (ago, yesterday, last year, in 2022, when + S + V-ed). 2) Hiện tại hoàn thành (Present Perfect): diễn tả hành động bắt đầu trong quá khứ và kéo dài đến hiện tại (since, for, over the past few years, so far, recently). Cấu trúc kinh điển thi THPT: S + have/has + V3/ed + since + S + V-ed.",
-          "exercises": [
-            {
-              "question": "Maya ______ her screen time significantly since she ______ a digital wellness app last month.",
-              "options": [
-                "reduced / installed",
-                "has reduced / installed",
-                "has reduced / has installed"
-              ],
-              "correctIndex": 1,
-              "explanation": "Mệnh đề chính chỉ kết quả kéo dài đến hiện tại dùng Hiện tại hoàn thành ('has reduced'); mệnh đề sau 'since' có mốc 'last month' dùng Quá khứ đơn ('installed')."
-            },
-            {
-              "question": "Two years ago, Ben ______ from frequent insomnia due to excessive caffeine intake.",
-              "options": [
-                "has suffered",
-                "suffers",
-                "suffered"
-              ],
-              "correctIndex": 2,
-              "explanation": "Cụm từ 'Two years ago' xác định thời điểm đã kết thúc trong quá khứ nên dùng Quá khứ đơn 'suffered'."
-            },
-            {
-              "question": "Over the past few decades, advances in preventive medicine ______ average life expectancy worldwide.",
-              "options": [
-                "have raised",
-                "raised",
-                "are raising"
-              ],
-              "correctIndex": 0,
-              "explanation": "Cụm từ 'Over the past few decades' (trong suốt vài thập kỷ qua đến nay) là dấu hiệu chuẩn của thì Hiện tại hoàn thành 'have raised'."
-            },
-            {
-              "question": "This is the first time Linh ______ in a ten-kilometer charity marathon.",
-              "options": [
-                "participated",
-                "has participated",
-                "participates"
-              ],
-              "correctIndex": 1,
-              "explanation": "Cấu trúc 'This is the first time + S + have/has + V3/ed' luôn chia ở thì Hiện tại hoàn thành."
-            }
-          ]
-        }
-      },
-
-      "part3_reading": {
-        "title": "Part 3: Reading — Lifestyle Determinants of Blue Zone Longevity",
-        "image": "u1_p3_reading.png",
-        "passage": "Across several regions of the world—including Okinawa in Japan, Sardinia in Italy, and Nicoya in Costa Rica—demographers have identified communities dubbed 'Blue Zones,' where an extraordinary proportion of residents thrive well past their hundredth birthday. Unlike populations reliant on intensive pharmaceutical interventions, these centenarians owe their remarkable longevity to modest, consistent lifestyle patterns. First, their nutrition centers predominantly on unrefined plant-based foods such as legumes, leafy greens, nuts, and whole grains, whereas processed sugars and red meat remain rare indulgences. Second, physical exertion is seamlessly woven into daily life; rather than isolating exercise inside commercial gyms, residents walk to local markets, cultivate backyard gardens, and perform domestic tasks manually. Equally vital is their social and psychological resilience. Close-knit family structures and supportive community networks insulate older adults from chronic stress and loneliness. Moreover, possessing a clear sense of purpose—a compelling reason to greet each morning—keeps their cognitive functions sharp. Longevity researchers estimate that while genetics accounts for roughly twenty percent of human lifespan, the remaining eighty percent is governed by everyday habits and environmental choices within individual control.",
-        "questions": [
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 longevity and wellness vocabulary, word families, and strong vs. weak forms of auxiliary verbs.",
+        "vocabGroups": [
+          "vitality & aging: longevity (tuổi thọ), centenarian (người sống thọ trăm tuổi), life expectancy (tuổi thọ trung bình), premature aging (lão hóa sớm)",
+          "health & nutrition: immune system (hệ miễn dịch), antioxidant (chất chống oxy hóa), inflammation (tình trạng viêm nhiễm), nutrient-dense (giàu vi chất dinh dưỡng)",
+          "word families: vital (adj) -> vitality (n) -> vitally (adv); immune (adj) -> immunity (n) -> immunize (v); nutrition (n) -> nutrient (n) -> nutritious (adj)",
+          "exam collocations & phrasal verbs: cut down on refined sugar, suffer from chronic fatigue, account for lifespan, lay the groundwork for vitality"
+        ],
+        "pronunciationRule": "Quy tắc Dạng Mạnh & Dạng Yếu của Trợ động từ (Strong & Weak Forms of Auxiliaries) chuẩn đề thi THPT:\n- Dạng YẾU (Weak forms): Trợ động từ (have, has, do, does, can) đọc lướt, giảm âm nguyên âm thành /ə/ khi đứng đầu câu hỏi hoặc giữa câu trần thuật: Have you jogged? (/həv ju dʒɒɡd/) | Linh has adopted a balanced diet. (/lɪn həz əˈdɒptɪd/).\n- Dạng MẠNH (Strong forms): Trợ động từ đọc rõ nguyên âm đầy đủ khi đứng cuối câu trả lời ngắn hoặc dùng để nhấn mạnh đối lập: Yes, I have. (/jes aɪ hæv/) | Does Ben sleep early? — Yes, he does. (/jes hi dʌz/).",
+        "matchingQuiz": [
           {
-            "question": "What is the main purpose of the passage?",
-            "options": [
-              "To argue that genetic engineering is the sole secret to living past 100",
-              "To explain how everyday habits, diet, and social ties foster longevity in Blue Zones",
-              "To compare modern pharmaceutical treatments across Italy, Japan, and Costa Rica"
-            ],
-            "correctIndex": 1,
-            "explanation": "Toàn bài phân tích các yếu tố lối sống hằng ngày (dinh dưỡng thực vật, vận động tự nhiên, gắn kết xã hội và mục đích sống) giúp cư dân Blue Zones sống thọ."
+            "question": "Choose the right B1+ noun: 'Berries, green tea, and leafy vegetables contain protective ___ that shield body cells from oxidative damage.'",
+            "options": ["antioxidants", "sedentaries", "insomnias"],
+            "answer": "antioxidants"
           },
           {
-            "question": "The word 'insulate' in sentence 6 is closest in meaning to ______.",
+            "question": "Choose the right word form: 'Morning aerobic exercise fills students with physical ___ and mental clarity throughout demanding school days.'",
+            "options": ["vitality", "vital", "vitally"],
+            "answer": "vitality"
+          },
+          {
+            "question": "In which position is the auxiliary verb 'have' pronounced in its STRONG form (/hæv/)?",
+            "options": [
+              "At the end of a short affirmative reply ('Yes, I have.')",
+              "At the start of an ordinary yes/no question ('Have you eaten breakfast?')",
+              "In the middle of an unstressed statement ('They have walked to school.')"
+            ],
+            "answer": "At the end of a short affirmative reply ('Yes, I have.')"
+          }
+        ],
+        "pronunciationWords": ["longevity", "vitality", "immunity", "antioxidant"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Past Simple vs. Present Perfect and classic THPT exam structures ('S + have/has + V3/ed + since + S + V-ed').",
+        "grammarCards": [
+          "1. Quá khứ đơn (Past Simple) vs. Hiện tại hoàn thành (Present Perfect):\n- Quá khứ đơn (V2/ed): Diễn tả hành động đã chấm dứt hoàn toàn tại một mốc thời gian xác định trong quá khứ (ago, yesterday, last month, in 2022).\n  Ví dụ: Two years ago, Ben suffered from mild insomnia due to late-night gaming.\n- Hiện tại hoàn thành (have/has + V3/ed): Diễn tả hành động bắt đầu trong quá khứ và kéo dài đến hiện tại (for, since, over the past few decades, so far, recently) hoặc trải nghiệm lần đầu.\n  Ví dụ: Over the past decade, preventive healthcare has raised average life expectancy.",
+          "2. Cấu trúc "bẫy" kinh điển trong đề thi THPT:\n- Công thức 1: S + have/has + V3/ed + SINCE + S + V2/ed -> Maya has reduced her screen time significantly since she installed a wellness tracker last month.\n- Công thức 2: This is the first time + S + have/has + V3/ed -> This is the first time Linh has completed a ten-kilometer charity run."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Maya ___ her evening screen time significantly since she ___ a digital wellness app last month.",
+            "options": [
+              "has reduced / installed",
+              "reduced / installed",
+              "has reduced / has installed"
+            ],
+            "answer": "has reduced / installed",
+            "hint": "Mệnh đề chính diễn tả kết quả kéo dài đến hiện tại dùng Hiện tại hoàn thành ('has reduced'); mệnh đề sau 'since' có mốc 'last month' chia Quá khứ đơn ('installed')."
+          },
+          {
+            "question": "Two years ago, Ben ___ from frequent daytime fatigue because he skipped breakfast almost every morning.",
+            "options": ["suffered", "has suffered", "suffers"],
+            "answer": "suffered",
+            "hint": "Cụm từ 'Two years ago' chỉ thời điểm đã kết thúc trong quá khứ -> chia Quá khứ đơn ('suffered')."
+          },
+          {
+            "question": "Over the past few decades, advances in nutrition and hygiene ___ global life expectancy remarkably.",
+            "options": ["have increased", "increased", "are increasing"],
+            "answer": "have increased",
+            "hint": "Cụm từ 'Over the past few decades' (trong suốt vài thập kỷ qua đến nay) là dấu hiệu của thì Hiện tại hoàn thành ('have increased')."
+          },
+          {
+            "question": "This is the first time Khoa ___ in a regional high school half-marathon.",
+            "options": ["has participated", "participated", "participates"],
+            "answer": "has participated",
+            "hint": "Cấu trúc 'This is the first time + S + have/has + V3/ed' luôn chia ở thì Hiện tại hoàn thành ('has participated')."
+          },
+          {
+            "question": "Which sentence uses Past Simple and Present Perfect CORRECTLY?",
+            "options": [
+              "Linh gave up sugary sodas in September, and her concentration has improved steadily since then.",
+              "Linh has given up sugary sodas in September, and her concentration improved steadily since then.",
+              "Linh gave up sugary sodas in September, and her concentration improves steadily since then."
+            ],
+            "answer": "Linh gave up sugary sodas in September, and her concentration has improved steadily since then.",
+            "hint": "Mốc 'in September' dùng Quá khứ đơn ('gave up'); cụm 'since then' (kể từ đó đến nay) dùng Hiện tại hoàn thành ('has improved')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Khoa", "has", "avoided", "sugary", "beverages", "since", "he", "joined", "the", "cycling", "club"],
+            "correct": "Khoa has avoided sugary beverages since he joined the cycling club"
+          },
+          {
+            "words": ["Balanced", "nutrition", "and", "consistent", "sleep", "lay", "the", "groundwork", "for", "lifelong", "vitality"],
+            "correct": "Balanced nutrition and consistent sleep lay the groundwork for lifelong vitality"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice discussing lifestyle upgrades, offering constructive health advice, and sharing personal wellness milestones with Mr. Alex.",
+        "usefulExpressions": [
+          "To maintain peak mental stamina during exam weeks, I have started sleeping eight hours and drinking two liters of water daily.",
+          "One detrimental habit I eliminated recently was scrolling on my smartphone past midnight.",
+          "Instead of remaining sedentary indoors all afternoon, why don't we go for a brisk thirty-minute walk?"
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Level 11 Wellness Seminar! Tell me one unhealthy habit you have changed—or want to change—using Present Perfect ('I have started...' or 'I have cut down on...')!",
+            "expectedKeywords": ["have", "started", "cut down", "water", "sleep", "exercise", "sugar", "phone", "healthy", "jogging"]
+          },
+          {
+            "teacherPrompt": "A classmate feels exhausted and drowsy every afternoon during study sessions. Give them two practical, science-backed lifestyle tips!",
+            "expectedKeywords": ["sleep", "water", "breakfast", "screen", "exercise", "break", "vegetables", "sugar", "should", "routine"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 demographic and health science passage on 'Blue Zone' longevity and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "Across several regions of the world—including Okinawa in Japan, Sardinia in Italy, and Nicoya in Costa Rica—demographers have identified communities dubbed 'Blue Zones,' where an extraordinary proportion of residents thrive well past their hundredth birthday. Unlike populations reliant on intensive pharmaceutical interventions, these centenarians owe their remarkable longevity to modest, consistent lifestyle patterns. First, their nutrition centers predominantly on unrefined plant-based foods such as legumes, leafy greens, nuts, and whole grains, whereas processed sugars and red meat remain rare indulgences. Second, physical exertion is seamlessly woven into daily life; rather than isolating exercise inside commercial gyms, residents walk to local markets, cultivate backyard gardens, and perform domestic tasks manually. Equally vital is their social and psychological resilience. Close-knit family structures and supportive community networks insulate older adults from chronic stress and loneliness. Moreover, possessing a clear sense of purpose—a compelling reason to greet each morning—keeps their cognitive functions sharp. Longevity researchers estimate that while genetics accounts for roughly twenty percent of human lifespan, the remaining eighty percent is governed by everyday habits and environmental choices within individual control.",
+        "readingQuiz": [
+          {
+            "question": "In the sixth sentence ('Close-knit family structures and supportive community networks insulate older adults from chronic stress...'), the word 'insulate' is closest in meaning to ___.",
             "options": [
               "protect",
               "expose",
-              "separate"
+              "isolate"
             ],
-            "correctIndex": 0,
-            "explanation": "Trong ngữ cảnh 'insulate older adults from chronic stress and loneliness', 'insulate' mang nghĩa bảo vệ, che chở khỏi tác động xấu (= protect)."
+            "answer": "protect"
           },
           {
-            "question": "What does the word 'their' in the seventh sentence ('keeps their cognitive functions sharp') refer to?",
+            "question": "In the seventh sentence ('...keeps their cognitive functions sharp.'), what does the pronoun 'their' refer to?",
             "options": [
-              "longevity researchers",
-              "commercial gyms",
-              "people living in Blue Zones"
+              "Older adults / residents living in Blue Zones",
+              "Longevity researchers",
+              "Commercial gyms"
             ],
-            "correctIndex": 2,
-            "explanation": "'Their' quy chiếu về những cư dân cao tuổi sinh sống tại các vùng Blue Zones được nhắc tới ở câu liền trước."
+            "answer": "Older adults / residents living in Blue Zones"
           },
           {
-            "question": "What can be inferred from the passage about exercise in Blue Zones?",
+            "question": "What can be INFERRED from the passage about physical exercise in Blue Zones?",
             "options": [
-              "Residents achieve fitness through natural daily movement rather than structured gym sessions.",
-              "Residents avoid gardening and walking to conserve physical energy.",
-              "Commercial fitness centers are the primary gathering spots for centenarians."
+              "Residents achieve lifelong fitness through natural everyday movement rather than formal gym workouts",
+              "Residents avoid gardening and walking to conserve physical energy",
+              "Commercial fitness centers are the primary social hubs for centenarians"
             ],
-            "correctIndex": 0,
-            "explanation": "Bài đọc nêu rõ thay vì tập tách biệt trong phòng gym thương mại, cư dân đi bộ đi chợ, làm vườn và làm việc nhà thủ công."
+            "answer": "Residents achieve lifelong fitness through natural everyday movement rather than formal gym workouts"
+          },
+          {
+            "question": "According to longevity researchers in the passage, what percentage of human lifespan is shaped by everyday habits and environment?",
+            "options": [
+              "Approximately eighty percent",
+              "Roughly twenty percent",
+              "Less than forty percent"
+            ],
+            "answer": "Approximately eighty percent"
           }
-        ]
-      },
-      "part4_speaking": {
-        "title": "Part 4: Speaking — Designing a Sustainable Student Routine",
-        "image": "u1_p4_speaking.png",
-        "prompt": "Work in pairs to discuss practical ways high school students can overcome sedentary habits, sleep deprivation, and fast-food reliance during exam seasons.",
-        "usefulPhrases": [
-          "To maintain peak mental stamina during exams, I have started...",
-          "One detrimental habit I eliminated recently was...",
-          "Instead of remaining sedentary for hours, why don't we...?",
-          "Cutting down on refined sugar has noticeably boosted my..."
         ],
-        "sampleDialogue": [
-          {
-            "speaker": "Maya",
-            "text": "During midterm reviews, I used to pull all-nighters and rely on instant noodles, which left me completely drained. Lately, I have switched to studying in forty-five-minute blocks with short stretching breaks."
-          },
-          {
-            "speaker": "Ben",
-            "text": "That's a much healthier approach! I have also committed to shutting down my laptop an hour before midnight and prepping fruit and nuts as study snacks."
-          }
-        ]
+        "speakingPrompt": "Analyze how high school students can adapt Blue Zone principles—such as natural daily movement, whole foods, and supportive friendships—into modern urban life."
       },
-      "part5_listening": {
-        "title": "Part 5: Listening — Clinical Nutritionist Talk on Cellular Health",
-        "image": "u1_p5_listening.png",
-        "audioTranscript": "Welcome back to Youth Health Perspectives. Today we are examining how daily nutrition either accelerates or slows down cellular aging. Many high school students assume that feeling energetic now means they can consume unlimited fried snacks and sweetened beverages without consequences. However, clinical studies have demonstrated that diets high in refined sugar trigger low-grade inflammation and gradually weaken immune defenses. Conversely, colorful vegetables, berries, walnuts, and fatty fish supply potent antioxidants and omega-3 fatty acids that repair cellular stress. Last autumn, a twelve-week wellness trial followed two hundred eleventh graders who added two servings of leafy greens daily and replaced sugary sodas with water. By the end of the trial, participants reported deeper sleep cycles, clearer skin, and far steadier afternoon concentration. Small nutritional upgrades practiced consistently yield remarkable long-term dividends.",
-        "questions": [
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's clinical nutrition podcast, then write a 140–160 word essay on healthy habits for teenagers.",
+        "listeningScript": "Welcome back to Youth Health Perspectives! Today, Mr. Alex explores how daily nutrients either accelerate or slow down cellular aging. Many high school students assume that feeling energetic now means they can consume unlimited fried snacks and sweetened beverages without consequences. However, clinical studies have demonstrated that diets high in refined sugar trigger low-grade inflammation and gradually weaken immune defenses. Conversely, colorful vegetables, berries, walnuts, and fatty fish supply potent antioxidants and omega-3 fatty acids that repair cellular stress. Last autumn, a twelve-week wellness trial followed two hundred eleventh graders who added two servings of leafy greens daily and replaced sugary sodas with water, resulting in deeper sleep cycles, clearer skin, and steadier afternoon concentration.",
+        "listeningQuiz": [
           {
-            "question": "According to the speaker, what happens over time when teenagers consume diets high in refined sugar?",
+            "question": "According to clinical studies mentioned in the podcast, what long-term effect do diets high in refined sugar have?",
             "options": [
-              "Their cells repair oxidative stress more rapidly.",
-              "They develop inflammation and weaker immune defenses.",
-              "Their afternoon concentration becomes much steadier."
+              "They trigger low-grade inflammation and gradually weaken immune defenses",
+              "They repair cellular stress and improve deep sleep cycles",
+              "They boost afternoon concentration within twelve weeks"
             ],
-            "correctIndex": 1,
-            "explanation": "Diễn giả nêu rõ: 'diets high in refined sugar trigger low-grade inflammation and gradually weaken immune defenses.'"
+            "answer": "They trigger low-grade inflammation and gradually weaken immune defenses"
           },
           {
-            "question": "How long did last autumn's wellness trial for eleventh graders last?",
+            "question": "What daily adjustments did the two hundred eleventh graders make during last autumn's wellness trial?",
             "options": [
-              "Eight weeks",
-              "Twelve weeks",
-              "Twenty weeks"
+              "They added two servings of leafy greens and replaced sugary sodas with water",
+              "They fasted for sixteen hours every school day",
+              "They eliminated all fruits and nuts from their lunches"
             ],
-            "correctIndex": 1,
-            "explanation": "Bài nghe nhắc tới: 'Last autumn, a twelve-week wellness trial followed two hundred eleventh graders...'"
-          },
-          {
-            "question": "Which outcome was NOT reported by participants at the end of the trial?",
-            "options": [
-              "Deeper sleep cycles",
-              "Steadier afternoon focus",
-              "Higher sprinting records"
-            ],
-            "correctIndex": 2,
-            "explanation": "Học sinh báo cáo giấc ngủ sâu hơn, làn da sáng hơn và tập trung buổi chiều ổn định hơn; không đề cập kỷ lục chạy nước rút."
+            "answer": "They added two servings of leafy greens and replaced sugary sodas with water"
           }
-        ]
-      },
-      "part6_writing": {
-        "title": "Part 6: Writing — Essay on Lifestyle Habits for Teenagers",
-        "image": "u1_p6_writing.png",
-        "prompt": "Write a well-structured essay (140–160 words) discussing two essential lifestyle habits that enable high school students to sustain physical vitality and academic focus.",
-        "minWords": 140,
-        "guidelines": [
-          "Introduction: Introduce the vital role of healthy daily routines during high school years.",
-          "Body Paragraph 1: Analyze Habit 1 (nutrient-dense diet and proper hydration) with specific examples.",
-          "Body Paragraph 2: Analyze Habit 2 (consistent sleep hygiene and regular movement) and its cognitive impact.",
-          "Conclusion: Reinforce how consistent youthful choices pave the way for longevity."
         ],
-        "sampleEssay": "Adolescence is a pivotal stage for cultivating lifestyle habits that protect lifelong health and vitality. Among numerous daily choices, prioritizing nutrient-dense nutrition and maintaining strict sleep hygiene are two of the most effective ways for high school students to sustain physical energy and academic focus. First, fueling the body with whole foods—such as leafy vegetables, lean proteins, nuts, and whole grains—delivers steady energy throughout demanding school schedules. Replacing sugary sodas with water also prevents sudden afternoon fatigue and sharpens mental clarity. Second, adhering to a consistent sleep routine allows both the brain and muscles to recover overnight. When students disconnect from digital screens forty-five minutes before bedtime and secure eight hours of rest, they regulate stress far more effectively. Ultimately, longevity does not stem from extreme short-term diets; rather, it grows from sensible, everyday habits practiced consistently from youth."
+        "writingGuide": {
+          "prompt": "Write a well-structured short essay (140-160 words) discussing two essential lifestyle habits that help high school students maintain physical vitality and academic focus. Include a clear introduction, two body paragraphs with concrete examples, and a conclusion.",
+          "requiredKeywords": ["lifestyle", "nutrition", "sleep", "vitality"],
+          "minWords": 140
+        }
       },
-
-      "part7_communication_and_project": {
-        "title": "Part 7: Communication & Project — 14-Day Longevity Blueprint",
-        "image": "u1_p7_project.png",
-        "projectTitle": "14-Day High School Vitality & Wellness Challenge",
-        "projectTask": "Create a 14-day wellness blueprint for your class tracking four measurable goals: drinking 2 liters of water, completing 30 minutes of aerobic movement, eating two servings of vegetables, and observing a 45-minute screen-free wind-down before sleep. Present your group's findings.",
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your '14-Day High School Vitality & Wellness Blueprint' and complete the Topic 1 Exam Mastery Quiz.",
+        "projectTitle": "14-Day High School Vitality & Wellness Blueprint",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to design a 14-day wellness tracker measuring four daily targets: 2 liters of water, 30 minutes of aerobic movement, two servings of vegetables, and a 45-minute screen-free wind-down before bed.",
         "finalQuiz": [
           {
-            "question": "Choose the correct option: Linh ______ any sugary beverages since she ______ to improve her stamina.",
+            "question": "Linh ___ any carbonated drinks since she ___ to improve her athletic stamina three months ago.",
             "options": [
-              "didn't drink / decided",
               "hasn't drunk / decided",
+              "didn't drink / decided",
               "hasn't drunk / has decided"
             ],
-            "correctIndex": 1,
-            "explanation": "Cấu trúc chuẩn thi THPT: Hiện tại hoàn thành ('hasn't drunk') + since + Quá khứ đơn ('decided')."
+            "answer": "hasn't drunk / decided"
           },
           {
-            "question": "In which sentence is the underlined auxiliary verb pronounced in its STRONG form?",
-            "options": [
-              "Have you ever tried morning yoga?",
-              "Khoa has joined the cycling club.",
-              "Yes, I have, and I feel much stronger."
-            ],
-            "correctIndex": 2,
-            "explanation": "Trợ động từ 'have' ở cuối mệnh đề trả lời ngắn ('Yes, I have') luôn đọc ở dạng mạnh /hæv/."
+            "question": "Which phrasal verb means 'to reduce the amount or frequency of consuming something unhealthy'?",
+            "options": ["cut down on", "suffer from", "account for"],
+            "answer": "cut down on"
           },
           {
-            "question": "Which phrase means 'to reduce the amount or frequency of consuming something unhealthy'?",
+            "question": "In which sentence is the auxiliary verb pronounced in its STRONG form?",
             "options": [
-              "cut down on",
-              "suffer from",
-              "account for"
+              "Yes, I have, and my sleep quality is much better now.",
+              "Have you ever tried morning yoga in the park?",
+              "Khoa has cycled five kilometers before class today."
             ],
-            "correctIndex": 0,
-            "explanation": "'Cut down on' (cắt giảm tiêu thụ thứ gì, ví dụ đường hoặc đồ ăn nhanh) là cụm động từ trọng tâm trong đề thi THPT."
+            "answer": "Yes, I have, and my sleep quality is much better now."
           }
         ]
       },
       "part8_vocabulary": {
-        "title": "Part 8: Vocabulary — High School B1+/B2 & Exam Lexicon (20 Items)",
+        "teacherIntro": "Master all 20 High School B1+/B2 longevity, cellular health, and exam collocation terms from Topic 1! Tap the speaker to listen and repeat.",
         "words": [
           {
             "word": "longevity",
-            "ipa": "/lɒnˈdʒevəti/",
-            "type": "n.",
-            "meaning": "tuổi thọ, sự sống lâu",
-            "example": "Regular movement and strong social bonds contribute significantly to human longevity.",
-            "wordFamily": "long (adj), lengthen (v), length (n)"
+            "type": "n",
+            "phonetic": "/lɒnˈdʒevəti/",
+            "example": "Regular movement and strong social bonds contribute significantly to human longevity."
           },
           {
             "word": "vitality",
-            "ipa": "/vaɪˈtæləti/",
-            "type": "n.",
-            "meaning": "sinh lực, sức sống dồi dào",
-            "example": "Morning cycling fills Khoa with vitality throughout his demanding school day.",
-            "wordFamily": "vital (adj), vitally (adv), revitalize (v)"
+            "type": "n",
+            "phonetic": "/vaɪˈtæləti/",
+            "example": "Morning cycling fills Khoa with vitality throughout his demanding school day."
           },
           {
             "word": "centenarian",
-            "ipa": "/ˌsentɪˈneəriən/",
-            "type": "n.",
-            "meaning": "người sống thọ từ 100 tuổi trở lên",
-            "example": "Many centenarians in Okinawa remain active in community gardening.",
-            "wordFamily": "century (n), centenary (n/adj)"
+            "type": "n",
+            "phonetic": "/ˌsentɪˈneəriən/",
+            "example": "Many centenarians in Okinawa remain active in community gardening."
           },
           {
             "word": "life expectancy",
-            "ipa": "/ˈlaɪf ɪkspektənsi/",
-            "type": "n. phr.",
-            "meaning": "tuổi thọ trung bình",
-            "example": "Improved healthcare and balanced diets have increased global life expectancy.",
-            "wordFamily": "expect (v), expectation (n), expectant (adj)"
+            "type": "n",
+            "phonetic": "/ˈlaɪf ɪkspektənsi/",
+            "example": "Improved healthcare and balanced diets have increased global life expectancy."
           },
           {
             "word": "stamina",
-            "ipa": "/ˈstæmɪnə/",
-            "type": "n.",
-            "meaning": "sức bền, sự dẻo dai",
-            "example": "Consistent aerobic exercise builds physical stamina and mental endurance.",
-            "wordFamily": "stamina-building (adj)"
+            "type": "n",
+            "phonetic": "/ˈstæmɪnə/",
+            "example": "Consistent aerobic exercise builds physical stamina and mental endurance."
           },
           {
             "word": "immune system",
-            "ipa": "/ɪˈmjuːn ˈsɪstəm/",
-            "type": "n. phr.",
-            "meaning": "hệ miễn dịch",
-            "example": "Adequate sleep and vitamin-rich foods strengthen the body's immune system.",
-            "wordFamily": "immunity (n), immunize (v), immunization (n)"
+            "type": "n",
+            "phonetic": "/ɪˈmjuːn ˈsɪstəm/",
+            "example": "Adequate sleep and vitamin-rich foods strengthen the body's immune system."
           },
           {
             "word": "antioxidant",
-            "ipa": "/ˌæntiˈɒksɪdənt/",
-            "type": "n.",
-            "meaning": "chất chống oxy hóa",
-            "example": "Berries, green tea, and dark leafy greens are rich in protective antioxidants.",
-            "wordFamily": "oxidize (v), oxidation (n)"
+            "type": "n",
+            "phonetic": "/ˌæntiˈɒksɪdənt/",
+            "example": "Berries, green tea, and dark leafy greens are rich in protective antioxidants."
           },
           {
             "word": "inflammation",
-            "ipa": "/ˌɪnfləˈmeɪʃn/",
-            "type": "n.",
-            "meaning": "tình trạng viêm nhiễm",
-            "example": "Diets high in refined sugar can trigger chronic inflammation in body tissues.",
-            "wordFamily": "inflame (v), inflamed (adj), anti-inflammatory (adj)"
+            "type": "n",
+            "phonetic": "/ˌɪnfləˈmeɪʃn/",
+            "example": "Diets high in refined sugar can trigger chronic inflammation in body tissues."
           },
           {
             "word": "sedentary",
-            "ipa": "/ˈsedntri/",
-            "type": "adj.",
-            "meaning": "ít vận động, ngồi nhiều",
-            "example": "A sedentary lifestyle increases the risk of metabolic disorders in adulthood.",
-            "wordFamily": "sedentariness (n)"
+            "type": "adj",
+            "phonetic": "/ˈsedntri/",
+            "example": "A sedentary lifestyle increases the risk of metabolic disorders in adulthood."
           },
           {
             "word": "predominantly",
-            "ipa": "/prɪˈdɒmɪnəntli/",
-            "type": "adv.",
-            "meaning": "chủ yếu, phần lớn",
-            "example": "Blue Zone diets consist predominantly of unrefined plant-based ingredients.",
-            "wordFamily": "predominant (adj), predominate (v), predominance (n)"
+            "type": "adv",
+            "phonetic": "/prɪˈdɒmɪnəntli/",
+            "example": "Blue Zone diets consist predominantly of unrefined plant-based ingredients."
           },
           {
             "word": "nutrient-dense",
-            "ipa": "/ˈnjuːtriənt dens/",
-            "type": "adj.",
-            "meaning": "giàu vi chất dinh dưỡng",
-            "example": "Maya chooses nutrient-dense snacks like almonds and yogurt instead of chips.",
-            "wordFamily": "nutrition (n), nutrient (n), nutritious (adj)"
+            "type": "adj",
+            "phonetic": "/ˈnjuːtriənt dens/",
+            "example": "Maya chooses nutrient-dense snacks like almonds and yogurt instead of chips."
           },
           {
             "word": "chronic",
-            "ipa": "/ˈkrɒnɪk/",
-            "type": "adj.",
-            "meaning": "mãn tính, kéo dài",
-            "example": "Supportive friendships help teenagers cope with chronic exam stress.",
-            "wordFamily": "chronically (adv)"
+            "type": "adj",
+            "phonetic": "/ˈkrɒnɪk/",
+            "example": "Supportive friendships help teenagers cope with chronic exam stress."
           },
           {
             "word": "insomnia",
-            "ipa": "/ɪnˈsɒmniə/",
-            "type": "n.",
-            "meaning": "chứng mất ngủ",
-            "example": "Avoiding caffeine after 3 p.m. helped Ben recover from mild insomnia.",
-            "wordFamily": "insomniac (n/adj)"
+            "type": "n",
+            "phonetic": "/ɪnˈsɒmniə/",
+            "example": "Avoiding caffeine after 3 p.m. helped Ben recover from mild insomnia."
           },
           {
             "word": "fatigue",
-            "ipa": "/fəˈtiːɡ/",
-            "type": "n.",
-            "meaning": "sự mệt mỏi rã rời",
-            "example": "Dehydration is a common yet overlooked cause of daytime fatigue.",
-            "wordFamily": "fatigued (adj), fatiguing (adj)"
+            "type": "n",
+            "phonetic": "/fəˈtiːɡ/",
+            "example": "Dehydration is a common yet overlooked cause of daytime fatigue."
           },
           {
             "word": "discipline",
-            "ipa": "/ˈdɪsəplɪn/",
-            "type": "n.",
-            "meaning": "tính kỷ luật, sự rèn luyện",
-            "example": "Waking up at 6 a.m. to exercise requires steady self-discipline.",
-            "wordFamily": "disciplined (adj), disciplinary (adj)"
+            "type": "n",
+            "phonetic": "/ˈdɪsəplɪn/",
+            "example": "Waking up at 6 a.m. to exercise requires steady self-discipline."
           },
           {
             "word": "account for",
-            "ipa": "/əˈkaʊnt fɔː(r)/",
-            "type": "phr.v.",
-            "meaning": "chiếm (tỷ lệ), giải thích cho",
-            "example": "Genetics accounts for only about twenty percent of human lifespan.",
-            "wordFamily": "account (n/v), accountable (adj)"
+            "type": "phr v",
+            "phonetic": "/əˈkaʊnt fɔːr/",
+            "example": "Genetics accounts for only about twenty percent of human lifespan."
           },
           {
             "word": "cut down on",
-            "ipa": "/kʌt daʊn ɒn/",
-            "type": "phr.v.",
-            "meaning": "cắt giảm (tiêu thụ cái gì)",
-            "example": "Mr. Alex encouraged students to cut down on processed foods and sugary drinks.",
-            "wordFamily": "cut (v/n)"
+            "type": "phr v",
+            "phonetic": "/kʌt daʊn ɒn/",
+            "example": "Mr. Alex encouraged students to cut down on processed foods and sugary drinks."
           },
           {
             "word": "suffer from",
-            "ipa": "/ˈsʌfə(r) frɒm/",
-            "type": "phr.v.",
-            "meaning": "chịu đựng, mắc phải (bệnh/triệu chứng)",
-            "example": "Students who skip sleep often suffer from poor concentration in class.",
-            "wordFamily": "suffering (n), sufferer (n)"
+            "type": "phr v",
+            "phonetic": "/ˈsʌfər frɒm/",
+            "example": "Students who skip sleep often suffer from poor concentration in class."
           },
           {
             "word": "lay the groundwork for",
-            "ipa": "/leɪ ðə ˈɡraʊndwɜːk fɔː(r)/",
             "type": "idiom",
-            "meaning": "đặt nền móng cho",
-            "example": "Healthy teenage routines lay the groundwork for a vibrant adulthood.",
-            "wordFamily": "groundwork (n)"
+            "phonetic": "/leɪ ðə ˈɡraʊndwɜːk fɔːr/",
+            "example": "Healthy teenage routines lay the groundwork for a vibrant adulthood."
           },
           {
             "word": "well-being",
-            "ipa": "/ˈwel biːɪŋ/",
-            "type": "n.",
-            "meaning": "sức khỏe toàn diện và sự an vui",
-            "example": "True well-being balances physical fitness, mental clarity, and social connection.",
-            "wordFamily": "well (adj/adv)"
+            "type": "n",
+            "phonetic": "/ˈwel biːɪŋ/",
+            "example": "True well-being balances physical fitness, mental clarity, and social connection."
           }
         ]
       }
-    },
+    }
   ]
 }
