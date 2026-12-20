@@ -1864,9 +1864,384 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 6,
+      "title": "Topic 6: Gender Equality & Inclusive Opportunities",
+      "background": "bg_u6.png",
+      "partImages": {
+        "2": ["u6_equality_icons.png", "u6_three_syllable_stress.png"],
+        "3": ["u6_modal_passive_chart.png"],
+        "4": ["u6_career_forum.png"],
+        "5": ["u6_women_in_stem.png"],
+        "6": ["u6_aviation_interview.png"],
+        "7": ["u6_equality_charter.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Level 10 Topic 6! Join Maya, Khoa, and Linh at the High School Career Guidance Fair as they discuss breaking traditional career stereotypes.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Did you see the robotics engineering booth, Khoa? Both boys and girls were assembling autonomous drones together!",
+            "image": "u6_robotics_booth.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Yes! And Linh just signed up for the aerospace coding workshop. Career opportunities must be offered equally to every capable student.",
+            "image": "u6_aerospace_signup.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Exactly! Outdated stereotypes should be eliminated so that anyone—whether pursuing nursing, culinary arts, or mechanical engineering—can thrive based on talent.",
+            "image": "u6_inclusive_careers.png"
+          }
+        ],
+        "keyWords": ["stereotype", "equally", "aerospace", "eliminated", "thrive"],
+        "trueFalseQuestions": [
+          {
+            "question": "Only male students were allowed to assemble autonomous drones at the robotics booth.",
+            "answer": false
+          },
+          {
+            "question": "Linh registered for the aerospace coding workshop at the career guidance fair.",
+            "answer": true
+          },
+          {
+            "question": "Linh believes career paths should depend on individual talent rather than outdated stereotypes.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1/B1+ gender equality and inclusive workplace vocabulary, word families, and three-syllable stress patterns.",
+        "vocabGroups": [
+          "core concepts: gender equality (bình đẳng giới), stereotype (định kiến/khuôn mẫu), discrimination (sự phân biệt đối xử), empowerment (sự trao quyền)",
+          "workplace & society: equal pay (trả lương công bằng), glass ceiling (rào cản vô hình thăng tiến), childcare (chăm sóc trẻ em), breadwinner (trụ cột kinh tế gia đình)",
+          "word families: equal (adj) -> equality (n) -> equally (adv) -> equalize (v); educate (v) -> education (n) -> educational (adj); discriminate (v) -> discrimination (n)",
+          "collocations: eliminate gender gaps, pursue non-traditional careers, share domestic responsibilities, promote inclusive leadership"
+        ],
+        "pronunciationRule": "Quy tắc trọng âm từ 3 âm tiết (Three-Syllable Adjectives & Verbs) chuẩn đề thi THPT:\n- Nhiều tính từ và động từ 3 âm tiết kết thúc bằng đuôi nhẹ (-al, -ate, -fy, -ize) thường nhấn trọng âm ở ÂM TIẾT THỨ NHẤT: 'me-di-cal (/ˈmed.ɪ.kəl/), 'phy-si-cal (/ˈfɪz.ɪ.kəl/), 'ce-le-brate (/ˈsel.ɪ.breɪt/), 'e-du-cate (/ˈedʒ.u.keɪt/).\n- Tuy nhiên, nếu từ có tiền tố không mang trọng âm (en-, e-, re-, dis-) hoặc âm tiết thứ hai chứa nguyên âm dài/đôi mạnh, trọng âm rơi vào ÂM TIẾT THỨ HAI: en-'cou-rage (/ɪnˈkʌr.ɪdʒ/), e-'li-mi-nate (/ɪˈlɪm.ɪ.neɪt/), de-'ter-mine (/dɪˈtɜː.mɪn/).",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right noun: 'Public awareness campaigns aim to remove every unfair ___ that limits girls from entering technical fields.'",
+            "options": ["stereotype", "scholarship", "certificate"],
+            "answer": "stereotype"
+          },
+          {
+            "question": "Choose the right word form: 'In a fair society, men and women are rewarded ___ for performing the exact same professional duties.'",
+            "options": ["equally", "equal", "equality"],
+            "answer": "equally"
+          },
+          {
+            "question": "Choose the word whose primary stress falls on the SECOND syllable:",
+            "options": ["encourage", "educate", "medical"],
+            "answer": "encourage"
+          }
+        ],
+        "pronunciationWords": ["equality", "educate", "encourage", "eliminate"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master the Passive Voice with Modal Verbs (can, could, must, should, may, will) to express rights, rules, and fairness.",
+        "grammarCards": [
+          "1. Công thức Câu bị động với Động từ khuyết thiếu (Passive Voice with Modals):\n- Câu chủ động: S + Modal Verb (can/could/must/should/may/will) + V-inf + O\n- Câu bị động: S (O mới) + Modal Verb + BE + V3/ed (+ by O)\n- Ví dụ chuẩn: Schools must give boys and girls equal lab access -> Boys and girls must be given equal lab access by schools.",
+          "2. Chuyển đổi câu bị động phủ định và nghi vấn với Modal Verbs:\n- Phủ định: S + Modal Verb + NOT + BE + V3/ed -> Talented applicants should not be judged by their gender.\n- Nghi vấn: Modal Verb + S + BE + V3/ed? -> Can workplace bias be reduced through transparent hiring policies?"
+        ],
+        "verbQuiz": [
+          {
+            "question": "Equal scholarship opportunities ___ to all qualified high school applicants regardless of gender.",
+            "options": ["must be granted", "must grant", "must be granting"],
+            "answer": "must be granted",
+            "hint": "Chủ ngữ 'Equal scholarship opportunities' (các cơ hội học bổng) chịu tác động của hành động trao tặng -> dùng bị động với modal verb: 'must be granted'."
+          },
+          {
+            "question": "Household chores and childcare duties ___ fairly between working parents in modern families.",
+            "options": ["should be shared", "should share", "should have share"],
+            "answer": "should be shared",
+            "hint": "Việc nhà và chăm sóc con cái ('Household chores and childcare duties') cần được chia sẻ -> dùng 'should be shared'."
+          },
+          {
+            "question": "Outdated workplace discrimination ___ if companies adopt transparent, skill-based promotion criteria.",
+            "options": ["can be eliminated", "can eliminate", "can be eliminating"],
+            "answer": "can be eliminated",
+            "hint": "Sự phân biệt đối xử ('discrimination') có thể bị xóa bỏ -> dùng bị động 'can be eliminated'."
+          },
+          {
+            "question": "Young girls ___ from pursuing careers in astrophysics, civil engineering, or software architecture.",
+            "options": ["must not be discouraged", "must not discourage", "must not be discouraging"],
+            "answer": "must not be discouraged",
+            "hint": "Câu bị động phủ định với 'must': 'must not be + V3/ed' ('must not be discouraged')."
+          },
+          {
+            "question": "Which sentence transforms the active sentence CORRECTLY: 'Communities will protect every child's right to secondary education.'?",
+            "options": [
+              "Every child's right to secondary education will be protected by communities.",
+              "Every child's right to secondary education will protect by communities.",
+              "Every child's right to secondary education will been protected by communities."
+            ],
+            "answer": "Every child's right to secondary education will be protected by communities.",
+            "hint": "Cấu trúc bị động thì tương lai đơn/modal 'will': 'will + be + V3/ed' ('will be protected')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Gender", "stereotypes", "must", "be", "removed", "from", "modern", "science", "textbooks"],
+            "correct": "Gender stereotypes must be removed from modern science textbooks"
+          },
+          {
+            "words": ["Equal", "leadership", "roles", "should", "be", "offered", "to", "every", "qualified", "candidate"],
+            "correct": "Equal leadership roles should be offered to every qualified candidate"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice expressing agreement, polite disagreement, and constructive solutions on gender equality with Mr. Alex.",
+        "usefulExpressions": [
+          "I couldn't agree more! Both fathers and mothers benefit when parental leave and childcare are shared equally.",
+          "I see your point, though visible female role models in engineering labs are still essential to inspire younger girls.",
+          "Fair wages and flexible working hours should be guaranteed so every parent can balance career and family life."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Equality & Leadership Seminar! Why do you think both boys and girls should learn practical skills like coding as well as cooking and household management?",
+            "expectedKeywords": ["independent", "equal", "skill", "life", "everyone", "both", "boys", "girls", "share", "important"]
+          },
+          {
+            "teacherPrompt": "Complete this policy recommendation using a modal passive ('should be...' or 'must be...'): What change should be made in schools or workplaces to promote fairness?",
+            "expectedKeywords": ["should", "must", "can", "be", "given", "treated", "offered", "supported", "equal", "fairly"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 10 sociological passage on closing the gender gap in STEM fields and answer inference and reference questions.",
+        "readingPassage": "For decades, science, technology, engineering, and mathematics (STEM) were mistakenly perceived as predominantly male domains. However, recent global initiatives demonstrate that when barriers are removed, women excel at every level of scientific innovation. From designing renewable energy grids to developing life-saving medical diagnostics, female researchers are reshaping modern industries. Despite these breakthroughs, women still represent less than one-third of the global engineering workforce. Sociologists point out that this imbalance rarely stems from a lack of aptitude; rather, it often begins in secondary school when subtle cultural messages discourage girls from taking advanced physics or computer science. To reverse this trend, progressive schools have introduced hands-on robotics clubs, mentorship networks, and inclusive scholarships. When teenage girls collaborate with accomplished female engineers, they gain the confidence to envision themselves in technical leadership roles. Equally important, workplaces must ensure transparent hiring, equal pay, and supportive family policies so talented professionals are retained. Ultimately, achieving gender balance in STEM is not merely a matter of social fairness—it expands the collective talent pool needed to solve humanity's toughest challenges.",
+        "readingQuiz": [
+          {
+            "question": "In the fifth sentence ('Sociologists point out that this imbalance rarely stems from a lack of aptitude...'), what does 'this imbalance' refer to?",
+            "options": [
+              "The fact that women still make up less than one-third of the global engineering workforce",
+              "The creation of renewable energy grids",
+              "The introduction of hands-on robotics clubs"
+            ],
+            "answer": "The fact that women still make up less than one-third of the global engineering workforce"
+          },
+          {
+            "question": "According to sociologists in the passage, what is a primary root cause of fewer women entering engineering?",
+            "options": [
+              "Subtle cultural messages during secondary school that discourage girls from advanced physics or computer science",
+              "A biological lack of scientific aptitude among female students",
+              "Strict laws banning women from attending technical universities"
+            ],
+            "answer": "Subtle cultural messages during secondary school that discourage girls from advanced physics or computer science"
+          },
+          {
+            "question": "In the passage, the word 'retained' is closest in meaning to ___.",
+            "options": [
+              "kept and supported within the profession",
+              "replaced by automated machines",
+              "transferred to unrelated industries"
+            ],
+            "answer": "kept and supported within the profession"
+          },
+          {
+            "question": "What can be INFERRED from the author's concluding statement?",
+            "options": [
+              "Society as a whole benefits from more innovative problem-solving when both men and women contribute to STEM",
+              "Gender balance in STEM only benefits female engineers and has no impact on global challenges",
+              "Mentorship networks are unnecessary once equal pay laws are passed"
+            ],
+            "answer": "Society as a whole benefits from more innovative problem-solving when both men and women contribute to STEM"
+          }
+        ],
+        "speakingPrompt": "Explain how schools and families can encourage both girls and boys to explore non-traditional career paths based on their passions."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Ben's interview with an airline captain, then write a 120–140 word paragraph on equal career opportunities.",
+        "listeningScript": "Welcome to Future Careers Podcast! Today, Ben interviews Captain Elena Tran, one of the youngest commercial airline pilots in Southeast Asia. Elena recalls that when she was sixteen, several neighbors told her aviation was too stressful for women. Instead of giving up, she focused on mathematics, physics, and physical fitness. Today, she commands international flights and mentors high school girls through aviation discovery camps. Elena emphasizes that modern cockpits require teamwork, calm judgment, and technical precision—qualities that must be nurtured equally in every aspiring student.",
+        "listeningQuiz": [
+          {
+            "question": "How did Captain Elena Tran respond when neighbors told her aviation was too stressful for women?",
+            "options": [
+              "She focused on mathematics, physics, and physical fitness instead of giving up",
+              "She switched her career goal to accounting immediately",
+              "She stopped attending high school science classes"
+            ],
+            "answer": "She focused on mathematics, physics, and physical fitness instead of giving up"
+          },
+          {
+            "question": "What qualities does Captain Elena say are essential in modern aviation cockpits?",
+            "options": [
+              "Teamwork, calm judgment, and technical precision",
+              "Physical height and loud voice commands",
+              "Working completely alone without co-pilots"
+            ],
+            "answer": "Teamwork, calm judgment, and technical precision"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a well-structured paragraph (120-140 words) explaining why women and men should have equal opportunities in all professions. Include a clear topic sentence, two supporting arguments with concrete examples, and a concluding sentence.",
+          "requiredKeywords": ["equal", "opportunities", "should", "career"],
+          "minWords": 120
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Inclusive School & Workplace Charter' and complete the Topic 6 Mastery Quiz.",
+        "projectTitle": "Inclusive School & Workplace Charter",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to draft a 5-point equality charter using modal passive structures ('must be given', 'should be encouraged'), proposing concrete actions for fair club leadership, STEM access, and shared responsibilities.",
+        "finalQuiz": [
+          {
+            "question": "Fair wages and promotion opportunities ___ to all employees based on performance.",
+            "options": ["must be offered", "must offer", "must be offering"],
+            "answer": "must be offered"
+          },
+          {
+            "question": "In many dual-income households, both partners share domestic chores and ___ responsibilities equally.",
+            "options": ["childcare", "aerospace", "aviation"],
+            "answer": "childcare"
+          },
+          {
+            "question": "Which three-syllable word has primary stress on the FIRST syllable?",
+            "options": ["physical", "encourage", "eliminate"],
+            "answer": "physical"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1/B1+ gender equality words, word families, and inclusive leadership collocations from Topic 6! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "gender equality",
+            "type": "n",
+            "phonetic": "/ˈdʒendər iˈkwɑːləti/",
+            "example": "Gender equality ensures that everyone enjoys identical rights and opportunities."
+          },
+          {
+            "word": "stereotype",
+            "type": "n",
+            "phonetic": "/ˈsteriətaɪp/",
+            "example": "Modern schools actively challenge the stereotype that coding is only for boys."
+          },
+          {
+            "word": "discrimination",
+            "type": "n",
+            "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+            "example": "Fair labor laws strictly prohibit workplace discrimination based on gender."
+          },
+          {
+            "word": "empowerment",
+            "type": "n",
+            "phonetic": "/ɪmˈpaʊərmənt/",
+            "example": "Access to quality STEM education drives youth empowerment and innovation."
+          },
+          {
+            "word": "inclusive",
+            "type": "adj",
+            "phonetic": "/ɪnˈkluːsɪv/",
+            "example": "An inclusive classroom welcomes ideas from every student regardless of background."
+          },
+          {
+            "word": "eliminate",
+            "type": "v",
+            "phonetic": "/ɪˈlɪmɪneɪt/",
+            "example": "Transparent hiring rubrics help companies eliminate unconscious bias."
+          },
+          {
+            "word": "equally",
+            "type": "adv",
+            "phonetic": "/ˈiːkwəli/",
+            "example": "Household responsibilities should be shared equally between working parents."
+          },
+          {
+            "word": "equal pay",
+            "type": "n",
+            "phonetic": "/ˈiːkwəl peɪ/",
+            "example": "Employees performing identical roles with equal skill deserve equal pay."
+          },
+          {
+            "word": "glass ceiling",
+            "type": "n",
+            "phonetic": "/ˌɡlæs ˈsiːlɪŋ/",
+            "example": "Mentorship programs help talented professionals break through the glass ceiling."
+          },
+          {
+            "word": "breadwinner",
+            "type": "n",
+            "phonetic": "/ˈbredwɪnər/",
+            "example": "In modern families, both spouses often act as co-breadwinners."
+          },
+          {
+            "word": "childcare",
+            "type": "n",
+            "phonetic": "/ˈtʃaɪldker/",
+            "example": "Affordable childcare services allow parents to pursue career advancement smoothly."
+          },
+          {
+            "word": "pursue",
+            "type": "v",
+            "phonetic": "/pərˈsuː/",
+            "example": "Linh decided to pursue aerospace engineering after attending a robotics camp."
+          },
+          {
+            "word": "aerospace",
+            "type": "n",
+            "phonetic": "/ˈeroʊspeɪs/",
+            "example": "Female scientists have made vital contributions to aerospace and satellite design."
+          },
+          {
+            "word": "aviation",
+            "type": "n",
+            "phonetic": "/ˌeɪviˈeɪʃn/",
+            "example": "Captain Elena inspires teenagers to explore careers in commercial aviation."
+          },
+          {
+            "word": "aptitude",
+            "type": "n",
+            "phonetic": "/ˈæptɪtuːd/",
+            "example": "Career choices should reflect personal aptitude and passion rather than tradition."
+          },
+          {
+            "word": "mentorship",
+            "type": "n",
+            "phonetic": "/ˈmentɔːrʃɪp/",
+            "example": "Strong mentorship gives young engineers confidence to lead complex projects."
+          },
+          {
+            "word": "domestic",
+            "type": "adj",
+            "phonetic": "/dəˈmestɪk/",
+            "example": "Sharing domestic tasks creates happier, more balanced family dynamics."
+          },
+          {
+            "word": "thrive",
+            "type": "v",
+            "phonetic": "/θraɪv/",
+            "example": "Students thrive when teachers evaluate work fairly and encourage curiosity."
+          },
+          {
+            "word": "role model",
+            "type": "n",
+            "phonetic": "/ˈroʊl mɑːdl/",
+            "example": "Visible female engineers serve as inspiring role models for high school girls."
+          },
+          {
+            "word": "retain",
+            "type": "v",
+            "phonetic": "/rɪˈteɪn/",
+            "example": "Supportive workplace policies help organizations retain skilled specialists."
+          }
+        ]
+      }
     }
   ]
 }
+
 
 
     
