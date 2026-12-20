@@ -3535,6 +3535,411 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 10,
+      "title": "Topic 10: Social Issues & Digital Citizenship",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": ["u10_social_issues_grid.png", "u10_choice_intonation.png"],
+        "3": ["u10_linking_words_bridge.png"],
+        "4": ["u10_anti_bullying_talk.png"],
+        "5": ["u10_digital_empathy.png"],
+        "6": ["u10_cyber_safety_podcast.png"],
+        "7": ["u10_kindness_campaign.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 10 of Level 11! Join Maya, Khoa, and Linh as they examine youth social issues—such as peer pressure, cyberbullying, and body image—and launch a peer-support campaign.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Did you hear about the anonymous online rumors targeting a ninth grader yesterday? Cyberbullying leaves deep emotional scars even when it happens behind a screen.",
+            "image": "u10_cyberbullying_concern.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Yes, it's heartbreaking. Despite strict school rules, some teenagers feel pressured by viral trends to mock classmates just for likes.",
+            "image": "u10_peer_pressure_phone.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Therefore, our student council is launching a 'Think Before You Post' campaign to promote digital empathy and stand up against online harassment!",
+            "image": "u10_peer_support_poster.png"
+          }
+        ],
+        "keyWords": ["cyberbullying", "peer pressure", "digital empathy", "harassment", "stand up against"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya points out that cyberbullying causes real emotional harm even though it occurs online.",
+            "answer": true
+          },
+          {
+            "question": "Khoa believes school rules have completely eliminated peer pressure on social media.",
+            "answer": false
+          },
+          {
+            "question": "Linh's student council is organizing a campaign to encourage digital empathy and oppose online harassment.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to High School Word & Sound Lab! Master B1+/B2 social issues and digital citizenship vocabulary, word families, and rising-falling intonation in choice questions.",
+        "vocabGroups": [
+          "youth social challenges: cyberbullying (bắt nạt qua mạng), peer pressure (áp lực đồng trang lứa), body shaming (miệt thị ngoại hình), misinformation (thông tin sai lệch)",
+          "social responsibility: digital citizenship (công dân số có trách nhiệm), empathy (sự đồng cảm), bystander (người chứng kiến), bystander intervention (sự can thiệp của người chứng kiến)",
+          "word families: bully (v/n) -> bullying (n) -> cyberbullying (n); empathize (v) -> empathy (n) -> empathetic (adj); offend (v) -> offensive (adj) -> offense (n)",
+          "exam collocations & phrasal verbs: fall victim to scams, stand up for vulnerable peers, spread awareness of, cope with social anxiety"
+        ],
+        "pronunciationRule": "Quy tắc Ngữ điệu trong Câu hỏi Lựa chọn (Intonation in Choice Questions) chuẩn đề thi THPT:\n- Trong câu hỏi có từ 'OR' đưa ra các phương án lựa chọn rõ ràng, giọng nói LÊN GIỌNG (Rising intonation ↗) ở lựa chọn đầu tiên và XUỐNG GIỌNG (Falling intonation ↘) ở lựa chọn cuối cùng để báo hiệu danh sách lựa chọn đã hết:\n  + Should our campaign focus on cyberbullying ↗ or academic peer pressure ↘?\n  + Do students prefer anonymous counseling ↗, peer mentoring ↗, or group workshops ↘?\n- Mẹo làm bài thi: Nếu câu hỏi kết thúc bằng ngữ điệu lên ↗ sau 'or', đó là câu hỏi Yes/No hỏi chung ('Bạn có thích trà hay cà phê không?'); còn lên ↗ rồi xuống ↘ là câu hỏi bắt buộc chọn 1 trong 2 phương án.",
+        "matchingQuiz": [
+          {
+            "question": "Choose the right B1+ term: 'Active ___ occurs when witnesses speak up, report harmful posts, and support a classmate being targeted online.'",
+            "options": ["bystander intervention", "misinformation", "body shaming"],
+            "answer": "bystander intervention"
+          },
+          {
+            "question": "Choose the right word form: 'Practicing ___ helps teenagers understand how hurtful comments affect another person's mental health.'",
+            "options": ["empathy", "empathetic", "empathetically"],
+            "answer": "empathy"
+          },
+          {
+            "question": "Which intonation pattern is standard in the choice question: 'Will the workshop take place on Friday or Saturday?'",
+            "options": [
+              "Rising intonation on 'Friday', and falling intonation on 'Saturday'",
+              "Falling intonation on 'Friday', and rising intonation on 'Saturday'",
+              "Falling intonation on both 'Friday' and 'Saturday'"
+            ],
+            "answer": "Rising intonation on 'Friday', and falling intonation on 'Saturday'"
+          }
+        ],
+        "pronunciationWords": ["cyberbullying", "empathy", "intervention", "misinformation"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to High School Grammar Studio! Master Linking Words and Phrases (because vs. because of, although vs. despite/in spite of, moreover, therefore, however) — essential for THPT Cloze Reading.",
+        "grammarCards": [
+          "1. Bẫy kinh điển đề thi THPT — Mệnh đề (S + V) vs. Cụm danh từ / V-ing:\n- Chỉ NGUYÊN NHÂN:\n  + Because / Since / As + S + V -> Because social media algorithms amplify outrage, rumors spread rapidly.\n  + Because of / Due to / Owing to + Noun / V-ing -> Due to widespread misinformation, many teens doubt reliable news.\n- Chỉ SỰ NHƯỢNG BỘ / TƯƠNG PHẢN:\n  + Although / Though / Even though + S + V -> Although Ben felt nervous, he reported the abusive account.\n  + Despite / In spite of + Noun / V-ing -> Despite facing peer pressure, Linh refused to share unverified gossip.",
+          "2. Trạng từ liên kết (Conjunctive Adverbs) đứng đầu câu hoặc sau dấu chấm phẩy (; ,):\n- Bổ sung ý (Addition): Moreover, / Furthermore, / In addition, (Ngoài ra, hơn thế nữa)\n- Kết quả (Result): Therefore, / Consequently, / As a result, (Vì vậy, do đó)\n- Tương phản giữa 2 câu (Contrast): However, / Nevertheless, / On the other hand, (Tuy nhiên, mặt khác)"
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ increasing awareness campaigns in high schools, cyberbullying remains a serious threat to adolescent mental well-being.",
+            "options": [
+              "Despite",
+              "Although",
+              "Because"
+            ],
+            "answer": "Despite",
+            "hint": "Theo sau chỗ trống là cụm danh từ 'increasing awareness campaigns...' (không có động từ chia thì) -> dùng giới từ chỉ sự nhượng bộ 'Despite'."
+          },
+          {
+            "question": "Many teenagers hesitate to report online harassment ___ they fear social exclusion from their peer group.",
+            "options": [
+              "because",
+              "because of",
+              "in spite of"
+            ],
+            "answer": "because",
+            "hint": "Theo sau chỗ trống là một mệnh đề đầy đủ 'they fear social exclusion...' -> dùng liên từ 'because'."
+          },
+          {
+            "question": "Filtered photos on social networks often distort realistic beauty standards; ___, many adolescents experience unnecessary body anxiety.",
+            "options": [
+              "consequently",
+              "however",
+              "in addition"
+            ],
+            "answer": "consequently",
+            "hint": "Vế sau chỉ KẾT QUẢ trực tiếp của vế trước -> dùng trạng từ liên kết 'consequently' (do đó, hệ quả là)."
+          },
+          {
+            "question": "School workshops teach students how to verify online sources. ___, they train peer ambassadors to offer emotional first aid.",
+            "options": [
+              "Furthermore",
+              "Nevertheless",
+              "Therefore"
+            ],
+            "answer": "Furthermore",
+            "hint": "Câu thứ hai BỔ SUNG thêm một hoạt động tích cực cùng chiều với câu thứ nhất -> dùng 'Furthermore' (hơn nữa)."
+          },
+          {
+            "question": "Which sentence rewrites 'Although Khoa felt intimidated by older bullies, he stood up for his younger classmate.' CORRECTLY?",
+            "options": [
+              "In spite of feeling intimidated by older bullies, Khoa stood up for his younger classmate.",
+              "In spite of he felt intimidated by older bullies, Khoa stood up for his younger classmate.",
+              "Because of feeling intimidated by older bullies, Khoa stood up for his younger classmate."
+            ],
+            "answer": "In spite of feeling intimidated by older bullies, Khoa stood up for his younger classmate.",
+            "hint": "'Although + S + V' chuyển chuẩn xác sang 'In spite of + V-ing' ('In spite of feeling...')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Despite", "strong", "peer", "pressure", "Maya", "refused", "to", "forward", "harmful", "online", "rumors"],
+            "correct": "Despite strong peer pressure Maya refused to forward harmful online rumors"
+          },
+          {
+            "words": ["Digital", "citizenship", "requires", "empathy", "critical", "thinking", "and", "respect", "for", "online", "privacy"],
+            "correct": "Digital citizenship requires empathy critical thinking and respect for online privacy"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Seminar & AI Debate! Practice expressing empathy, offering constructive peer support, and proposing ethical digital citizenship norms with Mr. Alex.",
+        "usefulExpressions": [
+          "I'm really sorry you had to deal with those mean comments—remember that none of this is your fault, and we're right beside you.",
+          "Before reposting any viral claim, responsible digital citizens pause to verify the source and consider its human impact.",
+          "Although banning smartphones entirely is unrealistic, establishing peer-led anti-bullying hotlines can protect vulnerable students."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Digital Citizenship Seminar! Imagine a classmate looks upset because unkind rumors are circulating about them in a group chat. Write two supportive, empathetic sentences to comfort them and suggest a helpful next step!",
+            "expectedKeywords": ["sorry", "here for you", "support", "not your fault", "report", "teacher", "counselor", "talk", "block", "help"]
+          },
+          {
+            "teacherPrompt": "Explain one major social issue facing teenagers today (such as cyberbullying, peer pressure, or misinformation) using at least one linking word ('because of', 'despite', 'therefore', or 'however')!",
+            "expectedKeywords": ["because", "despite", "therefore", "however", "moreover", "cyberbullying", "peer pressure", "social media", "students", "mental"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Academic Reading & Critical Speaking! Read a Grade 11 social psychology passage on 'The Bystander Effect Online & Cultivating Digital Upstanders' and answer vocabulary, reference, and inference questions.",
+        "readingPassage": "While digital platforms enable instant global collaboration, they have also amplified complex social challenges for adolescents, notably cyberbullying and algorithm-driven peer pressure. Psychologists investigating online harassment frequently highlight a phenomenon known as the 'digital bystander effect.' When dozens of users witness an offensive comment or manipulated photo in a group feed, individuals often refrain from intervening because they assume someone else will step in or fear becoming the next target themselves. Consequently, silence from observers inadvertently signals approval to perpetrators while deepening the victim's sense of isolation. However, recent school-based experiments demonstrate that shifting passive bystanders into active 'upstanders' dramatically curtails online cruelty. Upstanders do not necessarily engage in hostile arguments with bullies; instead, they employ constructive strategies such as sending a private message of solidarity to the targeted peer, reporting abusive content to platform moderators, and alerting trusted school counselors. In addition, media literacy workshops equip teenagers to recognize how sensationalized misinformation exploits emotional triggers for clicks. Ultimately, building a humane digital society depends not merely on stricter software filters, but on young citizens choosing empathy over apathy whenever they log online.",
+        "readingQuiz": [
+          {
+            "question": "In the fourth sentence ('...silence from observers inadvertently signals approval to perpetrators...'), the word 'inadvertently' is closest in meaning to ___.",
+            "options": [
+              "unintentionally",
+              "deliberately",
+              "loudly"
+            ],
+            "answer": "unintentionally"
+          },
+          {
+            "question": "In the sixth sentence ('...instead, they employ constructive strategies...'), what does the pronoun 'they' refer to?",
+            "options": [
+              "upstanders",
+              "platform moderators",
+              "hostile arguments"
+            ],
+            "answer": "upstanders"
+          },
+          {
+            "question": "What can be INFERRED from the passage about why many students stay silent when witnessing cyberbullying?",
+            "options": [
+              "They worry about becoming targets themselves or expect other observers to act first",
+              "They believe online harassment never causes real emotional harm to classmates",
+              "They lack internet access to report offensive posts to platform moderators"
+            ],
+            "answer": "They worry about becoming targets themselves or expect other observers to act first"
+          },
+          {
+            "question": "Which action is listed as a constructive strategy used by digital 'upstanders'?",
+            "options": [
+              "Sending a private supportive message to the targeted peer and reporting abusive posts",
+              "Starting aggressive public arguments with anonymous bullies in comment sections",
+              "Sharing sensationalized rumors to test how fast algorithms spread them"
+            ],
+            "answer": "Sending a private supportive message to the targeted peer and reporting abusive posts"
+          }
+        ],
+        "speakingPrompt": "Discuss practical ways a student can act as a safe, supportive 'upstander' when witnessing cyberbullying or peer pressure at school without putting themselves in danger."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Academic Listening & Essay Workshop! Listen to Mr. Alex's interview with a youth cyber-safety specialist, then write a 140–160 word problem-and-solution essay on combating cyberbullying.",
+        "listeningScript": "Welcome back to Digital Citizenship Today! Today, Mr. Alex interviews youth cyber-safety specialist Claire Nguyen about curbing cyberbullying and misinformation among high school students. According to Claire, adolescents spend an average of four hours daily on social platforms, where impulsive reposting can escalate minor misunderstandings into school-wide crises within minutes. Claire recommends a simple 'STOP' habit before sharing any post: S stands for Source—check who wrote it; T stands for Tone—ask if it is kind or humiliating; O stands for Objective—verify facts instead of rumors; and P stands for Pause—take ten seconds to breathe before clicking share. Schools that pair this digital habit with confidential peer-support clubs report a forty percent drop in online harassment incidents.",
+        "listeningQuiz": [
+          {
+            "question": "In Claire Nguyen's 'STOP' digital habit, what does the letter 'T' stand for?",
+            "options": [
+              "Tone—asking whether a post is kind or humiliating",
+              "Time—limiting smartphone use to ten minutes a day",
+              "Trend—checking how many likes a video has received"
+            ],
+            "answer": "Tone—asking whether a post is kind or humiliating"
+          },
+          {
+            "question": "What result did schools achieve after combining the 'STOP' habit with confidential peer-support clubs?",
+            "options": [
+              "A forty percent reduction in online harassment incidents",
+              "A complete ban on all student laptops and tablets",
+              "An increase in impulsive reposting during exam weeks"
+            ],
+            "answer": "A forty percent reduction in online harassment incidents"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "Write a problem-and-solution essay (140-160 words) analyzing two negative impacts of cyberbullying or social media peer pressure on teenagers, and proposing two practical solutions involving schools and student upstanders. Use at least two linking words ('because of', 'despite', 'moreover', 'therefore', or 'however').",
+          "requiredKeywords": ["cyberbullying", "empathy", "therefore", "however"],
+          "minWords": 140
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'School Digital Kindness & Upstander Action Charter' and complete the Topic 10 Exam Mastery Quiz.",
+        "projectTitle": "School Digital Kindness & Upstander Action Charter",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to design a campus Digital Citizenship Toolkit featuring the 'STOP' fact-checking poster, a confidential peer-support referral card, and three real-life roleplay scripts for resisting peer pressure.",
+        "finalQuiz": [
+          {
+            "question": "___ heavy peer pressure to join an exclusive online trend, Ben politely declined and focused on his robotics project.",
+            "options": [
+              "In spite of",
+              "Even though",
+              "Because"
+            ],
+            "answer": "In spite of"
+          },
+          {
+            "question": "Social media algorithms often prioritize emotional outrage; ___, unverified rumors can spread faster than factual corrections.",
+            "options": [
+              "therefore",
+              "however",
+              "despite"
+            ],
+            "answer": "therefore"
+          },
+          {
+            "question": "Which term describes a person who actively speaks up and supports a victim rather than remaining a passive observer during bullying?",
+            "options": [
+              "upstander",
+              "perpetrator",
+              "algorithm"
+            ],
+            "answer": "upstander"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 High School B1+/B2 social issues, digital citizenship, and exam connector terms from Topic 10! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "cyberbullying",
+            "type": "n",
+            "phonetic": "/ˈsaɪbəbʊliɪŋ/",
+            "example": "Schools must educate students on the emotional harm caused by cyberbullying."
+          },
+          {
+            "word": "peer pressure",
+            "type": "n",
+            "phonetic": "/ˈpɪər preʃər/",
+            "example": "Self-confidence helps teenagers resist negative peer pressure to skip classes."
+          },
+          {
+            "word": "digital citizenship",
+            "type": "n",
+            "phonetic": "/ˈdɪdʒɪtl ˈsɪtɪzənʃɪp/",
+            "example": "Responsible digital citizenship combines online safety, honesty, and respect."
+          },
+          {
+            "word": "empathy",
+            "type": "n",
+            "phonetic": "/ˈempəθi/",
+            "example": "Cultivating empathy encourages students to think before posting hurtful comments."
+          },
+          {
+            "word": "upstander",
+            "type": "n",
+            "phonetic": "/ˈʌpstændər/",
+            "example": "An upstander supports targeted classmates and reports abusive messages promptly."
+          },
+          {
+            "word": "bystander",
+            "type": "n",
+            "phonetic": "/ˈbaɪstændər/",
+            "example": "Remaining a silent bystander can unintentionally encourage online bullies."
+          },
+          {
+            "word": "harassment",
+            "type": "n",
+            "phonetic": "/ˈhærəsmənt/",
+            "example": "Clear reporting channels protect students from persistent online harassment."
+          },
+          {
+            "word": "misinformation",
+            "type": "n",
+            "phonetic": "/ˌmɪsɪnfəˈmeɪʃn/",
+            "example": "Fact-checking reliable sources prevents the spread of health misinformation."
+          },
+          {
+            "word": "body shaming",
+            "type": "n",
+            "phonetic": "/ˈbɒdi ʃeɪmɪŋ/",
+            "example": "Peer workshops promote body positivity and speak out against body shaming."
+          },
+          {
+            "word": "perpetrator",
+            "type": "n",
+            "phonetic": "/ˈpɜːpətreɪtər/",
+            "example": "Platform moderators can suspend accounts belonging to repeat perpetrators."
+          },
+          {
+            "word": "inadvertently",
+            "type": "adv",
+            "phonetic": "/ˌɪnədˈvɜːtəntli/",
+            "example": "Sharing unverified screenshots can inadvertently damage an innocent person's reputation."
+          },
+          {
+            "word": "isolation",
+            "type": "n",
+            "phonetic": "/ˌaɪsəˈleɪʃn/",
+            "example": "Reaching out to a bullied friend helps break their painful sense of isolation."
+          },
+          {
+            "word": "apathy",
+            "type": "n",
+            "phonetic": "/ˈæpəθi/",
+            "example": "Choosing kindness over apathy transforms school culture both offline and online."
+          },
+          {
+            "word": "confidential",
+            "type": "adj",
+            "phonetic": "/ˌkɒnfɪˈdenʃl/",
+            "example": "Students can seek advice through the school's confidential counseling service."
+          },
+          {
+            "word": "amplify",
+            "type": "v",
+            "phonetic": "/ˈæmplɪfaɪ/",
+            "example": "Viral reposts can quickly amplify a minor classroom misunderstanding."
+          },
+          {
+            "word": "stand up for",
+            "type": "phr v",
+            "phonetic": "/stænd ʌp fɔːr/",
+            "example": "Maya always stands up for classmates who feel excluded during group activities."
+          },
+          {
+            "word": "fall victim to",
+            "type": "phr",
+            "phonetic": "/fɔːl ˈvɪktɪm tuː/",
+            "example": "Media literacy training keeps teenagers from falling victim to online scams."
+          },
+          {
+            "word": "consequently",
+            "type": "adv",
+            "phonetic": "/ˈkɒnsɪkwəntli/",
+            "example": "Many teens compare themselves to edited photos; consequently, self-esteem suffers."
+          },
+          {
+            "word": "nevertheless",
+            "type": "adv",
+            "phonetic": "/ˌnevəðəˈles/",
+            "example": "Online debates can turn heated; nevertheless, respectful dialogue remains possible."
+          },
+          {
+            "word": "humane",
+            "type": "adj",
+            "phonetic": "/hjuːˈmeɪn/",
+            "example": "Practicing digital etiquette helps create a more supportive and humane community."
+          }
+        ]
+      }
     }
   ]
 }
