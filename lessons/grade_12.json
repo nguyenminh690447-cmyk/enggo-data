@@ -3654,6 +3654,412 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 10,
+      "title": "Topic 10: Career Paths & Future Orientation",
+      "background": "bg_u10.png",
+      "partImages": {
+        "2": ["u10_career_compass_icons.png", "u10_phrasal_stress_waves.png"],
+        "3": ["u10_three_word_phrasals.png"],
+        "4": ["u10_career_advisor_chat.png"],
+        "5": ["u10_career_decision_matrix.png"],
+        "6": ["u10_alumni_career_podcast.png"],
+        "7": ["u10_five_year_roadmap.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 10 of Level 12! Join Linh, Ben, and Maya as they consult career mentors, align personal aptitudes with emerging industries, and map out practical post-graduation pathways.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "With university applications opening soon, I've been weighing environmental data science against urban policy—I want a career that lives up to my long-term values.",
+            "image": "u10_linh_career_options.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Shadowing a renewable-energy architect last month helped me narrow down my choices! Talking to real professionals reveals what daily tasks actually look like.",
+            "image": "u10_ben_job_shadowing.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Mr. Alex always reminds us that keeping up with evolving industry skills and choosing fields aligned with our genuine curiosity leads to lasting fulfillment!",
+            "image": "u10_maya_career_compass.png"
+          }
+        ],
+        "keyWords": ["lives up to", "shadowing", "narrow down", "keeping up with", "fulfillment"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh is comparing environmental data science and urban policy to find a career matching her long-term values.",
+            "answer": true
+          },
+          {
+            "question": "Ben found job shadowing unhelpful because it gave him no insight into daily workplace tasks.",
+            "answer": false
+          },
+          {
+            "question": "Maya notes that keeping up with evolving skills and following genuine curiosity supports career fulfillment.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master career orientation, vocational aptitude, and workplace mindset vocabulary, confusing exam terms, and stress patterns in phrasal verbs.",
+        "vocabGroups": [
+          "career planning & traits: career orientation (định hướng nghề nghiệp), aptitude (năng khiếu tự nhiên), vocation (thiên hướng nghề nghiệp), fulfillment (sự viên mãn, hài lòng)",
+          "workplace progression: mentorship (sự cố vấn nghề nghiệp), job shadowing (kiến tập thực tế công việc), transferable skills (kỹ năng chuyển đổi linh hoạt), burnout (kiệt sức nghề nghiệp)",
+          "word families: orient (v) -> orientation (n) -> oriented (adj); fulfill (v) -> fulfillment (n) -> fulfilling (adj); passion (n) -> passionate (adj) -> passionately (adv)",
+          "THPT exam confusing words & collocations: pursue a calling, weigh pros and cons, align with personal strengths, embark on a career"
+        ],
+        "pronunciationRule": "Quy tắc Nhấn trọng âm trong Cụm động từ (Stress in Phrasal Verbs) chuẩn đề thi Ngữ âm THPT:\n- Trong cụm động từ hai từ hoặc ba từ, ĐỘNG TỪ CHÍNH và TIỂU TỪ TRẠNG NGỮ (adverb particle: up, out, down, on, off, away, back) nhận trọng âm mạnh, trong khi GIỚI TỪ CUỐI (with, to, of, for, from) đọc nhẹ và lướt:\n  + keep UP with (/kiːp ˈʌp wɪð/ -> nhấn mạnh 'UP', 'with' đọc nhẹ)\n  + live UP to (/lɪv ˈʌp tuː/ -> nhấn mạnh 'UP', 'to' giảm âm /tə/)\n  + look FORward to (/lʊk ˈfɔːwəd tə/ -> nhấn mạnh âm tiết 'FOR' của 'forward')\n  + cut DOWN on (/kʌt ˈdaʊn ɒn/ -> nhấn mạnh 'DOWN').",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] In the three-word phrasal verb 'keep up with', which word receives the STRONGEST stress in natural speech?",
+            "options": [
+              "The adverb particle 'up' (/kiːp ˈʌp wɪð/)",
+              "The final preposition 'with'",
+              "Neither word is stressed"
+            ],
+            "answer": "The adverb particle 'up' (/kiːp ˈʌp wɪð/)"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'Spending two days observing a civil engineer at work—known as ___—helps high school students test whether a career suits them.'",
+            "options": ["job shadowing", "burnout", "probation"],
+            "answer": "job shadowing"
+          },
+          {
+            "question": "[THPT Confusing Words] Which noun refers to a deep sense of satisfaction and purpose derived from doing meaningful work?",
+            "options": ["fulfillment", "remuneration", "obligation"],
+            "answer": "fulfillment"
+          }
+        ],
+        "pronunciationWords": ["orientation", "fulfillment", "aptitude", "mentorship"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Three-word Phrasal Verbs (meaning, non-separable object placement, and gerund/noun complements) — a guaranteed Tốt nghiệp THPT exam topic.",
+        "grammarCards": [
+          "1. Bộ 10 Cụm động từ ba từ (Three-word Phrasal Verbs) tần suất cao nhất trong Đề thi Tốt nghiệp THPT:\n- keep up with / catch up with: theo kịp, bắt kịp (tiến độ, xu hướng công nghệ)\n- live up to: đáp ứng được (kỳ vọng, tiêu chuẩn — 'live up to expectations')\n- look forward to (+ V-ing / N): mong đợi, háo hức làm gì\n- put up with: chịu đựng (áp lực, tiếng ồn, sự bất tiện)\n- get on with / get along with: hòa thuận với (đồng nghiệp, bạn bè) / tiếp tục làm việc gì\n- come up with: nảy ra (ý tưởng, giải pháp sáng tạo)\n- cut down on: cắt giảm (chi tiêu không cần thiết, thời gian lướt mạng)\n- drop out of: bỏ học giữa chừng, rút lui khỏi\n- run out of: cạn kiệt, hết sạch (thời gian, ngân sách)\n- look down on >< look up to: coi thường >< kính trọng, ngưỡng mộ",
+          "2. Quy tắc Ngữ pháp bất biến của Cụm động từ ba từ (Bẫy thi THPT):\n- Cụm động từ ba từ KHÔNG BAO GIỜ TÁCH RỜI (Inseparable): Tân ngữ (kể cả đại từ it/them) luôn đứng SAU toàn bộ cụm ba từ (Đúng: 'keep up with IT'; Sai: 'keep it up with').\n- Vì kết thúc bằng GIỚI TỪ, động từ theo sau luôn ở dạng V-ING (Ví dụ: 'look forward to interning', 'get used to collaborating')."
+        ],
+        "verbQuiz": [
+          {
+            "question": "In rapidly evolving fields like biomedical engineering, professionals must attend workshops regularly to ___ the latest diagnostic breakthroughs.",
+            "options": [
+              "keep up with",
+              "put up with",
+              "drop out of"
+            ],
+            "answer": "keep up with",
+            "hint": "Mang nghĩa 'theo kịp, cập nhật kịp thời' những đột phá mới -> chọn 'keep up with'."
+          },
+          {
+            "question": "The intensive summer coding bootcamp more than ___ Khoa's expectations by pairing every student with an experienced software mentor.",
+            "options": [
+              "lived up to",
+              "looked down on",
+              "ran out of"
+            ],
+            "answer": "lived up to",
+            "hint": "Cụm collocation kinh điển thi THPT: 'live up to one's expectations' (đáp ứng được kỳ vọng của ai)."
+          },
+          {
+            "question": "During the hackathon, Maya's four-person team ___ an ingenious mobile app that connects local farmers directly with school cafeterias.",
+            "options": [
+              "came up with",
+              "cut down on",
+              "got away with"
+            ],
+            "answer": "came up with",
+            "hint": "Mang nghĩa 'nghĩ ra, nảy ra' một ý tưởng/giải pháp sáng tạo -> chọn 'came up with'."
+          },
+          {
+            "question": "Rather than ___ toxic workplace habits or chronic overwork, modern graduates seek organizations that value mental well-being.",
+            "options": [
+              "putting up with",
+              "looking forward to",
+              "getting on with"
+            ],
+            "answer": "putting up with",
+            "hint": "Sau 'Rather than' dùng V-ing; 'put up with' mang nghĩa 'chịu đựng' điều tiêu cực."
+          },
+          {
+            "question": "Which sentence uses a three-word phrasal verb CORRECTLY according to Tốt nghiệp THPT grammar rules?",
+            "options": [
+              "Graduates who get on well with diverse teammates adapt faster to international workplaces.",
+              "Graduates who get on diverse teammates well with adapt faster to international workplaces.",
+              "Graduates who get well with on diverse teammates adapt faster to international workplaces."
+            ],
+            "answer": "Graduates who get on well with diverse teammates adapt faster to international workplaces.",
+            "hint": "Cụm động từ ba từ không tách tân ngữ ra giữa; trạng từ 'well' có thể đặt giữa 'get on' và 'with' ('get on well with sb')."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Lifelong", "learners", "read", "industry", "journals", "to", "keep", "up", "with", "emerging", "technologies"],
+            "correct": "Lifelong learners read industry journals to keep up with emerging technologies"
+          },
+          {
+            "words": ["Linh", "looks", "forward", "to", "shadowing", "an", "environmental", "data", "scientist", "this", "summer"],
+            "correct": "Linh looks forward to shadowing an environmental data scientist this summer"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice asking for career guidance, weighing aptitude against salary, and using three-word phrasal verbs naturally with Mr. Alex.",
+        "usefulExpressions": [
+          "Could you advise me on how to narrow down two majors when I enjoy both biology and computer science?",
+          "While starting salary matters for financial independence, choosing a path you genuinely look up to prevents early burnout.",
+          "Whenever a project feels overwhelming, breaking milestones into weekly steps helps us get on with our work calmly."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Senior Career Orientation Seminar! Share one career field you are considering after Grade 12 and explain why—use at least one three-word phrasal verb ('keep up with', 'look forward to', 'come up with', or 'live up to')!",
+            "expectedKeywords": ["keep up with", "look forward to", "come up with", "live up to", "career", "major", "university", "skills", "interest", "future"]
+          },
+          {
+            "teacherPrompt": "Suppose a classmate is choosing a university major solely because friends picked it, even though they dislike the subject. Give them two supportive, realistic pieces of advice!",
+            "expectedKeywords": ["strengths", "aptitude", "passion", "research", "shadow", "talk", "counselor", "future", "should", "enjoy"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 255-word B2 career psychology passage on 'The Ikigai Framework & Prototype Thinking: Designing a Fulfilling Career' and solve THPT-grade questions.",
+        "readingPassage": "Choosing a post-secondary career path often feels daunting for high school seniors, particularly when external pressures urge them to commit to a single lifelong profession at eighteen. Career psychologists suggest easing this anxiety by replacing rigid five-year predictions with two practical frameworks: the Japanese concept of 'Ikigai' and design-thinking 'career prototyping.' Ikigai encourages young people to examine the intersection of four dimensions: what they genuinely love doing, what skills they excel at, what societal needs they can address, and what work can sustainably support them financially. When students evaluate prospective majors across all four circles rather than chasing prestige alone, they are far less likely to drop out of programs or suffer early burnout. Complementing Ikigai is career prototyping—treating career exploration like an iterative science experiment. Instead of guessing whether a job will live up to expectations, students conduct low-cost 'micro-trials,' such as informational interviews with alumni, weekend hackathons, or two-week summer internships. These firsthand experiences reveal the authentic day-to-day realities behind glamorous job titles while building transferable skills. Furthermore, labor researchers emphasize that modern careers rarely follow a straight ladder; rather, they resemble a climbing wall where professionals move laterally to combine interdisciplinary strengths and keep up with emerging industries. Ultimately, wise career orientation begins not with having every answer at graduation, but with cultivating curiosity, self-awareness, and the courage to test ideas in the real world.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the primary message of the passage?",
+            "options": [
+              "Combining holistic self-reflection (Ikigai) with hands-on career prototyping helps students make wiser career choices",
+              "High school seniors must lock in a single permanent job title at age eighteen and never change fields",
+              "Informational interviews and internships are less reliable than guessing based on job prestige"
+            ],
+            "answer": "Combining holistic self-reflection (Ikigai) with hands-on career prototyping helps students make wiser career choices"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the fifth sentence ('...treating career exploration like an iterative science experiment.'), the word 'iterative' is closest in meaning to ___.",
+            "options": [
+              "involving repeated testing and refinement",
+              "completed in one final attempt",
+              "purely theoretical without practice"
+            ],
+            "answer": "involving repeated testing and refinement"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the seventh sentence ('These firsthand experiences reveal the authentic day-to-day realities...'), what does 'These firsthand experiences' refer to?",
+            "options": [
+              "Informational interviews with alumni, weekend hackathons, and two-week summer internships",
+              "Rigid five-year predictions made at eighteen",
+              "Glamorous corporate job titles"
+            ],
+            "answer": "Informational interviews with alumni, weekend hackathons, and two-week summer internships"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED from the passage's comparison of modern careers to a 'climbing wall' rather than a 'straight ladder'?",
+            "options": [
+              "Professionals often grow by shifting across related roles and blending diverse skills over time",
+              "Modern careers require extreme physical rock-climbing ability to earn promotions",
+              "Workers are prohibited from advancing to higher leadership positions"
+            ],
+            "answer": "Professionals often grow by shifting across related roles and blending diverse skills over time"
+          }
+        ],
+        "speakingPrompt": "Apply the four circles of 'Ikigai' (what you love, what you're good at, what the world needs, and what can pay sustainably) to a career area you find intriguing."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with a university career counselor on informational interviews, then write a 150–170 word opinion essay on choosing a future career.",
+        "listeningScript": "Welcome back to Career Compass Podcast! Today, Mr. Alex interviews university career counselor Marcus Pham about how Grade 12 students can conduct effective 'informational interviews' before selecting their university majors. Unlike a job interview where you ask for employment, an informational interview is a polite fifteen-minute conversation with someone working in a field you admire. Marcus recommends preparing three focused questions: first, what does a typical workday actually involve; second, which skills or habits helped them keep up with changes in their industry; and third, what advice would they give an eighteen-year-old starting out today. Reaching out respectfully via alumni networks often yields generous mentorship and prevents costly academic detours.",
+        "listeningQuiz": [
+          {
+            "question": "How does an 'informational interview' differ from a regular job interview according to Marcus Pham?",
+            "options": [
+              "It is a brief conversation to learn about a profession rather than asking directly for a job offer",
+              "It lasts three hours and tests advanced university calculus equations",
+              "It is conducted anonymously without speaking to real professionals"
+            ],
+            "answer": "It is a brief conversation to learn about a profession rather than asking directly for a job offer"
+          },
+          {
+            "question": "Which question does Marcus recommend asking during a fifteen-minute informational interview?",
+            "options": [
+              "What a typical workday involves and which skills help keep up with industry changes",
+              "How much vacation money the company spends on holiday parties",
+              "Whether the professional disliked their high school classmates"
+            ],
+            "answer": "What a typical workday involves and which skills help keep up with industry changes"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write an opinion essay (150-170 words) discussing the key factors high school graduates should consider when choosing a career path (such as personal aptitude, passion, and future job market demand). Include at least two three-word phrasal verbs ('keep up with', 'live up to', 'come up with', or 'look forward to') and a clear conclusion.",
+          "requiredKeywords": ["career", "aptitude", "skills", "future"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Ikigai & Career Prototyping Action Roadmap' and complete the Topic 10 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "Ikigai & Career Prototyping Action Roadmap",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to build a personalized Career Orientation Portfolio featuring an Ikigai self-audit chart, three informational interview questions for an industry mentor, and a 12-month skill-building timeline.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Phrasal Verb] To ___ rapid breakthroughs in clean energy and AI, engineering graduates must treat learning as a continuous habit.",
+            "options": [
+              "keep up with",
+              "put up with",
+              "look down on"
+            ],
+            "answer": "keep up with"
+          },
+          {
+            "question": "[THPT Phrasal Verb] The student sustainability summit easily ___ everyone's expectations thanks to inspiring keynote speakers and hands-on workshops.",
+            "options": [
+              "lived up to",
+              "dropped out of",
+              "ran out of"
+            ],
+            "answer": "lived up to"
+          },
+          {
+            "question": "[THPT Phonetics] In the phrase 'look forward to graduating', which syllable carries the primary stress in 'forward'?",
+            "options": [
+              "The first syllable (FOR-)",
+              "The second syllable (-ward)",
+              "The preposition 'to'"
+            ],
+            "answer": "The first syllable (FOR-)"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 career orientation, Ikigai prototyping, and three-word phrasal verb terms from Topic 10! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "career orientation",
+            "type": "n",
+            "phonetic": "/kəˈrɪər ˌɔːriənˈteɪʃn/",
+            "example": "Thoughtful career orientation helps seniors align university majors with personal strengths."
+          },
+          {
+            "word": "aptitude",
+            "type": "n",
+            "phonetic": "/ˈæptɪtjuːd/",
+            "example": "Linh demonstrated a natural aptitude for statistical analysis and environmental modeling."
+          },
+          {
+            "word": "fulfillment",
+            "type": "n",
+            "phonetic": "/fʊlˈfɪlmənt/",
+            "example": "Finding purpose in daily work brings deeper fulfillment than chasing status alone."
+          },
+          {
+            "word": "job shadowing",
+            "type": "n",
+            "phonetic": "/dʒɒb ˈʃædəʊɪŋ/",
+            "example": "Job shadowing gave Ben a realistic view of how urban architects collaborate with clients."
+          },
+          {
+            "word": "mentorship",
+            "type": "n",
+            "phonetic": "/ˈmentɔːʃɪp/",
+            "example": "Alumni mentorship provides invaluable guidance during the transition from school to work."
+          },
+          {
+            "word": "burnout",
+            "type": "n",
+            "phonetic": "/ˈbɜːnaʊt/",
+            "example": "Balancing ambitious study goals with restorative rest prevents academic burnout."
+          },
+          {
+            "word": "vocation",
+            "type": "n",
+            "phonetic": "/vəʊˈkeɪʃn/",
+            "example": "Many educators view teaching not merely as a job, but as a lifelong vocation."
+          },
+          {
+            "word": "iterative",
+            "type": "adj",
+            "phonetic": "/ˈɪtərətɪv/",
+            "example": "Career prototyping is an iterative process of testing internships and refining goals."
+          },
+          {
+            "word": "daunting",
+            "type": "adj",
+            "phonetic": "/ˈdɔːntɪŋ/",
+            "example": "Breaking university applications into weekly tasks makes a daunting process manageable."
+          },
+          {
+            "word": "laterally",
+            "type": "adv",
+            "phonetic": "/ˈlætərəli/",
+            "example": "Modern professionals often move laterally across departments to broaden their skill sets."
+          },
+          {
+            "word": "keep up with",
+            "type": "phr v",
+            "phonetic": "/kiːp ʌp wɪð/",
+            "example": "Reading science digests helps students keep up with rapidly evolving industries."
+          },
+          {
+            "word": "live up to",
+            "type": "phr v",
+            "phonetic": "/lɪv ʌp tuː/",
+            "example": "The internship lived up to Maya's expectations by offering real project ownership."
+          },
+          {
+            "word": "come up with",
+            "type": "phr v",
+            "phonetic": "/kʌm ʌp wɪð/",
+            "example": "Our team came up with a solar-powered water monitoring prototype for the science fair."
+          },
+          {
+            "word": "put up with",
+            "type": "phr v",
+            "phonetic": "/pʊt ʌp wɪð/",
+            "example": "Healthy workplaces foster respect so employees never have to put up with bullying."
+          },
+          {
+            "word": "get on with",
+            "type": "phr v",
+            "phonetic": "/ɡet ɒn wɪð/",
+            "example": "Active listening makes it easy to get on with colleagues from diverse backgrounds."
+          },
+          {
+            "word": "look up to",
+            "type": "phr v",
+            "phonetic": "/lʊk ʌp tuː/",
+            "example": "Many Grade 12 students look up to Mr. Alex for his patient career advice."
+          },
+          {
+            "word": "drop out of",
+            "type": "phr v",
+            "phonetic": "/drɒp aʊt ɒv/",
+            "example": "Choosing a major suited to your strengths lowers the risk of dropping out of college."
+          },
+          {
+            "word": "cut down on",
+            "type": "phr v",
+            "phonetic": "/kʌt daʊn ɒn/",
+            "example": "Khoa decided to cut down on late-night gaming to focus on entrance exam prep."
+          },
+          {
+            "word": "detour",
+            "type": "n",
+            "phonetic": "/ˈdiːtʊər/",
+            "example": "Informational interviews help students avoid costly academic detours."
+          },
+          {
+            "word": "intersection",
+            "type": "n",
+            "phonetic": "/ˌɪntəˈsekʃn/",
+            "example": "Ikigai lies at the intersection of passion, skill, societal need, and fair income."
+          }
+        ]
+      }
     }
   ]
 }
