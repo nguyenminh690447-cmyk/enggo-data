@@ -2843,10 +2843,416 @@
           }
         ]
       }
+    },
+      {
+      "lessonNumber": 8,
+      "title": "Topic 8: The World of Mass Media & Media Literacy",
+      "background": "bg_u8.png",
+      "partImages": {
+        "2": ["u8_media_literacy_icons.png", "u8_linking_glides.png"],
+        "3": ["u8_manner_result_clauses.png"],
+        "4": ["u8_newsroom_factcheck.png"],
+        "5": ["u8_digital_journalism_hub.png"],
+        "6": ["u8_media_ethics_podcast.png"],
+        "7": ["u8_campus_media_kit.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 8 of Level 12! Join Maya, Ben, and Linh in the School Media Studio as they compare traditional broadcast journalism with social media algorithms and practice spotting clickbait.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Look at how fast this sensational headline spread overnight—some users shared it as though it were an official government announcement without checking the source!",
+            "image": "u8_maya_clickbait_alert.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Yes, clickbait headlines are often crafted so emotionally that readers react impulsively before verifying credible news outlets.",
+            "image": "u8_ben_source_check.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "That's why our student podcast team cross-checks every statistic against peer-reviewed journals so our listeners receive accurate, balanced reporting!",
+            "image": "u8_linh_podcast_studio.png"
+          }
+        ],
+        "keyWords": ["sensational", "clickbait", "credible", "cross-checks", "balanced reporting"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya noticed that some social media users shared a sensational headline without verifying its original source.",
+            "answer": true
+          },
+          {
+            "question": "Ben explains that emotional clickbait encourages readers to carefully verify facts before reacting.",
+            "answer": false
+          },
+          {
+            "question": "Linh's student podcast team verifies statistics against reliable sources to provide accurate reporting.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master mass media, journalism, and digital literacy vocabulary, confusing exam words, and consonant-to-vowel plus vowel-to-vowel linking.",
+        "vocabGroups": [
+          "media channels & journalism: mass media (truyền thông đại chúng), broadcast journalism (báo chí phát thanh truyền hình), credible outlet (kênh tin tức uy tín), editorial (bài xã luận)",
+          "digital media pitfalls: clickbait (tiêu đề câu kéo lượt nhấp), echo chamber (buồng vang thông tin một chiều), sensationalism (lối đưa tin giật gân), fact-checking (kiểm chứng sự thật)",
+          "word families: credible (adj) -> credibility (n) -> credibly (adv); bias (n/v) -> biased (adj) -> unbiased (adj); inform (v) -> informative (adj) -> misinformation (n)",
+          "THPT exam confusing words & collocations: verify the authenticity of, distort public perception, go viral overnight, reach a wide audience"
+        ],
+        "pronunciationRule": "Quy tắc Nối âm Phụ âm – Nguyên âm & Nối âm Nguyên âm – Nguyên âm (Linking Sounds) chuẩn đề thi Ngữ âm THPT:\n1) Nối Phụ âm cuối sang Nguyên âm đầu (Consonant-to-Vowel Linking):\n  + spread_overnight -> /spred‿ˌəʊvəˈnaɪt/\n  + check_every_article -> /tʃek‿ˈevri ˈɑːtɪkl/\n2) Nối hai Nguyên âm liên tiếp bằng âm lướt /w/ hoặc /j/ (Vowel-to-Vowel Linking):\n  + Từ trước kết thúc bằng nguyên âm tròn môi (/uː/, /əʊ/, /aʊ/) -> chèn nhẹ âm lướt /w/: go_online (/ɡəʊ‿w‿ˈɒnlaɪn/), through_articles (/θruː‿w‿ˈɑːtɪklz/).\n  + Từ trước kết thúc bằng nguyên âm dẹt môi (/iː/, /ɪ/, /eɪ/, /aɪ/, /ɔɪ/) -> chèn nhẹ âm lướt /j/: media_outlet (/ˈmiːdiə/ vs. the_internet /ðiː‿j‿ˈɪntənet/), verify_information (/ˈverɪfaɪ‿j‿ˌɪnfəˈmeɪʃn/).",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] Which linking glide sound naturally connects the words in 'verify_information' (/ˈverɪfaɪ ... ˌɪnfəˈmeɪʃn/)?",
+            "options": [
+              "A light /j/ glide after the /aɪ/ diphthong",
+              "A light /w/ glide after the /aɪ/ diphthong",
+              "A hard /t/ stop separating both words"
+            ],
+            "answer": "A light /j/ glide after the /aɪ/ diphthong"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'An online ___ occurs when algorithms repeatedly show users only opinions that reinforce their existing beliefs.'",
+            "options": ["echo chamber", "press release", "broadcast tower"],
+            "answer": "echo chamber"
+          },
+          {
+            "question": "[THPT Confusing Words] Which adjective means 'trusted, reliable, and supported by verified evidence'?",
+            "options": ["credible", "credulous", "sensational"],
+            "answer": "credible"
+          }
+        ],
+        "pronunciationWords": ["credible", "sensationalism", "broadcast", "editorial"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Adverbial Clauses of Manner ('as if / as though') and Result ('so... that' vs. 'such... that') — two classic Tốt nghiệp THPT exam grammar traps.",
+        "grammarCards": [
+          "1. Mệnh đề trạng ngữ chỉ Cách thức với AS IF / AS THOUGH (Như thể là) — Bẫy lùi thì giả định thi THPT:\n- Diễn tả sự việc CÓ THẬT hoặc có khả năng xảy ra -> chia thì bình thường: It looks AS IF the live stream is starting right now.\n- Diễn tả sự việc GIẢ ĐỊNH / TRÁI VỚI THỰC TẾ ở hiện tại -> LÙI VỀ QUÁ KHỨ ĐƠN (động từ 'to be' luôn dùng WERE cho mọi ngôi!):\n  + Ví dụ: The anonymous blogger wrote AS THOUGH he WERE an eyewitness at the conference. (Thực tế anh ta không có mặt).\n- Diễn tả sự việc trái với thực tế trong QUÁ KHỨ -> Lùi về Quá khứ hoàn thành (had + V3/ed).",
+          "2. Mệnh đề trạng ngữ chỉ Kết quả (SO ... THAT vs. SUCH ... THAT) & Đảo ngữ nâng cao:\n- SO + adj / adv + THAT + S + V: The documentary was SO compelling THAT millions of viewers shared it.\n- SUCH + (a/an) + adj + Noun + THAT + S + V: It was SUCH a compelling documentary THAT millions of viewers shared it.\n- Bẫy mở rộng thi THPT: Dùng 'so many / so few + N(đếm được số nhiều)' và 'so much / so little + N(không đếm được)' (KHÔNG dùng 'such many/much'!)."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Some unverified social media commentators speak about complex climate data as though they ___ seasoned atmospheric scientists, even though they lack any training.",
+            "options": [
+              "were",
+              "are",
+              "have been"
+            ],
+            "answer": "were",
+            "hint": "Mệnh đề sau 'as though' diễn tả giả định trái với thực tế hiện tại ('even though they lack any training') -> dùng quá khứ giả định 'were' cho mọi ngôi."
+          },
+          {
+            "question": "The investigative podcast presented ___ well-documented evidence ___ local authorities immediately launched an environmental inspection.",
+            "options": [
+              "such / that",
+              "so / that",
+              "too / to"
+            ],
+            "answer": "such / that",
+            "hint": "'Evidence' là danh từ không đếm được đi kèm tính từ 'well-documented' -> dùng 'such + adj + uncountable noun + that' (không dùng 'such a')."
+          },
+          {
+            "question": "There was ___ misleading clickbait circulating during the storm that emergency agencies issued an official fact-checking bulletin.",
+            "options": [
+              "so much",
+              "such much",
+              "so many"
+            ],
+            "answer": "so much",
+            "hint": "'Clickbait' là danh từ không đếm được -> dùng 'so much + uncountable noun + that' (tuyệt đối không dùng 'such much')."
+          },
+          {
+            "question": "Digital news alerts update ___ rapidly during breaking events ___ journalists must double-check facts before publishing.",
+            "options": [
+              "so / that",
+              "such / that",
+              "as / though"
+            ],
+            "answer": "so / that",
+            "hint": "'Rapidly' là trạng từ -> áp dụng công thức 'so + adv + that'."
+          },
+          {
+            "question": "Which sentence rewrites 'The community radio series had a powerful impact. Consequently, youth voter turnout rose noticeably.' CORRECTLY?",
+            "options": [
+              "It was such a powerful community radio series that youth voter turnout rose noticeably.",
+              "It was so a powerful community radio series that youth voter turnout rose noticeably.",
+              "It was such powerful community radio series that youth voter turnout rose noticeably."
+            ],
+            "answer": "It was such a powerful community radio series that youth voter turnout rose noticeably.",
+            "hint": "'Series' ở đây là danh từ đếm được số ít ('a ... series') -> dùng 'such + a + adj + singular noun + that'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Credible", "journalists", "verify", "multiple", "sources", "so", "that", "readers", "receive", "accurate", "news"],
+            "correct": "Credible journalists verify multiple sources so that readers receive accurate news"
+          },
+          {
+            "words": ["He", "described", "the", "distant", "event", "as", "if", "he", "were", "standing", "right", "there"],
+            "correct": "He described the distant event as if he were standing right there"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice expressing skepticism toward sensational rumors, comparing print/broadcast media with social platforms, and pitching responsible journalism norms with Mr. Alex.",
+        "usefulExpressions": [
+          "Before accepting a dramatic viral clip at face value, I always check whether reputable news agencies are reporting it.",
+          "While social platforms deliver real-time updates instantaneously, traditional investigative journalism provides deeper context and accountability.",
+          "Some influencers promote wellness supplements as though they were miracle cures, which makes media literacy indispensable."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Media Literacy Newsroom! Suppose a friend forwards an alarming message claiming school exams are canceled tomorrow, without any official link. How would you respond using 'as if / as though' or 'so... that'?",
+            "expectedKeywords": ["as if", "as though", "so", "that", "check", "official", "source", "rumor", "verify", "credible"]
+          },
+          {
+            "teacherPrompt": "Compare traditional news outlets (TV, newspapers, radio) with social media feeds—what is one major strength and one weakness of each?",
+            "expectedKeywords": ["fast", "verify", "credible", "clickbait", "algorithm", "bias", "depth", "social media", "traditional", "however"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 255-word B2 media studies passage on 'Navigating the Attention Economy: Media Literacy in the Age of Algorithms' and solve THPT-grade questions.",
+        "readingPassage": "Over the past two decades, the landscape of mass communication has shifted from scheduled evening broadcasts and printed morning newspapers to an always-on digital ecosystem driven by engagement algorithms. Unlike traditional editors who prioritized civic relevance and editorial verification, many social media platforms are engineered to maximize screen time—an economic model dubbed the 'attention economy.' Because content that triggers moral outrage, fear, or astonishment generates rapid clicks and shares, sensationalized half-truths frequently travel much faster than nuanced factual corrections. Furthermore, recommendation systems gradually tailor each user's feed around prior clicks, trapping audiences inside ideological 'echo chambers' where opposing viewpoints rarely appear. Media scholars warn that when citizens consume news exclusively through such filtered streams, public debate grows polarized and susceptibility to misinformation rises. To counter these pressures, progressive secondary schools are embedding critical media literacy across subjects. Students learn lateral reading—a technique used by professional fact-checkers that involves opening new browser tabs to investigate a publisher's funding, editorial standards, and track record rather than judging a website solely by its polished layout. Simultaneously, public-interest journalism initiatives are adopting transparent correction logs and interactive data visualizations to rebuild audience trust. Ultimately, in an era of boundless information, the most essential civic skill is not merely accessing news quickly, but evaluating its credibility with disciplined curiosity.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the central theme of the passage?",
+            "options": [
+              "How engagement algorithms reshape news consumption and why critical media literacy is vital",
+              "Why printed newspapers will completely replace all digital websites within five years",
+              "How professional fact-checkers judge a website's trustworthiness solely by its visual design"
+            ],
+            "answer": "How engagement algorithms reshape news consumption and why critical media literacy is vital"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the fifth sentence ('...public debate grows polarized and susceptibility to misinformation rises.'), the word 'susceptibility' is closest in meaning to ___.",
+            "options": [
+              "vulnerability to being influenced or harmed",
+              "immunity against digital scams",
+              "skill in designing web layouts"
+            ],
+            "answer": "vulnerability to being influenced or harmed"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the seventh sentence ('...rather than judging a website solely by its polished layout.'), what does 'its' refer to?",
+            "options": [
+              "a website",
+              "lateral reading",
+              "editorial standards"
+            ],
+            "answer": "a website"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED about 'lateral reading' as described in the passage?",
+            "options": [
+              "Looking outside a webpage to check independent sources reveals credibility better than reading the page alone",
+              "Reading articles from bottom to top prevents algorithms from tracking user clicks",
+              "Only professional television anchors are permitted to use lateral reading techniques"
+            ],
+            "answer": "Looking outside a webpage to check independent sources reveals credibility better than reading the page alone"
+          }
+        ],
+        "speakingPrompt": "Demonstrate how you would use 'lateral reading' to check an unfamiliar health or science article you see shared on social media."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with a youth podcast producer on ethical storytelling, then write a 150–170 word opinion essay on mass media and teenagers.",
+        "listeningScript": "Welcome back to Media Matters Studio! Today, Mr. Alex interviews investigative journalist and youth podcast mentor Hana Tran about the rise of student-led digital journalism. According to Hana, teenagers are no longer merely passive consumers of mass media; thousands of high schoolers now produce podcasts, video documentaries, and community newsletters. However, Hana stresses that publishing to a public audience carries serious ethical duties. Before releasing any episode, her student reporters follow a three-rule newsroom checklist: first, confirm every claim with at least two independent primary sources; second, obtain informed consent before recording interviews; and third, separate verified facts clearly from personal commentary.",
+        "listeningQuiz": [
+          {
+            "question": "According to Hana Tran, what must student reporters do before recording an interview for a podcast or documentary?",
+            "options": [
+              "Obtain informed consent from the interviewee",
+              "Publish a sensational clickbait teaser on social media",
+              "Edit out all verified facts to keep the episode short"
+            ],
+            "answer": "Obtain informed consent from the interviewee"
+          },
+          {
+            "question": "How many independent primary sources does Hana's newsroom checklist require to confirm a claim?",
+            "options": [
+              "At least two independent primary sources",
+              "Only one anonymous social media comment",
+              "Five unverified blog posts"
+            ],
+            "answer": "At least two independent primary sources"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write an opinion essay (150-170 words) discussing how social media has changed the way teenagers consume news, and explaining two practical habits that help young readers avoid misinformation and echo chambers. Include at least one 'so... that' or 'such... that' sentence.",
+          "requiredKeywords": ["media", "credible", "information", "that"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'School Lateral-Reading & Ethical Podcast Production Guide' and complete the Topic 8 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "School Lateral-Reading & Ethical Podcast Production Guide",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to produce a 3-minute audio/visual mini-report debunking a common science or health myth using lateral reading, complete with a source-verification table and ethical editorial credits.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Grammar - Manner] The viral post described the unconfirmed rumor as if it ___ an official policy already approved by the ministry.",
+            "options": [
+              "were",
+              "is",
+              "has been"
+            ],
+            "answer": "were"
+          },
+          {
+            "question": "[THPT Grammar - Result] The student documentary exposed plastic river pollution with ___ compelling visual data ___ local factories upgraded their filtration systems.",
+            "options": [
+              "such / that",
+              "so / that",
+              "such a / that"
+            ],
+            "answer": "such / that"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Which fact-checking strategy involves opening new browser tabs to investigate a source's reputation and independence rather than reading only the original page?",
+            "options": [
+              "lateral reading",
+              "clickbait",
+              "sensationalism"
+            ],
+            "answer": "lateral reading"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 mass media, journalism, and digital literacy terms from Topic 8! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "mass media",
+            "type": "n",
+            "phonetic": "/ˌmæs ˈmiːdiə/",
+            "example": "Mass media shapes public awareness through television, radio, print, and digital platforms."
+          },
+          {
+            "word": "media literacy",
+            "type": "n",
+            "phonetic": "/ˈmiːdiə ˈlɪtərəsi/",
+            "example": "Media literacy empowers students to analyze news bias and verify online sources critically."
+          },
+          {
+            "word": "credible",
+            "type": "adj",
+            "phonetic": "/ˈkredəbl/",
+            "example": "Responsible researchers cite peer-reviewed journals and credible news organizations."
+          },
+          {
+            "word": "clickbait",
+            "type": "n",
+            "phonetic": "/ˈklɪkbeɪt/",
+            "example": "Exaggerated clickbait headlines often distort facts just to attract advertising views."
+          },
+          {
+            "word": "echo chamber",
+            "type": "n",
+            "phonetic": "/ˈekəʊ tʃeɪmbər/",
+            "example": "Following diverse, reputable journalists helps readers step outside an online echo chamber."
+          },
+          {
+            "word": "sensationalism",
+            "type": "n",
+            "phonetic": "/senˈseɪʃənəlɪzəm/",
+            "example": "Ethical journalism prioritizes accuracy and context over emotional sensationalism."
+          },
+          {
+            "word": "lateral reading",
+            "type": "n",
+            "phonetic": "/ˈlætərəl ˈriːdɪŋ/",
+            "example": "Fact-checkers rely on lateral reading to investigate who funds and edits an unfamiliar site."
+          },
+          {
+            "word": "editorial",
+            "type": "n",
+            "phonetic": "/ˌedɪˈtɔːriəl/",
+            "example": "Reputable newspapers clearly label opinion editorials separately from factual news reports."
+          },
+          {
+            "word": "broadcast",
+            "type": "v",
+            "phonetic": "/ˈbrɔːdkɑːst/",
+            "example": "Public stations broadcast educational science programs nationwide every weekend."
+          },
+          {
+            "word": "polarized",
+            "type": "adj",
+            "phonetic": "/ˈpəʊləraɪzd/",
+            "example": "Algorithmic outrage can leave online discussions deeply polarized and unproductive."
+          },
+          {
+            "word": "susceptibility",
+            "type": "n",
+            "phonetic": "/səˌseptəˈbɪləti/",
+            "example": "Critical thinking workshops reduce teenagers' susceptibility to viral health hoaxes."
+          },
+          {
+            "word": "eyewitness",
+            "type": "n",
+            "phonetic": "/ˈaɪwɪtnəs/",
+            "example": "Journalists corroborate eyewitness accounts with official records before publishing."
+          },
+          {
+            "word": "corroborate",
+            "type": "v",
+            "phonetic": "/kəˈrɒbəreɪt/",
+            "example": "Good reporters always corroborate claims using at least two independent sources."
+          },
+          {
+            "word": "anonymous",
+            "type": "adj",
+            "phonetic": "/əˈnɒnɪməs/",
+            "example": "Readers should treat sensational claims from anonymous accounts with healthy skepticism."
+          },
+          {
+            "word": "informed consent",
+            "type": "n",
+            "phonetic": "/ɪnˈfɔːmd kənˈsent/",
+            "example": "Student podcasters obtain informed consent before recording interviews with guests."
+          },
+          {
+            "word": "commentary",
+            "type": "n",
+            "phonetic": "/ˈkɒməntri/",
+            "example": "Balanced journalism separates objective reporting from personal commentary."
+          },
+          {
+            "word": "go viral",
+            "type": "phr v",
+            "phonetic": "/ɡəʊ ˈvaɪrəl/",
+            "example": "Emotionally charged videos tend to go viral before fact-checkers can respond."
+          },
+          {
+            "word": "at face value",
+            "type": "idiom",
+            "phonetic": "/æt feɪs ˈvæljuː/",
+            "example": "Never accept dramatic social media screenshots at face value without checking context."
+          },
+          {
+            "word": "debunk",
+            "type": "v",
+            "phonetic": "/ˌdiːˈbʌŋk/",
+            "example": "Science communicators produced clear infographics to debunk the viral myth."
+          },
+          {
+            "word": "accountability",
+            "type": "n",
+            "phonetic": "/əˌkaʊntəˈbɪləti/",
+            "example": "Publishing transparent corrections demonstrates genuine journalistic accountability."
+          }
+        ]
+      }
     }
   ]
 }
-
+  
+ 
 
    
 
