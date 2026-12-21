@@ -1221,7 +1221,414 @@
           }
         ]
       }
+    },
+     {
+      "lessonNumber": 4,
+      "title": "Topic 4: Urbanization & Sustainable Megacities",
+      "background": "bg_u4.png",
+      "partImages": {
+        "2": ["u4_urbanization_icons.png", "u4_schwa_pronunciation.png"],
+        "3": ["u4_double_comparative_chart.png"],
+        "4": ["u4_urban_policy_debate.png"],
+        "5": ["u4_sponge_city_design.png"],
+        "6": ["u4_megacity_podcast.png"],
+        "7": ["u4_urban_renewal_plan.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 4 of Level 12! Join Linh, Khoa, and Ben as they analyze how rapid rural-to-urban migration transforms metropolitan skylines, public transit, and housing affordability.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Look at these archival photos of our district from twenty years ago, Khoa! The population has tripled since the new high-tech industrial park opened.",
+            "image": "u4_linh_archival_photos.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "It's remarkable how fast urbanization moves! However, the faster a city expands without transit planning, the worse rush-hour gridlock and air pollution become.",
+            "image": "u4_khoa_traffic_skyline.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "This is the first time our municipality has integrated elevated metro lines with riverside sponge parks, which makes sustainable growth genuinely achievable!",
+            "image": "u4_ben_metro_sponge_park.png"
+          }
+        ],
+        "keyWords": ["archival", "urbanization", "gridlock", "municipality", "sponge parks"],
+        "trueFalseQuestions": [
+          {
+            "question": "The district's population has tripled since a new high-tech industrial park opened twenty years ago.",
+            "answer": true
+          },
+          {
+            "question": "Khoa argues that rapid urban expansion without transit planning reduces rush-hour traffic gridlock.",
+            "answer": false
+          },
+          {
+            "question": "Ben notes that the municipality is combining elevated metro lines with riverside sponge parks for sustainable growth.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master high-level urbanization and demographic vocabulary, confusing exam words, and unstressed vowels (/ə/ and /ɪ/).",
+        "vocabGroups": [
+          "demographic shifts: urbanization (đô thị hóa), rural-to-urban migration (di cư từ nông thôn ra thành thị), densely populated (đông đúc dân cư), counter-urbanization (phản đô thị hóa)",
+          "urban challenges & planning: housing affordability (khả năng chi trả nhà ở), gridlock (tắc nghẽn giao thông nghiêm trọng), slum / informal settlement (khu nhà ổ chuột / khu dân cư tự phát), sponge city (đô thị bọt biển chống ngập)",
+          "word families: urban (adj) -> urbanize (v) -> urbanization (n); migrate (v) -> migration (n) -> migrant (n); afford (v) -> affordable (adj) -> affordability (n)",
+          "THPT exam confusing words & collocations: expand rapidly, modernize public infrastructure, ease traffic congestion, widen the wealth gap"
+        ],
+        "pronunciationRule": "Quy tắc Nguyên âm không nhấn trọng âm (Unstressed Vowels: Schwa /ə/ & /ɪ/) chuẩn đề thi Ngữ âm Tốt nghiệp THPT:\n- Trong từ đa âm tiết tiếng Anh, các nguyên âm ở âm tiết KHÔNG nhận trọng âm thường bị giảm âm thành /ə/ (âm schwa) hoặc /ɪ/ để tạo nhịp điệu tự nhiên:\n  + urbanization (/ˌɜːbənaɪˈzeɪʃn/ -> âm 'a' thứ nhất đọc /ə/, đuôi '-tion' đọc /ʃn/)\n  + metropolis (/məˈtrɒpəlɪs/ -> âm 'e' đầu đọc /ə/, âm 'o' thứ hai đọc /ə/)\n  + affordability (/əˌfɔːdəˈbɪləti/ -> âm 'a' đầu và 'a' giữa đều giảm thành /ə/)\n  + infrastructure (/ˈɪnfrəstrʌktʃər/ -> âm 'a' giữa đọc /ə/).",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] In the word 'metropolis' (/məˈtrɒpəlɪs/), which syllable carries the PRIMARY stress while the surrounding vowels reduce to /ə/?",
+            "options": [
+              "The second syllable (-TRO-)",
+              "The first syllable (me-)",
+              "The final syllable (-lis)"
+            ],
+            "answer": "The second syllable (-TRO-)"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'Severe rush-hour ___ costs megacities billions of dollars annually in wasted fuel and lost productivity.'",
+            "options": ["gridlock", "migration", "affordability"],
+            "answer": "gridlock"
+          },
+          {
+            "question": "[THPT Confusing Words] Which term describes urban planning that uses permeable pavements, wetlands, and rooftop gardens to absorb heavy monsoon rainfall?",
+            "options": ["sponge city", "urban sprawl", "slum clearance"],
+            "answer": "sponge city"
+          }
+        ],
+        "pronunciationWords": ["urbanization", "metropolis", "affordability", "migration"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Present Perfect with 'since / for / It is the first time' and Double Comparatives ('The + comparative..., the + comparative...') — two signature THPT exam structures.",
+        "grammarCards": [
+          "1. Cấu trúc So sánh kép (Double Comparatives: Càng... càng...) — Bẫy kinh điển thi Tốt nghiệp THPT:\n- Công thức: THE + So sánh hơn (+ S + V), THE + So sánh hơn (+ S + V).\n  + Tính từ/Trạng từ ngắn -> thêm '-er': The FASTER a city grows, the HIGHER housing prices climb.\n  + Tính từ/Trạng từ dài -> dùng 'more / less': The MORE DENSELY populated a district becomes, the MORE URGENTLY it needs mass transit.\n  + Danh từ -> 'The more / fewer / less + Noun': The MORE green parks we build, the FEWER heat-related illnesses residents suffer.\n- Lưu ý bẫy: Cả hai vế BẮT BUỘC phải có mạo từ 'THE' đứng đầu và KHÔNG dùng 'more + adj-er' (sai: 'the more faster').",
+          "2. Thì Hiện tại hoàn thành (Present Perfect) trong bối cảnh biến đổi đô thị:\n- Công thức 1: S + have/has + V3/ed + SINCE + S + V2/ed -> Public air quality has improved noticeably since the city launched electric bus routes in 2024.\n- Công thức 2: This/It is the first (second/best) time + S + have/has + V3/ed -> This is the first time our province has constructed an underground metro network."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ reliable and affordable a city's metro network is, ___ private motorbikes commuters need on downtown avenues.",
+            "options": [
+              "The more / the fewer",
+              "The most / the less",
+              "More / fewer"
+            ],
+            "answer": "The more / the fewer",
+            "hint": "Cấu trúc so sánh kép chuẩn: 'The more + adj (reliable and affordable)...' ở vế 1, và 'the fewer + danh từ đếm được số nhiều (private motorbikes)...' ở vế 2."
+          },
+          {
+            "question": "This is the first time our municipal council ___ smart flood-warning sensors across every low-lying riverside neighborhood.",
+            "options": [
+              "has installed",
+              "installed",
+              "had installed"
+            ],
+            "answer": "has installed",
+            "hint": "Cấu trúc cố định trong đề thi THPT: 'This is the first time + S + have/has + V3/ed' -> chọn 'has installed'."
+          },
+          {
+            "question": "Average apartment rents in the financial district ___ by nearly forty percent since the new cross-river bridge ___ last year.",
+            "options": [
+              "have risen / opened",
+              "rose / opened",
+              "have risen / has opened"
+            ],
+            "answer": "have risen / opened",
+            "hint": "Mệnh đề chính diễn tả kết quả kéo dài đến hiện tại dùng Hiện tại hoàn thành ('have risen'); mệnh đề sau 'since' có mốc 'last year' chia Quá khứ đơn ('opened')."
+          },
+          {
+            "question": "___ carelessly urban developers drain natural wetlands, ___ vulnerable coastal megacities become to monsoon flooding.",
+            "options": [
+              "The more / the more",
+              "The less / the most",
+              "The fewer / the better"
+            ],
+            "answer": "The more / the more",
+            "hint": "Trạng từ dài ('carelessly') và tính từ dài ('vulnerable') đều dùng 'The more...' trong cấu trúc so sánh kép."
+          },
+          {
+            "question": "Which sentence uses Double Comparatives CORRECTLY according to Tốt nghiệp THPT exam standards?",
+            "options": [
+              "The closer essential services are to residential blocks, the less time residents waste commuting.",
+              "The more closer essential services are to residential blocks, the lesser time residents waste commuting.",
+              "Closer essential services are to residential blocks, less time residents waste commuting."
+            ],
+            "answer": "The closer essential services are to residential blocks, the less time residents waste commuting.",
+            "hint": "'Close' là tính từ ngắn -> 'The closer' (không dùng 'more closer'); 'time' không đếm được -> 'the less time'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["The", "more", "trees", "cities", "plant", "the", "cooler", "summer", "streets", "become"],
+            "correct": "The more trees cities plant the cooler summer streets become"
+          },
+          {
+            "words": ["Urban", "living", "standards", "have", "improved", "steadily", "since", "modern", "transit", "opened"],
+            "correct": "Urban living standards have improved steadily since modern transit opened"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice expressing mild complaints about urban inconveniences, proposing policy trade-offs, and using double comparatives fluently with Mr. Alex.",
+        "usefulExpressions": [
+          "While expanding industrial zones creates jobs, the faster we pave over farmland, the harder it becomes to manage urban heat.",
+          "I couldn't help noticing that sidewalk obstructions make walking to the bus station difficult for elderly residents.",
+          "Investing in affordable social housing near transit hubs benefits both low-income workers and downtown businesses."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Urban Policy Studio! Complete a Double Comparative sentence ('The more/faster..., the more/better...') explaining how one urban change affects city life!",
+            "expectedKeywords": ["the more", "the faster", "the better", "the less", "the cleaner", "traffic", "green", "transport", "city", "parks"]
+          },
+          {
+            "teacherPrompt": "Imagine many young graduates move to your city for jobs, causing high rents and crowded buses. Propose two balanced urban planning solutions!",
+            "expectedKeywords": ["affordable", "housing", "metro", "bus", "public", "transport", "suburbs", "parks", "plan", "infrastructure"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 250-word B2 urban geography passage on 'Polycentric Megacities & The Sponge-City Revolution' and solve THPT-grade questions.",
+        "readingPassage": "Over the past half-century, humanity has undergone the fastest demographic shift in history, with more than half of the world's population now residing in urban centers. While cities generate over eighty percent of global economic output and serve as engines of education and innovation, unchecked urbanization frequently strains aging infrastructure. When millions of newcomers converge on a single congested downtown core, housing prices soar, informal settlements expand along vulnerable riverbanks, and impermeable concrete surfaces prevent rainwater from soaking into the earth. To overcome these vulnerabilities, progressive urban planners are pioneering two interconnected strategies: polycentric city design and 'sponge-city' engineering. Rather than concentrating every corporate office, hospital, and university in one overcrowded center, polycentric megacities develop multiple self-sufficient satellite hubs linked by high-speed electric rail. The more balanced these regional sub-centers become, the shorter average commuting distances grow. Simultaneously, sponge-city infrastructure replaces heat-trapping asphalt with permeable stone pavements, bioswale rain gardens, and restored urban wetlands. During heavy tropical downpours, these living systems absorb, filter, and store stormwater underground for dry-season irrigation instead of overwhelming drainage pipes. Ultimately, sustainable urbanization is not about halting city growth; rather, it is about harmonizing high-density human vitality with ecological resilience and equitable access to opportunity.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the primary focus of the passage?",
+            "options": [
+              "How polycentric planning and sponge-city engineering solve challenges of rapid urbanization",
+              "Why governments should ban rural citizens from moving into growing metropolitan areas",
+              "The decline of high-speed electric rail systems in modern Asian megacities"
+            ],
+            "answer": "How polycentric planning and sponge-city engineering solve challenges of rapid urbanization"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the third sentence ('When millions of newcomers converge on a single congested downtown core...'), the word 'converge' is closest in meaning to ___.",
+            "options": [
+              "gather from different directions",
+              "scatter into rural villages",
+              "disappear without trace"
+            ],
+            "answer": "gather from different directions"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the eighth sentence ('...these living systems absorb, filter, and store stormwater...'), what does 'these living systems' refer to?",
+            "options": [
+              "Permeable stone pavements, bioswale rain gardens, and restored urban wetlands",
+              "High-speed electric rail lines and corporate offices",
+              "Aging underground drainage pipes"
+            ],
+            "answer": "Permeable stone pavements, bioswale rain gardens, and restored urban wetlands"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED from the passage about traditional concrete-heavy cities during tropical storms?",
+            "options": [
+              "They face higher flood risks because hard surfaces block rainwater from absorbing into the soil",
+              "They store abundant clean stormwater underground for dry-season park irrigation",
+              "They experience fewer drainage problems than cities with restored urban wetlands"
+            ],
+            "answer": "They face higher flood risks because hard surfaces block rainwater from absorbing into the soil"
+          }
+        ],
+        "speakingPrompt": "Explain how developing 'satellite university and tech hubs' outside a crowded city center can benefit both students and long-time downtown residents."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with an urban economist on housing affordability and transit-oriented development, then write a 150–170 word advantages-and-disadvantages essay.",
+        "listeningScript": "Welcome back to Urban Futures Briefing! Today, Mr. Alex interviews urban economist Dr. Victor Hoang about 'Transit-Oriented Development' in rapidly growing Southeast Asian cities. According to Dr. Hoang, whenever a new metro line opens, land values near stations rise sharply, sometimes pricing out teachers, nurses, and young families. To ensure inclusive urbanization, forward-thinking cities require developers building near metro stations to reserve at least twenty percent of apartments for affordable, rent-stabilized housing. Dr. Hoang emphasizes that when essential workers live within walking distance of rapid transit, cities enjoy cleaner air, vibrant local shops, and stronger social cohesion.",
+        "listeningQuiz": [
+          {
+            "question": "According to Dr. Victor Hoang, what unintended side effect can occur when a new metro line opens?",
+            "options": [
+              "Land values near stations rise sharply, making housing unaffordable for essential workers and young families",
+              "Local shops lose all customers and close down permanently",
+              "Public bus networks become completely empty during morning rush hours"
+            ],
+            "answer": "Land values near stations rise sharply, making housing unaffordable for essential workers and young families"
+          },
+          {
+            "question": "What policy does Dr. Hoang highlight to keep transit-connected neighborhoods inclusive?",
+            "options": [
+              "Requiring developers near metro stations to reserve at least twenty percent of units for affordable housing",
+              "Prohibiting all apartment construction within five kilometers of train stations",
+              "Replacing rapid electric trains with private highway toll lanes"
+            ],
+            "answer": "Requiring developers near metro stations to reserve at least twenty percent of units for affordable housing"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write a balanced essay (150-170 words) discussing two major advantages of rapid urbanization (such as career opportunities and modern healthcare/education) alongside two serious challenges (such as traffic gridlock and housing costs). Include at least one Double Comparative ('The more..., the more...') and a clear conclusion.",
+          "requiredKeywords": ["urbanization", "opportunities", "housing", "sustainable"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your '2035 Sponge-City & Transit-Oriented District Masterplan' and complete the Topic 4 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "2035 Sponge-City & Transit-Oriented District Masterplan",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to redesign a congested urban district incorporating four pillars: metro-linked satellite hubs, 20% affordable housing quotas, permeable sponge-city rain gardens, and protected cycle superhighways.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Grammar] ___ integrated a city's bus, metro, and bike-sharing networks become, ___ residents rely on private cars.",
+            "options": [
+              "The more / the less",
+              "The most / the least",
+              "More / less"
+            ],
+            "answer": "The more / the less"
+          },
+          {
+            "question": "[THPT Tense] Commuting times along the eastern corridor ___ by thirty-five percent since the elevated express train ___ operations.",
+            "options": [
+              "have dropped / began",
+              "dropped / began",
+              "have dropped / has begun"
+            ],
+            "answer": "have dropped / began"
+          },
+          {
+            "question": "[THPT Phonetics] In which word does the primary stress fall on the SECOND syllable while the first vowel reduces to /ə/?",
+            "options": [
+              "metropolis (/məˈtrɒpəlɪs/)",
+              "urbanization (/ˌɜːbənaɪˈzeɪʃn/)",
+              "infrastructure (/ˈɪnfrəstrʌktʃər/)"
+            ],
+            "answer": "metropolis (/məˈtrɒpəlɪs/)"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 urbanization, demographic, and sustainable city planning terms from Topic 4! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "urbanization",
+            "type": "n",
+            "phonetic": "/ˌɜːbənaɪˈzeɪʃn/",
+            "example": "Rapid urbanization brings economic dynamism alongside pressing infrastructure demands."
+          },
+          {
+            "word": "metropolis",
+            "type": "n",
+            "phonetic": "/məˈtrɒpəlɪs/",
+            "example": "Ho Chi Minh City has evolved into a bustling commercial and technological metropolis."
+          },
+          {
+            "word": "migration",
+            "type": "n",
+            "phonetic": "/maɪˈɡreɪʃn/",
+            "example": "Rural-to-urban migration is often driven by higher education and career prospects."
+          },
+          {
+            "word": "gridlock",
+            "type": "n",
+            "phonetic": "/ˈɡrɪdlɒk/",
+            "example": "Expanding electric metro lines helps relieve severe rush-hour traffic gridlock."
+          },
+          {
+            "word": "affordability",
+            "type": "n",
+            "phonetic": "/əˌfɔːdəˈbɪləti/",
+            "example": "Housing affordability remains a top priority for young graduates entering big cities."
+          },
+          {
+            "word": "densely populated",
+            "type": "adj",
+            "phonetic": "/ˈdensli ˈpɒpjuleɪtɪd/",
+            "example": "Densely populated neighborhoods benefit greatly from pocket parks and walkable clinics."
+          },
+          {
+            "word": "municipality",
+            "type": "n",
+            "phonetic": "/mjuːˌnɪsɪˈpæləti/",
+            "example": "The municipality invested in solar streetlights and riverside flood barriers."
+          },
+          {
+            "word": "polycentric",
+            "type": "adj",
+            "phonetic": "/ˌpɒliˈsentrɪk/",
+            "example": "A polycentric city distributes jobs and universities across several balanced hubs."
+          },
+          {
+            "word": "sponge city",
+            "type": "n",
+            "phonetic": "/spʌndʒ ˈsɪti/",
+            "example": "Sponge-city wetlands absorb heavy monsoon rain and recharge groundwater naturally."
+          },
+          {
+            "word": "impermeable",
+            "type": "adj",
+            "phonetic": "/ɪmˈpɜːmiəbl/",
+            "example": "Replacing impermeable concrete with porous stone tiles prevents flash street flooding."
+          },
+          {
+            "word": "informal settlement",
+            "type": "n",
+            "phonetic": "/ɪnˈfɔːml ˈsetlmənt/",
+            "example": "Upgrading sanitation and housing transforms informal settlements into safe communities."
+          },
+          {
+            "word": "demographic",
+            "type": "adj",
+            "phonetic": "/ˌdeməˈɡræfɪk/",
+            "example": "Demographic shifts require cities to plan both youth schools and elder-friendly parks."
+          },
+          {
+            "word": "converge",
+            "type": "v",
+            "phonetic": "/kənˈvɜːdʒ/",
+            "example": "Hundreds of thousands of commuters converge on central transit terminals every morning."
+          },
+          {
+            "word": "strain",
+            "type": "v",
+            "phonetic": "/streɪn/",
+            "example": "Unplanned population surges can strain water pipelines, power grids, and hospitals."
+          },
+          {
+            "word": "inclusive",
+            "type": "adj",
+            "phonetic": "/ɪnˈkluːsɪv/",
+            "example": "Inclusive urban design ensures accessible ramps and affordable transit for every citizen."
+          },
+          {
+            "word": "social cohesion",
+            "type": "n",
+            "phonetic": "/ˈsəʊʃl kəʊˈhiːʒn/",
+            "example": "Shared public libraries and community gardens strengthen neighborhood social cohesion."
+          },
+          {
+            "word": "satellite hub",
+            "type": "n",
+            "phonetic": "/ˈsætəlaɪt hʌb/",
+            "example": "Developing a suburban university satellite hub eased congestion in the historic center."
+          },
+          {
+            "word": "price out",
+            "type": "phr v",
+            "phonetic": "/praɪs aʊt/",
+            "example": "Without rent-stabilized quotas, luxury developments can price out essential workers."
+          },
+          {
+            "word": "downpour",
+            "type": "n",
+            "phonetic": "/ˈdaʊnpɔːr/",
+            "example": "Bioswale rain gardens capture runoff rapidly during intense summer downpours."
+          },
+          {
+            "word": "equitable",
+            "type": "adj",
+            "phonetic": "/ˈekwɪtəbl/",
+            "example": "Sustainable cities guarantee equitable access to clean air, green space, and education."
+          }
+        ]
+      }
     }
   ]
 }
+   
+
 
