@@ -3248,10 +3248,416 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 9,
+      "title": "Topic 9: Wildlife Conservation & Endangered Species",
+      "background": "bg_u9.png",
+      "partImages": {
+        "2": ["u9_conservation_icons.png", "u9_connected_speech_waves.png"],
+        "3": ["u9_condition_comparison_chart.png"],
+        "4": ["u9_wildlife_funding_debate.png"],
+        "5": ["u9_pangolin_sanctuary.png"],
+        "6": ["u9_marine_turtle_podcast.png"],
+        "7": ["u9_campus_biodiversity_campaign.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 9 of Level 12! Join Khoa, Linh, and Maya as they examine wildlife rescue sanctuaries, anti-poaching technologies, and how conditional conservation policies safeguard endangered fauna.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Our biology class just visited a wildlife rescue center where rehabilitated pangolins and gibbons are prepared for release back into protected forests!",
+            "image": "u9_khoa_rescue_sanctuary.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "That's wonderful! Unless governments enforce strict anti-poaching penalties and preserve contiguous forest habitats, critically endangered mammals cannot recover.",
+            "image": "u9_linh_forest_habitat.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Yes, and acoustic bio-sensors now detect illegal chainsaw noise almost as rapidly as satellite alerts track forest fires, provided that rangers receive steady funding!",
+            "image": "u9_maya_bio_sensor.png"
+          }
+        ],
+        "keyWords": ["rehabilitated", "pangolins", "anti-poaching", "contiguous", "bio-sensors"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa visited a wildlife rescue center that rehabilitates pangolins and gibbons before releasing them into protected forests.",
+            "answer": true
+          },
+          {
+            "question": "Linh believes endangered mammals can recover easily without strict anti-poaching laws or forest protection.",
+            "answer": false
+          },
+          {
+            "question": "Maya explains that acoustic bio-sensors help rangers detect illegal logging rapidly when properly funded.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master wildlife conservation and ecology vocabulary, confusing exam terms, and connected-speech assimilation.",
+        "vocabGroups": [
+          "species status: critically endangered (cực kỳ nguy cấp), vulnerable (dễ bị tổn thương), extinct in the wild (tuyệt chủng ngoài tự nhiên), endemic (đặc hữu bản địa)",
+          "conservation measures: captive breeding (nhân giống nuôi nhốt bảo tồn), rehabilitation (phục hồi chức năng hoang dã), wildlife trafficking (buôn bán động vật hoang dã trái phép), habitat restoration (phục hồi sinh cảnh)",
+          "word families: extinct (adj) -> extinction (n) -> extinguish (v); poach (v) -> poacher (n) -> poaching (n); rehabilitate (v) -> rehabilitation (n) -> rehabilitated (adj)",
+          "THPT exam confusing pairs & collocations: on the brink of extinction, enforce wildlife protection laws, release into the wild, raise conservation funds"
+        ],
+        "pronunciationRule": "Quy tắc Đồng hóa Phụ âm & Nuốt âm trong Cụm từ Bảo tồn (Assimilation & Elision in Connected Speech) chuẩn đề thi Ngữ âm THPT:\n1) Đồng hóa /s/ và /z/ đứng trước /ʃ/ hoặc /j/ -> biến thành /ʃ/ hoặc /ʒ/:\n  + this_species -> /ðɪʃ ˈspiːʃiːz/ (/s/ đồng hóa trước /ʃ/)\n  + indigenous_youth -> /ɪnˈdɪdʒənəʃ juːθ/\n2) Nuốt âm /t/ hoặc /d/ đứng giữa hai phụ âm khác để lời nói trôi chảy:\n  + wild_species -> /waɪl ˈspiːʃiːz/ (nuốt /d/ giữa /l/ và /s/)\n  + protect_forests -> /prəˈtek ˈfɒrɪsts/ (nuốt /t/ giữa /k/ và /f/)\n  + endangered_birds -> /ɪnˈdeɪndʒəd bɜːdz/ -> /ɪnˈdeɪndʒə bɜːdz/.",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] In rapid connected speech, which consonant is naturally elided (dropped) in the phrase 'protect_forests'?",
+            "options": [
+              "The final /t/ in 'protect' between /k/ and /f/",
+              "The initial /p/ in 'protect'",
+              "The final /s/ in 'forests'"
+            ],
+            "answer": "The final /t/ in 'protect' between /k/ and /f/"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'A species described as ___ exists naturally in only one specific geographic region, such as the Saola in the Annamite Range.'",
+            "options": ["endemic", "extinct", "invasive"],
+            "answer": "endemic"
+          },
+          {
+            "question": "[THPT Collocation] Choose the correct preposition: 'Decades of uncontrolled habitat destruction pushed several rare primate species ___ the brink of extinction.'",
+            "options": ["on", "under", "across"],
+            "answer": "on"
+          }
+        ],
+        "pronunciationWords": ["extinction", "rehabilitation", "endemic", "trafficking"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Adverbial Clauses of Condition ('unless', 'provided that', 'as long as') and Comparison ('as... as', 'than', 'more/less... than') — core Tốt nghiệp THPT exam structures.",
+        "grammarCards": [
+          "1. Mệnh đề trạng ngữ chỉ Điều kiện (Adverbial Clauses of Condition) — Bẫy chuyển đổi 'IF ... NOT' <-> 'UNLESS':\n- UNLESS = IF ... NOT (Trừ khi / Nếu không): Động từ sau 'unless' luôn chia ở thể KHẲNG ĐỊNH (tuyệt đối không dùng 'unless + don't/doesn't'!).\n  + Ví dụ: UNLESS coastal wetlands are protected (= If coastal wetlands are not protected), migratory cranes will lose their wintering grounds.\n- PROVIDED (THAT) / PROVIDING (THAT) / AS LONG AS / SO LONG AS (Miễn là / Với điều kiện là):\n  + Ví dụ: Captive-bred turtles survive well in the ocean PROVIDED THAT nesting beaches remain free of plastic debris and bright artificial lights.\n- Lưu ý chia thì: Trong mệnh đề điều kiện chỉ tương lai, dùng Hiện tại đơn (KHÔNG dùng 'will' ngay sau unless / provided that / as long as).",
+          "2. Mệnh đề trạng ngữ chỉ So sánh (Adverbial Clauses of Comparison) chuẩn đề thi THPT:\n- So sánh bằng: S + V + AS + adj / adv + AS + S + (trợ động từ / V).\n  + Ví dụ: Protecting tiny soil invertebrates is AS vital AS safeguarding charismatic mammals like elephants.\n- So sánh hơn: S + V + adj-er / more + adj/adv + THAN + S + (trợ động từ / V).\n  + Lưu ý tránh lặp động từ ở vế sau 'than/as': Dùng trợ động từ tương ứng (do/does/did/can/will) thay cho động từ chính."
+        ],
+        "verbQuiz": [
+          {
+            "question": "Critically endangered sea turtles cannot rebound in numbers ___ coastal communities keep nesting beaches dark and free of fishing nets.",
+            "options": [
+              "unless",
+              "provided that",
+              "as long as"
+            ],
+            "answer": "unless",
+            "hint": "Vế chính mang nghĩa phủ định ('cannot rebound') + vế điều kiện khẳng định -> dùng 'unless' (= nếu cộng đồng không giữ bãi biển sạch và tối)."
+          },
+          {
+            "question": "Community eco-tourism projects generate sustainable funding for forest patrols ___ local villagers share fairly in the management and revenue.",
+            "options": [
+              "as long as",
+              "unless",
+              "even though"
+            ],
+            "answer": "as long as",
+            "hint": "Mang nghĩa 'miễn là / với điều kiện là' + mệnh đề hiện tại đơn ('share') -> chọn 'as long as'."
+          },
+          {
+            "question": "In maintaining healthy forest regeneration, seed-dispersing hornbills are every bit ___ ecologically essential ___ large mammalian predators.",
+            "options": [
+              "as / as",
+              "so / than",
+              "more / as"
+            ],
+            "answer": "as / as",
+            "hint": "Cấu trúc so sánh bằng nhấn mạnh ('every bit as + adj + as') -> chọn 'as / as'."
+          },
+          {
+            "question": "Acoustic forest sensors detect illegal chainsaws far more rapidly ___ traditional foot patrols alone ever ___.",
+            "options": [
+              "than / could",
+              "as / can",
+              "than / do"
+            ],
+            "answer": "than / could",
+            "hint": "So sánh hơn ('more rapidly') đi kèm 'than' + trợ động từ khuyết thiếu 'could' tránh lặp động từ 'detect'."
+          },
+          {
+            "question": "Which sentence rewrites 'If governments do not dismantle illegal wildlife trafficking networks, rare pangolins will vanish from the wild.' CORRECTLY?",
+            "options": [
+              "Unless governments dismantle illegal wildlife trafficking networks, rare pangolins will vanish from the wild.",
+              "Unless governments do not dismantle illegal wildlife trafficking networks, rare pangolins will vanish from the wild.",
+              "Provided that governments dismantle illegal wildlife trafficking networks, rare pangolins will vanish from the wild."
+            ],
+            "answer": "Unless governments dismantle illegal wildlife trafficking networks, rare pangolins will vanish from the wild.",
+            "hint": "'If + S + do not + V' chuyển chuẩn sang 'Unless + S + V(khẳng định)'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Unless", "we", "protect", "natural", "forest", "habitats", "endangered", "species", "cannot", "survive", "in", "the", "wild"],
+            "correct": "Unless we protect natural forest habitats endangered species cannot survive in the wild"
+          },
+          {
+            "words": ["Protecting", "pollinators", "is", "as", "crucial", "as", "saving", "large", "rainforest", "mammals"],
+            "correct": "Protecting pollinators is as crucial as saving large rainforest mammals"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice expressing concern about biodiversity loss, weighing conservation budget priorities, and defending conditional protection policies with Mr. Alex.",
+        "usefulExpressions": [
+          "I'm deeply concerned that unmonitored road construction through national parks fragments habitats for shy primates.",
+          "While charismatic animals like tigers attract public donations easily, conserving lesser-known amphibians and insects is equally urgent.",
+          "Captive breeding programs only succeed in the long run provided that restored habitats await animals upon release."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Wildlife Conservation Forum! Explain one condition necessary for saving an endangered species—use 'unless', 'provided that', or 'as long as'!",
+            "expectedKeywords": ["unless", "provided that", "as long as", "protect", "habitat", "poaching", "forest", "species", "laws", "survive"]
+          },
+          {
+            "teacherPrompt": "Some people argue conservation funding should focus only on famous large animals, while others say small pollinators and wetlands deserve equal priority. Share your view using a comparative structure ('as... as' or 'more... than')!",
+            "expectedKeywords": ["as", "than", "more", "equal", "pollinators", "ecosystem", "important", "species", "balance", "food chain"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 255-word B2 conservation biology passage on 'Rewilding & Corridor Connectivity: Giving Endangered Fauna Room to Roam' and solve THPT-grade questions.",
+        "readingPassage": "For decades, traditional wildlife conservation focused primarily on fencing off isolated national parks as static islands of nature. However, conservation biologists have increasingly realized that isolated reserves alone cannot guarantee species survival unless animals can migrate safely across broader landscapes to find food, seasonal water, and genetically diverse mates. When highways, dams, and agricultural plantations slice continuous forests into disconnected fragments, wide-ranging mammals—such as Asian elephants, clouded leopards, and gibbons—face heightened risks of inbreeding and human-wildlife conflict. To reverse this trend, ecologists are pioneering 'landscape-scale rewilding' anchored by vegetated wildlife corridors. From forested overpasses spanning busy expressways to community-managed riverine buffer zones, these green bridges allow fauna to move naturally between core sanctuaries. Equally transformative is the integration of bio-acoustic monitoring and camera-trap artificial intelligence, which alerts rangers to poaching intrusions far faster than periodic foot patrols ever could. Nevertheless, biologists emphasize that high-tech surveillance works only as long as indigenous and rural communities serve as active partners. When local residents receive fair stewardship incentives—such as sustainable agroforestry grants and eco-guide employment—poaching plummets and degraded woodlands regenerate rapidly. Ultimately, enduring wildlife conservation depends on reconnecting fragmented ecosystems while aligning human livelihoods with the flourishing of wild nature.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the central thesis of the passage?",
+            "options": [
+              "Connecting fragmented habitats via wildlife corridors and partnering with local communities are vital for lasting species survival",
+              "Fencing off small isolated parks without corridors is sufficient to protect wide-ranging mammals",
+              "Bio-acoustic cameras can completely replace human rangers and rural community participation"
+            ],
+            "answer": "Connecting fragmented habitats via wildlife corridors and partnering with local communities are vital for lasting species survival"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the ninth sentence ('...poaching plummets and degraded woodlands regenerate rapidly.'), the word 'plummets' is closest in meaning to ___.",
+            "options": [
+              "drops sharply",
+              "rises steadily",
+              "remains unchanged"
+            ],
+            "answer": "drops sharply"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the fifth sentence ('...these green bridges allow fauna to move naturally between core sanctuaries.'), what does 'these green bridges' refer to?",
+            "options": [
+              "Forested overpasses spanning busy expressways and community-managed riverine buffer zones",
+              "Highways, dams, and agricultural plantations",
+              "Bio-acoustic monitoring sensors"
+            ],
+            "answer": "Forested overpasses spanning busy expressways and community-managed riverine buffer zones"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED from the passage about why isolated national parks struggle to protect large mammals?",
+            "options": [
+              "Restricted movement between small reserves limits genetic diversity and access to seasonal resources",
+              "Large mammals refuse to cross vegetated overpasses or riverine buffer zones",
+              "Isolated parks contain too many bio-acoustic sensors that frighten native birds"
+            ],
+            "answer": "Restricted movement between small reserves limits genetic diversity and access to seasonal resources"
+          }
+        ],
+        "speakingPrompt": "Explain how building a 'forested wildlife overpass' above a major highway helps both endangered animals and human drivers."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with a marine biologist on sea turtle conservation, then write a 150–170 word problem-and-solution essay.",
+        "listeningScript": "Welcome back to Wild Horizons Radio! Today, Mr. Alex interviews marine conservationist Dr. Claire Do about protecting endangered green and hawksbill sea turtles along offshore islands. According to Dr. Do, female sea turtles return to the exact beaches where they hatched decades earlier to lay their eggs. However, coastal light pollution disorients newly hatched turtles, drawing them inland toward roads instead of the moonlit ocean, while discarded ghost fishing nets entangle migrating adults. To turn the tide, island rangers and student volunteers patrol nesting beaches nightly during peak season, relocate vulnerable clutches to protected hatcheries when storms threaten, and work with resorts to install amber turtle-friendly lighting.",
+        "listeningQuiz": [
+          {
+            "question": "According to Dr. Claire Do, how does coastal light pollution harm newly hatched sea turtles?",
+            "options": [
+              "It confuses hatchlings so they crawl inland toward roads instead of heading toward the ocean",
+              "It forces adult female turtles to lay eggs inside resort swimming pools",
+              "It dissolves discarded fishing nets along coral reefs"
+            ],
+            "answer": "It confuses hatchlings so they crawl inland toward roads instead of heading toward the ocean"
+          },
+          {
+            "question": "What lighting adjustment are island resorts making to help protect sea turtles?",
+            "options": [
+              "Installing amber turtle-friendly lighting along beaches",
+              "Turning on bright white spotlights all night during hatching season",
+              "Closing all coastal hatcheries permanently"
+            ],
+            "answer": "Installing amber turtle-friendly lighting along beaches"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write a problem-and-solution essay (150-170 words) explaining two major threats pushing wild animals toward extinction (such as habitat fragmentation and illegal poaching), and proposing two practical conservation solutions. Include at least one 'unless' or 'provided that / as long as' clause.",
+          "requiredKeywords": ["endangered", "habitat", "unless", "conservation"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'Endangered Species Rescue & Community Co-Management Proposal' and complete the Topic 9 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "Endangered Species Rescue & Community Co-Management Proposal",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to design a conservation action brief for a threatened Vietnamese species (such as the Saola, Red-shanked Douc Langur, or Green Sea Turtle), detailing habitat threats, corridor solutions, and local community incentives.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Condition] Illegal wildlife trafficking will continue to threaten rare pangolins ___ stricter cross-border enforcement and consumer awareness campaigns are sustained.",
+            "options": [
+              "unless",
+              "provided that",
+              "as long as"
+            ],
+            "answer": "unless"
+          },
+          {
+            "question": "[THPT Comparison] Safeguarding soil microbes and forest pollinators is every bit ___ vital to ecosystem survival ___ protecting iconic large mammals.",
+            "options": [
+              "as / as",
+              "more / as",
+              "so / than"
+            ],
+            "answer": "as / as"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Which adjective describes a plant or animal species native to and restricted to a single specific geographic region?",
+            "options": [
+              "endemic",
+              "invasive",
+              "synthetic"
+            ],
+            "answer": "endemic"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 wildlife conservation, endangered species, and ecology terms from Topic 9! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "critically endangered",
+            "type": "adj",
+            "phonetic": "/ˈkrɪtɪkli ɪnˈdeɪndʒəd/",
+            "example": "The Saola is a critically endangered forest mammal native to the Annamite Mountains."
+          },
+          {
+            "word": "endemic",
+            "type": "adj",
+            "phonetic": "/enˈdemɪk/",
+            "example": "Island ecosystems often harbor unique endemic bird species found nowhere else on Earth."
+          },
+          {
+            "word": "rehabilitate",
+            "type": "v",
+            "phonetic": "/ˌriːəˈbɪlɪteɪt/",
+            "example": "Veterinarians rehabilitate injured wild primates before returning them to protected forests."
+          },
+          {
+            "word": "captive breeding",
+            "type": "n",
+            "phonetic": "/ˈkæptɪv ˈbriːdɪŋ/",
+            "example": "Carefully managed captive breeding programs help bolster dwindling populations of rare turtles."
+          },
+          {
+            "word": "wildlife trafficking",
+            "type": "n",
+            "phonetic": "/ˈwaɪldlaɪf ˈtræfɪkɪŋ/",
+            "example": "International cooperation is essential to dismantle illegal wildlife trafficking syndicates."
+          },
+          {
+            "word": "poaching",
+            "type": "n",
+            "phonetic": "/ˈpəʊtʃɪŋ/",
+            "example": "Acoustic sensors and community ranger patrols have sharply curbed forest poaching."
+          },
+          {
+            "word": "contiguous",
+            "type": "adj",
+            "phonetic": "/kənˈtɪɡjuəs/",
+            "example": "Large forest mammals require vast, contiguous woodlands to forage and migrate safely."
+          },
+          {
+            "word": "rewilding",
+            "type": "n",
+            "phonetic": "/ˌriːˈwaɪldɪŋ/",
+            "example": "Landscape rewilding restores natural ecological processes and native plant communities."
+          },
+          {
+            "word": "inbreeding",
+            "type": "n",
+            "phonetic": "/ˈɪnbriːdɪŋ/",
+            "example": "Connecting isolated reserves through green corridors prevents harmful genetic inbreeding."
+          },
+          {
+            "word": "sanctuary",
+            "type": "n",
+            "phonetic": "/ˈsæŋktʃuəri/",
+            "example": "The coastal wetland serves as a vital sanctuary for thousands of migratory shorebirds."
+          },
+          {
+            "word": "vulnerable",
+            "type": "adj",
+            "phonetic": "/ˈvʌlnərəbl/",
+            "example": "Newly hatched sea turtles are highly vulnerable to artificial beachfront lighting."
+          },
+          {
+            "word": "extinct in the wild",
+            "type": "adj",
+            "phonetic": "/ɪkˈstɪŋkt ɪn ðə waɪld/",
+            "example": "Some rare plant species survive only in botanical gardens after becoming extinct in the wild."
+          },
+          {
+            "word": "plummet",
+            "type": "v",
+            "phonetic": "/ˈplʌmɪt/",
+            "example": "Amphibian populations plummet when freshwater streams are polluted by chemical runoff."
+          },
+          {
+            "word": "disorient",
+            "type": "v",
+            "phonetic": "/dɪsˈɔːrient/",
+            "example": "Bright white hotel floodlights disorient hatchling turtles trying to reach the sea."
+          },
+          {
+            "word": "entangle",
+            "type": "v",
+            "phonetic": "/ɪnˈtæŋɡl/",
+            "example": "Abandoned ghost nets drift through ocean currents and entangle dolphins and sea turtles."
+          },
+          {
+            "word": "agroforestry",
+            "type": "n",
+            "phonetic": "/ˌæɡrəʊˈfɒrɪstri/",
+            "example": "Shade-grown agroforestry provides sustainable income for villagers living near national parks."
+          },
+          {
+            "word": "surveillance",
+            "type": "n",
+            "phonetic": "/sɜːˈveɪləns/",
+            "example": "Camera-trap surveillance enables researchers to track elusive forest wildlife non-invasively."
+          },
+          {
+            "word": "charismatic",
+            "type": "adj",
+            "phonetic": "/ˌkærɪzˈmætɪk/",
+            "example": "Conservationists urge donors to protect vital insects alongside charismatic mammals."
+          },
+          {
+            "word": "on the brink of",
+            "type": "phr",
+            "phonetic": "/ɒn ðə brɪŋk ɒv/",
+            "example": "Timely legal protection rescued several island bird species on the brink of extinction."
+          },
+          {
+            "word": "flourish",
+            "type": "v",
+            "phonetic": "/ˈflʌrɪʃ/",
+            "example": "Native flora and fauna flourish when local communities lead conservation efforts."
+          }
+        ]
+      }
     }
   ]
 }
-  
+
  
 
    
