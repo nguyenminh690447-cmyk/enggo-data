@@ -2031,9 +2031,416 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 6,
+      "title": "Topic 6: Midterm Mock Exam — Đề thi thử Giữa kỳ I chuẩn Tốt nghiệp THPT",
+      "background": "bg_u6.png",
+      "partImages": {
+        "2": ["u6_phonetics_matrix.png", "u6_b2_collocations.png"],
+        "3": ["u6_midterm_grammar_trap.png"],
+        "4": ["u6_utterance_arrangement.png"],
+        "5": ["u6_interdisciplinary_passage.png"],
+        "6": ["u6_midterm_listening_essay.png"],
+        "7": ["u6_exam_mastery_badge.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 6 — your Grade 12 Midterm Mock Exam modeled directly on the Vietnamese National High School Graduation Exam! Join Mr. Alex, Linh, Khoa, Maya, and Ben as they review exam diagnostics across Topics 1 through 5.",
+        "dialogue": [
+          {
+            "speaker": "Mr. Alex",
+            "english": "Welcome to your Midterm Mock Exam! Today's simulation tests high-frequency B2 vocabulary, diphthongs, articles, double comparatives, and complex sentence connectors from Topics 1 to 5.",
+            "image": "u6_mr_alex_exam_brief.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "Remember to watch for sound-based article traps like 'an honest pioneer' versus 'a unique breakthrough', and always check whether ', which' refers to a whole preceding clause!",
+            "image": "u6_linh_exam_tips.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "The more systematically we eliminate distractors in reading and grammar questions, the more confident we will feel on exam day!",
+            "image": "u6_khoa_maya_ready.png"
+          }
+        ],
+        "keyWords": ["simulation", "distractors", "breakthrough", "systematically", "diagnostics"],
+        "trueFalseQuestions": [
+          {
+            "question": "Topic 6 is designed as a Midterm Mock Exam reviewing key B2 concepts from Topics 1 through 5.",
+            "answer": true
+          },
+          {
+            "question": "Linh reminds students to use 'a' before 'honest pioneer' and 'an' before 'unique breakthrough'.",
+            "answer": false
+          },
+          {
+            "question": "Khoa emphasizes eliminating wrong options systematically to boost exam-day confidence.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Midterm Mock Section A — THPT Phonetics, Diphthongs & B2 Collocations! Solve exam-grade items covering diphthongs (/eɪ/, /əʊ/, /ɪə/, /eə/), schwa reduction, and high-yield vocabulary from Units 1–5.",
+        "vocabGroups": [
+          "Topic 1 & 2 Review: persevere through adversity, achieve international acclaim, pass away, bridge cultural divides, avoid forced assimilation",
+          "Topic 3 Review: transition to a circular economy, dispose of hazardous waste, result from microplastics, combat greenwashing",
+          "Topic 4 Review: rural-to-urban migration, ease rush-hour gridlock, sponge-city infrastructure, housing affordability",
+          "Topic 5 Review: hybrid work, continuous upskilling, emotional intelligence, probation period, apply to a firm for a role"
+        ],
+        "pronunciationRule": "Tổng ôn Ngữ âm Giữa kỳ I (Topics 1–5) chuẩn cấu trúc đề thi Tốt nghiệp THPT:\n1) Nguyên âm đôi đối lập: /eɪ/ (acclaim, dedicate) vs. /əʊ/ (devote, milestone); /ɪə/ (atmosphere, pioneer) vs. /eə/ (repair, aware); /aɪ/ (identity, diversify) vs. /aʊ/ (profound, boundary).\n2) Âm tiết không nhấn trọng âm (Schwa /ə/): Các nguyên âm ở vị trí yếu giảm thành /ə/ (metropolis /məˈtrɒpəlɪs/, affordability /əˌfɔːdəˈbɪləti/).\n3) Nhấn mạnh Trợ động từ & Động từ khuyết thiếu: Đọc dạng mạnh khi nhấn mạnh tương phản ('She DOES possess strong leadership skills') hoặc cuối câu trả lời ngắn ('Yes, I CAN').",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] Choose the word whose underlined vowel sound is pronounced /eə/ rather than /ɪə/.",
+            "options": [
+              "aware (/əˈweər/)",
+              "pioneer (/ˌpaɪəˈnɪər/)",
+              "severe (/sɪˈvɪər/)"
+            ],
+            "answer": "aware (/əˈweər/)"
+          },
+          {
+            "question": "[THPT B2 Collocation] Choose the best option: 'Rather than discarding slightly damaged appliances, circular design encourages consumers to ___ them, which extends product lifecycles.'",
+            "options": ["repair", "deplete", "contaminate"],
+            "answer": "repair"
+          },
+          {
+            "question": "[THPT Confusing Pairs] Choose the correct preposition pair: 'Severe urban flash flooding frequently results ___ paving over natural wetlands, which results ___ damaged transport infrastructure.'",
+            "options": ["from / in", "in / from", "of / for"],
+            "answer": "from / in"
+          }
+        ],
+        "pronunciationWords": ["perseverance", "assimilation", "biodegradable", "metropolis"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Midterm Mock Section B — High-Discrimination Tốt nghiệp THPT Grammar! Solve 5 exam questions testing Past Tenses, Sound-Based Articles, ', which' Clauses, Double Comparatives, and Complex Connectors.",
+        "grammarCards": [
+          "5 Bẫy Ngữ pháp trọng tâm Đề thi Giữa kỳ I Lớp 12:\n1. Past Simple vs. Past Continuous: Hành động đang diễn ra (was/were + V-ing) bị hành động khác xen vào (V2/ed); hai hành động song song cùng chia Past Continuous.\n2. Articles (a/an/the/Ø): 'an honest leader', 'a unique opportunity', 'play the bamboo flute', 'Ø cultural diversity'.\n3. Non-defining ', which + V(số ít)': Quy chiếu toàn bộ mệnh đề trước (KHÔNG dùng 'that' sau dấu phẩy).\n4. Double Comparatives: 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' (Cả hai vế đều có 'The').\n5. Complex Sentences: 'Even though + S + V' khác 'Despite + Noun/V-ing'; 'such + (a/an) + adj + N + that' khác 'so + adj/adv + that'.",
+          "Chiến thuật kiểm tra chéo 15 giây:\n- Luôn xác định từ loại đứng ngay sau chỗ trống (Mệnh đề S+V hay Cụm danh từ/V-ing) trước khi chọn liên từ hoặc giới từ!"
+        ],
+        "verbQuiz": [
+          {
+            "question": "[Q1 - Past Tenses] While Dr. Lan Pham ___ rare medicinal ferns in northern highland forests, local ethnic healers ___ her identify over six hundred native species.",
+            "options": [
+              "was cataloging / helped",
+              "cataloged / were helping",
+              "was cataloging / were helping"
+            ],
+            "answer": "was cataloging / helped",
+            "hint": "Hành động nghiên cứu kéo dài làm nền ('was cataloging') thì sự hỗ trợ cụ thể của các thầy thuốc bản địa xen vào ('helped')."
+          },
+          {
+            "question": "[Q2 - Articles] Attending ___ international robotics summit in ___ European capital gave Khoa ___ unique chance to showcase his clean-energy prototype.",
+            "options": [
+              "an / a / a",
+              "a / an / an",
+              "an / an / a"
+            ],
+            "answer": "an / a / a",
+            "hint": "'International' (/ɪ/) dùng 'an'; 'European' (/j/) và 'unique' (/j/) đều mở đầu bằng âm phụ âm /j/ nên dùng 'a'."
+          },
+          {
+            "question": "[Q3 - Relative Clause] Our high school replaced single-use plastic water bottles with filtered refill stations, ___ plastic waste across campus by over seventy percent.",
+            "options": [
+              "which reduced",
+              "that reduced",
+              "which reducing"
+            ],
+            "answer": "which reduced",
+            "hint": "Quy chiếu toàn bộ hành động lắp đặt trạm nước ở vế trước -> dùng ', which + V(chia thì)' ('which reduced'), không dùng 'that' sau dấu phẩy."
+          },
+          {
+            "question": "[Q4 - Double Comparatives] ___ accessible affordable housing and electric metro lines become in expanding megacities, ___ rush-hour traffic gridlock residents endure.",
+            "options": [
+              "The more / the less",
+              "The most / the least",
+              "More / fewer"
+            ],
+            "answer": "The more / the less",
+            "hint": "Cấu trúc so sánh kép chuẩn: 'The more + adj (accessible)...' và 'the less + danh từ không đếm được (gridlock)...'."
+          },
+          {
+            "question": "[Q5 - Complex Connectors] ___ routine clerical tasks are increasingly automated, modern recruiters place high value on human empathy and creative problem-solving.",
+            "options": [
+              "Even though",
+              "Despite",
+              "Because of"
+            ],
+            "answer": "Even though",
+            "hint": "Theo sau chỗ trống là một mệnh đề đầy đủ ('routine clerical tasks are...') diễn tả sự nhượng bộ -> dùng 'Even though'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["The", "more", "widely", "cities", "adopt", "circular", "design", "the", "cleaner", "our", "ecosystems", "remain"],
+            "correct": "The more widely cities adopt circular design the cleaner our ecosystems remain"
+          },
+          {
+            "words": ["Maya", "quantified", "her", "volunteer", "impact", "so", "that", "recruiters", "could", "verify", "her", "leadership"],
+            "correct": "Maya quantified her volunteer impact so that recruiters could verify her leadership"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Midterm Mock Section C — Utterance & Paragraph Arrangement (New Tốt nghiệp THPT Format) + Oral Defense! Practice ordering coherent conversations and defending multidisciplinary arguments with Mr. Alex.",
+        "usefulExpressions": [
+          "[THPT Dialogue Order] b. Ben: Have you heard about our district's new sponge-city rain garden project? -> a. Linh: Yes! Permeable stone pavements absorb heavy monsoon rain, which prevents street flooding. -> c. Ben: That's brilliant—the more green spaces we integrate, the more resilient our city becomes! (Order: b - a - c)",
+          "[THPT Letter Order] Greeting -> Purpose of writing ('I am writing to apply for...') -> Qualifications & concrete achievement -> Closing & polite sign-off.",
+          "From a career-readiness standpoint, pairing bilingual communication with circular-economy literacy opens doors across emerging green industries."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "[THPT Arrangement Q1] Arrange these 4 sentences into a logical paragraph (type the 4 letters, e.g., C - A - D - B): (A) First, embracing cultural diversity enriches urban neighborhoods through culinary and artistic exchange. (B) Ultimately, cities that balance global openness with local heritage become truly livable hubs. (C) Rapid urbanization is transforming modern metropolises into vibrant multicultural centers. (D) In addition, investing in green transit ensures that growing populations do not overwhelm local ecosystems.",
+            "expectedKeywords": ["C", "A", "D", "B", "first", "in addition", "ultimately", "order"]
+          },
+          {
+            "teacherPrompt": "[Midterm Oral Synthesis] Choose TWO topics from Units 1–5 (Resilience, Multiculturalism, Circular Economy, Urbanization, or Modern Careers) and explain how they connect in 2–3 sentences!",
+            "expectedKeywords": ["resilience", "culture", "circular", "urbanization", "career", "green", "sustainable", "skills", "which", "the more"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Midterm Mock Section D — Comprehensive THPT Reading Passage! Read a 255-word B2 interdisciplinary synthesis passage uniting Urbanization, Circular Economy, Cultural Identity, and Future Careers, then solve 4 exam-grade questions.",
+        "readingPassage": "As twenty-first-century metropolises expand at an unprecedented pace, forward-looking municipalities are discovering that sustainable urbanization, cultural preservation, and green career creation are deeply intertwined. In many rapidly growing Asian cities, unchecked construction once threatened to erase historic artisan quarters while straining municipal landfills and drainage networks. Today, however, a new generation of visionary urban planners and young entrepreneurs is pioneering regenerative solutions. Rather than demolishing heritage neighborhoods to build uniform glass towers, progressive cities are revitalizing traditional craft districts as zero-waste circular hubs. Inside these vibrant quarters, local artisans collaborate with industrial designers to upcycle agricultural byproducts—such as lotus stems, coconut husks, and bamboo offcuts—into biodegradable packaging and acclaimed contemporary furniture, which generates sustainable livelihoods without eroding cultural identity. Simultaneously, municipal authorities are installing sponge-city rain gardens and electric transit corridors alongside historic landmarks. Labor economists note that this ecological transition is creating surging demand for interdisciplinary 'green-collar' professionals, ranging from heritage conservation architects to circular supply-chain analysts. The more intentionally cities invest in both cultural roots and circular infrastructure, the more resilient and attractive they become to talented young innovators. Ultimately, thriving in a globalized era does not require sacrificing local heritage for economic growth; instead, authentic traditions can serve as the very foundation for sustainable urban prosperity.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] Which title best summarizes the entire passage?",
+            "options": [
+              "Uniting Cultural Heritage, Circular Design, and Green Careers in Sustainable Cities",
+              "Why Historic Artisan Quarters Must Be Replaced by Modern Glass Skyscrapers",
+              "The Decline of Agricultural Byproducts in Contemporary Asian Manufacturing"
+            ],
+            "answer": "Uniting Cultural Heritage, Circular Design, and Green Careers in Sustainable Cities"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the first sentence ('...sustainable urbanization, cultural preservation, and green career creation are deeply intertwined.'), the word 'intertwined' is closest in meaning to ___.",
+            "options": [
+              "closely connected",
+              "completely separated",
+              "easily forgotten"
+            ],
+            "answer": "closely connected"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the fifth sentence ('...which generates sustainable livelihoods without eroding cultural identity.'), what does 'which' refer to?",
+            "options": [
+              "Collaborating to upcycle agricultural byproducts into biodegradable packaging and contemporary furniture",
+              "Demolishing historic artisan neighborhoods",
+              "Straining municipal landfills and drainage networks"
+            ],
+            "answer": "Collaborating to upcycle agricultural byproducts into biodegradable packaging and contemporary furniture"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED from the passage about young professionals seeking careers in modernizing cities?",
+            "options": [
+              "Combining ecological design skills with appreciation for local heritage offers strong career prospects",
+              "Traditional craftsmanship has no economic value in twenty-first-century urban markets",
+              "Green-collar jobs exist only in remote rural villages far from electric transit"
+            ],
+            "answer": "Combining ecological design skills with appreciation for local heritage offers strong career prospects"
+          }
+        ],
+        "speakingPrompt": "Explain how transforming a traditional Vietnamese craft village (such as pottery, bamboo weaving, or silk) into a circular eco-tourism hub creates both cultural pride and modern green careers."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Midterm Mock Section E — Exam Listening & Timed THPT Essay Synthesis! Listen to Mr. Alex's Midterm Review Lecture on personal resilience and career agility, then write a 150–170 word integrative essay.",
+        "listeningScript": "Welcome to your Midterm Listening Assessment! Today, Mr. Alex connects three core lessons from the first half of Grade 12. First, whether you are overcoming personal adversity or adapting to culture shock in a new city, resilience grows from treating setbacks as learning milestones rather than permanent failures. Second, our daily consumer and commuting choices matter: opting for reusable items, public transit, and repairable products shrinks urban carbon footprints while modeling responsible citizenship. Third, in a rapidly automating workplace, young people who pair continuous upskilling with genuine empathy will always remain indispensable.",
+        "listeningQuiz": [
+          {
+            "question": "According to Mr. Alex, how does personal resilience develop when facing adversity or culture shock?",
+            "options": [
+              "By viewing setbacks as learning milestones rather than permanent failures",
+              "By avoiding unfamiliar cities and refusing to try new routines",
+              "By relying solely on automated software to make every decision"
+            ],
+            "answer": "By viewing setbacks as learning milestones rather than permanent failures"
+          },
+          {
+            "question": "Which combination of qualities makes workers indispensable in an automating workplace according to the lecture?",
+            "options": [
+              "Continuous upskilling paired with genuine human empathy",
+              "Memorizing routine clerical forms without learning new tools",
+              "Working exclusively in isolation without team collaboration"
+            ],
+            "answer": "Continuous upskilling paired with genuine human empathy"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[Midterm Exam Essay] Write a cohesive argumentative essay (150-170 words) explaining how young people can prepare for success in rapidly changing modern cities while protecting cultural identity and the environment. Connect at least two themes from Topics 1–5 and include one Double Comparative ('The more..., the more...') or ', which' clause.",
+          "requiredKeywords": ["sustainable", "resilience", "skills", "identity"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Midterm Mock Final Section — Exam Tie-Breaker Audit! Complete the final 3-question THPT tie-breaker quiz and review your Midterm Study Portfolio.",
+        "projectTitle": "Grade 12 Midterm THPT Diagnostic & Study Action Plan",
+        "projectTask": "Create a 1-page 'Midterm Error-Log & Grammar Matrix' summarizing your key takeaways from Units 1–5 (Past Tenses, Sound-Based Articles, ', which' Clauses, Double Comparatives, and Complex Sentence Connectors) and peer-test a classmate.",
+        "finalQuiz": [
+          {
+            "question": "[Tie-Breaker 1 - Articles] It was ___ honor for Khoa to represent Vietnam at ___ international youth forum on circular urban design.",
+            "options": [
+              "an / an",
+              "a / a",
+              "an / a"
+            ],
+            "answer": "an / an"
+          },
+          {
+            "question": "[Tie-Breaker 2 - Double Comparatives] ___ thoroughly candidates research a company's sustainability mission, ___ persuasively they answer interview questions.",
+            "options": [
+              "The more / the more",
+              "The most / the most",
+              "More / more"
+            ],
+            "answer": "The more / the more"
+          },
+          {
+            "question": "[Tie-Breaker 3 - Sentence Combining] ___ severe rush-hour gridlock, thousands of commuters still drive single-occupancy cars instead of taking the metro.",
+            "options": [
+              "In spite of",
+              "Even though",
+              "Because"
+            ],
+            "answer": "In spite of"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Review the 20 highest-yield Grade 12 B2 vocabulary, collocations, and THPT exam terms across Topics 1 to 5! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "perseverance",
+            "type": "n",
+            "phonetic": "/ˌpɜːsɪˈvɪərəns/",
+            "example": "Steadfast perseverance enabled the scientist to overcome years of research setbacks."
+          },
+          {
+            "word": "resilience",
+            "type": "n",
+            "phonetic": "/rɪˈzɪliəns/",
+            "example": "Building emotional resilience helps Grade 12 students thrive under exam pressure."
+          },
+          {
+            "word": "adversity",
+            "type": "n",
+            "phonetic": "/ədˈvɜːsəti/",
+            "example": "True character shines brightest when individuals respond courageously to adversity."
+          },
+          {
+            "word": "acclaim",
+            "type": "n",
+            "phonetic": "/əˈkleɪm/",
+            "example": "Her clean-water invention earned widespread international acclaim."
+          },
+          {
+            "word": "assimilation",
+            "type": "n",
+            "phonetic": "/əˌsɪmɪˈleɪʃn/",
+            "example": "Healthy integration celebrates diversity rather than forcing cultural assimilation."
+          },
+          {
+            "word": "cosmopolitan",
+            "type": "adj",
+            "phonetic": "/ˌkɒzməˈpɒlɪtən/",
+            "example": "Cosmopolitan cities bring together cuisines, languages, and ideas from around the globe."
+          },
+          {
+            "word": "stereotype",
+            "type": "n",
+            "phonetic": "/ˈsteriətaɪp/",
+            "example": "Cross-cultural dialogue dismantles harmful national and generational stereotypes."
+          },
+          {
+            "word": "circular economy",
+            "type": "n",
+            "phonetic": "/ˈsɜːkjələr ɪˈkɒnəmi/",
+            "example": "A circular economy eliminates waste by designing products for repair and reuse."
+          },
+          {
+            "word": "biodegradable",
+            "type": "adj",
+            "phonetic": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+            "example": "Biodegradable packaging breaks down naturally without polluting rivers or soil."
+          },
+          {
+            "word": "greenwashing",
+            "type": "n",
+            "phonetic": "/ˈɡriːnwɒʃɪŋ/",
+            "example": "Critical consumers verify environmental data to avoid falling for greenwashing."
+          },
+          {
+            "word": "dispose of",
+            "type": "phr v",
+            "phonetic": "/dɪˈspəʊz ɒv/",
+            "example": "Schools provide separate bins to dispose of electronic batteries safely."
+          },
+          {
+            "word": "urbanization",
+            "type": "n",
+            "phonetic": "/ˌɜːbənaɪˈzeɪʃn/",
+            "example": "Sustainable urbanization balances economic growth with green public spaces."
+          },
+          {
+            "word": "gridlock",
+            "type": "n",
+            "phonetic": "/ˈɡrɪdlɒk/",
+            "example": "Expanding rapid electric transit eases downtown rush-hour traffic gridlock."
+          },
+          {
+            "word": "affordability",
+            "type": "n",
+            "phonetic": "/əˌfɔːdəˈbɪləti/",
+            "example": "Housing affordability near metro stations keeps cities inclusive for young workers."
+          },
+          {
+            "word": "sponge city",
+            "type": "n",
+            "phonetic": "/spʌndʒ ˈsɪti/",
+            "example": "Sponge-city rain gardens absorb monsoon downpours and prevent urban flooding."
+          },
+          {
+            "word": "upskilling",
+            "type": "n",
+            "phonetic": "/ˈʌpskɪlɪŋ/",
+            "example": "Continuous upskilling ensures graduates adapt smoothly to emerging technologies."
+          },
+          {
+            "word": "recruiter",
+            "type": "n",
+            "phonetic": "/rɪˈkruːtər/",
+            "example": "Every recruiter looks for concrete evidence of teamwork and problem-solving."
+          },
+          {
+            "word": "emotional intelligence",
+            "type": "n",
+            "phonetic": "/ɪˈməʊʃənl ɪnˈtelɪdʒəns/",
+            "example": "Emotional intelligence remains a vital human advantage in an automated world."
+          },
+          {
+            "word": "intertwined",
+            "type": "adj",
+            "phonetic": "/ˌɪntəˈtwaɪnd/",
+            "example": "Environmental health and economic prosperity are deeply intertwined."
+          },
+          {
+            "word": "synergy",
+            "type": "n",
+            "phonetic": "/ˈsɪnədʒi/",
+            "example": "Human-AI synergy combines computational speed with ethical human judgment."
+          }
+        ]
+      }
     }
   ]
 }
+
 
    
 
