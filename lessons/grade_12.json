@@ -1626,9 +1626,415 @@
           }
         ]
       }
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Topic 5: The World of Work & Modern Careers",
+      "background": "bg_u5.png",
+      "partImages": {
+        "2": ["u5_modern_work_icons.png", "u5_modal_stress_wave.png"],
+        "3": ["u5_sentence_types_chart.png"],
+        "4": ["u5_mock_interview_panel.png"],
+        "5": ["u5_hybrid_workplace_hub.png"],
+        "6": ["u5_career_coach_podcast.png"],
+        "7": ["u5_career_portfolio_fair.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 5 of Level 12! Join Maya, Ben, and Khoa as they examine emerging careers in the digital and green economy, compare flexible hybrid roles, and prepare standout resumes.",
+        "dialogue": [
+          {
+            "speaker": "Maya",
+            "english": "Even though routine clerical tasks are rapidly automating, roles requiring creative problem-solving, emotional intelligence, and green engineering are expanding fast!",
+            "image": "u5_maya_career_trends.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "That's why I volunteered as a junior data analyst for our school's energy audit—I wanted to build a verifiable portfolio so that future recruiters see practical skills.",
+            "image": "u5_ben_data_portfolio.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "Whether we pursue remote digital design or hands-on biomedical maintenance, continuous upskilling is what keeps modern professionals indispensable!",
+            "image": "u5_khoa_upskilling_tech.png"
+          }
+        ],
+        "keyWords": ["automating", "emotional intelligence", "recruiters", "portfolio", "upskilling"],
+        "trueFalseQuestions": [
+          {
+            "question": "Maya points out that careers requiring creative problem-solving and emotional intelligence are growing rapidly.",
+            "answer": true
+          },
+          {
+            "question": "Ben avoided volunteering for the school energy audit because he felt practical portfolios are useless to recruiters.",
+            "answer": false
+          },
+          {
+            "question": "Khoa emphasizes that continuous upskilling helps workers stay valuable in a changing job market.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master high-level workplace, recruitment, and career agility vocabulary, confusing exam pairs, and stressing auxiliary/modal verbs.",
+        "vocabGroups": [
+          "workplace & recruitment: recruiter (nhà tuyển dụng), applicant / candidate (ứng viên), probation period (thời gian thử việc), remuneration / compensation package (gói lương thưởng & đãi ngộ)",
+          "modern work trends: hybrid work (làm việc kết hợp từ xa & văn phòng), automation (tự động hóa), upskilling (nâng cao kỹ năng mới), gig economy (nền kinh tế việc làm tự do ngắn hạn)",
+          "word families: recruit (v) -> recruitment (n) -> recruiter (n); automate (v) -> automation (n) -> automated (adj); adapt (v) -> adaptability (n) -> adaptable (adj)",
+          "THPT exam confusing pairs & collocations: apply for a position vs. apply to a company, take on new responsibilities, climb the career ladder, meet tight deadlines"
+        ],
+        "pronunciationRule": "Quy tắc Nhấn trọng âm Trợ động từ & Động từ khuyết thiếu (Stressing Auxiliary and Modal Verbs) chuẩn đề thi THPT:\n- Bình thường, trợ động từ và động từ khuyết thiếu (do, does, did, have, has, can, will, must, should) được đọc lướt ở dạng yếu. Tuy nhiên, chúng NHẬN TRỌNG ÂM MẠNH trong 4 trường hợp:\n  1) Đứng cuối câu trả lời ngắn hoặc câu tỉnh lược: 'Can you analyze spreadsheet data?' — 'Yes, I CAN (/kæn/).'\n  2) Dùng để nhấn mạnh sự khẳng định/tương phản (Emphatic 'do/does/did'): 'She DOES (/dʌz/) possess strong leadership skills despite her young age.'\n  3) Dạng phủ định rút gọn: 'Candidates MUSTN'T (/ˈmʌsnt/) fabricate experience on their resumes.'\n  4) Trong câu hỏi đuôi: 'Flexible hours boost employee retention, DON'T (/dəʊnt/) they?'",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics & Stress] In which sentence is the underlined auxiliary or modal verb pronounced in its STRONG, stressed form?",
+            "options": [
+              "Linh DOES have strong bilingual presentation skills for the international internship.",
+              "Have you submitted your digital portfolio to the selection committee?",
+              "Candidates can upload their certificates before Friday afternoon."
+            ],
+            "answer": "Linh DOES have strong bilingual presentation skills for the international internship."
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'During a three-month ___, newly hired graduates demonstrate their reliability and teamwork before receiving a permanent contract.'",
+            "options": ["probation period", "gig economy", "retirement age"],
+            "answer": "probation period"
+          },
+          {
+            "question": "[THPT Confusing Prepositions] Choose the correct preposition pair: 'Over three hundred candidates applied ___ the multinational firm ___ the junior sustainability analyst position.'",
+            "options": ["to / for", "for / to", "with / on"],
+            "answer": "to / for"
+          }
+        ],
+        "pronunciationWords": ["recruiter", "automation", "remuneration", "adaptability"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Simple, Compound, and Complex Sentences (expressing Concession, Reason, Purpose & Result) — essential for THPT sentence-combining questions.",
+        "grammarCards": [
+          "1. Phân biệt Câu đơn (Simple), Câu ghép (Compound) & Câu phức (Complex) chuẩn đề thi THPT:\n- Câu đơn (Simple Sentence): Chỉ có 1 mệnh đề độc lập (có thể chứa cụm giới từ: Because of / Due to / Despite / In spite of + Noun/V-ing).\n- Câu ghép (Compound Sentence): Gồm 2 mệnh đề độc lập nối bằng liên từ FANBOYS (, for / , and / , nor / , but / , or / , yet / , so) HOẶC dấu chấm phẩy + trạng từ liên kết (; however, / ; therefore, / ; moreover,).\n- Câu phức (Complex Sentence): Gồm 1 mệnh đề chính + 1 mệnh đề phụ thuộc bắt đầu bằng liên từ phụ thuộc:\n  + Nhượng bộ (Concession): although, though, even though, whereas, while.\n  + Nguyên nhân (Reason): because, since, as.\n  + Mục đích (Purpose): so that, in order that (+ S + can/could/will/would + V).\n  + Kết quả (Result): so + adj/adv + that... | such + (a/an) + adj + Noun + that...",
+          "2. Bẫy kinh điển thi Tốt nghiệp THPT:\n- Tuyệt đối KHÔNG dùng 'although ... but' hoặc 'because ... so' trong cùng một câu!\n- Phân biệt 'so ... that' (so + tính từ/trạng từ + that) với 'such ... that' (such + cụm danh từ + that): The interview panel asked SUCH insightful questions THAT Maya felt genuinely inspired."
+        ],
+        "verbQuiz": [
+          {
+            "question": "___ artificial intelligence handles repetitive data sorting efficiently, human judgment remains irreplaceable for ethical decision-making.",
+            "options": [
+              "Even though",
+              "Despite",
+              "Because of"
+            ],
+            "answer": "Even though",
+            "hint": "Theo sau chỗ trống là một mệnh đề đầy đủ ('artificial intelligence handles...') chỉ sự tương phản nhượng bộ -> dùng liên từ 'Even though'."
+          },
+          {
+            "question": "Ben practiced answering behavioral interview questions every evening ___ he could articulate his project achievements clearly and calmly.",
+            "options": [
+              "so that",
+              "in order to",
+              "such that"
+            ],
+            "answer": "so that",
+            "hint": "Theo sau chỗ trống là một mệnh đề chỉ mục đích ('he could articulate...') -> dùng liên từ 'so that' (khác với 'in order to + V nguyên mẫu')."
+          },
+          {
+            "question": "The renewable-energy startup offered ___ an inspiring mentorship culture ___ top engineering graduates accepted its job offers immediately.",
+            "options": [
+              "such / that",
+              "so / that",
+              "too / to"
+            ],
+            "answer": "such / that",
+            "hint": "Giữa hai khoảng trống là cụm danh từ 'an inspiring mentorship culture' -> áp dụng cấu trúc 'such + a/an + adj + N + that'."
+          },
+          {
+            "question": "Many modern organizations embrace hybrid work schedules; ___, employees save commuting hours while maintaining high team productivity.",
+            "options": [
+              "consequently",
+              "whereas",
+              "although"
+            ],
+            "answer": "consequently",
+            "hint": "Đứng sau dấu chấm phẩy (;) và trước dấu phẩy (,) để nối hai mệnh đề độc lập chỉ kết quả -> dùng trạng từ liên kết 'consequently'."
+          },
+          {
+            "question": "Which sentence combines 'Linh lacked formal corporate experience. However, her bilingual problem-solving portfolio impressed the hiring committee.' CORRECTLY?",
+            "options": [
+              "Although Linh lacked formal corporate experience, her bilingual problem-solving portfolio impressed the hiring committee.",
+              "Although Linh lacked formal corporate experience, but her bilingual problem-solving portfolio impressed the hiring committee.",
+              "Despite Linh lacked formal corporate experience, her bilingual problem-solving portfolio impressed the hiring committee."
+            ],
+            "answer": "Although Linh lacked formal corporate experience, her bilingual problem-solving portfolio impressed the hiring committee.",
+            "hint": "Câu phức chuẩn chỉ dùng 'Although' đầu mệnh đề phụ và dấu phẩy giữa câu (không thêm 'but', và 'Despite' không đi với mệnh đề)."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Although", "automation", "transforms", "many", "industries", "emotional", "intelligence", "remains", "a", "vital", "human", "advantage"],
+            "correct": "Although automation transforms many industries emotional intelligence remains a vital human advantage"
+          },
+          {
+            "words": ["Khoa", "built", "a", "digital", "project", "portfolio", "so", "that", "recruiters", "could", "verify", "his", "skills"],
+            "correct": "Khoa built a digital project portfolio so that recruiters could verify his skills"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice expressing anxiety or confidence before job interviews, answering behavioral questions using the STAR method, and discussing career adaptability with Mr. Alex.",
+        "usefulExpressions": [
+          "To be honest, I feel slightly nervous about technical interviews, yet preparing concrete STAR examples boosts my confidence.",
+          "In my previous volunteer project, our team faced a tight deadline; therefore, I organized daily check-ins so that every milestone stayed on track.",
+          "Rather than viewing career changes as a setback, adaptable professionals treat upskilling as an ongoing habit."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Mock Job & Internship Interview! Tell me about a time you solved a difficult problem in a school project or team activity—use at least one complex sentence connector ('although', 'because', 'so that', or 'so... that')!",
+            "expectedKeywords": ["although", "because", "so that", "team", "project", "problem", "solved", "deadline", "learned", "helped"]
+          },
+          {
+            "teacherPrompt": "What do you think matters more to modern employers: high academic grades or practical soft skills like teamwork and adaptability? Defend your view in two clear sentences!",
+            "expectedKeywords": ["soft skills", "grades", "teamwork", "adaptability", "both", "employers", "important", "communication", "because", "however"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 255-word B2 labor-market analysis on 'Human-AI Collaboration & The Rise of Green-Collar Careers' and solve THPT-grade questions.",
+        "readingPassage": "As generative artificial intelligence and robotics reshape global industries, labor economists emphasize that the future of work is less about humans competing against machines and more about professionals learning to collaborate alongside intelligent tools. While algorithms can process vast datasets and draft routine reports within seconds, they lack genuine empathy, ethical judgment, and nuanced cross-cultural negotiation—competencies that remain distinctly human. Consequently, employers across finance, healthcare, and engineering increasingly seek 'hybrid talent' capable of pairing domain expertise with digital fluency and interpersonal leadership. Simultaneously, the global transition toward clean energy and circular manufacturing is generating millions of 'green-collar' careers. From solar microgrid technicians and sustainable supply-chain auditors to urban biodiversity planners, these roles combine technical problem-solving with measurable environmental stewardship. However, because technologies and industry standards evolve every few years, a single university degree or trade certificate no longer guarantees a forty-year career. Instead, career strategists highlight 'learnability'—the curiosity and discipline to acquire new skills continuously—as the ultimate form of job security. Young graduates who build verifiable project portfolios, cultivate collaborative networks, and remain open to interdisciplinary roles will thrive regardless of how rapidly job titles transform.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] Which title best summarizes the central message of the passage?",
+            "options": [
+              "Thriving in Tomorrow's Workforce Through Human-AI Synergy, Green Careers, and Lifelong Learnability",
+              "Why Artificial Intelligence Will Completely Eliminate Healthcare and Engineering Jobs",
+              "How a Single University Degree Guarantees Lifetime Employment Without Further Training"
+            ],
+            "answer": "Thriving in Tomorrow's Workforce Through Human-AI Synergy, Green Careers, and Lifelong Learnability"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the third sentence ('...capable of pairing domain expertise with digital fluency...'), the phrase 'domain expertise' is closest in meaning to ___.",
+            "options": [
+              "specialized knowledge in a specific field",
+              "basic familiarity with video games",
+              "ownership of corporate real estate"
+            ],
+            "answer": "specialized knowledge in a specific field"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the fifth sentence ('...these roles combine technical problem-solving with measurable environmental stewardship.'), what does 'these roles' refer to?",
+            "options": [
+              "Solar microgrid technicians, sustainable supply-chain auditors, and urban biodiversity planners",
+              "Algorithms that process vast datasets",
+              "Routine clerical reports"
+            ],
+            "answer": "Solar microgrid technicians, sustainable supply-chain auditors, and urban biodiversity planners"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED from the passage about job security in the twenty-first century?",
+            "options": [
+              "Continuous skill upgrading and adaptability matter more than relying solely on initial diplomas",
+              "Avoiding all digital tools protects workers from industry changes",
+              "Only computer programmers can succeed in the expanding green economy"
+            ],
+            "answer": "Continuous skill upgrading and adaptability matter more than relying solely on initial diplomas"
+          }
+        ],
+        "speakingPrompt": "Discuss one traditional profession (such as teaching, medicine, architecture, or farming) and explain how combining human empathy with smart digital tools is transforming that job."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with a talent acquisition director on crafting standout resumes and cover letters, then write a 150–170 word formal application letter.",
+        "listeningScript": "Welcome back to Career Readiness Studio! Today, Mr. Alex interviews talent acquisition director Sophia Le about what makes a young applicant's job or internship application stand out. According to Sophia, recruiters spend less than thirty seconds scanning an initial resume, so clarity and measurable impact are crucial. Instead of listing vague duties like 'helped with school events,' strong candidates use action verbs and concrete outcomes—for example, 'coordinated a four-person media team that boosted charity event attendance by forty percent.' Sophia also advises tailoring every cover letter to the organization's mission and demonstrating genuine curiosity by asking thoughtful questions at the end of an interview.",
+        "listeningQuiz": [
+          {
+            "question": "According to Sophia Le, why should applicants use action verbs and measurable outcomes on their resumes?",
+            "options": [
+              "Because recruiters scan initial resumes in under thirty seconds and look for clear evidence of impact",
+              "Because longer, vague paragraphs guarantee automatic acceptance without an interview",
+              "Because recruiters ignore volunteer projects and school leadership roles"
+            ],
+            "answer": "Because recruiters scan initial resumes in under thirty seconds and look for clear evidence of impact"
+          },
+          {
+            "question": "What does Sophia Le recommend candidates do at the end of a job or internship interview?",
+            "options": [
+              "Ask thoughtful questions that show genuine curiosity about the organization",
+              "Avoid speaking until the recruiter sends a formal contract",
+              "Criticize their previous teachers and teammates"
+            ],
+            "answer": "Ask thoughtful questions that show genuine curiosity about the organization"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write a formal letter of application (150-170 words) applying for a summer 'Youth Sustainability & Community Media Coordinator' internship. Highlight your relevant skills, a concrete school project achievement, and why you fit the team, using at least two complex sentence connectors ('although', 'because', or 'so that').",
+          "requiredKeywords": ["apply", "skills", "experience", "opportunity"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'STAR Interview & Green-Digital Career Pitch' and complete the Topic 5 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "STAR Interview & Green-Digital Career Pitch",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to simulate a panel interview for a future-oriented role (Eco-City Data Analyst, Digital Heritage Curator, or Renewable Energy Technician), presenting a 1-page impact resume and answering two behavioral STAR questions.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Sentence Combining] ___ remote work offers greater schedule flexibility, many young professionals still value regular in-person mentoring at the office.",
+            "options": [
+              "While",
+              "Despite",
+              "Because of"
+            ],
+            "answer": "While"
+          },
+          {
+            "question": "[THPT Grammar] The renewable energy workshop was ___ informative and practical ___ several Grade 12 students decided to pursue environmental engineering.",
+            "options": [
+              "so / that",
+              "such / that",
+              "too / that"
+            ],
+            "answer": "so / that"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Which noun refers to the continuous process of learning new competencies to keep pace with evolving workplace technologies?",
+            "options": [
+              "upskilling",
+              "probation",
+              "clerical"
+            ],
+            "answer": "upskilling"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 world of work, recruitment, and modern career agility terms from Topic 5! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "recruiter",
+            "type": "n",
+            "phonetic": "/rɪˈkruːtər/",
+            "example": "A perceptive recruiter looks for curiosity, teamwork, and measurable project results."
+          },
+          {
+            "word": "candidate",
+            "type": "n",
+            "phonetic": "/ˈkændɪdət/",
+            "example": "Each shortlisted candidate delivered a five-minute presentation during the final round."
+          },
+          {
+            "word": "probation period",
+            "type": "n",
+            "phonetic": "/prəˈbeɪʃn ˈpɪəriəd/",
+            "example": "Completing the two-month probation period earned Ben a full-time junior designer contract."
+          },
+          {
+            "word": "remuneration",
+            "type": "n",
+            "phonetic": "/rɪˌmjuːnəˈreɪʃn/",
+            "example": "Graduates evaluate both fair remuneration and opportunities for professional mentorship."
+          },
+          {
+            "word": "upskilling",
+            "type": "n",
+            "phonetic": "/ˈʌpskɪlɪŋ/",
+            "example": "Continuous upskilling in data visualization keeps employees competitive across industries."
+          },
+          {
+            "word": "automation",
+            "type": "n",
+            "phonetic": "/ˌɔːtəˈmeɪʃn/",
+            "example": "Workplace automation frees human teams to focus on strategy and creative design."
+          },
+          {
+            "word": "hybrid work",
+            "type": "n",
+            "phonetic": "/ˈhaɪbrɪd wɜːk/",
+            "example": "Hybrid work blends focused home study days with collaborative office workshops."
+          },
+          {
+            "word": "emotional intelligence",
+            "type": "n",
+            "phonetic": "/ɪˈməʊʃənl ɪnˈtelɪdʒəns/",
+            "example": "High emotional intelligence enables team leaders to resolve conflicts empathetically."
+          },
+          {
+            "word": "learnability",
+            "type": "n",
+            "phonetic": "/ˌlɜːnəˈbɪləti/",
+            "example": "Employers prize learnability because tools and market needs evolve every year."
+          },
+          {
+            "word": "green-collar",
+            "type": "adj",
+            "phonetic": "/ˈɡriːn kɒlər/",
+            "example": "Green-collar careers include solar technicians, conservation biologists, and eco-architects."
+          },
+          {
+            "word": "portfolio",
+            "type": "n",
+            "phonetic": "/pɔːtˈfəʊliəʊ/",
+            "example": "Linh compiled a digital portfolio showcasing her environmental journalism and infographics."
+          },
+          {
+            "word": "clerical",
+            "type": "adj",
+            "phonetic": "/ˈklerɪkl/",
+            "example": "Software tools now automate repetitive clerical data entry in modern offices."
+          },
+          {
+            "word": "shortlist",
+            "type": "v",
+            "phonetic": "/ˈʃɔːtlɪst/",
+            "example": "The selection panel decided to shortlist six applicants with strong community leadership."
+          },
+          {
+            "word": "retention",
+            "type": "n",
+            "phonetic": "/rɪˈtenʃn/",
+            "example": "Supportive work-life balance policies significantly improve employee retention."
+          },
+          {
+            "word": "synergy",
+            "type": "n",
+            "phonetic": "/ˈsɪnədʒi/",
+            "example": "Human-AI synergy combines analytical speed with ethical human oversight."
+          },
+          {
+            "word": "articulate",
+            "type": "v",
+            "phonetic": "/ɑːˈtɪkjuleɪt/",
+            "example": "Practicing mock interviews helps candidates articulate their strengths clearly."
+          },
+          {
+            "word": "interdisciplinary",
+            "type": "adj",
+            "phonetic": "/ˌɪntədɪsəˈplɪnəri/",
+            "example": "Climate-tech startups thrive on interdisciplinary teams of engineers, economists, and designers."
+          },
+          {
+            "word": "take on",
+            "type": "phr v",
+            "phonetic": "/teɪk ɒn/",
+            "example": "Maya felt ready to take on the role of student coordinator for the annual science fair."
+          },
+          {
+            "word": "stand out",
+            "type": "phr v",
+            "phonetic": "/stænd aʊt/",
+            "example": "Quantifying volunteer achievements makes an applicant's resume stand out immediately."
+          },
+          {
+            "word": "career ladder",
+            "type": "n",
+            "phonetic": "/kəˈrɪər ˈlædər/",
+            "example": "Seeking constructive feedback accelerates steady progress up the career ladder."
+          }
+        ]
+      }
     }
   ]
 }
+
    
 
 
