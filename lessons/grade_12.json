@@ -2437,6 +2437,412 @@
           }
         ]
       }
+    },
+    
+    {
+      "lessonNumber": 7,
+      "title": "Topic 7: Artificial Intelligence & Digital Ethics",
+      "background": "bg_u7.png",
+      "partImages": {
+        "2": ["u7_ai_ethics_icons.png", "u7_assimilation_waves.png"],
+        "3": ["u7_causative_grammar_chart.png"],
+        "4": ["u7_ai_policy_seminar.png"],
+        "5": ["u7_algorithmic_fairness.png"],
+        "6": ["u7_ai_ethics_podcast.png"],
+        "7": ["u7_responsible_ai_charter.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 7 of Level 12! Join Khoa, Linh, and Ben in the School Robotics & AI Lab as they explore machine learning applications, facial recognition privacy, and responsible human oversight.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "english": "Our robotics team just had our smart irrigation sensor calibrated by an AI vision algorithm, which detects leaf dehydration hours before wilting!",
+            "image": "u7_khoa_ai_sensor.png"
+          },
+          {
+            "speaker": "Linh",
+            "english": "That's an inspiring use of machine learning! Still, schools and tech firms must get data privacy safeguards audited regularly so student records stay protected.",
+            "image": "u7_linh_data_shield.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Agreed! AI works best when humans remain accountable for ethical decisions rather than blindly trusting automated predictions!",
+            "image": "u7_ben_human_oversight.png"
+          }
+        ],
+        "keyWords": ["calibrated", "algorithm", "safeguards", "audited", "accountable"],
+        "trueFalseQuestions": [
+          {
+            "question": "Khoa's robotics team used an AI vision algorithm to calibrate a smart plant-irrigation sensor.",
+            "answer": true
+          },
+          {
+            "question": "Linh believes regular data privacy audits are unnecessary for schools using AI tools.",
+            "answer": false
+          },
+          {
+            "question": "Ben emphasizes keeping humans accountable for ethical choices alongside automated systems.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master artificial intelligence, algorithmic bias, and digital ethics vocabulary, confusing exam terms, and consonant assimilation in connected speech.",
+        "vocabGroups": [
+          "AI technologies: artificial intelligence (trí tuệ nhân tạo), machine learning (học máy), neural network (mạng nơ-ron nhân tạo), facial recognition (nhận diện khuôn mặt)",
+          "ethics & governance: algorithmic bias (thiên kiến thuật toán), data privacy (quyền riêng tư dữ liệu), deepfake (video/âm thanh giả mạo bằng AI), transparency (tính minh bạch)",
+          "word families: automate (v) -> automated (adj) -> automation (n); recognize (v) -> recognition (n) -> recognizable (adj); ethic (n) -> ethical (adj) -> ethically (adv)",
+          "THPT exam confusing pairs & collocations: mimic human intelligence, verify synthetic media, safeguard personal data, exercise human oversight"
+        ],
+        "pronunciationRule": "Quy tắc Đồng hóa Phụ âm trong Lời nói nối tiếp (Consonant Assimilation) chuẩn đề thi Ngữ âm THPT:\n- Khi phụ âm cuối của từ thứ nhất gặp phụ âm đầu của từ thứ hai, âm trước biến đổi để khớp vị trí cấu âm với âm sau giúp phát âm tự nhiên:\n  1) /t/ đứng trước /p, b, m/ -> biến thành /p/: smart_phone (/smɑːp fəʊn/), white_paper (/waɪp ˈpeɪpər/).\n  2) /d/ đứng trước /p, b, m/ -> biến thành /b/: good_bot (/ɡʊb bɒt/), valid_model (/ˈvælɪb ˈmɒdl/).\n  3) /n/ đứng trước /p, b, m/ -> biến thành /m/: green_machine (/ɡriːm məˈʃiːn/), human_mind (/ˈhjuːməm maɪnd/).\n  4) /t/ + /j/ -> /tʃ/ ('don't_you' /ˈdəʊntʃu/); /d/ + /j/ -> /dʒ/ ('could_you' /ˈkʊdʒu/).",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Phonetics] In rapid connected speech, how does the final /n/ in 'human_mind' naturally assimilate before /m/?",
+            "options": [
+              "It assimilates to /m/, pronounced /ˈhjuːməm maɪnd/.",
+              "It drops completely, leaving a long silent pause.",
+              "It changes into a hard /k/ sound before /m/."
+            ],
+            "answer": "It assimilates to /m/, pronounced /ˈhjuːməm maɪnd/."
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'When historical training data reflects social prejudices, AI hiring tools can unintentionally reproduce ___ against qualified applicants.'",
+            "options": ["algorithmic bias", "facial recognition", "voice synthesis"],
+            "answer": "algorithmic bias"
+          },
+          {
+            "question": "[THPT Confusing Words] Which noun refers to hyper-realistic audio or video manipulated by AI to make someone appear to say or do something they never did?",
+            "options": ["deepfake", "firewall", "hardware"],
+            "answer": "deepfake"
+          }
+        ],
+        "pronunciationWords": ["artificial", "algorithm", "recognition", "transparency"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Active and Passive Causatives ('have sb do sth', 'get sb to do sth', and 'have/get sth done') — one of the most frequent Tốt nghiệp THPT grammar patterns.",
+        "grammarCards": [
+          "1. Thể Truyền khiến CHỦ ĐỘNG (Active Causatives — Nhờ/thuê AI ĐÓ làm gì):\n- Công thức 1: S + HAVE + [Người/Vật thực hiện] + V(nguyên mẫu không 'to') + O\n  + Ví dụ: The science lab HAD a software engineer UPGRADE its security firewall yesterday.\n- Công thức 2: S + GET + [Người/Vật thực hiện] + TO + V(nguyên mẫu có 'to') + O\n  + Ví dụ: Linh GOT an AI tutor TO GENERATE extra practice quizzes for her physics revision.\n- Mẹo nhớ nhanh: HAVE + sb + V(bare) (không 'to') | GET + sb + TO V (có 'to').",
+          "2. Thể Truyền khiến BỊ ĐỘNG (Passive Causatives — Nhờ/thuê CÁI GÌ được làm bởi người khác):\n- Công thức chung: S + HAVE / GET + [Tân ngữ chỉ vật/sự việc] + V3/ed (+ by Agent)\n  + Ví dụ 1: Every semester, our school HAS its digital library server CHECKED for vulnerabilities.\n  + Ví dụ 2: Before publishing the article, Maya GOT the AI-translated quotes VERIFIED by a bilingual editor.\n- Bẫy kinh điển thi Tốt nghiệp THPT: Luôn nhìn tân ngữ đứng ngay sau 'have/get' — nếu là NGƯỜI làm hành động -> chọn V(bare) hoặc to-V; nếu là VẬT/SỰ VIỆC chịu tác động -> chọn V3/ed!"
+        ],
+        "verbQuiz": [
+          {
+            "question": "Before launching the school's new chatbot assistant, the IT department had all student privacy permissions ___ by a cybersecurity specialist.",
+            "options": [
+              "reviewed",
+              "review",
+              "to review"
+            ],
+            "answer": "reviewed",
+            "hint": "Tân ngữ đứng ngay sau 'had' là vật/sự việc ('all student privacy permissions' — được rà soát) -> dùng thể truyền khiến bị động 'have + sth + V3/ed' ('reviewed')."
+          },
+          {
+            "question": "Khoa got his older brother, who studies computer science, ___ his Python script for sorting recycling images.",
+            "options": [
+              "to debug",
+              "debug",
+              "debugged"
+            ],
+            "answer": "to debug",
+            "hint": "Thể truyền khiến chủ động với 'get + người ('his older brother')' bắt buộc dùng 'to + V' ('to debug')."
+          },
+          {
+            "question": "The museum curator had a digital conservation team ___ high-resolution 3D scans of ancient bronze drums using machine vision.",
+            "options": [
+              "create",
+              "to create",
+              "created"
+            ],
+            "answer": "create",
+            "hint": "Thể truyền khiến chủ động với 'have + người ('a digital conservation team')' dùng động từ nguyên mẫu không 'to' ('create')."
+          },
+          {
+            "question": "Responsible journalism outlets always get AI-generated summaries ___ against primary documents before posting news online.",
+            "options": [
+              "fact-checked",
+              "fact-check",
+              "to fact-check"
+            ],
+            "answer": "fact-checked",
+            "hint": "'AI-generated summaries' là vật chịu tác động kiểm chứng -> dùng 'get + sth + V3/ed' ('fact-checked')."
+          },
+          {
+            "question": "Which sentence rewrites 'A certified technician installed voice-recognition software on our classroom smartboard yesterday.' CORRECTLY?",
+            "options": [
+              "We had voice-recognition software installed on our classroom smartboard yesterday.",
+              "We had voice-recognition software install on our classroom smartboard yesterday.",
+              "We got voice-recognition software to install on our classroom smartboard yesterday."
+            ],
+            "answer": "We had voice-recognition software installed on our classroom smartboard yesterday.",
+            "hint": "Chuyển sang cấu trúc truyền khiến bị động quá khứ: 'S + had + sth ('voice-recognition software') + V3/ed ('installed')'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Responsible", "schools", "have", "their", "digital", "systems", "audited", "regularly", "to", "protect", "student", "privacy"],
+            "correct": "Responsible schools have their digital systems audited regularly to protect student privacy"
+          },
+          {
+            "words": ["Maya", "got", "a", "bilingual", "editor", "to", "verify", "the", "machine-translated", "research", "abstract"],
+            "correct": "Maya got a bilingual editor to verify the machine-translated research abstract"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice asking for clarification on technical concepts, weighing AI benefits versus ethical risks, and defending academic integrity with Mr. Alex.",
+        "usefulExpressions": [
+          "Excuse me, could you clarify how neural networks detect early signs of crop disease from drone imagery?",
+          "While AI tutoring tools personalize revision speed, relying on them to write entire essays undermines genuine critical thinking.",
+          "Whenever we use generative software for brainstorming, transparent citation keeps our academic work honest and accountable."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our AI & Digital Ethics Forum! Describe one helpful way AI can assist high school students—and one ethical boundary students should never cross!",
+            "expectedKeywords": ["AI", "study", "help", "practice", "cheating", "honest", "verify", "privacy", "however", "responsible"]
+          },
+          {
+            "teacherPrompt": "Practice a Causative sentence ('have/get sth done' or 'get sb to do sth') describing how a school, hospital, or company can keep its AI tools safe and accurate!",
+            "expectedKeywords": ["have", "get", "checked", "audited", "tested", "verified", "updated", "engineer", "expert", "data"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 255-word B2 technology ethics passage on 'Algorithmic Accountability: Ensuring Fairness and Transparency in Artificial Intelligence' and solve THPT-grade questions.",
+        "readingPassage": "From diagnosing early-stage medical conditions to optimizing renewable power grids, artificial intelligence has rapidly transitioned from experimental laboratories into everyday public infrastructure. Yet as automated decision-making systems increasingly influence university admissions, loan approvals, and healthcare triage, ethicists and computer scientists warn against treating algorithms as infallible oracles. Because machine learning models learn patterns from historical datasets, any pre-existing human prejudice embedded in those records can be amplified at scale—a phenomenon termed 'algorithmic bias.' For instance, if an automated recruitment tool is trained predominantly on past hiring records from a narrow demographic, it may unfairly penalize equally qualified candidates from underrepresented backgrounds. Compounding this challenge is the 'black-box' problem: complex deep-learning networks often arrive at accurate predictions without revealing the step-by-step reasoning behind their conclusions, making errors difficult to audit or contest. To safeguard public trust, regulatory frameworks increasingly require organizations to have high-risk AI systems independently audited for fairness, data privacy, and explainability before deployment. Simultaneously, educational institutions are integrating 'AI literacy' into secondary curricula so that young citizens learn to question synthetic media, verify automated outputs against credible evidence, and preserve human empathy in moral choices. Ultimately, artificial intelligence should function as an assistive compass that augments human judgment—never as an unaccountable substitute for ethical responsibility.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the primary message of the passage?",
+            "options": [
+              "AI offers transformative benefits but requires independent audits, transparency, and human oversight to prevent bias",
+              "Deep-learning networks should replace human doctors and educators completely because they never make errors",
+              "Governments ought to ban all machine learning research in healthcare and renewable energy"
+            ],
+            "answer": "AI offers transformative benefits but requires independent audits, transparency, and human oversight to prevent bias"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the second sentence ('...ethicists and computer scientists warn against treating algorithms as infallible oracles.'), the word 'infallible' is closest in meaning to ___.",
+            "options": [
+              "incapable of making mistakes",
+              "extremely slow and outdated",
+              "easy to reprogram manually"
+            ],
+            "answer": "incapable of making mistakes"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the fourth sentence ('...it may unfairly penalize equally qualified candidates...'), what does 'it' refer to?",
+            "options": [
+              "an automated recruitment tool",
+              "a narrow demographic",
+              "public infrastructure"
+            ],
+            "answer": "an automated recruitment tool"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED from the passage about the 'black-box' problem in deep learning?",
+            "options": [
+              "Lack of visible step-by-step reasoning makes it harder for users to challenge unfair automated decisions",
+              "Deep-learning models cannot process medical images or renewable power grid data",
+              "Black-box networks automatically eliminate all historical bias from training datasets"
+            ],
+            "answer": "Lack of visible step-by-step reasoning makes it harder for users to challenge unfair automated decisions"
+          }
+        ],
+        "speakingPrompt": "Discuss why schools should teach 'AI literacy'—including spotting deepfakes, checking algorithmic bias, and using generative tools ethically—alongside traditional subjects."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with an AI safety researcher on deepfake verification and digital provenance, then write a 150–170 word advantages-and-disadvantages essay.",
+        "listeningScript": "Welcome back to Digital Frontiers! Today, Mr. Alex interviews AI safety researcher Dr. Eric Vo about protecting truth in the age of generative media. According to Dr. Vo, modern voice-cloning and video-synthesis tools can fabricate convincing clips within seconds, posing risks of financial scams and public misinformation. To counter synthetic deception, technology consortiums are embedding cryptographic 'digital watermarks' into authentic camera files so newsrooms and readers can verify where and when an image was captured. Dr. Vo also urges teenagers to establish a family safety passphrase to verify urgent phone calls and to pause before sharing sensational videos lacking reputable editorial confirmation.",
+        "listeningQuiz": [
+          {
+            "question": "How are technology consortiums helping newsrooms and readers verify authentic camera images according to Dr. Eric Vo?",
+            "options": [
+              "By embedding cryptographic digital watermarks into original image files",
+              "By banning all smartphones from recording videos in public spaces",
+              "By replacing human journalists with voice-cloning algorithms"
+            ],
+            "answer": "By embedding cryptographic digital watermarks into original image files"
+          },
+          {
+            "question": "What practical habit does Dr. Vo recommend to protect families against voice-cloning phone scams?",
+            "options": [
+              "Establishing a secret family safety passphrase to verify urgent calls",
+              "Answering every unknown international call with personal bank details",
+              "Sharing sensational video clips immediately before checking news sources"
+            ],
+            "answer": "Establishing a secret family safety passphrase to verify urgent calls"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write a balanced essay (150-170 words) discussing two major benefits of artificial intelligence in education or healthcare alongside two ethical risks (such as over-reliance, algorithmic bias, or privacy concerns). Include at least one causative structure ('have/get sth done') and a clear conclusion.",
+          "requiredKeywords": ["artificial intelligence", "privacy", "ethical", "human"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your 'High School Ethical AI Usage & Deepfake Defense Charter' and complete the Topic 7 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "High School Ethical AI Usage & Deepfake Defense Charter",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to draft a 5-rule 'Responsible Student AI Charter' distinguishing smart study support (brainstorming, grammar feedback, quiz generation) from academic dishonesty, paired with a 3-step deepfake verification guide.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Causative] To prevent data leaks, the university had all third-party educational apps ___ for encryption compliance before the semester started.",
+            "options": [
+              "inspected",
+              "inspect",
+              "to inspect"
+            ],
+            "answer": "inspected"
+          },
+          {
+            "question": "[THPT Active Causative] Linh got a robotics mentor ___ her sensor calibration code before the regional STEM showcase.",
+            "options": [
+              "to review",
+              "review",
+              "reviewed"
+            ],
+            "answer": "to review"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Which term refers to systematic unfairness in automated outputs caused by prejudiced or unrepresentative training data?",
+            "options": [
+              "algorithmic bias",
+              "digital watermark",
+              "voice synthesis"
+            ],
+            "answer": "algorithmic bias"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 artificial intelligence, cybersecurity, and digital ethics terms from Topic 7! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "artificial intelligence",
+            "type": "n",
+            "phonetic": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+            "example": "Artificial intelligence accelerates medical image analysis and climate modeling."
+          },
+          {
+            "word": "algorithm",
+            "type": "n",
+            "phonetic": "/ˈælɡərɪðəm/",
+            "example": "A recommendation algorithm predicts user preferences based on past interactions."
+          },
+          {
+            "word": "algorithmic bias",
+            "type": "n",
+            "phonetic": "/ˌælɡəˈrɪðmɪk ˈbaɪəs/",
+            "example": "Diverse training datasets and regular audits help minimize algorithmic bias."
+          },
+          {
+            "word": "machine learning",
+            "type": "n",
+            "phonetic": "/məˈʃiːn ˈlɜːnɪŋ/",
+            "example": "Machine learning models improve accuracy as they analyze larger verified datasets."
+          },
+          {
+            "word": "neural network",
+            "type": "n",
+            "phonetic": "/ˈnjʊərəl ˈnetwɜːk/",
+            "example": "A deep neural network recognizes subtle patterns across thousands of satellite photos."
+          },
+          {
+            "word": "facial recognition",
+            "type": "n",
+            "phonetic": "/ˈfeɪʃl ˌrekəɡˈnɪʃn/",
+            "example": "Strict privacy laws regulate how public institutions deploy facial recognition cameras."
+          },
+          {
+            "word": "deepfake",
+            "type": "n",
+            "phonetic": "/ˈdiːpfeɪk/",
+            "example": "Media literacy classes train students to spot visual glitches in a manipulated deepfake."
+          },
+          {
+            "word": "transparency",
+            "type": "n",
+            "phonetic": "/trænsˈpærənsi/",
+            "example": "Algorithmic transparency requires developers to explain how automated decisions are reached."
+          },
+          {
+            "word": "accountable",
+            "type": "adj",
+            "phonetic": "/əˈkaʊntəbl/",
+            "example": "Human organizations must remain legally accountable for outcomes produced by AI tools."
+          },
+          {
+            "word": "audit",
+            "type": "v",
+            "phonetic": "/ˈɔːdɪt/",
+            "example": "Independent experts regularly audit hospital software to safeguard patient confidentiality."
+          },
+          {
+            "word": "calibrate",
+            "type": "v",
+            "phonetic": "/ˈkælɪbreɪt/",
+            "example": "Khoa calibrated the optical moisture sensor so it triggered irrigation accurately."
+          },
+          {
+            "word": "synthetic",
+            "type": "adj",
+            "phonetic": "/sɪnˈθetɪk/",
+            "example": "Labeling synthetic audio and images helps prevent public deception online."
+          },
+          {
+            "word": "infallible",
+            "type": "adj",
+            "phonetic": "/ɪnˈfæləbl/",
+            "example": "No automated system is infallible; human verification remains essential in high-stakes fields."
+          },
+          {
+            "word": "augment",
+            "type": "v",
+            "phonetic": "/ɔːɡˈment/",
+            "example": "Well-designed educational software aims to augment teachers rather than replace them."
+          },
+          {
+            "word": "oversight",
+            "type": "n",
+            "phonetic": "/ˈəʊvəsaɪt/",
+            "example": "Meaningful human oversight prevents automated errors from harming vulnerable citizens."
+          },
+          {
+            "word": "provenance",
+            "type": "n",
+            "phonetic": "/ˈprɒvənəns/",
+            "example": "Digital provenance tags record the authentic origin and edit history of a photograph."
+          },
+          {
+            "word": "safeguard",
+            "type": "v",
+            "phonetic": "/ˈseɪfɡɑːd/",
+            "example": "Strong encryption protocols safeguard personal records against unauthorized access."
+          },
+          {
+            "word": "plagiarism",
+            "type": "n",
+            "phonetic": "/ˈpleɪdʒərɪzəm/",
+            "example": "Submitting unedited AI text as original student writing constitutes academic plagiarism."
+          },
+          {
+            "word": "deploy",
+            "type": "v",
+            "phonetic": "/dɪˈplɔɪ/",
+            "example": "Engineers must test safety guardrails thoroughly before they deploy public chatbots."
+          },
+          {
+            "word": "compass",
+            "type": "n",
+            "phonetic": "/ˈkʌmpəs/",
+            "example": "Strong ethical values serve as a moral compass when navigating emerging technologies."
+          }
+        ]
+      }
     }
   ]
 }
