@@ -4465,6 +4465,407 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 12,
+      "title": "Topic 12: National Graduation Mock Exam 1",
+      "background": "bg_u12.png",
+      "partImages": {
+        "2": ["u12_exam_announcement.png", "u12_exam_leaflet.png"],
+        "3": ["u12_exam_grammar_review.png"],
+        "4": ["u12_exam_strategy_talk.png"],
+        "5": ["u12_exam_reading_ai_green.png"],
+        "6": ["u12_exam_listening_briefing.png"],
+        "7": ["u12_exam_checklist_badge.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to National Graduation Mock Exam 1! Join Linh, Khoa, and Ben as they review time-management strategies and key task types from Topics 1 through 11 under the updated Tốt nghiệp THPT exam format.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Today we are taking National Graduation Mock Exam 1, so I reviewed articles, three-word phrasal verbs, and reported speech last night to stay sharp on every section!",
+            "image": "u12_linh_exam_prep.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "The updated graduation exam format features practical campus announcements, promotional leaflets, and logical sentence-ordering tasks, so reading instructions carefully is essential!",
+            "image": "u12_khoa_leaflet_scan.png"
+          },
+          {
+            "speaker": "Ben",
+            "english": "Mr. Alex also advised eliminating obvious distractors first and verifying pronoun references in B2 reading passages so we finish comfortably within the time limit!",
+            "image": "u12_ben_time_check.png"
+          }
+        ],
+        "keyWords": ["mock exam", "announcement", "leaflet", "distractor", "pronoun reference"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh reviewed articles, three-word phrasal verbs, and reported speech before taking Mock Exam 1.",
+            "answer": true
+          },
+          {
+            "question": "Khoa notes that the updated exam format removes all practical announcements and leaflets.",
+            "answer": false
+          },
+          {
+            "question": "Mr. Alex advised eliminating obvious distractors first and checking pronoun references in reading tasks.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Mock Exam 1 Section 1 — Practical Announcement & Leaflet Cloze (New THPT Format)! Master articles, three-word phrasal verbs, word forms, and high-frequency exam collocations.",
+        "vocabGroups": [
+          "exam & academic strategy: distractor (phương án nhiễu), cohesion (tính mạch lạc), inference (suy luận), transition signal (từ nối chuyển ý)",
+          "sustainability & smart cities (Topics 3, 4, 9): retrofit (cải tạo nâng cấp xanh), harmoniously (một cách hài hòa), civic participation (sự tham gia cộng đồng), municipality (chính quyền đô thị)",
+          "digital & lifelong skills (Topics 7, 8, 11): biometric (sinh trắc học), reputable (uy tín đáng tin cậy), indispensable (không thể thiếu), diagnostic (chẩn đoán điểm yếu)",
+          "THPT three-word phrasal verbs: cut down on (cắt giảm), take part in (tham gia), give up on (từ bỏ), put up with (chịu đựng), live up to (đáp ứng kỳ vọng)"
+        ],
+        "pronunciationRule": "Chiến thuật xử lý dạng bài Đọc điền Thông báo / Tờ rơi (Announcement & Leaflet Cloze) chuẩn đề thi THPT mới:\n1) Mạo từ (Articles - Topic 2): Dùng 'the' trước danh từ đã xác định rõ ngữ cảnh (vd: 'the digital registration form'), dùng 'an' trước âm nguyên âm (vd: 'an unforgettable workshop'), dùng 'zero article (Ø)' trước danh từ số nhiều/không đếm được nói chung.\n2) Cụm động từ 3 từ (Three-word Phrasal Verbs - Topic 10): Dịch nghĩa toàn cụm thay vì dịch từng từ rời (vd: 'cut down on plastic waste' = cắt giảm rác thải nhựa; 'take part in' = tham gia).\n3) Bị động sai khiến (Passive Causative - Topic 7): 'have/get + O (vật) + V3/ed' (vd: 'have your resume reviewed' = nhờ chuyên gia duyệt CV giúp).",
+        "matchingQuiz": [
+          {
+            "question": "[Announcement Cloze] 'Green Horizon Youth Summit: All student delegates must submit ___ online registration form before Friday afternoon.'",
+            "options": ["the", "an", "zero article (Ø)"],
+            "answer": "the"
+          },
+          {
+            "question": "[Eco-Campus Leaflet] 'Switch to refillable glass bottles today! Simple daily habits can dramatically ___ single-use plastic waste across our city.'",
+            "options": ["cut down on", "look down on", "come down with"],
+            "answer": "cut down on"
+          },
+          {
+            "question": "[Career Fair Leaflet] 'Bring your updated portfolio to Gate B to have your resume ___ by experienced human-resource mentors.'",
+            "options": ["reviewed", "reviewing", "to review"],
+            "answer": "reviewed"
+          }
+        ],
+        "pronunciationWords": ["harmoniously", "indispensable", "municipality", "reputable"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Mock Exam 1 Section 2 — Integrated B2 Grammar & Logical Ordering! Solve mixed THPT exam questions covering Double Comparatives, Adverbial Clauses, Reported Speech, and Conversation Arrangement.",
+        "grammarCards": [
+          "1. Bảng tổng hợp 4 cấu trúc Ngữ pháp B2 chắc chắn gặp trong đề thi THPT:\n- So sánh kép (Topic 4): 'The + comparative + S + V, the + comparative + S + V'\n  + Ví dụ: 'The more rapidly AI evolves, the more essential lifelong reskilling becomes.'\n- Mệnh đề trạng ngữ chỉ kết quả (Topic 8): 'so + adj/adv + that + clause' vs. 'such + (a/an) + adj + N + that + clause'\n  + Ví dụ: 'The wildlife documentary was SO compelling THAT the entire hall stayed silent.'\n- Mệnh đề điều kiện & nhượng bộ (Topics 8, 9): 'otherwise' (nếu không thì), 'Although + clause' vs. 'Despite + N/V-ing'.\n- Câu gián tiếp đặc biệt (Topic 11): 'remind/advise/warn + O + (not) to-V'; 'offer + to-V'; 'suggest/recommend + V-ing'.",
+          "2. Mẹo sắp xếp hội thoại & đoạn văn (Sentence & Paragraph Ordering):\n- Bước 1: Tìm câu mở đầu giới thiệu chủ đề chung (thường không bắt đầu bằng đại từ 'This/That/However').\n- Bước 2: Ghép cặp hỏi - đáp hoặc nguyên nhân - kết quả qua từ nối ('First', 'In addition', 'As a result', 'Finally')."
+        ],
+        "verbQuiz": [
+          {
+            "question": "[Double Comparative] The more rapidly artificial intelligence evolves, ___ it becomes for workers to engage in continuous reskilling.",
+            "options": [
+              "the more essential",
+              "more essential than",
+              "the most essential"
+            ],
+            "answer": "the more essential",
+            "hint": "Cấu trúc so sánh kép đồng tiến: 'The + so sánh hơn..., the + so sánh hơn...'."
+          },
+          {
+            "question": "[Adverbial Clause of Result] The documentary on endangered sea turtles was ___ compelling that the entire auditorium remained silent until the final credits.",
+            "options": [
+              "so",
+              "such",
+              "too"
+            ],
+            "answer": "so",
+            "hint": "Sau chỗ trống chỉ có tính từ 'compelling' (không có danh từ đi kèm) nên dùng 'so + adj + that'."
+          },
+          {
+            "question": "[Reported Speech] 'Don't forget to verify your sources before citing them in your media literacy report,' Mr. Alex said to Ben. -> Mr. Alex reminded Ben ___ his sources before citing them.",
+            "options": [
+              "to verify",
+              "verifying",
+              "verified"
+            ],
+            "answer": "to verify",
+            "hint": "Cấu trúc tường thuật lời nhắc nhở: 'remind + object + to-infinitive'."
+          },
+          {
+            "question": "[Condition & Consequence] Coastal wetlands must be strictly protected; ___, dozens of migratory bird species will lose their breeding habitats.",
+            "options": [
+              "otherwise",
+              "moreover",
+              "consequently"
+            ],
+            "answer": "otherwise",
+            "hint": "'Otherwise' (nếu không thì) diễn tả hậu quả tiêu cực nếu điều kiện ở vế trước không được thực hiện."
+          },
+          {
+            "question": "[Conversation Ordering] Arrange the utterances into a natural exchange:\n(a) Linh: That's inspiring! How do you stay consistent?\n(b) Khoa: I've started taking a free evening data-analysis course online.\n(c) Khoa: I block out forty minutes every Tuesday and Thursday with a study partner.",
+            "options": [
+              "b - a - c",
+              "a - b - c",
+              "c - a - b"
+            ],
+            "answer": "b - a - c",
+            "hint": "Khoa mở đầu bằng việc chia sẻ khóa học mới (b), Linh hỏi bí quyết duy trì (a), và Khoa trả lời lịch học (c)."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Hardly", "had", "the", "announcement", "been", "posted", "when", "two", "hundred", "students", "signed", "up"],
+            "correct": "Hardly had the announcement been posted when two hundred students signed up"
+          },
+          {
+            "words": ["Although", "automated", "fact-checkers", "are", "improving", "rapidly", "human", "critical", "thinking", "remains", "indispensable"],
+            "correct": "Although automated fact-checkers are improving rapidly human critical thinking remains indispensable"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Mock Exam 1 Section 3 — Functional Exchanges & Paragraph Cohesion! Practice completing cohesive academic paragraphs and responding naturally in B2 social and academic situations.",
+        "usefulExpressions": [
+          "In addition, dedicated cycling lanes encourage commuters to adopt healthier, zero-emission travel habits.",
+          "That's a smart habit—cross-checking viral headlines against reputable outlets stops misinformation from spreading.",
+          "While some argue that automation threatens creativity, evidence shows it empowers adaptable lifelong learners."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Mock Exam Speaking Check-in! Imagine your friend wants to share an unverified viral rumor online. How would you advise them politely using B2 media literacy vocabulary?",
+            "expectedKeywords": ["verify", "source", "reputable", "check", "misinformation", "headline", "advise", "before", "sharing", "reliable"]
+          },
+          {
+            "teacherPrompt": "Which two topics from Level 12 (green living, smart cities, AI ethics, media literacy, wildlife conservation, or lifelong learning) do you feel most confident about for the graduation exam, and why?",
+            "expectedKeywords": ["confident", "vocabulary", "grammar", "practice", "green", "media", "lifelong", "reading", "topic", "because"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Mock Exam 1 Section 4 — Academic Reading Comprehension (B2)! Read an original 250-word passage on 'Harmonizing Green Smart Cities with Cultural Heritage' and answer four THPT-style questions.",
+        "readingPassage": "As global cities confront climate change and rapid population growth, urban planners are reimagining how architecture and technology can coexist harmoniously with nature. Rather than constructing isolated glass towers that consume vast amounts of electricity, modern sustainable districts integrate vertical forests, solar-reflective roofs, and closed-loop water recycling systems. In Singapore and several European hubs, biometric and environmental sensors continuously monitor indoor air quality and automatically adjust shading louvers to minimize air-conditioning demand. Equally important is the preservation of cultural heritage within these smart neighborhoods. Instead of demolishing historic market halls or traditional craft quarters, municipalities increasingly retrofit older structures with energy-efficient insulation while keeping their architectural character intact. Researchers emphasize that technological innovation alone cannot guarantee a livable city; active civic participation—such as neighborhood composting cooperatives and community repair workshops—ultimately determines whether urban sustainability thrives across generations.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the primary focus of the passage?",
+            "options": [
+              "How sustainable cities combine green technology, heritage preservation, and civic participation",
+              "Why historic market halls should be demolished to build glass skyscrapers",
+              "How biometric sensors are used exclusively inside rural greenhouses"
+            ],
+            "answer": "How sustainable cities combine green technology, heritage preservation, and civic participation"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the fifth sentence ('...while keeping their architectural character intact.'), what does 'their' refer to?",
+            "options": [
+              "older structures",
+              "municipalities",
+              "biometric sensors"
+            ],
+            "answer": "older structures"
+          },
+          {
+            "question": "[THPT Detail] How do smart buildings reduce air-conditioning demand according to the passage?",
+            "options": [
+              "By using sensors that monitor indoor air quality and automatically adjust shading louvers",
+              "By prohibiting residents from using electronic devices during summer afternoons",
+              "By replacing all glass windows with solid concrete walls"
+            ],
+            "answer": "By using sensors that monitor indoor air quality and automatically adjust shading louvers"
+          },
+          {
+            "question": "[THPT Inference] What do researchers conclude is essential alongside technological innovation?",
+            "options": [
+              "Active community involvement such as composting cooperatives and repair workshops",
+              "Eliminating all public parks to construct wider expressways",
+              "Importing construction materials from distant continents"
+            ],
+            "answer": "Active community involvement such as composting cooperatives and repair workshops"
+          }
+        ],
+        "speakingPrompt": "Summarize in 45 seconds how your hometown or city could combine green smart technology with preserving local cultural landmarks."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Mock Exam 1 Section 5 — Examiner Time-Management Briefing & Argumentative Essay! Listen to Mr. Alex's 60-minute exam pacing strategy, then write a 160–180 word essay on AI and human creativity.",
+        "listeningScript": "Welcome to your final strategy briefing before National Graduation Mock Exam 1! High-scoring candidates manage their sixty-minute exam window with calm precision. Spend the first ten minutes completing the announcement and leaflet cloze items while your concentration is sharpest. Next, allocate fifteen minutes to sentence ordering and integrated grammar questions. Reserve the remaining thirty-five minutes for the two academic reading passages, underlining key transition signals such as 'however', 'consequently', and 'nevertheless' to track the author's logic accurately.",
+        "listeningQuiz": [
+          {
+            "question": "How many minutes does Mr. Alex recommend reserving for the two academic reading passages?",
+            "options": [
+              "Thirty-five minutes",
+              "Ten minutes",
+              "Fifteen minutes"
+            ],
+            "answer": "Thirty-five minutes"
+          },
+          {
+            "question": "Why should candidates underline transition signals like 'however' and 'nevertheless'?",
+            "options": [
+              "To follow shifts and connections in the author's argument accurately",
+              "To count how many adjectives appear on each page",
+              "To skip reading the concluding paragraph completely"
+            ],
+            "answer": "To follow shifts and connections in the author's argument accurately"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Essay Task] Write an argumentative essay (160-180 words) on the topic: 'Some people believe artificial intelligence tools will replace human creativity in future careers, while others argue AI will empower lifelong learners who collaborate wisely with technology.' Discuss both views and give your own opinion.",
+          "requiredKeywords": ["artificial intelligence", "creativity", "lifelong", "however"],
+          "minWords": 160
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Mock Exam 1 Diagnostic Audit & Final Check! Review inversion, three-word phrasal verbs, and concessive linkers before moving on to your final exam rehearsal in Topic 13.",
+        "projectTitle": "Mock Exam 1 Diagnostic Error Log & Target Action Plan",
+        "projectTask": "Categorize every mistake from Mock Exam 1 into four areas (Articles & Prepositions, Phrasal Verbs, Sentence Cohesion, or Reading Inference), write one clear grammar rule per mistake, and complete a 25-minute focused drill before attempting Mock Exam 2.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Inversion] Choose the grammatically correct B2 sentence:",
+            "options": [
+              "Hardly had the announcement been posted when over two hundred students signed up for the project.",
+              "Hardly the announcement had been posted than over two hundred students signed up.",
+              "Hardly had posted the announcement when two hundred students sign up."
+            ],
+            "answer": "Hardly had the announcement been posted when over two hundred students signed up for the project."
+          },
+          {
+            "question": "[THPT Phrasal Verbs] Choose the closest meaning to the underlined phrase: 'Despite initial setbacks, Linh refused to give up on her dream of winning a science scholarship.'",
+            "options": [
+              "abandon",
+              "pursue",
+              "celebrate"
+            ],
+            "answer": "abandon"
+          },
+          {
+            "question": "[THPT Linkers] Select the best linker: '___ automated fact-checkers are improving rapidly, human critical thinking remains indispensable.'",
+            "options": [
+              "Although",
+              "Because of",
+              "Therefore"
+            ],
+            "answer": "Although"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 high-frequency B2 Graduation Exam words & collocations from Topic 12! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "distractor",
+            "type": "n",
+            "phonetic": "/dɪˈstræktər/",
+            "example": "Eliminating obvious distractors boosts your accuracy on challenging reading inference items."
+          },
+          {
+            "word": "cohesion",
+            "type": "n",
+            "phonetic": "/kəʊˈhiːʒn/",
+            "example": "Using transition signals and clear pronouns strengthens paragraph cohesion in B2 essays."
+          },
+          {
+            "word": "retrofit",
+            "type": "v",
+            "phonetic": "/ˈretrəʊfɪt/",
+            "example": "City planners decided to retrofit the historic library with solar panels and smart insulation."
+          },
+          {
+            "word": "harmoniously",
+            "type": "adv",
+            "phonetic": "/hɑːˈməʊniəsli/",
+            "example": "Modern green architecture aims to blend urban infrastructure harmoniously with local ecosystems."
+          },
+          {
+            "word": "indispensable",
+            "type": "adj",
+            "phonetic": "/ˌɪndɪˈspensəbl/",
+            "example": "Media literacy has become an indispensable skill in an era of rapid digital information."
+          },
+          {
+            "word": "delegate",
+            "type": "n",
+            "phonetic": "/ˈdelɪɡət/",
+            "example": "Linh and Khoa served as student delegates at the national youth sustainability forum."
+          },
+          {
+            "word": "reputable",
+            "type": "adj",
+            "phonetic": "/ˈrepjətəbl/",
+            "example": "Always verify statistics using reputable academic journals or official institutions."
+          },
+          {
+            "word": "civic participation",
+            "type": "n",
+            "phonetic": "/ˈsɪvɪk pɑːˌtɪsɪˈpeɪʃn/",
+            "example": "High levels of civic participation keep neighborhood recycling programs running smoothly."
+          },
+          {
+            "word": "allocate",
+            "type": "v",
+            "phonetic": "/ˈæləkeɪt/",
+            "example": "Ben always allocates thirty-five minutes to the two long reading passages during mock tests."
+          },
+          {
+            "word": "transition signal",
+            "type": "n",
+            "phonetic": "/trænˈzɪʃn ˈsɪɡnəl/",
+            "example": "Transition signals like 'nevertheless' and 'consequently' guide readers through complex arguments."
+          },
+          {
+            "word": "inference",
+            "type": "n",
+            "phonetic": "/ˈɪnfərəns/",
+            "example": "Reading inference questions test whether you understand what the author implies."
+          },
+          {
+            "word": "biometric",
+            "type": "adj",
+            "phonetic": "/ˌbaɪəʊˈmetrɪk/",
+            "example": "Biometric and environmental sensors optimize energy usage inside modern green offices."
+          },
+          {
+            "word": "municipality",
+            "type": "n",
+            "phonetic": "/mjuːˌnɪsɪˈpæləti/",
+            "example": "Each municipality invests heavily in electric public transit and green community parks."
+          },
+          {
+            "word": "take part in",
+            "type": "phr v",
+            "phonetic": "/teɪk pɑːt ɪn/",
+            "example": "Over three hundred seniors took part in the nationwide English mock examination."
+          },
+          {
+            "word": "cut down on",
+            "type": "phr v",
+            "phonetic": "/kʌt daʊn ɒn/",
+            "example": "Using digital study flashcards helps students cut down on paper waste."
+          },
+          {
+            "word": "give up on",
+            "type": "phr v",
+            "phonetic": "/ɡɪv ʌp ɒn/",
+            "example": "True lifelong learners never give up on mastering difficult B2 vocabulary."
+          },
+          {
+            "word": "diagnostic",
+            "type": "adj",
+            "phonetic": "/ˌdaɪəɡˈnɒstɪk/",
+            "example": "Taking a diagnostic mock test reveals which grammar topics need extra practice."
+          },
+          {
+            "word": "rehearsal",
+            "type": "n",
+            "phonetic": "/rɪˈhɜːsl/",
+            "example": "Treat every timed practice test as a dress rehearsal for your graduation exam day."
+          },
+          {
+            "word": "eliminate",
+            "type": "v",
+            "phonetic": "/ɪˈlɪmɪneɪt/",
+            "example": "Maya eliminates grammatically impossible options before choosing her final answer."
+          },
+          {
+            "word": "indisputable",
+            "type": "adj",
+            "phonetic": "/ˌɪndɪˈspjuːtəbl/",
+            "example": "The benefits of consistent daily reading practice are indisputable."
+          }
+        ]
+      }
     }
   ]
 }
