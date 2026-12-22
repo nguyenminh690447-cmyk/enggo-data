@@ -4060,6 +4060,411 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 11,
+      "title": "Topic 11: Lifelong Learning & Self-Directed Mastery",
+      "background": "bg_u11.png",
+      "partImages": {
+        "2": ["u11_pronunciation_intonation.png", "u11_vocab_mindset.png"],
+        "3": ["u11_grammar_reporting_verbs.png"],
+        "4": ["u11_comm_mentorship.png"],
+        "5": ["u11_read_lifelong_campus.png"],
+        "6": ["u11_listen_podcast_seminar.png"],
+        "7": ["u11_project_learning_roadmap.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Topic 11 of Level 12! Join Linh, Khoa, and Maya as they explore lifelong learning habits, self-directed study strategies, and why curiosity keeps minds adaptable long after graduation.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Even after graduating from high school or university, rapidly evolving careers require continuous reskilling—my sister reminded me to enroll in an online data literacy course this summer!",
+            "image": "u11_linh_online_course.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "That's a smart move! My uncle also advised taking short micro-credential workshops every year so our technical abilities never become obsolete.",
+            "image": "u11_khoa_micro_credential.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Whether through open-access lectures, evening seminars, or peer study circles, cultivating a growth mindset turns everyday curiosity into lifelong resilience!",
+            "image": "u11_maya_study_circle.png"
+          }
+        ],
+        "keyWords": ["reskilling", "data literacy", "micro-credential", "obsolete", "growth mindset"],
+        "trueFalseQuestions": [
+          {
+            "question": "Linh's sister reminded her to enroll in an online data literacy course before starting university.",
+            "answer": true
+          },
+          {
+            "question": "Khoa believes formal school diplomas permanently eliminate the need to update technical skills.",
+            "answer": false
+          },
+          {
+            "question": "Maya highlights that open-access lectures and a growth mindset foster lifelong resilience.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 B2 Word & Sound Lab! Master lifelong learning, metacognition, and self-directed study vocabulary, plus question intonation patterns in Tốt nghiệp THPT exams.",
+        "vocabGroups": [
+          "mindset & autonomy: lifelong learning (học tập suốt đời), self-directed (tự định hướng), growth mindset (tư duy phát triển), intellectual curiosity (trí tò mò học thuật)",
+          "modern learning formats: reskill (đào tạo lại kỹ năng mới), micro-credential (chứng chỉ vi mô chuyên sâu), spaced repetition (lặp lại ngắt quãng), open-access (truy cập mở miễn phí)",
+          "word families: autonomous (adj) -> autonomy (n) -> autonomously (adv); persevere (v) -> perseverance (n) -> persevering (adj); retain (v) -> retention (n) -> retentive (adj)",
+          "THPT exam collocations & phrasal verbs: broaden one's horizons, keep track of progress, brush up on skills, become obsolete"
+        ],
+        "pronunciationRule": "Quy tắc Ngữ điệu trong Câu hỏi (Intonation in Questions) chuẩn đề thi Giao tiếp & Ngữ âm THPT:\n1) Câu hỏi Yes/No thực sự (chưa biết câu trả lời) -> LÊN GIỌNG ở cuối câu (Rising intonation ↗):\n  + Ví dụ: 'Have you completed your self-paced coding module yet? ↗'\n2) Câu hỏi có từ để hỏi Wh-questions (hỏi thông tin cụ thể) -> XUỐNG GIỌNG ở cuối câu (Falling intonation ↘):\n  + Ví dụ: 'Which digital platform did Maya recommend for vocabulary retention? ↘'\n3) Câu hỏi đuôi (Tag questions):\n  + Xuống giọng (↘) khi người nói chắc chắn và chỉ muốn xác nhận sự đồng tình: 'Lifelong learning boosts career adaptability, doesn't it? ↘'\n  + Lên giọng (↗) khi người nói thực sự không chắc chắn và cần hỏi lại.",
+        "matchingQuiz": [
+          {
+            "question": "[THPT Intonation] Which question naturally ends with a RISING intonation (↗) because the speaker is asking a genuine Yes/No question?",
+            "options": [
+              "Did Khoa sign up for the weekend public speaking seminar?",
+              "Which open-access library did Ben share with our study group?",
+              "How often do you review your spaced-repetition flashcards?"
+            ],
+            "answer": "Did Khoa sign up for the weekend public speaking seminar?"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Choose the best term: 'Without periodic training, specialized software skills can quickly become ___ as newer technologies emerge.'",
+            "options": ["obsolete", "autonomous", "open-access"],
+            "answer": "obsolete"
+          },
+          {
+            "question": "[THPT Phrasal Verbs] Which phrasal verb means 'to quickly review and refresh existing knowledge or skills that have been partly forgotten'?",
+            "options": ["brush up on", "drop out of", "look down on"],
+            "answer": "brush up on"
+          }
+        ],
+        "pronunciationWords": ["lifelong", "autonomous", "metacognitive", "retention"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Grammar Studio! Master Reported Speech with Special Reporting Verbs (Orders, Requests, Offers, Advice, and Suggestions using To-Infinitive vs. Gerund) — a classic THPT exam structure.",
+        "grammarCards": [
+          "1. Nhóm Động từ tường thuật đi với TO-INFINITIVE (Câu gián tiếp mệnh lệnh, yêu cầu, đề nghị, lời khuyên):\n- Công thức 1 (Có tân ngữ): S + advise / remind / encourage / warn / invite / order / persuade + O + (not) + TO + V\n  + Ví dụ: 'Don't forget to back up your portfolio,' Mr. Alex said to Khoa. -> Mr. Alex REMINDED Khoa TO BACK UP his portfolio.\n  + Phủ định: 'Don't rely on unverified blogs,' she said. -> She WARNED us NOT TO RELY on unverified blogs.\n- Công thức 2 (Không có tân ngữ): S + offer / promise / refuse / agree / threaten + (not) + TO + V\n  + Ví dụ: 'Shall I proofread your essay tonight?' Maya asked. -> Maya OFFERED TO PROOFREAD my essay that night.",
+          "2. Nhóm Động từ tường thuật đi với DANH ĐỘNG TỪ (V-ing) — Bẫy kinh điển thi THPT:\n- Công thức: S + suggest / recommend / admit / deny / apologize for / insist on + V-ing\n  + Ví dụ: 'Why don't we use spaced-repetition flashcards?' Linh said. -> Linh SUGGESTED USING spaced-repetition flashcards.\n- Lưu ý bẫy: 'advise' CÓ tân ngữ thì dùng 'to-V' ('advise sb to do sth'), nhưng KHÔNG có tân ngữ thì dùng 'V-ing' ('advise doing sth')."
+        ],
+        "verbQuiz": [
+          {
+            "question": "'Don't forget to renew your digital library membership before Friday,' Ben said to Maya. -> Ben reminded Maya ___ her digital library membership before Friday.",
+            "options": [
+              "to renew",
+              "renewing",
+              "renewed"
+            ],
+            "answer": "to renew",
+            "hint": "Cấu trúc tường thuật lời nhắc nhở: 'remind + object + to-infinitive' ('reminded Maya to renew')."
+          },
+          {
+            "question": "'Shall I share my curated list of open-access university lectures with the study group?' Ben asked. -> Ben offered ___ his curated list of lectures with the study group.",
+            "options": [
+              "to share",
+              "sharing",
+              "that he shared"
+            ],
+            "answer": "to share",
+            "hint": "'Offer' đi trực tiếp với động từ nguyên mẫu có 'to' ('offer to do something') mà không cần tân ngữ."
+          },
+          {
+            "question": "'You should join a peer-review study circle to sharpen your critical thinking,' Mr. Alex said to us. -> Mr. Alex advised ___ a peer-review study circle.",
+            "options": [
+              "us to join",
+              "us joining",
+              "to us join"
+            ],
+            "answer": "us to join",
+            "hint": "Khi 'advise' có tân ngữ ('us') đi kèm, áp dụng công thức 'advise + O + to-infinitive' ('advised us to join')."
+          },
+          {
+            "question": "'Why don't we utilize spaced-repetition flashcards for B2 vocabulary retention?' Linh said. -> Linh suggested ___ spaced-repetition flashcards for B2 vocabulary retention.",
+            "options": [
+              "utilizing",
+              "to utilize",
+              "us to utilize"
+            ],
+            "answer": "utilizing",
+            "hint": "'Suggest' khi không dùng mệnh đề 'that' luôn theo sau bởi danh động từ V-ing ('suggested utilizing')."
+          },
+          {
+            "question": "Which sentence reports 'Do not plagiarize uncredited sources in your research paper,' the librarian told the students CORRECTLY?",
+            "options": [
+              "The librarian warned the students not to plagiarize uncredited sources in their research paper.",
+              "The librarian warned the students to not plagiarizing uncredited sources in their research paper.",
+              "The librarian warned the students not plagiarizing uncredited sources in their research paper."
+            ],
+            "answer": "The librarian warned the students not to plagiarize uncredited sources in their research paper.",
+            "hint": "Cảnh báo phủ định trong câu gián tiếp: 'warn + O + not to + V(nguyên mẫu)'."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Mr", "Alex", "encouraged", "his", "students", "to", "cultivate", "a", "growth", "mindset", "throughout", "adulthood"],
+            "correct": "Mr Alex encouraged his students to cultivate a growth mindset throughout adulthood"
+          },
+          {
+            "words": ["Maya", "suggested", "forming", "a", "weekly", "study", "circle", "to", "keep", "track", "of", "progress"],
+            "correct": "Maya suggested forming a weekly study circle to keep track of progress"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Grade 12 Seminar & AI Debate! Practice expressing gratitude for mentorship, reporting study advice accurately, and requesting course information politely with Mr. Alex.",
+        "usefulExpressions": [
+          "I'm deeply grateful to my mentor for encouraging me to enroll in an open-access data literacy workshop.",
+          "Thanks to Mr. Alex's constructive feedback, I managed to organize a disciplined weekly self-study routine.",
+          "I'd really appreciate it if you could recommend some foundational readings on metacognitive learning strategies."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Welcome to our Lifelong Learning Workshop! Share one piece of helpful study or life advice someone once gave you—use a special reporting verb ('reminded me to...', 'advised me to...', 'encouraged me to...', or 'suggested + V-ing')!",
+            "expectedKeywords": ["reminded", "advised", "encouraged", "suggested", "offered", "to", "study", "learn", "read", "practice"]
+          },
+          {
+            "teacherPrompt": "What skill outside your current school syllabus would you love to master over the next five years, and how will you stay consistent without a teacher supervising you?",
+            "expectedKeywords": ["skill", "online", "schedule", "habit", "partner", "practice", "goal", "track", "consistent", "curiosity"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Grade 12 Academic Reading & Critical Speaking! Read a 250-word B2 educational psychology passage on 'The Rise of Micro-Credentials & Self-Directed Mastery' and solve THPT-grade questions.",
+        "readingPassage": "In the twenty-first-century knowledge economy, earning a formal diploma marks the beginning rather than the conclusion of one's education. Because artificial intelligence, green engineering, and digital communication evolve at an unprecedented pace, employers increasingly value candidates who demonstrate intellectual agility. Consequently, millions of adults are turning to self-directed learning through Massive Open Online Courses (MOOCs), community workshops, and modular micro-credentials. Unlike traditional four-year degrees, these focused programs allow learners to acquire verified competencies in weeks while balancing full-time employment. However, autonomous study demands strong metacognitive discipline. Without fixed classroom schedules, learners must set realistic milestones, evaluate source credibility, and apply spaced repetition to retain complex concepts. Educational psychologists note that adults who view setbacks as constructive feedback rather than fixed limitations sustain motivation far longer. Ultimately, cultivating a growth mindset transforms everyday curiosity into lifelong resilience, empowering individuals to reinvent their careers across multiple decades.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the central idea of the passage?",
+            "options": [
+              "Continuous self-directed learning and a growth mindset are essential for thriving in a rapidly changing economy",
+              "Traditional four-year university degrees have been completely abolished worldwide",
+              "Adult learners no longer need self-discipline when studying through online platforms"
+            ],
+            "answer": "Continuous self-directed learning and a growth mindset are essential for thriving in a rapidly changing economy"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the fifth sentence ('However, autonomous study demands strong metacognitive discipline.'), the word 'autonomous' is closest in meaning to ___.",
+            "options": [
+              "independent and self-directed",
+              "strictly supervised by teachers",
+              "entirely effortless"
+            ],
+            "answer": "independent and self-directed"
+          },
+          {
+            "question": "[THPT Pronoun Reference] In the fourth sentence ('Unlike traditional four-year degrees, these focused programs allow learners...'), what does 'these focused programs' refer to?",
+            "options": [
+              "MOOCs, community workshops, and modular micro-credentials",
+              "traditional four-year degrees",
+              "educational psychologists"
+            ],
+            "answer": "MOOCs, community workshops, and modular micro-credentials"
+          },
+          {
+            "question": "[THPT Inference] What can be INFERRED about learners who possess a 'growth mindset'?",
+            "options": [
+              "They treat difficulties as constructive feedback to improve rather than reasons to give up",
+              "They avoid challenging subjects so they never experience mistakes",
+              "They rely solely on passive reading without checking source credibility"
+            ],
+            "answer": "They treat difficulties as constructive feedback to improve rather than reasons to give up"
+          }
+        ],
+        "speakingPrompt": "Explain why combining 'spaced repetition' with a 'peer accountability partner' helps self-directed learners finish online courses successfully."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Grade 12 Listening & THPT Essay Workshop! Listen to Mr. Alex's interview with an educational strategist on overcoming adult-learning obstacles, then write a 150–170 word formal letter requesting course information.",
+        "listeningScript": "Welcome back to Future Minds Podcast! Today, Mr. Alex interviews educational strategist Dr. Clara Vance about overcoming obstacles in self-directed adult learning. According to Dr. Vance, most well-intentioned learners abandon online courses not from a lack of intelligence, but because they study in isolation without clear accountability. When mentoring learners, Dr. Vance always encourages them to join small peer study pods and schedule two fixed forty-five-minute study blocks every week. Just last month, one trainee admitted postponing his financial literacy modules until he paired up with an accountability partner—within eight weeks, he completed his certification with distinction!",
+        "listeningQuiz": [
+          {
+            "question": "According to Dr. Clara Vance, what is the primary reason many learners quit online courses early?",
+            "options": [
+              "They study in isolation without clear accountability structures",
+              "They are inherently incapable of understanding complex topics",
+              "Online platforms delete course materials after two weeks"
+            ],
+            "answer": "They study in isolation without clear accountability structures"
+          },
+          {
+            "question": "How did Dr. Vance's trainee overcome his habit of postponing his financial literacy modules?",
+            "options": [
+              "He paired up with an accountability partner",
+              "He hired someone else to take the certification exam for him",
+              "He studied ten hours straight every Sunday without breaks"
+            ],
+            "answer": "He paired up with an accountability partner"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Writing Task] Write a formal letter (150-170 words) to the coordinator of a Community Lifelong Learning Center requesting detailed information about an evening course in Digital Data Analysis or Academic Public Speaking. Include your background, learning goals, and questions about schedule flexibility, prerequisites, and certification.",
+          "requiredKeywords": ["inquire", "course", "certificate", "look forward"],
+          "minWords": 150
+        }
+      },
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to Capstone & Assessment! Present your '5-Year Self-Directed Learning & Reskilling Blueprint' and complete the Topic 11 Tốt nghiệp THPT Mastery Quiz.",
+        "projectTitle": "My 5-Year Self-Directed Learning & Reskilling Roadmap",
+        "projectTask": "Collaborate in groups of four (Linh, Khoa, Maya, Ben style) to design a structured 5-year post-graduation learning portfolio covering three core competencies (digital, linguistic, and interpersonal), target open-access platforms, weekly time-blocking habits, and measurable annual milestones.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Reported Speech] 'Don't forget to back up your research notes before submitting the project,' Ben said to Linh. -> Ben reminded Linh ___ her research notes.",
+            "options": [
+              "to back up",
+              "backing up",
+              "backed up"
+            ],
+            "answer": "to back up"
+          },
+          {
+            "question": "[THPT Reported Offer] 'I'll gladly help you organize the weekend peer-mentoring workshop,' Khoa said to Maya. -> Khoa offered ___ Maya organize the workshop.",
+            "options": [
+              "to help",
+              "helping",
+              "that he helped"
+            ],
+            "answer": "to help"
+          },
+          {
+            "question": "[THPT B2 Vocabulary] Which memory technique involves reviewing newly learned vocabulary at gradually increasing intervals over time?",
+            "options": [
+              "spaced repetition",
+              "greenwashing",
+              "assimilation"
+            ],
+            "answer": "spaced repetition"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Master all 20 Grade 12 B2 lifelong learning, metacognition, and self-directed mastery terms from Topic 11! Tap the speaker to listen and repeat.",
+        "words": [
+          {
+            "word": "lifelong learning",
+            "type": "n",
+            "phonetic": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/",
+            "example": "Lifelong learning empowers professionals to adapt smoothly as new technologies reshape industries."
+          },
+          {
+            "word": "self-directed",
+            "type": "adj",
+            "phonetic": "/ˌself daɪˈrektɪd/",
+            "example": "Linh follows a self-directed weekend study schedule using open-access university lectures."
+          },
+          {
+            "word": "reskill",
+            "type": "v",
+            "phonetic": "/ˌriːˈskɪl/",
+            "example": "Experienced engineers regularly reskill in clean-energy systems to stay competitive."
+          },
+          {
+            "word": "micro-credential",
+            "type": "n",
+            "phonetic": "/ˌmaɪkrəʊ krəˈdenʃl/",
+            "example": "Khoa earned a verified micro-credential in data visualization before his summer internship."
+          },
+          {
+            "word": "growth mindset",
+            "type": "n",
+            "phonetic": "/ˈɡrəʊθ maɪndset/",
+            "example": "Mr. Alex encourages students to cultivate a growth mindset when tackling challenging B2 texts."
+          },
+          {
+            "word": "metacognitive",
+            "type": "adj",
+            "phonetic": "/ˌmetəˈkɒɡnətɪv/",
+            "example": "Keeping a weekly reflection log strengthens metacognitive awareness and study efficiency."
+          },
+          {
+            "word": "intellectual curiosity",
+            "type": "n",
+            "phonetic": "/ˌɪntəˈlektʃuəl ˌkjʊəriˈɒsəti/",
+            "example": "Maya's intellectual curiosity inspires her to read science journals beyond school assignments."
+          },
+          {
+            "word": "obsolete",
+            "type": "adj",
+            "phonetic": "/ˌɒbsəˈliːt/",
+            "example": "Without periodic upskilling, technical software skills can quickly become obsolete."
+          },
+          {
+            "word": "spaced repetition",
+            "type": "n",
+            "phonetic": "/ˌspeɪst ˌrepəˈtɪʃn/",
+            "example": "Ben uses spaced repetition flashcards every morning to retain advanced academic vocabulary."
+          },
+          {
+            "word": "autonomous",
+            "type": "adj",
+            "phonetic": "/ɔːˈtɒnəməs/",
+            "example": "University professors expect freshmen to become autonomous learners who manage deadlines well."
+          },
+          {
+            "word": "mentorship",
+            "type": "n",
+            "phonetic": "/ˈmentɔːʃɪp/",
+            "example": "Through peer mentorship, senior students help newcomers build effective note-taking habits."
+          },
+          {
+            "word": "retention",
+            "type": "n",
+            "phonetic": "/rɪˈtenʃn/",
+            "example": "Teaching a newly learned concept to a classmate dramatically improves long-term retention."
+          },
+          {
+            "word": "agility",
+            "type": "n",
+            "phonetic": "/əˈdʒɪləti/",
+            "example": "Intellectual agility helps lifelong learners transition smoothly across evolving career fields."
+          },
+          {
+            "word": "accountability",
+            "type": "n",
+            "phonetic": "/əˌkaʊntəˈbɪləti/",
+            "example": "Joining a weekly study pod provides gentle accountability so nobody falls behind."
+          },
+          {
+            "word": "open-access",
+            "type": "adj",
+            "phonetic": "/ˌəʊpən ˈækses/",
+            "example": "Open-access digital libraries allow learners everywhere to read peer-reviewed research papers."
+          },
+          {
+            "word": "broaden one's horizons",
+            "type": "idiom",
+            "phonetic": "/ˈbrɔːdn wʌnz həˈraɪznz/",
+            "example": "Attending interdisciplinary seminars is an inspiring way to broaden one's horizons."
+          },
+          {
+            "word": "keep track of",
+            "type": "phr v",
+            "phonetic": "/kiːp træk ɒv/",
+            "example": "Linh uses a digital planner to keep track of her completed modules and reading notes."
+          },
+          {
+            "word": "brush up on",
+            "type": "phr v",
+            "phonetic": "/brʌʃ ʌp ɒn/",
+            "example": "Before the international youth forum, Khoa decided to brush up on his public speaking skills."
+          },
+          {
+            "word": "constructive feedback",
+            "type": "n",
+            "phonetic": "/kənˈstrʌktɪv ˈfiːdbæk/",
+            "example": "Mr. Alex always offers constructive feedback on essays so students know how to refine them."
+          },
+          {
+            "word": "persevere",
+            "type": "v",
+            "phonetic": "/ˌpɜːsɪˈvɪər/",
+            "example": "Even when advanced grammar rules feel tough, dedicated learners persevere until mastery."
+          }
+        ]
+      }
     }
   ]
 }
