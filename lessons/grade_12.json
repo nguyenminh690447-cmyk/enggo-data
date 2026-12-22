@@ -4866,6 +4866,408 @@
           }
         ]
       }
+    },
+        {
+      "lessonNumber": 13,
+      "title": "Topic 13: National Graduation Mock Exam 2 & EngGo Grand Finale",
+      "background": "bg_u13.png",
+      "partImages": {
+        "2": ["u13_exam2_brochure.png", "u13_exam2_notice.png"],
+        "3": ["u13_exam2_grammar_matrix.png"],
+        "4": ["u13_finale_graduation_stage.png"],
+        "5": ["u13_exam2_reading_biodiversity.png"],
+        "6": ["u13_finale_podcast_tribute.png"],
+        "7": ["u13_finale_golden_diploma.png"]
+      },
+      "part1_getting_started": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to our Grand Finale! Join Linh, Khoa, and Maya as they tackle National Graduation Mock Exam 2 and celebrate completing all 12 Levels of the EngGo English mastery journey!",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "english": "Can you believe we have reached Topic 13—both our final National Graduation Mock Exam rehearsal and the Grand Finale of all twelve EngGo levels?!",
+            "image": "u13_linh_finale_joy.png"
+          },
+          {
+            "speaker": "Khoa",
+            "english": "After analyzing our diagnostic error logs from Mock Exam 1, I feel completely ready for advanced clauses, phrasal verbs, and B2 academic reading passages today!",
+            "image": "u13_khoa_confident_smile.png"
+          },
+          {
+            "speaker": "Maya",
+            "english": "Mr. Alex and Ben prepared a special graduation ceremony after this test to honor every student who persevered from Level 1 to Level 12!",
+            "image": "u13_maya_graduation_cap.png"
+          }
+        ],
+        "keyWords": ["grand finale", "perseverance", "milestone", "proficiency", "commencement"],
+        "trueFalseQuestions": [
+          {
+            "question": "Topic 13 combines National Graduation Mock Exam 2 with the Grand Finale celebrating all twelve EngGo levels.",
+            "answer": true
+          },
+          {
+            "question": "Khoa skipped reviewing his diagnostic error log from Mock Exam 1 before taking today's test.",
+            "answer": false
+          },
+          {
+            "question": "Mr. Alex and Ben organized a graduation tribute to honor students who persevered across all 12 levels.",
+            "answer": true
+          }
+        ]
+      },
+      "part2_closer_look_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Mock Exam 2 Section 1 — High-Stakes Cloze & Academic Collocations! Master subtle B2 word distinctions, prepositional phrases, and real-world notice/brochure items.",
+        "vocabGroups": [
+          "capstone & achievement: commencement (lễ tốt nghiệp), culmination (đỉnh cao thành quả), perseverance (sự kiên trì bền bỉ), proficiency (sự thông thạo xuất sắc)",
+          "conservation & global citizenship (Topics 2, 3, 9): biodiversity (đa dạng sinh học), sanctuary (khu bảo tồn thiên nhiên), stewardship (trách nhiệm gìn giữ), intercultural (liên văn hóa)",
+          "critical thinking & media (Topics 7, 8, 11): discern (nhận diện phân biệt rõ), corroborate (xác thực củng cố bằng chứng), trajectory (quỹ đạo phát triển), transformative (mang tính chuyển đổi sâu sắc)",
+          "THPT exam prepositions & collocations: bridge the gap (thu hẹp khoảng cách), pave the way for (mở đường cho), in recognition of (để ghi nhận), put theory into practice (áp dụng lý thuyết vào thực tiễn)"
+        ],
+        "pronunciationRule": "Tổng kết 3 bẫy Ngữ âm & Từ vựng nâng cao thường gặp ở câu phân hóa điểm 9–10 đề thi THPT:\n1) Trọng âm từ 3–4 âm tiết có hậu tố đặc biệt (Topics 1–11):\n  + Hậu tố '-tion', '-sion', '-ic', '-ical' -> trọng âm rơi ngay TRƯỚC hậu tố: e.g., con-ser-'VA-tion, a-ca-'DE-mic, trans-'FOR-ma-tive (lưu ý '-ive' thường giữ trọng âm ở âm tiết gốc).\n  + Hậu tố '-ee', '-eer', '-ese', '-ique' -> trọng âm rơi CHÍNH VÀO hậu tố: e.g., vol-un-'TEER, tech-'NIQUE.\n2) Phân biệt từ dễ nhầm lẫn (Confusable Words):\n  + 'discreet' (kín đáo, thận trọng) vs. 'discrete' (riêng biệt, tách rời).\n  + 'exhaustive' (toàn diện, thấu đáo) vs. 'exhausted' (kiệt sức).\n3) Giới từ cố định trong Thông báo/Tờ rơi: 'in recognition of' (để vinh danh/ghi nhận), 'on behalf of' (thay mặt cho), 'equipped with' (được trang bị).",
+        "matchingQuiz": [
+          {
+            "question": "[Graduation Notice Cloze] '___ recognition of your outstanding dedication across all twelve EngGo levels, the Academic Board invites you to Friday's Commencement Gala.'",
+            "options": ["In", "At", "Under"],
+            "answer": "In"
+          },
+          {
+            "question": "[Wildlife Sanctuary Brochure] 'Our coastal reserve is ___ with solar-powered monitoring stations to safeguard endangered sea turtles.'",
+            "options": ["equipped", "accomplished", "substituted"],
+            "answer": "equipped"
+          },
+          {
+            "question": "[THPT Confusable Words] Choose the best word: 'Before publishing her capstone report, Linh conducted an ___ review of peer-reviewed climate studies.'",
+            "options": ["exhaustive", "exhausted", "exhausting"],
+            "answer": "exhaustive"
+          }
+        ],
+        "pronunciationWords": ["commencement", "culmination", "biodiversity", "transformative"]
+      },
+      "part3_closer_look_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Mock Exam 2 Section 2 — Advanced B2 Syntax & Paragraph Cohesion! Tackle high-level graduation exam items covering Non-defining Relative Clauses, Causatives, Conditionals, and Logical Sequencing.",
+        "grammarCards": [
+          "1. Cẩm nang 4 cấu trúc phân hóa điểm cao trong đề thi Tốt nghiệp THPT:\n- Mệnh đề quan hệ không xác định với ', which' thay thế cả mệnh đề trước (Topic 3):\n  + Ví dụ: 'Over five hundred seniors completed the zero-waste challenge, WHICH inspired neighboring schools to join.'\n- Thể sai khiến chủ động & bị động (Topic 7):\n  + Chủ động: 'have + sb + V(nguyên mẫu)' / 'get + sb + to-V' (nhờ ai làm gì).\n  + Bị động: 'have/get + sth + V3/ed' (nhờ/thuê việc gì được làm).\n- Mệnh đề trạng ngữ chỉ cách thức & so sánh giả định (Topic 8):\n  + 'as if / as though + S + V(lùi thì)' (như thể là).\n- Mệnh đề điều kiện hỗn hợp & đảo ngữ (Topic 9):\n  + 'Had + S + V3/ed, S + would/could + V' (Đảo ngữ điều kiện loại 3).",
+          "2. Chiến thuật đạt điểm tối đa phần Sắp xếp đoạn văn (Paragraph Ordering):\n- Tìm sợi dây liên kết từ vựng (Lexical Chains): Danh từ chung ở câu trước ('digital literacy') được nhắc lại bằng cụm đồng nghĩa hoặc đại từ ở câu sau ('These analytical competencies...')."
+        ],
+        "verbQuiz": [
+          {
+            "question": "[Non-defining ', which'] Linh and Khoa launched an open-access peer tutoring portal, ___ helped hundreds of rural students prepare for their English exam.",
+            "options": [
+              "which",
+              "that",
+              "what"
+            ],
+            "answer": "which",
+            "hint": "Sau dấu phẩy để thay thế cho cả mệnh đề phía trước, luôn dùng ', which' (tuyệt đối không dùng 'that')."
+          },
+          {
+            "question": "[Active Causative] Mr. Alex had each student ___ a five-year lifelong learning roadmap before the graduation ceremony.",
+            "options": [
+              "present",
+              "to present",
+              "presented"
+            ],
+            "answer": "present",
+            "hint": "Thể sai khiến chủ động với 'have': 'have + someone + V(nguyên mẫu không to)'."
+          },
+          {
+            "question": "[Inverted Conditional] ___ the coastal mangrove forest not been restored in time, severe storm surges would have damaged the entire fishing village.",
+            "options": [
+              "Had",
+              "Were",
+              "Should"
+            ],
+            "answer": "Had",
+            "hint": "Đảo ngữ câu điều kiện loại 3 (giả định trái quá khứ): 'Had + S + (not) + V3/ed, S + would have + V3/ed'."
+          },
+          {
+            "question": "[Adverbial Clause of Manner] Maya spoke about intercultural collaboration as fluently as if she ___ in international youth summits for years.",
+            "options": [
+              "had participated",
+              "participates",
+              "will participate"
+            ],
+            "answer": "had participated",
+            "hint": "Sau 'as if / as though' diễn tả giả định không có thật ở quá khứ, lùi về thì Quá khứ hoàn thành ('had participated')."
+          },
+          {
+            "question": "[Paragraph Ordering] Arrange the sentences into a cohesive academic paragraph:\n(a) Consequently, graduates who cultivate both technological fluency and human empathy enjoy remarkable career resilience.\n(b) Rapid advances in automation are reshaping nearly every modern industry.\n(c) However, machines still cannot replicate ethical judgment, cross-cultural warmth, or genuine leadership.",
+            "options": [
+              "b - c - a",
+              "a - b - c",
+              "c - a - b"
+            ],
+            "answer": "b - c - a",
+            "hint": "Bắt đầu bằng bối cảnh chung (b), nêu mặt đối lập với 'However' (c), và chốt kết quả bằng 'Consequently' (a)."
+          }
+        ],
+        "scrambleSentences": [
+          {
+            "words": ["Had", "we", "not", "persevered", "through", "every", "challenge", "we", "would", "not", "have", "achieved", "B2", "mastery"],
+            "correct": "Had we not persevered through every challenge we would not have achieved B2 mastery"
+          },
+          {
+            "words": ["Linh", "and", "Khoa", "completed", "all", "twelve", "levels", "which", "prepared", "them", "for", "global", "citizenship"],
+            "correct": "Linh and Khoa completed all twelve levels which prepared them for global citizenship"
+          }
+        ]
+      },
+      "part4_communication": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to our EngGo Graduation Reflection & Global Forum! Practice delivering inspiring commencement remarks, expressing gratitude to mentors, and discussing future aspirations with Mr. Alex.",
+        "usefulExpressions": [
+          "Completing all twelve levels of EngGo has been a transformative journey that bridged the gap between textbook rules and real-world communication.",
+          "On behalf of our entire study group, I would like to thank Mr. Alex for paving the way for our academic confidence.",
+          "As we step into university and future careers, we remain committed to putting theory into practice through lifelong learning."
+        ],
+        "aiChatQuestions": [
+          {
+            "teacherPrompt": "Congratulations on reaching Topic 13—the EngGo Grand Finale! Looking back across your English learning journey from Level 1 to Level 12, which achievement makes you proudest today?",
+            "expectedKeywords": ["proud", "level", "English", "speak", "confidence", "vocabulary", "grammar", "journey", "milestone", "learned"]
+          },
+          {
+            "teacherPrompt": "As an EngGo Level 12 graduate, what inspiring message would you share with younger students just starting Level 1 today?",
+            "expectedKeywords": ["keep", "practice", "never", "give up", "curious", "every day", "step", "confident", "enjoy", "succeed"]
+          }
+        ]
+      },
+      "part5_skills_1": {
+        "maxScore": 15,
+        "teacherIntro": "Welcome to Mock Exam 2 Section 4 — Final B2 Academic Reading Challenge! Read an original 260-word passage on 'Community-Led Biodiversity Corridors & Ecological Stewardship' and answer four THPT-level questions.",
+        "readingPassage": "For decades, wildlife conservation relied predominantly on isolated national parks surrounded by expanding farmland and highways. While these protected sanctuaries safeguarded iconic species, ecologists discovered that fragmented habitats prevent animals from migrating safely in response to seasonal shifts and climate change. To overcome this limitation, conservation biologists and local communities are now establishing 'biodiversity corridors'—continuous strips of restored native forest, wetlands, and hedgerows linking separate reserves. In central highlands and coastal estuaries alike, farmers partner with researchers to plant indigenous trees along riverbanks, which simultaneously prevents soil erosion and creates safe passage for pollinators, birds, and small mammals. Remarkably, satellite tracking demonstrates that within five years of corridor restoration, genetic diversity among vulnerable wildlife populations rebounds significantly. Beyond ecological gains, these initiatives foster deep environmental stewardship among rural youth, who monitor camera traps and lead eco-educational tours for visitors. Ultimately, weaving nature back into working landscapes proves that human prosperity and thriving ecosystems are mutually reinforcing rather than incompatible.",
+        "readingQuiz": [
+          {
+            "question": "[THPT Main Idea] What is the central theme of the passage?",
+            "options": [
+              "How community-led biodiversity corridors reconnect fragmented habitats and benefit both wildlife and people",
+              "Why isolated national parks should be closed down to expand commercial highways",
+              "How satellite tracking is used exclusively to predict urban traffic jams"
+            ],
+            "answer": "How community-led biodiversity corridors reconnect fragmented habitats and benefit both wildlife and people"
+          },
+          {
+            "question": "[THPT Vocabulary in Context] In the second sentence ('...ecologists discovered that fragmented habitats prevent animals from migrating safely...'), the word 'fragmented' is closest in meaning to ___.",
+            "options": [
+              "broken into disconnected pieces",
+              "abundantly supplied with water",
+              "permanently frozen"
+            ],
+            "answer": "broken into disconnected pieces"
+          },
+          {
+            "question": "[THPT Detail] How do riverbank tree-planting partnerships benefit both agriculture and wildlife?",
+            "options": [
+              "They prevent soil erosion while creating safe migration passages for animals",
+              "They eliminate the need for farmers to harvest seasonal crops",
+              "They replace natural wetlands with concrete irrigation canals"
+            ],
+            "answer": "They prevent soil erosion while creating safe migration passages for animals"
+          },
+          {
+            "question": "[THPT Inference] What does the author imply in the final sentence ('...human prosperity and thriving ecosystems are mutually reinforcing rather than incompatible.')?",
+            "options": [
+              "Economic well-being and environmental protection support each other when managed wisely",
+              "Protecting wildlife inevitably causes severe poverty for rural communities",
+              "Ecosystems can only survive if humans abandon all agricultural land"
+            ],
+            "answer": "Economic well-being and environmental protection support each other when managed wisely"
+          }
+        ],
+        "speakingPrompt": "Deliver a 60-second graduation speech summarizing how young global citizens can protect biodiversity while building sustainable careers."
+      },
+      "part6_skills_2": {
+        "maxScore": 20,
+        "teacherIntro": "Welcome to Mock Exam 2 Section 5 — Mr. Alex's Graduation Tribute & Capstone Essay! Listen to Mr. Alex's inspiring farewell address, then write a 160–180 word reflective essay on lifelong learning and global citizenship.",
+        "listeningScript": "Mr. Alex's Commencement Address: Dear Linh, Khoa, Maya, Ben, and every EngGo learner around the world—today marks the culmination of an extraordinary twelve-level journey! From your very first English greetings in Level 1 to mastering complex B2 debates, environmental ethics, and graduation mock exams in Level 12, you have proven that curiosity and daily perseverance can unlock global horizons. Remember that true proficiency is never a final destination; it is a passport that empowers you to build bridges across cultures, defend truth with media literacy, and care for our shared planet. Congratulations, Class of EngGo Level 12—the world is ready for your voice!",
+        "listeningQuiz": [
+          {
+            "question": "What metaphor does Mr. Alex use to describe true English proficiency in his commencement address?",
+            "options": [
+              "A passport that empowers learners to build bridges across cultures and care for the planet",
+              "A locked trophy cabinet kept inside a quiet library",
+              "A temporary certificate that expires immediately after graduation"
+            ],
+            "answer": "A passport that empowers learners to build bridges across cultures and care for the planet"
+          },
+          {
+            "question": "Which two qualities does Mr. Alex credit for the students' progress from Level 1 to Level 12?",
+            "options": [
+              "Curiosity and daily perseverance",
+              "Luck and memorizing dictionaries overnight",
+              "Avoiding challenging reading and speaking tasks"
+            ],
+            "answer": "Curiosity and daily perseverance"
+          }
+        ],
+        "writingGuide": {
+          "prompt": "[THPT Capstone Essay] Write an essay (160-180 words) on the following topic: 'Mastering an international language like English is not merely an academic requirement for graduation, but a lifelong bridge to global citizenship, intercultural understanding, and continuous self-growth.' To what extent do you agree or disagree? Support your view with specific examples.",
+          "requiredKeywords": ["global citizenship", "lifelong", "intercultural", "moreover"],
+          "minWords": 160
+        }
+      },
+
+      "part7_looking_back": {
+        "maxScore": 10,
+        "teacherIntro": "Welcome to the Official EngGo Level 12 Graduation Capstone & Final Mastery Quiz! Complete these three final B2 questions to earn your EngGo 12-Level Mastery Seal!",
+        "projectTitle": "EngGo 12-Level Mastery Portfolio & Global Citizen Pledge",
+        "projectTask": "Compile your best work across Level 12—including your Green Living Action Plan, AI Ethics Debate Summary, 5-Year Lifelong Learning Roadmap, and Mock Exam Diagnostic Logs—into a digital graduation showcase and present your Global Citizen Pledge.",
+        "finalQuiz": [
+          {
+            "question": "[THPT Final Synthesis 1] ___ had the graduation ceremony begun than the entire auditorium erupted into applause for the Level 12 achievers.",
+            "options": [
+              "No sooner",
+              "Hardly",
+              "Not only"
+            ],
+            "answer": "No sooner"
+          },
+          {
+            "question": "[THPT Final Synthesis 2] Choose the best collocation: 'EngGo's twelve-level curriculum successfully ___ the gap between classroom grammar and authentic global communication.'",
+            "options": [
+              "bridges",
+              "burns",
+              "widens"
+            ],
+            "answer": "bridges"
+          },
+          {
+            "question": "[THPT Final Synthesis 3] 'Why don't we celebrate our graduation by planting twelve native trees on campus?' Maya said. -> Maya suggested ___ twelve native trees on campus.",
+            "options": [
+              "planting",
+              "to plant",
+              "planted"
+            ],
+            "answer": "planting"
+          }
+        ]
+      },
+      "part8_vocabulary": {
+        "teacherIntro": "Congratulations! Master the final 20 capstone B2 words & idioms of Topic 13 & the EngGo Grand Finale! Tap the speaker to listen and celebrate your achievement.",
+        "words": [
+          {
+            "word": "grand finale",
+            "type": "n",
+            "phonetic": "/ˌɡrænd fɪˈnɑːli/",
+            "example": "Topic 13 serves as the inspiring grand finale of our twelve-level EngGo English curriculum."
+          },
+          {
+            "word": "commencement",
+            "type": "n",
+            "phonetic": "/kəˈmensmənt/",
+            "example": "Families and teachers gathered in the sunlit hall for the annual high school commencement ceremony."
+          },
+          {
+            "word": "culmination",
+            "type": "n",
+            "phonetic": "/ˌkʌlmɪˈneɪʃn/",
+            "example": "Passing Mock Exam 2 with confidence is the culmination of months of disciplined study."
+          },
+          {
+            "word": "perseverance",
+            "type": "n",
+            "phonetic": "/ˌpɜːsɪˈvɪərəns/",
+            "example": "Linh's steady perseverance carried her smoothly from Level 1 basics to Level 12 B2 fluency."
+          },
+          {
+            "word": "proficiency",
+            "type": "n",
+            "phonetic": "/prəˈfɪʃnsi/",
+            "example": "True language proficiency empowers students to collaborate with peers across every continent."
+          },
+          {
+            "word": "milestone",
+            "type": "n",
+            "phonetic": "/ˈmaɪlstəʊn/",
+            "example": "Completing all thirteen topics of Level 12 is a proud academic milestone for every learner."
+          },
+          {
+            "word": "biodiversity",
+            "type": "n",
+            "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+            "example": "Restoring native forest corridors protects regional biodiversity and strengthens climate resilience."
+          },
+          {
+            "word": "sanctuary",
+            "type": "n",
+            "phonetic": "/ˈsæŋktʃuəri/",
+            "example": "The coastal wetland sanctuary provides safe nesting grounds for rare migratory birds."
+          },
+          {
+            "word": "stewardship",
+            "type": "n",
+            "phonetic": "/ˈstjuːədʃɪp/",
+            "example": "Environmental stewardship inspires young people to care responsibly for their local ecosystems."
+          },
+          {
+            "word": "intercultural",
+            "type": "adj",
+            "phonetic": "/ˌɪntəˈkʌltʃərəl/",
+            "example": "Intercultural dialogue fosters mutual respect among students from diverse backgrounds."
+          },
+          {
+            "word": "discern",
+            "type": "v",
+            "phonetic": "/dɪˈsɜːn/",
+            "example": "Critical readers can quickly discern reliable scientific facts from sensational headlines."
+          },
+          {
+            "word": "corroborate",
+            "type": "v",
+            "phonetic": "/kəˈrɒbəreɪt/",
+            "example": "Multiple satellite studies corroborate the positive impact of community reforestation."
+          },
+          {
+            "word": "trajectory",
+            "type": "n",
+            "phonetic": "/trəˈdʒektəri/",
+            "example": "Developing self-directed study habits sets students on an upward trajectory for university success."
+          },
+          {
+            "word": "transformative",
+            "type": "adj",
+            "phonetic": "/trænsˈfɔːmətɪv/",
+            "example": "Learning a global language is a transformative experience that expands career opportunities."
+          },
+          {
+            "word": "exhaustive",
+            "type": "adj",
+            "phonetic": "/ɪɡˈzɔːstɪv/",
+            "example": "Khoa conducted an exhaustive review of all grammar cards before taking the graduation mock test."
+          },
+          {
+            "word": "fragmented",
+            "type": "adj",
+            "phonetic": "/ˈfræɡmentɪd/",
+            "example": "Wildlife corridors reconnect fragmented habitats so animals can migrate safely."
+          },
+          {
+            "word": "bridge the gap",
+            "type": "idiom",
+            "phonetic": "/brɪdʒ ðə ɡæp/",
+            "example": "Interactive AI speaking practice helps bridge the gap between grammar rules and fluent speech."
+          },
+          {
+            "word": "pave the way for",
+            "type": "idiom",
+            "phonetic": "/peɪv ðə weɪ fɔːr/",
+            "example": "Strong B2 reading skills pave the way for academic success at international universities."
+          },
+          {
+            "word": "in recognition of",
+            "type": "phr",
+            "phonetic": "/ɪn ˌrekəɡˈnɪʃn ɒv/",
+            "example": "Mr. Alex presented golden badges in recognition of the class's dedication across all twelve levels."
+          },
+          {
+            "word": "put theory into practice",
+            "type": "idiom",
+            "phonetic": "/pʊt ˈθɪəri ˈɪntuː ˈpræktɪs/",
+            "example": "Community eco-projects allow students to put classroom sustainability theory into practice."
+          }
+        ]
+      }
     }
   ]
 }
